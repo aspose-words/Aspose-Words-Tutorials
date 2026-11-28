@@ -126,6 +126,7 @@
 
 ### [كيفية إدراج صورة في ملف docx وإخفاء الصورة في Word باستخدام Java](./how-to-insert-image-into-docx-and-hide-image-in-word-with-ja/)
 تعلم كيفية إدراج صورة في مستند Word وإخفائها باستخدام Aspose.Words لجافا.
+
 ### [كيفية تجميع الأشكال في Word باستخدام Java – دليل كامل](./how-to-group-shapes-in-word-with-java-complete-guide/)
 تعلم خطوة بخطوة كيفية تجميع الأشكال في مستندات Word باستخدام Aspose.Words لجافا.
 ### [إضافة ظل إلى الشكل في جافا – دليل برمجة كامل](./add-shadow-to-shape-in-java-complete-programming-guide/)
@@ -163,13 +164,16 @@
 دليل خطوة بخطوة لإنشاء مستند Word فارغ وتجميع أشكال متعددة باستخدام Aspose.Words لجافا
 
 ### [إنشاء مستند Word برمجيًا وإضافة شكل في Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
-تعلم كيفية إنشاء مستند Word برمجيًا وإضافة شكل باستخدام Aspose.Words لجافا
 
 ### [إنشاء شكل مستطيل في مستند Word باستخدام Java](./create-rectangle-shape-in-a-word-document-using-java/)
-دليل خطوة بخطوة لإنشاء شكل مستطيل في مستند Word باستخدام Aspose.Words لجافا
 
 ### [كيفية إنشاء شكل مستطيل وتجميع الأشكال في Word باستخدام C#](./how-to-create-rectangle-shape-and-group-shapes-in-word-using/)
-دليل خطوة بخطوة لإنشاء شكل مستطيل وتجميع الأشكال في مستند Word باستخدام C#
+
+### [كيفية إدراج شكل باستخدام DocumentBuilder في C#](./how-to-insert-shape-using-documentbuilder-in-c/)
+دليل خطوة بخطوة لإدراج شكل باستخدام DocumentBuilder في C#
+
+### [كيفية إخفاء صورة في مستند Word باستخدام Java](./how-to-hide-image-word-in-a-word-document-using-java/)
+تعلم كيفية إخفاء صورة في مستند Word باستخدام Aspose.Words للغة Java
 
 ## موارد إضافية
 

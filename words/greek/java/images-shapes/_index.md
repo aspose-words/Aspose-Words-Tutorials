@@ -33,6 +33,8 @@
 
 ### [How to group shapes in Word with C# and DocumentBuilder](./how-to-group-shapes-in-word-with-c-and-documentbuilder/)
 
+### [Πώς να εισαγάγετε σχήμα χρησιμοποιώντας το DocumentBuilder σε C#](./how-to-insert-shape-using-documentbuilder-in-c/)
+
 ### [Πώς να δημιουργήσετε σχήμα ορθογωνίου και να ομαδοποιήσετε σχήματα σε Word χρησιμοποιώντας C#](./how-to-create-rectangle-shape-and-group-shapes-in-word-using/)
 
 
@@ -102,6 +104,8 @@
 ### [Δημιουργία σχήματος πλαισίου κειμένου σε Java – Πλήρης οδηγός προσθήκης σκιών](./create-text-box-shape-in-java-complete-guide-to-adding-shado/)
 
 ### [Πώς να χρησιμοποιήσετε το Aspose για να εισάγετε εικόνα και να την κρύψετε σε έγγραφο Word](./how-to-use-aspose-to-insert-image-and-hide-it-in-a-word-docu/)
+
+### [Πώς να κρύψετε εικόνα Word σε έγγραφο Word χρησιμοποιώντας Java](./how-to-hide-image-word-in-a-word-document-using-java/)
 
 ## Πρόσθετοι Πόροι
 

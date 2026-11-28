@@ -30,6 +30,8 @@
 
 ### [How to hide shape in a Word document using Java](./how-to-hide-shape-in-a-word-document-using-java/)
 
+### [如何在 Word 文档中使用 Java 隐藏图像](./how-to-hide-image-word-in-a-word-document-using-java/)
+
 ### [如何使用 Aspose 在 Word 文档中插入图像并隐藏它](./how-to-use-aspose-to-insert-image-and-hide-it-in-a-word-docu/)
 
 ### [How to group shapes in Word with C# and DocumentBuilder](./how-to-group-shapes-in-word-with-c-and-documentbuilder/)
@@ -114,9 +116,6 @@ Aspose.Words Java 代码教程
 ### [在 Java 中创建空白 Word 文档并对形状进行分组](./create-blank-word-document-and-group-shapes-in-java/)
 演示如何使用 Aspose.Words for Java 创建空白文档并将多个形状分组。
 
-### [在 Java 中创建空白 Word 文档并对形状进行分组](./create-blank-word-document-and-group-shapes-in-java/)
-演示如何使用 Aspose.Words for Java 创建空白文档并将多个形状分组。
-
 ### [在 Java 中创建空白 Word 文档并对形状进行分组](./create-blank-word-document-and-group-shapes-injava/)
 演示如何使用 Aspose.Words for Java 创建空白文档并将多个形状分组。
 
@@ -134,6 +133,8 @@ Aspose.Words Java 代码教程
 ### [使用 Java 在 Word 文档中创建矩形形状](./create-rectangle-shape-in-a-word-document-using-java/)
 
 ### [如何在 Word 中使用 C# 创建矩形形状并对形状进行分组](./how-to-create-rectangle-shape-and-group-shapes-in-word-using/)
+
+### [如何使用 DocumentBuilder 在 C# 中插入形状](./how-to-insert-shape-using-documentbuilder-in-c/)
 
 ## 其他资源
 

@@ -166,6 +166,10 @@ Erfahren Sie, wie Sie LaTeX‑Formeln aus DOCX‑Dateien in TXT‑Text mit Aspos
 
 ### [Wie man ein Dokument als DOCX aus einer Markdown-Datei in Java speichert](./how-to-save-document-as-docx-from-a-markdown-file-in-java/)
 
+### [Wie man Markdown als DOCX mit Java speichert](./how-to-save-markdown-as-docx-using-java/)
+
+Speichern Sie Markdown-Inhalte als DOCX-Datei mit Aspose.Words für Java – Schritt‑für‑Schritt‑Anleitung.
+
 ## Häufig gestellte Fragen
 
 **Q: Wie füge ich einem bestehenden PDF mit Aspose.Words ein Wasserzeichen hinzu?**  

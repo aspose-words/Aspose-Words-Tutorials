@@ -138,6 +138,8 @@ Aspose.Words for Java هي واجهة برمجة تطبيقات قوية ومت�
 
 ### [تحرير مستند Word برمجيًا وإضافة زر أمر](./edit-word-document-programmatically-and-add-a-command-button/)
 
+### [كيفية إضافة عناصر تحكم ActiveX إلى مستند Word باستخدام C#](./how-to-add-activex-controls-to-a-word-document-with-c/)
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 

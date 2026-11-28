@@ -68,6 +68,9 @@ Então, mergulhe nos tutoriais listados abaixo e desbloqueie todo o potencial do
 Para mais informações, consulte a [Aspose.Words for Java API Documentation](https://reference.aspose.com/words/java/), e para começar, faça o download [aqui](https://releases.aspose.com/words/java/). Se você tiver dúvidas ou precisar de assistência, sinta‑se à vontade para acessar nosso [support forum](https://forum.aspose.com/).
 
 ## Tutoriais de Conversão e Exportação de Documentos
+### [How to save markdown as docx using Java](./how-to-save-markdown-as-docx-using-java/)
+
+
 ### [How to convert docx to markdown with table support in Java](./how-to-convert-docx-to-markdown-with-table-support-in-java/)
 
 ### [Como converter docx para markdown em Java com suporte a tabelas](./how-to-convert-docx-to-markdown-in-java-with-table-support/)

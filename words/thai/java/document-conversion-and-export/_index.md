@@ -105,6 +105,9 @@ For more information, check out the [Aspose.Words for Java API Documentation](ht
 ### [สร้าง markdown จาก docx ด้วย Java – คู่มือเต็ม Aspose.Words](./create-markdown-from-docx-in-java-full-aspose-words-guide/)
 เรียนรู้วิธีสร้างไฟล์ markdown จาก docx ด้วย Java โดยใช้ Aspose.Words
 
+### [วิธีบันทึก markdown เป็น docx ด้วย Java](./how-to-save-markdown-as-docx-using-java/)
+บันทึกไฟล์ markdown เป็น docx ด้วย Aspose.Words for Java อย่างละเอียด
+
 ### [Generating Custom Barcode Labels in Aspose.Words for Java](./generating-custom-barcode-labels/)
 Generate Custom Barcode Labels in Aspose.Words for Java. Learn how to create personalized barcode solutions using Aspose.Words for Java in this step‑by‑step guide.
 
@@ -201,7 +204,7 @@ Learn how to format tables and apply table styles in Aspose.Words for Java. Expl
 เรียนรู้วิธีสร้าง PDF ที่เข้าถึงได้จากไฟล์ Word ด้วย Aspose.Words for Java อย่างละเอียด
 
 ### [วิธีส่งออก Markdown จาก Word ด้วย Java – คู่มือฉบับสมบูรณ์](./how-to-export-markdown-from-word-using-java-complete-guide/)
-เรียนรู้วิธีแปลงไฟล์ Word เป็น Markdown ด้วย Aspose.Words for Java อย่างละเอียดในคู่มือขั้นตอนเดียว
+เรียนรู้วิธีแปลงไฟล์ Word เป็น Markdown ด้วย Aspose.Words for Java อย่างละเอียดในขั้นตอนเดียว
 ### [บันทึก docx เป็น pdf ด้วย Java – คู่มือขั้นตอนเต็ม](./save-docx-as-pdf-with-java-complete-step-by-step-guide/)
 เรียนรู้วิธีบันทึกไฟล์ DOCX เป็น PDF ด้วย Java อย่างละเอียดด้วย Aspose.Words ในขั้นตอนครบถ้วน.
 

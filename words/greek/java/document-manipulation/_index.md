@@ -141,6 +141,8 @@
 Μάθετε πώς να δημιουργήσετε ένα κενό έγγραφο Word χρησιμοποιώντας το Aspose.Words για Java.
 ### [Δημιουργία κενής Word εγγράφου με έλεγχο απλού κειμένου σε C#](./how-to-create-blank-word-document-with-a-plain-text-content/)
 Μάθετε πώς να δημιουργήσετε ένα κενό έγγραφο Word με έλεγχο απλού κειμένου χρησιμοποιώντας C# και Aspose.Words.
+### [Πώς να προσθέσετε ελέγχους ActiveX σε έγγραφο Word με C#](./how-to-add-activex-controls-to-a-word-document-with-c/)
+Μάθετε πώς να ενσωματώσετε ελέγχους ActiveX σε έγγραφα Word χρησιμοποιώντας C# και Aspose.Words.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

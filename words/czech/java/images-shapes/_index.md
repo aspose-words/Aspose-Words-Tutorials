@@ -33,6 +33,8 @@ oblasti zpracování dokumentů je integrace obrázků a tvarů klíčová pro v
 
 ### [How to group shapes in Word with C# and DocumentBuilder](./how-to-group-shapes-in-word-with-c-and-documentbuilder/)
 
+### [Jak vložit tvar pomocí DocumentBuilder v C#](./how-to-insert-shape-using-documentbuilder-in-c/)
+
 ### [Jak vytvořit obdélníkový tvar a seskupit tvary ve Wordu pomocí C#](./how-to-create-rectangle-shape-and-group-shapes-in-word-using/)
 
 
@@ -98,6 +100,8 @@ Kompletní návod, jak seskupovat tvary ve Word dokumentu pomocí Aspose.Words p
 
 ### [Skrýt obrázek ve Wordu – podrobný průvodce v Javě s Aspose](./hide-picture-in-word-step-by-step-java-guide-with-aspose/)
 Naučte se, jak pomocí Aspose.Words pro Javu skrýt obrázek v dokumentu Word.
+### [Jak skrýt obrázek ve Word dokumentu pomocí Javy](./how-to-hide-image-word-in-a-word-document-using-java/)
+
 ### [Jak seskupit tvary v dokumentu Word pomocí Aspose.Words](./how-to-group-shapes-in-a-word-document-using-aspose-words/)
 
 ### [Jak vložit eliptické a obdélníkové tvary do skupinového tvaru pomocí Aspose.Words](./how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)

@@ -84,6 +84,7 @@ Generujte vlastní štítky s čárovým kódem v Aspose.Words for Java. Naučte
 
 ### [Jak převést docx na markdown v Javě s podporou tabulek](./how-to-convert-docx-to-markdown-in-java-with-table-support/)
 
+
 ### [Použití generování čárových kódů v Aspose.Words for Java](./using-barcode-generation/)
 Naučte se generovat vlastní čárové kódy v Javě pomocí Aspose.Words for Java. Krok‑za‑krokem průvodce se zdrojovým kódem pro generování čárových kódů. Vylepšete automatizaci dokumentů s Aspose.Words.
 
@@ -313,7 +314,7 @@ Naučte se, jak převést soubor DOCX na textový formát TXT v C# a exportovat 
 Naučte se, jak pomocí možností uložení PDF převést DOCX na PDF a zachovat tagy tvarů v Aspose.Words for Java.
 
 ### [Vytvořit přístupný PDF z DOCX – kompletní programovací průvodce](./create-accessible-pdf-from-docx-complete-programming-guide/)
-Naučte se, jak pomocí Aspose.Words for Java vytvořit PDF s přístupností z DOCX, včetně značek a struktury pro čtečky obrazovky.
+Naučte se, jak pomocí Aspose.Words for Java vytvořit PDF s přístupností z DOCX, včetně značek a struktury pro čtečky obrazovek.
 
 ### [Vytvořit přístupný PDF z DOCX pomocí Aspose Words](./create-accessible-pdf-from-docx-using-aspose-words/)
 Naučte se převést DOCX na PDF s podporou přístupnosti a splnit standardy WCAG pomocí Aspose.Words.
@@ -416,6 +417,8 @@ Naučte se převést soubor Markdown na DOCX pomocí Aspose.Words for Java v ně
 
 ### [Jak uložit dokument jako docx ze souboru Markdown v Javě](./how-to-save-document-as-docx-from-a-markdown-file-in-java/)
 Uložte dokument jako DOCX přímo z Markdown souboru pomocí Aspose.Words for Java.
+
+### [Jak uložit markdown jako docx pomocí Javy](./how-to-save-markdown-as-docx-using-java/)
 
 ## Často kladené otázky
 

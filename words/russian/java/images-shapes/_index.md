@@ -34,6 +34,9 @@
 ### [How to group shapes in Word with C# and DocumentBuilder](./how-to-group-shapes-in-word-with-c-and-documentbuilder/)
 
 
+### [How to insert shape using DocumentBuilder in C#](./how-to-insert-shape-using-documentbuilder-in-c/)
+
+
 ### [Сохранение пользовательских страниц и изображений в Java с помощью обратных вызовов Aspose.Words](./aspose-words-java-callback-custom-savings/)
 Учебник по коду для Aspose.Words Java
 
@@ -134,7 +137,7 @@
 Узнайте, как добавить скрытую картинку в новый документ Word с помощью Aspose.Words для Java.
 
 ### [Как создать пустой документ и добавить фигуры с помощью Aspose.Words в C#](./how-to-create-blank-document-and-add-shapes-with-aspose-word/)
-Узнайте, как создать пустой документ и добавить в него фигуры с помощью Aspose.Words для C#.
+Узнайте, как создать пустый документ и добавить в него фигуры с помощью Aspose.Words для C#.
 
 ### [Как вставить изображение в docx и скрыть изображение в Word с помощью Java](./how-to-insert-image-into-docx-and-hide-image-in-word-with-ja/)
 Узнайте, как вставлять изображения в документы Word и скрывать их при необходимости с помощью Aspose.Words для Java.
@@ -219,3 +222,6 @@
 ### [Как использовать Aspose для вставки изображения и скрытия его в документе Word](./how-to-use-aspose-to-insert-image-and-hide-it-in-a-word-docu/)
 
 Узнайте, как вставить изображение в документ Word и скрыть его с помощью Aspose.Words для Java.
+
+### [Как скрыть изображение в документе Word с помощью Java](./how-to-hide-image-word-in-a-word-document-using-java/)
+Узнайте, как скрыть изображение в документе Word, используя Aspose.Words для Java.

@@ -136,6 +136,8 @@ Aspose.Words for Java kullanarak yeni bir Word belgesi oluşturun ve yapılandı
 Aspose.Words for Java kullanarak sıfırdan boş bir Word belgesi oluşturmayı adım adım öğrenin.
 ### [C# ile bir Word belgesinde etiket adını ayarlama ve SDT ekleme](./how-to-set-tag-name-and-add-sdt-in-a-word-document-with-c/)
 
+### [C# ile bir Word belgesine ActiveX denetimleri ekleme](./how-to-add-activex-controls-to-a-word-document-with-c/)
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 

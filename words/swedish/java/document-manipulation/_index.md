@@ -132,6 +132,8 @@ Lär dig hur du skapar en ActiveX-knapp i ett DOCX-dokument med Java, steg-för-
 
 ### [Skapa ett tomt Word-dokument och lägg till en ActiveX-knapp i C#](./create-a-blank-word-document-and-add-an-activex-button-in-c/)
 
+### [Hur man lägger till ActiveX-kontroller i ett Word-dokument med C#](./how-to-add-activex-controls-to-a-word-document-with-c/)
+
 ### [Skapa ett tomt dokument med en interaktiv kommandoknapp i Word med Java](./create-blank-document-with-an-interactive-command-button-in/)
 
 Lär dig hur du skapar ett tomt Word-dokument och lägger till en interaktiv kommandoknapp med Aspose.Words för Java.

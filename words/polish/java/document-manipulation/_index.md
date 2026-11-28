@@ -136,7 +136,10 @@ Zoptymalizuj zarządzanie dokumentami za pomocą Aspose.Words for Java. Naucz si
 ### [Tagowanie dostępności PDF w Javie – generowanie dostępnych PDF](./pdf-accessibility-tagging-in-java-generate-accessible-pdfs/)
 Dowiedz się, jak tworzyć PDF z pełną dostępnością, dodając znaczniki ułatwiające nawigację i spełniające standardy WCAG.
 ### [Utworzenie przycisku ActiveX w pliku docx w Javie – kompletny przewodnik programistyczny](./create-docx-activex-button-in-java-complete-programming-guid/)
-Krok po kroku pokażemy, jak dodać przycisk ActiveX do dokumentu DOCX w Javie, wraz z pełnym kodem i wyjaśnieniami.
+
+### [Jak dodać kontrolki ActiveX do dokumentu Word przy użyciu C#](./how-to-add-activex-controls-to-a-word-document-with-c/)
+Dowiedz się, jak dodać kontrolki ActiveX do dokumentu Word przy użyciu C#. Praktyczny przewodnik z przykładami kodu.
+
 ### [Utwórz pusty dokument z interaktywnym przyciskiem polecenia w Word przy użyciu Javy](./create-blank-document-with-an-interactive-command-button-in/)
 Tworzy pusty dokument Word i dodaje interaktywny przycisk polecenia przy użyciu Aspose.Words for Java. 
 ### [Edytuj dokument Word programowo i dodaj przycisk polecenia](./edit-word-document-programmatically-and-add-a-command-button/)

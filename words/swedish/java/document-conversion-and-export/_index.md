@@ -140,7 +140,7 @@ Lär dig hur du sparar ett Word‑dokument som Markdown och exporterar tabeller 
 ### [Spara DOCX som Markdown – Komplett Java‑guide](./save-docx-as-markdown-complete-java-guide/)
 Lär dig hur du sparar DOCX‑filer som Markdown med Aspose.Words for Java i en komplett steg‑för‑steg‑guide.
 
-### [Spara Word som markdown – komplett guide med Aspose.Words](./save-word-as-markdown-complete-guide-using-aspose-words/)
+### [Spara Word som markdown – Komplett guide med Aspose.Words](./save-word-as-markdown-complete-guide-using-aspose-words/)
 Lär dig hur du konverterar Word‑dokument till Markdown med Aspose.Words i en komplett steg‑för‑steg‑guide.
 
 ### [Hur man utför markdown‑till‑docx‑konvertering i Java](./how-to-perform-markdown-to-docx-conversion-in-java/)
@@ -188,8 +188,8 @@ Lär dig hur du formaterar tabeller och tillämpar tabellstilar i Aspose.Words f
 ### [Spara docx som markdown i Java – Komplett steg‑för‑steg‑guide](./save-docx-as-markdown-in-java-complete-step-by-step-guide/)
 Lär dig hur du konverterar DOCX‑filer till Markdown i Java med en komplett steg‑för‑steg‑guide.
 
-### [Hur man sparar Markdown som DOCX med Aspose.Words för Java](./how-to-save-markdown-as-docx-using-aspose-words-for-java/)
-Lär dig hur du konverterar Markdown‑filer till DOCX med Aspose.Words för Java i några enkla steg.
+### [Hur man sparar Markdown som DOCX med Aspose.Words för Java](./how-to-save-markdown-as-docx-using-java/)
+Lär dig hur du konverterar Markdown-filer till DOCX med Aspose.Words för Java i några enkla steg.
 
 ### [Konvertera DOCX till PDF med inline‑formsexport – steg‑för‑steg‑guide](./convert-docx-to-pdf-with-inline-shape-export-step-by-step-gu/)
 Lär dig hur du konverterar DOCX‑filer till PDF samtidigt som du behåller inbäddade former och grafik med Aspose.Words for Java.
@@ -247,7 +247,7 @@ Lär dig hur du konverterar DOCX‑dokument till LaTeX‑format med Aspose.Words
 Lär dig hur du konverterar Word‑dokument till Markdown med Aspose.Words for Java i en komplett steg‑för‑steg‑guide.
 
 ### [Spara docx som pdf med Aspose.Words – Komplett Java‑guide](./save-docx-as-pdf-with-aspose-words-complete-java-guide/)
-Lär dig hur du konverterar DOCX‑filer till PDF med Aspose.Words för Java i en komplett steg‑för‑steg‑guide.
+Lär dig hur du konverterar DOCX‑filer till PDF med Aspose.Words for Java i en komplett steg‑för‑steg‑guide.
 
 ### [Skapa tillgänglig PDF från Word med Aspose – Java](./generate-accessible-pdf-from-word-with-aspose-java/)
 Lär dig hur du skapar PDF‑filer som uppfyller tillgänglighetsstandarder från Word‑dokument med Aspose.Words för Java.
@@ -316,7 +316,7 @@ Lär dig hur du konverterar DOCX‑filer till Markdown med Aspose.Words for Java
 Lär dig hur du sparar DOCX‑filer som Markdown med Aspose.Words för Java i en komplett steg‑för‑steg‑guide.
 
 ### [Spara docx som txt – Komplett C#‑guide med Math‑export](./save-docx-as-txt-complete-c-guide-with-math-export/)
-Lär dig hur du sparar DOCX‑filer som TXT i C# och exporterar matematiska objekt med Aspose.Words.
+Lär dig hur du sparar DOCX‑filer som TXT i C# och exporterar matematiska ekvationer med Aspose.Words.
 
 ### [PDF‑sparalternativ: Konvertera DOCX till PDF med formtaggar](./pdf-save-options-convert-docx-to-pdf-with-shape-tags/)
 Lär dig hur du använder PDF‑sparalternativ för att konvertera DOCX‑filer till PDF med formtaggar i Aspose.Words for Java.

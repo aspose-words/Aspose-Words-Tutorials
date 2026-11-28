@@ -28,6 +28,9 @@ dziedzinie przetwarzania dokumentów integrowanie obrazów i kształtów jest kl
 
 ## Dostępne samouczki
 
+### [How to hide image word in a Word document using Java](./how-to-hide-image-word-in-a-word-document-using-java/)
+
+
 ### [How to create a doughnut chart and insert a pie chart](./how-to-create-a-doughnut-chart-and-insert-a-pie-chart/)
 
 
@@ -38,6 +41,8 @@ dziedzinie przetwarzania dokumentów integrowanie obrazów i kształtów jest kl
 
 
 ### [How to group shapes in Word with C# and DocumentBuilder](./how-to-group-shapes-in-word-with-c-and-documentbuilder/)
+
+### [Jak wstawić kształt przy użyciu DocumentBuilder w C#](./how-to-insert-shape-using-documentbuilder-in-c/)
 
 ### [Jak utworzyć prostokątny kształt i grupować kształty w Wordzie przy użyciu C#](./how-to-create-rectangle-shape-and-group-shapes-in-word-using/)
 
@@ -154,7 +159,7 @@ Dowiedz się, jak w Javie utworzyć pusty dokument Word i dodać do niego grupow
 Dowiedz się, jak dodać przycisk CommandButton przy użyciu ActiveX w aplikacji Java z Aspose.Words.
 
 ### [Utwórz dokument Word w Javie – ukryj kształt i ustaw kolor wypełnienia](./create-word-document-java-hide-shape-and-set-fill-color/)
-Dowiedz się, jak ukryć kształt i ustawić jego kolor wypełnienia w dokumencie Word przy użyciu Aspose.Words dla Java.
+Dowiedz się, jak ukryć kształt i ustawić jego kolor wypełnienia w dokumencie Word przy użyciem Aspose.Words dla Java.
 
 ### [Jak utworzyć pusty dokument Word z grupowanymi kształtami](./how-to-create-blank-word-document-with-grouped-shapes/)
 Dowiedz się, jak stworzyć pusty dokument Word i dodać do niego grupowane kształty przy użyciu Aspose.Words dla Java.
@@ -193,7 +198,7 @@ Dowiedz się, jak generować wykresy pierścieniowe w dokumentach Word przy uży
 Dowiedz się, jak w Javie utworzyć pusty dokument Word oraz grupować kształty w jednym pliku.
 
 ### [Utwórz dokument Word z ukrytym obrazem w Javie przy użyciu Aspose.Words](./create-word-document-with-a-hidden-image-in-java-using-aspos/)
-Dowiedz się, jak w Javie utworzyć dokument Word zawierający ukryty obraz przy użyciu Aspose.Words.
+Dowiedz się, jak w Javie utworzyć dokument Word zawierający ukryty obraz przy użyciem Aspose.Words.
 
 ## Dodatkowe zasoby
 - [Aspose.Words dla dokumentacji Java](https://reference.aspose.com/words/java/)

@@ -138,7 +138,8 @@ Impara a generare un documento Word vuoto usando Aspose.Words per Java con pochi
 ### [Come impostare il nome del tag e aggiungere SDT in un documento Word con C#](./how-to-set-tag-name-and-add-sdt-in-a-word-document-with-c/)
 
 ### [Modifica documento Word programmaticamente e aggiungi un pulsante di comando](./edit-word-document-programmatically-and-add-a-command-button/)
-Modifica un documento Word tramite codice Java e inserisci un pulsante di comando.
+
+### [Come aggiungere controlli ActiveX a un documento Word con C#](./how-to-add-activex-controls-to-a-word-document-with-c/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
