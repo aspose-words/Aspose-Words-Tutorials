@@ -121,6 +121,8 @@ Otimize o gerenciamento de documentos com o Aspose.Words para Java. Aprenda a tr
 Aprimore documentos com extensões da Web no Aspose.Words para Java. Aprenda a integrar conteúdo da Web perfeitamente.
 ### [Criar botão ActiveX docx em Java – guia completo de programação](./create-docx-activex-button-in-java-complete-programming-guid/)
 Aprenda a inserir um botão ActiveX em documentos DOCX usando Aspose.Words para Java com exemplos passo a passo. 
+### [Como adicionar controles ActiveX a um documento Word com C#](./how-to-add-activex-controls-to-a-word-document-with-c/)
+Aprenda a inserir controles ActiveX em documentos Word usando C# com Aspose.Words.
 ### [Como criar um documento Word em Java com Aspose.Words](./how-to-create-a-word-document-in-java-with-aspose-words/)
 Aprenda a criar documentos Word em Java usando Aspose.Words de forma simples e rápida.
 ### [Adicionando controle de conteúdo em documento Word com Aspose.Words](./add-content-control-in-word-document-with-aspose-words/)

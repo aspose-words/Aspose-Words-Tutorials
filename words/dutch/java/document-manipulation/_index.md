@@ -102,40 +102,12 @@ Leer hoe u een ActiveX-knop in een DOCX-document toevoegt met Java, stap‑voor�
 Leer hoe u een Word-document programmatically bewerkt en een opdrachtknop toevoegt met Aspose.Words voor Java.
 ### [Een leeg Word-document maken en een ActiveX-knop toevoegen in C#](./create-a-blank-word-document-and-add-an-activex-button-in-c/)
 Leer hoe u een leeg Word-document maakt en een ActiveX‑knop toevoegt in C#.
-### [Leeg Word-document maken met een tekstbesturingselement in Aspose.Words voor Java](./how-to-create-a-blank-word-document-with-a-text-control/)
-Leer hoe u een leeg Word-document maakt en een tekstbesturingselement toevoegt met Aspose.Words voor Java.
-### [DOCX opslaan met DocumentBuilder en tekst toevoegen na een controle](./how-to-save-docx-with-documentbuilder-and-add-text-after-a-c/)
-Leer hoe u een DOCX-bestand opslaat met DocumentBuilder en vervolgens tekst toevoegt direct na een besturingselement.
-### [Documenten klonen en combineren in Aspose.Words voor Java](./cloning-and-combining-documents/)
-Leer hoe je documenten kunt klonen en combineren in Aspose.Words voor Java. Stapsgewijze handleiding met broncodevoorbeelden.
-### [Documenten vergelijken in Aspose.Words voor Java](./comparing-documents/)
-Leer hoe u documenten kunt vergelijken in Aspose.Words voor Java, een krachtige Java-bibliotheek voor efficiënte documentanalyse. 
-### [Documenten opmaken in Aspose.Words voor Java](./formatting-documents/)
-Leer de kunst van het opmaken van documenten in Aspose.Words voor Java met onze uitgebreide gids. Ontdek krachtige functies en verbeter je vaardigheden in documentverwerking.
-### [Documenten samenvoegen en toevoegen in Aspose.Words voor Java](./joining-and-appending-documents/)
-Leer hoe je moeiteloos documenten kunt samenvoegen en toevoegen met Aspose.Words voor Java. Behoud opmaak, beheer kopteksten, voetteksten en meer.
-### [Documentopties en -instellingen gebruiken in Aspose.Words voor Java](./using-document-options-and-settings/)
-Ontdek de kracht van Aspose.Words voor Java. Beheer documentopties en -instellingen voor naadloos documentbeheer. Optimaliseer, personaliseer en meer.
-### [Documenteigenschappen gebruiken in Aspose.Words voor Java](./using-document-properties/)
-Optimaliseer documentbeheer met Aspose.Words voor Java. Leer werken met documenteigenschappen, aangepaste metadata toevoegen en meer in deze uitgebreide tutorial.
-### [Webextensies gebruiken in Aspose.Words voor Java](./using-web-extensions/)
-Verbeter documenten met webextensies in Aspose.Words voor Java. Leer hoe u webgebaseerde content naadloos kunt integreren. 
-### [PDF-toegankelijkheidsmarkering in Java – Toegankelijke PDF's genereren](./pdf-accessibility-tagging-in-java-generate-accessible-pdfs/)
-Leer hoe u toegankelijke PDF's genereert door tags toe te voegen met Aspose.Words voor Java.
-### [Hoe een Word-document maken in Java met Aspose.Words](./how-to-create-a-word-document-in-java-with-aspose-words/)
-Leer stap voor stap hoe u een Word-document maakt in Java met Aspose.Words.
-### [Inhoudsbesturingselement toevoegen in Word-document met Aspose.Words](./add-content-control-in-word-document-with-aspose-words/)
-Voeg een inhoudsbesturingselement toe aan een Word-document met Aspose.Words. Volg de stapsgewijze handleiding en voorbeeldcode.
-### [Maak een leeg document met een interactieve opdrachtknop in Word met Java](./create-blank-document-with-an-interactive-command-button-in/)
-Leer hoe u een leeg Word-document maakt en een interactieve opdrachtknop toevoegt met Aspose.Words voor Java.
-### [Word-document maken met een platte-tekst contentcontrol](./create-word-document-with-a-plain-text-content-control/)
-Leer hoe u een Word-document maakt en een platte‑tekst contentcontrol toevoegt met Aspose.Words voor Java.
+### [Hoe ActiveX‑besturingselementen toe te voegen aan een Word‑document met C#](./how-to-add-activex-controls-to-a-word-document-with-c/)
+Leer hoe u ActiveX‑besturingselementen in een Word‑document kunt invoegen met C#.
 ### [Leeg Word-document maken met een platte-tekst contentcontrol in C#](./how-to-create-blank-word-document-with-a-plain-text-content/)
 Leer hoe u een leeg Word-document maakt en een platte‑tekst contentcontrol toevoegt met Aspose.Words in C#.
-### [Hoe een platte-tekst contentcontrol in een Word-document invoegen met C#](./how-to-insert-plain-text-content-control-in-a-word-document/)
-Leer hoe u een platte‑tekst contentcontrol toevoegt aan een Word‑document met C#.
-### [Leeg Word-document maken in Java met Aspose.Words](./create-blank-word-document-in-java-with-aspose-words/)
-Leer hoe u een leeg Word-document maakt met Aspose.Words voor Java.
+### [Leeg Word-document maken met een platte-tekst contentcontrol in Java](./how-to-create-blank-word-document-with-a-plain-text-content-control/)
+Leer hoe u een leeg Word-document maakt en een platte‑tekst contentcontrol toevoegt met Aspose.Words voor Java.
 ### [Leeg Word-document maken met Aspose.Words voor Java](./how-to-create-blank-word-document-with-aspose-words-for-java/)
 Leer hoe u een leeg Word-document kunt maken met Aspose.Words voor Java, inclusief basisinstellingen en codevoorbeelden.
 ### [Hoe een contentcontrol invoegen en placeholder-tekst instellen in Word met Java](./how-to-insert-content-control-set-placeholder-text-word-in-j/)

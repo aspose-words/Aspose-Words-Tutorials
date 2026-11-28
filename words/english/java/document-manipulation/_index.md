@@ -138,6 +138,8 @@ Learn how to add an ActiveX button to a DOCX file using Aspose.Words for Java wi
 Learn how to edit a Word document programmatically and insert a command button using Aspose.Words for Java.
 ### [Create a blank Word document and add an ActiveX button in C#]({{< relref "create-a-blank-word-document-and-add-an-activex-button-in-c" >}})
 
+### [How to add ActiveX controls to a Word document with C#](./how-to-add-activex-controls-to-a-word-document-with-c/)
+
 ### [How to create a Word document in Java with Aspose.Words]({{< relref "how-to-create-a-word-document-in-java-with-aspose-words" >}})
 Learn to generate a Word document in Java using Aspose.Words with clear examples and best practices.
 ### [How to create word document programmatically with Aspose.Words]({{< relref "how-to-create-word-document-programmatically-with-aspose-wor" >}})

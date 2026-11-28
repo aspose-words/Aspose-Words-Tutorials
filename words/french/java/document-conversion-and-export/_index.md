@@ -92,10 +92,10 @@ Créez un diagramme circulaire dans Word puis exportez le document au format PDF
 Exploitez la puissance des équations mathématiques dans vos documents avec Aspose.Words for Java. Apprenez à manipuler et afficher facilement des objets Office Math.
 
 ### [Utilisation des formes de document dans Aspose.Words pour Java](./using-document-shapes/)
-Exploitez la puissance des formes de documents dans Aspose.Words pour Java. Apprenez à créer des documents visuellement attrayants grâce à des exemples détaillés.
+Exploitez la puissance des formes de documents dans Aspose.Words for Java. Apprenez à créer des documents visuellement attrayants grâce à des exemples détaillés.
 
 ### [Utilisation de filigranes pour les documents dans Aspose.Words pour Java](./using-watermarks-to-documents/)
-Apprenez à ajouter des filigranes à vos documents dans Aspose.Words pour Java. Personnalisez vos filigranes de texte et d'image pour des documents d'aspect professionnel.
+Apprenez à ajouter des filigranes à vos documents dans Aspose.Words for Java. Personnalisez vos filigranes de texte et d'image pour des documents d'aspect professionnel.
 
 ### [Options d’enregistrement PDF : convertir DOCX en PDF avec des balises de forme](./pdf-save-options-convert-docx-to-pdf-with-shape-tags/)
 Apprenez à utiliser les options d’enregistrement PDF pour convertir des fichiers DOCX en PDF tout en conservant les balises de forme.
@@ -159,6 +159,9 @@ Apprenez à convertir des fichiers DOCX en Markdown en Java avec Aspose.Words, �
 
 ### [Enregistrer le docx au format markdown : conversion du docx en markdown avec Aspose.Words](./save-docx-as-markdown-convert-docx-to-markdown-using-aspose/)
 Apprenez à convertir des fichiers DOCX en Markdown en Java avec Aspose.Words, étape par étape.
+
+### [Comment enregistrer du Markdown en DOCX avec Java](./how-to-save-markdown-as-docx-using-java/)
+Enregistrez du contenu Markdown au format DOCX en Java avec Aspose.Words.
 
 ### [Comment enregistrer du Markdown en DOCX avec Aspose.Words pour Java](./how-to-save-markdown-as-docx-using-aspose-words-for-java/)
 Apprenez à convertir du Markdown en DOCX avec Aspose.Words for Java grâce à un guide complet.
@@ -284,7 +287,7 @@ Apprenez à créer des fichiers PDF conformes à l’UA en Java avec Aspose.Word
 Apprenez à restaurer des fichiers DOCX corrompus, puis à les convertir en Markdown et PDF/UA avec Aspose.Words for Java.
 
 ### [Comment enregistrer le Markdown depuis Word – Guide complet](./how-to-save-markdown-from-word-complete-guide/)
-Apprenez à convertir vos documents Word en fichiers Markdown en conservant la mise en forme, grâce à un guide complet pas à pas.
+Apprenez à convertir vos documents Word en fichiers Markdown en conservant la mise en forme.
 
 ### [Comment exporter le Markdown depuis Word – Guide Java étape par étape](./how-to-export-markdown-from-word-step-by-step-java-guide/)
 Apprenez à exporter du Markdown depuis Word en Java avec Aspose.Words grâce à un guide détaillé étape par étape.
@@ -371,7 +374,7 @@ Apprenez à convertir des documents Word en Markdown en Java avec Aspose.Words, 
 Apprenez à générer des fichiers PDF/UA conformes en Java avec Aspose.Words, en suivant un guide complet pas à pas.
 
 ### [Comment exporter LaTeX depuis DOCX – Convertir Word en Markdown avec C#](./how-to-export-latex-from-docx-convert-word-to-markdown-with/)
-Apprenez à extraire du LaTeX d'un fichier DOCX et à le convertir en Markdown en utilisant C# avec Aspose.Words.
+Apprenez à extraire du LaTeX d'un DOCX et à le convertir en Markdown en utilisant C# avec Aspose.Words.
 
 ### [Enregistrer les images Word – Convertir DOCX en Markdown avec Java](./save-word-images-convert-docx-to-markdown-with-java/)
 Apprenez à extraire et enregistrer les images d'un fichier DOCX tout en le convertissant en Markdown avec Aspose.Words for Java.

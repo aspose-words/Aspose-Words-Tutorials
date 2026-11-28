@@ -168,7 +168,7 @@ Scopri come incorporare immagini in formato Base64 nei file Markdown generati da
 Esporta documenti Word in formato TXT mantenendo le equazioni in modo semplice e veloce.
 
 ### [Salva documento come TXT – Converti DOCX in testo con LaTeX](./save-document-as-txt-convert-docx-to-text-with-latex/)
-Scopri come convertire DOCX in file TXT mantenendo le equazioni in LaTeX con Aspose.Words for Java.
+Scopri come convertire DOCX in file TXT mantenendo le equazioni in LaTeX con Aspose.Words per Java.
 
 ### [Come salvare DOCX come TXT – Guida completa](./how-to-save-docx-as-txt-complete-guide/)
 Scopri come convertire file DOCX in TXT mantenendo il testo e le strutture con Aspose.Words per Java.
@@ -377,10 +377,12 @@ Scopri come estrarre e salvare immagini PNG da documenti Word usando Aspose.Word
 ### [Crea markdown da docx in Java – guida completa Aspose.Words](./create-markdown-from-docx-in-java-full-aspose-words-guide/)
 Scopri come convertire file DOCX in markdown usando Aspose.Words per Java con una guida completa passo‑step.
 ### [Come salvare Markdown come DOCX usando Aspose.Words per Java](./how-to-save-markdown-as-docx-using-aspose-words-for-java/)
-Scopri come convertire file Markdown in DOCX con Aspose.Words per Java, passo‑step con esempi di codice.
+Scopri come convertire file Markdown in DOCX usando Aspose.Words per Java, passo‑step con esempi di codice.
 
 ### [Come salvare un documento come docx da un file Markdown in Java](./how-to-save-document-as-docx-from-a-markdown-file-in-java/)
-Salva un file Markdown come documento DOCX usando Aspose.Words per Java.
+
+### [Come salvare markdown come docx usando Java](./how-to-save-markdown-as-docx-using-java/)
+Scopri come convertire file Markdown in DOCX usando Aspose.Words per Java.
 
 ## Domande frequenti
 

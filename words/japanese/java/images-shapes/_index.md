@@ -33,6 +33,8 @@ Aspose.Words for Java を使用した画像と図形の操作方法を、ステ�
 
 ### [How to hide shape in a Word document using Java](./how-to-hide-shape-in-a-word-document-using-java/)
 
+### [Java を使用して Word 文書で画像を非表示にする方法](./how-to-hide-image-word-in-a-word-document-using-java/)
+
 
 ### [Aspose.Words コールバックを使用して Java でカスタムページと画像を保存する](./aspose-words-java-callback-custom-savings/)
 Aspose.Words Javaのコードチュートリアル
@@ -160,6 +162,8 @@ JavaでActiveXのCommandButtonを文書に挿入する方法を学びます。
 ### [Javaでプログラム的にWord文書を作成し、シェイプを追加する](./create-word-document-programmatically-and-add-a-shape-in-jav/)
 
 ### [Aspose を使用して画像を挿入し、Word 文書で非表示にする方法](./how-to-use-aspose-to-insert-image-and-hide-it-in-a-word-docu/)
+
+### [DocumentBuilder を使用して C# でシェイプを挿入する方法](./how-to-insert-shape-using-documentbuilder-in-c/)
 
 ## 追加リソース
 

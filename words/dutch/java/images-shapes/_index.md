@@ -37,6 +37,9 @@ In de wereld van documentverwerking is het integreren van afbeeldingen en vormen
 ### [How to hide shape in a Word document using Java](./how-to-hide-shape-in-a-word-document-using-java/)
 
 
+### [Hoe afbeelding verbergen in een Word-document met Java](./how-to-hide-image-word-in-a-word-document-using-java/)
+
+
 ### [How to group shapes in Word with C# and DocumentBuilder](./how-to-group-shapes-in-word-with-c-and-documentbuilder/)
 
 
@@ -101,7 +104,7 @@ Leer hoe u vormen groepeert in Word-documenten met Aspose.Words voor Java.
 ### [Afbeelding verbergen in Word – stap‑voor‑stap Java‑handleiding met Aspose](./hide-picture-in-word-step-by-step-java-guide-with-aspose/)
 Leer hoe u een afbeelding in een Word‑document kunt verbergen met Aspose.Words voor Java.
 ### [Hoe vormen groeperen in een Word-document met Aspose.Words](./how-to-group-shapes-in-a-word-document-using-aspose-words/)
-Leer hoe u meerdere vormen in een Word-document groepeert met Aspose.Words voor Java.
+Leer hoe u meerdere vormen in een Word-document groept met Aspose.Words voor Java.
 
 ### [Hoe de verborgen eigenschap van een vorm instellen in Aspose.Words voor C#](./how-to-set-shape-hidden-property-in-aspose-words-for-c/)
 Leer hoe u de verborgen eigenschap van een vorm instelt met Aspose.Words voor C#.
@@ -161,6 +164,10 @@ Leer hoe u een leeg Word-document maakt en meerdere vormen groept met Aspose.Wor
 ### [Rechthoekvorm maken in een Word-document met Java](./create-rectangle-shape-in-a-word-document-using-java/)
 
 ### [Hoe Aspose te gebruiken om een afbeelding in te voegen en te verbergen in een Word-document](./how-to-use-aspose-to-insert-image-and-hide-it-in-a-word-docu/)
+
+### [Hoe een leeg Word-document te maken en een verborgen ellipsvorm toe te voegen in C#](./how-to-create-blank-word-document-and-add-a-hidden-ellipse-s/)
+
+### [Hoe een vorm in te voegen met DocumentBuilder in C#](./how-to-insert-shape-using-documentbuilder-in-c/)
 
 ## Aanvullende bronnen
 

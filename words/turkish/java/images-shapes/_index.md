@@ -36,6 +36,8 @@ Belge işleme alanında, görsel olarak çekici ve bilgilendirici içerik oluşt
 
 ### [How to hide shape in a Word document using Java](./how-to-hide-shape-in-a-word-document-using-java/)
 
+### [How to hide image word in a Word document using Java](./how-to-hide-image-word-in-a-word-document-using-java/)
+
 
 ### [How to group shapes in Word with C# and DocumentBuilder](./how-to-group-shapes-in-word-with-c-and-documentbuilder/)
 
@@ -140,6 +142,7 @@ Java kullanarak Word belgelerinde şekilleri nasıl gruplayacağınızı adım a
 
 ### [Java’da Şekle Gölge Ekle – Tam Programlama Kılavuzu](./add-shadow-to-shape-in-java-complete-programming-guide/)
 Java kullanarak Word belgelerinde şekillere gölge eklemeyi adım adım öğrenin.
+
 ### [Gruplandırılmış Şekilli Boş Word Belgesi Oluşturma – Java Rehberi](./create-blank-word-document-with-grouped-shape-java-guide/)
 Java ile grup içinde şekil içeren boş bir Word belgesi oluşturmayı adım adım öğrenin.
 
@@ -177,6 +180,10 @@ Java kullanarak programlı bir şekilde Word belgesine şekil eklemeyi öğrenin
 
 ### [C# ile Word'de dikdörtgen şekil oluşturma ve şekilleri gruplama](./how-to-create-rectangle-shape-and-group-shapes-in-word-using/)
 
+### [Java ile Word'de Şekilleri Gruplama – Tam Kılavuz](./how-to-group-shapes-in-word-with-java-complete-guide/)
+
+### [DocumentBuilder kullanarak C#'ta şekil ekleme](./how-to-insert-shape-using-documentbuilder-in-c/)
+
 ## Ek Kaynaklar
 
 ### [Gizli elips şekliyle boş bir Word belgesi oluşturma](./create-a-blank-word-document-with-a-hidden-ellipse-shape/)
@@ -212,10 +219,8 @@ Aspose.Words for Java ile gizli bir resim ekleyerek Word belgesi oluşturmayı �
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
-
 {{< /blocks/products/pf/main-container >}}
 
 {{< /blocks/products/pf/main-wrap-class >}}
-
 
 {{< blocks/products/products-backtop-button >}}

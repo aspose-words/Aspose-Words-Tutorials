@@ -162,6 +162,9 @@ Aspose.Words for Java 是一個功能強大且用途廣泛的 API，可讓開發
 ### [在 C# 中建立空白 Word 文件並加入 ActiveX 按鈕](./create-a-blank-word-document-and-add-an-activex-button-in-c/)
 示範如何在 C# 使用 Aspose.Words 建立空白 Word 文件，並添加可點擊的 ActiveX 按鈕。
 
+### [在 C# 中向 Word 文件添加 ActiveX 控制項](./how-to-add-activex-controls-to-a-word-document-with-c/)
+示範如何在 C# 中使用 Aspose.Words 為 Word 文件加入 ActiveX 控制項。
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 

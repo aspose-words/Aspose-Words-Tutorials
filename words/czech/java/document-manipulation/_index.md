@@ -68,6 +68,9 @@ Naučte se, jak vytvořit prázdný dokument Word s prostým textovým ovládac�
 ### [Vytvoření prázdného dokumentu Word a přidání ActiveX tlačítka v C#](./create-a-blank-word-document-and-add-an-activex-button-in-c/)
 Naučte se, jak vytvořit prázdný dokument Word a vložit do něj ActiveX tlačítko pomocí C# a Aspose.Words.
 
+### [Jak přidat ActiveX ovládací prvky do dokumentu Word pomocí C#](./how-to-add-activex-controls-to-a-word-document-with-c/)
+Naučte se, jak přidat ActiveX ovládací prvky do dokumentu Word pomocí C# a Aspose.Words.
+
 ### [Použití možností čištění v Aspose.Words pro Javu](./using-cleanup-options/)
 Vylepšete přehlednost dokumentů pomocí možností čištění v Aspose.Words pro Javu. Naučte se, jak odstranit prázdné odstavce, nepoužívané oblasti a další.
 

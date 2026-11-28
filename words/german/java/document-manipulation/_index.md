@@ -85,32 +85,6 @@ Erfahren Sie, wie Sie mit Aspose.Words für Java Text in Word‑Dokumenten suche
 Erfahren Sie, wie Sie mit Aspose.Words für Java Inhalte aus Word‑Dokumenten in Java entfernen. Entfernen Sie Seitenumbrüche, Abschnittsumbrüche und mehr. Optimieren Sie Ihre Dokumentverarbeitung.
 ### [Erstellen einer docx ActiveX-Schaltfläche in Java – vollständiger Programmierleitfaden](./create-docx-activex-button-in-java-complete-programming-guid/)
 Erfahren Sie, wie Sie in Java eine docx‑Datei mit einer ActiveX‑Schaltfläche erstellen und programmieren.
-### [Erstellen eines Word-Dokuments in Java mit Aspose.Words](./how-to-create-a-word-document-in-java-with-aspose-words/)
-Lernen Sie, wie Sie mit Aspose.Words für Java ein Word‑Dokument von Grund auf erstellen.
-### [Verwenden von Lesezeichen in Aspose.Words für Java](./using-bookmarks/)
-Optimieren Sie Ihre Dokumentenverarbeitung mit Aspose.Words für Java. Erfahren Sie in dieser Schritt‑für‑Schritt‑Anleitung, wie Sie Lesezeichen für eine effiziente Inhaltsnavigation und -bearbeitung verwenden.
-### [Verwenden von Dokumentbereichen in Aspose.Words für Java](./using-document-ranges/)
-Meistern Sie die Dokumentbereichsbearbeitung in Aspose.Words für Java. Lernen Sie mit dieser umfassenden Anleitung, Text zu löschen, zu extrahieren und zu formatieren.
-### [Verwenden von Structured Document Tags (SDT) in Aspose.Words für Java](./using-structured-document-tags/)
-Erfahren Sie in diesem umfassenden Handbuch, wie Sie Structured Document Tags (SDT) in Aspose.Words für Java verwenden. Erstellen, ändern und binden Sie SDTs an benutzerdefinierte XML‑Daten.
-### [Neues Word-Dokument erstellen – Schritt‑für‑Schritt-Anleitung zum Hinzufügen eines strukturierten Tags](./create-new-word-document-step-by-step-guide-to-adding-a-stru/)
-Erfahren Sie, wie Sie mit Aspose.Words für Java ein neues Word‑Dokument erstellen und strukturierte Tags hinzufügen.
-### [Verwenden von Stilen und Designs in Aspose.Words für Java](./using-styles-and-themes/)
-Erfahren Sie, wie Sie die Dokumentformatierung mit Aspose.Words für Java verbessern. Entdecken Sie Stile, Designs und mehr in diesem umfassenden Handbuch mit Quellcodebeispielen.
-### [Generieren eines Inhaltsverzeichnisses in Aspose.Words für Java](./generating-table-of-contents/)
-Erfahren Sie, wie Sie mit Aspose.Words für Java Inhaltsverzeichnisse erstellen und anpassen. Erstellen Sie mühelos organisierte und professionelle Dokumente.
-### [Schützen von Dokumenten in Aspose.Words für Java](./protecting-documents/)
-Erfahren Sie, wie Sie Ihre Java Word‑Dokumente mit Aspose.Words für Java sichern. Schützen Sie Ihre Daten mit Passwörtern und mehr.
-### [Aufteilen von Dokumenten in Seiten in Aspose.Words für Java](./splitting-documents-into-pages/)
-Erfahren Sie, wie Sie Dokumente mit Aspose.Words für Java in Seiten aufteilen. Schritt‑für‑Schritt‑Anleitung mit Quellcode für effiziente Dokumentverarbeitung.
-### [Aufteilen von Dokumenten in Aspose.Words für Java](./splitting-documents/)
-Erfahren Sie, wie Sie Dokumente in Aspose.Words für Java effizient aufteilen. Entdecken Sie Techniken für Überschriften, Abschnitte und Seitenbereiche.
-### [Aufteilen von Dokumenten in HTML-Seiten in Aspose.Words für Java](./splitting-documents-into-html-pages/)
-Erfahren Sie, wie Sie mit Aspose.Words für Java Dokumente in HTML‑Seiten aufteilen. Folgen Sie unserer Schritt‑für‑Schritt‑Anleitung für eine nahtlose Dokumentkonvertierung.
-### [Hinzufügen von Inhalten mit DocumentBuilder in Aspose.Words für Java](./adding-content-using-documentbuilder/)
-Meistern Sie die Dokumenterstellung mit Aspose.Words für Java. Eine Schritt‑für‑Schritt‑Anleitung zum Hinzufügen von Text, Tabellen, Bildern und mehr. Erstellen Sie mühelos beeindruckende Word‑Dokumente.
-### [Klonen und Kombinieren von Dokumenten in Aspose.Words für Java](./cloning-and-combining-documents/)
-Erfahren Sie, wie Sie Dokumente in Aspose.Words für Java klonen und kombinieren. Schritt‑für‑Schritt‑Anleitung mit Quellcodebeispielen.
 ### [Leeres Dokument mit interaktivem Schaltflächenbefehl in Word mit Java erstellen](./create-blank-document-with-an-interactive-command-button-in/)
 
 Erstellen Sie ein leeres Word‑Dokument mit einer interaktiven Schaltfläche per Java.
@@ -118,6 +92,10 @@ Erstellen Sie ein leeres Word‑Dokument mit einer interaktiven Schaltfläche pe
 ### [Word-Dokument programmgesteuert bearbeiten und einen Befehlsbutton hinzufügen](./edit-word-document-programmatically-and-add-a-command-button/)
 
 Erfahren Sie, wie Sie ein Word‑Dokument programmgesteuert bearbeiten und einen Befehlsbutton hinzufügen.
+
+### [Wie man ActiveX-Steuerelemente zu einem Word-Dokument mit C# hinzufügt](./how-to-add-activex-controls-to-a-word-document-with-c/)
+
+zur Dokumentbearbeitung
 
 ### [Vergleichen von Dokumenten in Aspose.Words für Java](./comparing-documents/)
 Erfahren Sie, wie Sie Dokumente in Aspose.Words für Java vergleichen, einer leistungsstarken Java‑Bibliothek für effiziente Dokumentanalyse. 

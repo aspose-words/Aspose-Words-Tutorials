@@ -88,7 +88,7 @@ weight: 22
 Μάθετε πώς να προσθέτετε υδατογραφήματα σε έγγραφα στο Aspose.Words for Java. Προσαρμόστε υδ
 ατογραφήματα κειμένου και εικόνας για επαγγελματικά έγγραφα.
 
-### [Μορφοποίηση Πινάκων και Στυλ Πινάκων στο Aspose.Words for Java](./formatting-tables-and-table-styles/)
+### [Μορφοποίηση Πινάων και Στυλ Πινάων στο Aspose.Words for Java](./formatting-tables-and-table-styles/)
 Μάθετε πώς να μορφοποιείτε ...
 
 ### [Εξαγωγή DOCX σε PDF – Πλήρης Οδηγός για Δημιουργία Προσβάσιμων PDF](./export-docx-to-pdf-complete-guide-to-creating-accessible-pdf/)
@@ -109,14 +109,14 @@ weight: 22
 ### [Αποθήκευση docx ως markdown σε Java – Πλήρης Οδηγός Βήμα‑βήμα](./save-docx-as-markdown-in-java-complete-step-by-step-guide/)
 Μάθετε πώς να μετατρέψετε έγγραφα DOCX σε μορφή Markdown χρησιμοποιώντας Aspose.Words for Java, με πλήρη βήματα και παραδείγματα κώδικα.
 
+### [Πώς να αποθηκεύσετε markdown ως docx χρησιμοποιώντας Java](./how-to-save-markdown-as-docx-using-java/)
+Μάθετε πώς να μετατρέψετε αρχεία Markdown σε έγγραφα Word (DOCX) με Aspose.Words for Java.
+
 ### [Πώς να μετατρέψετε docx σε markdown με υποστήριξη πινάκων σε Java](./how-to-convert-docx-to-markdown-with-table-support-in-java/)
 Μάθετε πώς να μετατρέψετε αρχεία DOCX σε Markdown με πλήρη υποστήριξη πινάκων χρησιμοποιώντας Aspose.Words for Java.
 
 ### [Πώς να μετατρέψετε docx σε markdown σε Java με υποστήριξη πινάκων](./how-to-convert-docx-to-markdown-in-java-with-table-support/)
 Μάθετε πώς να μετατρέψετε αρχεία DOCX σε Markdown με πλήρη υποστήριξη πινάκων χρησιμοποιώντας Aspose.Words for Java.
-
-### [Πώς να αποθηκεύσετε Markdown από το Word – Οδηγός βήμα‑βήμα για Java](./how-to-save-markdown-from-word-step-by-step-java-guide/)
-Μάθετε πώς να αποθηκεύσετε περιεχόμενο Markdown από έγγραφα Word χρησιμοποιώντας Aspose.Words for Java.
 
 ### [Πώς να αποθηκεύσετε Markdown από το Word – Οδηγός βήμα‑βήμα για Java](./how-to-save-markdown-from-word-step-by-step-java-guide/)
 Μάθετε πώς να αποθηκεύσετε περιεχόμενο Markdown από έγγραφα Word χρησιμοποιώντας Aspose.Words for Java.

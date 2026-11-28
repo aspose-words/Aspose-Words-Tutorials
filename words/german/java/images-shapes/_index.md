@@ -33,6 +33,8 @@ In der Dokumentenverarbeitung ist die Integration von Bildern und Formen entsche
 
 ### [How to group shapes in Word with C# and DocumentBuilder](./how-to-group-shapes-in-word-with-c-and-documentbuilder/)
 
+### [Wie man eine Form mit DocumentBuilder in C# einfügt](./how-to-insert-shape-using-documentbuilder-in-c/)
+
 
 ### [Benutzerdefiniertes Speichern von Seiten und Bildern in Java mit Aspose.Words-Rückrufen](./aspose-words-java-callback-custom-savings/)
 Ein Code-Tutorial für Aspose.Words Java
@@ -97,7 +99,11 @@ Erfahren Sie, wie Sie mit Aspose.Words für Java ein leeres Word-Dokument erstel
 Ein umfassendes Codebeispiel, das zeigt, wie Sie Formen in Word gruppieren und verwalten.
 
 ### [Bild in Word ausblenden – Schritt‑für‑Schritt Java‑Leitfaden mit Aspose](./hide-picture-in-word-step-by-step-java-guide-with-aspose/)
-Erfahren Sie, wie Sie mit Aspose.Words für Java Bilder in Word-Dokumenten ausblenden.
+Erfahren Sie, wie Sie mit Aspose.Words für Java Bilder in Word‑Dokumenten ausblenden.
+
+### [Wie man ein Bild in einem Word‑Dokument mit Java ausblendet](./how-to-hide-image-word-in-a-word-document-using-java/)
+Erfahren Sie, wie Sie mit Aspose.Words für Java Bilder in Word‑Dokumenten ausblenden.
+
 ### [Wie man Formen in einem Word-Dokument mit Aspose.Words gruppiert](./how-to-group-shapes-in-a-word-document-using-aspose-words/)
 
 ### [Wie man die versteckte Eigenschaft einer Form in Aspose.Words für C# festlegt](./how-to-set-shape-hidden-property-in-aspose-words-for-c/)

@@ -195,8 +195,10 @@ Pelajari cara menyisipkan gambar dalam format Base64 selama konversi DOCX ke Mar
 ### [Cara Melakukan Konversi Markdown ke DOCX di Java](./how-to-perform-markdown-to-docx-conversion-in-java/)
 Pelajari cara mengonversi file Markdown menjadi DOCX menggunakan Aspose.Words for Java dalam panduan langkah demi langkah.
 
+### [Cara menyimpan markdown sebagai docx menggunakan Java](./how-to-save-markdown-as-docx-using-java/)
+Pelajari cara menyimpan markdown menjadi DOCX dengan Aspose.Words for Java dalam panduan langkah demi langkah.
+
 ### [Simpan Dokumen sebagai TXT – Panduan Cepat Mengekspor Matematika Word](./save-document-as-txt-quick-guide-to-exporting-word-math/)
-Pelajari cara menyimpan dokumen Word sebagai file TXT sambil mengekspor persamaan matematika dengan Aspose.Words.
 
 ### [Cara Menyimpan DOCX sebagai TXT – Panduan Lengkap](./how-to-save-docx-as-txt-complete-guide/)
 Pelajari cara menyimpan file DOCX menjadi TXT dengan Aspose.Words for Java dalam panduan lengkap langkah demi langkah.
@@ -229,10 +231,10 @@ Pelajari cara mengonversi file DOCX menjadi TXT dan mengekspor persamaan Word ke
 ### [Simpan docx sebagai pdf dengan Java – Panduan Lengkap Langkah‑per‑Langkah](./save-docx-as-pdf-with-java-complete-step-by-step-guide/)
 Pelajari cara menyimpan file DOCX menjadi PDF menggunakan Aspose.Words for Java dengan contoh kode lengkap.
 
-### [Membuat PDF Aksesibel dari Word – Panduan Langkah‑per‑Langkah](./create-accessible-pdf-from-word-step-by-step-guide/)
+### [Membuat PDF Aksesibel dari DOCX – Panduan Langkah‑per‑Langkah](./create-accessible-pdf-from-docx-step-by-step-guide/)
 Pelajari cara menghasilkan PDF yang dapat diakses dari dokumen Word menggunakan Aspose.Words for Java dalam panduan langkah demi langkah.
 
-### [Ekspor Word ke Markdown – Panduan Java Lengkap](./export-word-to-markdown-full-java-guide/)
+### [Ekspor Word ke Markdown – Panduan Lengkap Java](./export-word-to-markdown-full-java-guide/)
 Pelajari cara mengekspor dokumen Word ke format Markdown dengan Aspose.Words for Java dalam panduan langkah demi langkah lengkap.
 
 ### [Konversi DOCX ke Markdown dengan Ekspor Persamaan – Panduan Lengkap Java](./convert-docx-to-markdown-with-math-export-full-java-guide/)
@@ -327,6 +329,7 @@ Pelajari cara mengonversi file Word menjadi Markdown menggunakan Aspose.Words fo
 
 ### [Buat File PDF/UA yang Mematuhi Standar dengan Java – Panduan Lengkap Aspose.Words](./create-pdf-ua-compliant-file-with-java-full-aspose-words-gui/)
 Pelajari cara membuat file PDF/UA yang sesuai standar aksesibilitas menggunakan Aspose.Words for Java dalam panduan langkah demi langkah.
+
 ### [Cara Mengekspor LaTeX dari DOCX – Mengonversi Word ke Markdown dengan C#](./how-to-export-latex-from-docx-convert-word-to-markdown-with/)
 Pelajari cara mengekspor konten LaTeX dari file DOCX dan mengonversinya menjadi Markdown menggunakan C# dengan Aspose.Words.
 
@@ -354,7 +357,7 @@ Panduan lengkap untuk menghasilkan file PDF/UA‑1 yang sesuai standar aksesibil
 ### [Buat Dokumen PDF/UA yang Mematuhi Standar – Panduan Lengkap Java](./create-pdf-ua-compliant-document-complete-java-guide/)
 Pelajari cara membuat dokumen PDF/UA‑1 yang mematuhi standar aksesibilitas menggunakan Aspose.Words for Java dalam panduan langkah demi langkah.
 
-### [Java docx ke PDF – Membuat PDF Aksesibel dengan Aspose.Words](./java-docx-to-pdf-generate-accessible-pdf-with-aspose-words/)
+### [Java docx ke PDF – Membuat PDF Aksesibel dengan Aspose.Words](./java-docx-to-pdf-generate-accessible-pdf/)
 Pelajari cara mengonversi DOCX ke PDF yang memenuhi standar aksesibilitas menggunakan Aspose.Words for Java, termasuk tag, teks alternatif, dan struktur dokumen.
 
 ### [Simpan docx sebagai markdown – Panduan Java Lengkap dengan Ekstraksi Gambar](./save-docx-as-markdown-full-java-guide-with-image-extraction/)
@@ -364,7 +367,7 @@ Pelajari cara menyimpan file DOCX menjadi markdown lengkap dengan ekstraksi gamb
 Pelajari cara mengatur resolusi gambar saat mengekspor dokumen Word ke format Markdown menggunakan Aspose.Words for Java.
 
 ### [Simpan docx sebagai txt – Ekspor Persamaan Word ke LaTeX](./save-docx-as-txt-export-word-equations-to-latex/)
-Pelajari cara menyimpan dokumen DOCX sebagai file TXT sambil mengekspor persamaan matematika ke format LaTeX menggunakan Aspose.Words.
+Pelajari cara menyimpan dokumen DOCX sebagai file TXT sambil mengekspor persamaan Word ke format LaTeX menggunakan Aspose.Words.
 
 ### [Simpan Word sebagai Markdown – panduan lengkap menggunakan Aspose.Words](./save-word-as-markdown-complete-guide-using-aspose-words/)
 Pelajari cara mengekspor dokumen Word ke format Markdown dengan Aspose.Words dalam panduan langkah demi langkah.
@@ -377,7 +380,7 @@ Pelajari cara mengekspor halaman atau gambar Word menjadi file PNG dengan Aspose
 ### [Buat markdown dari docx di Java – panduan lengkap Aspose.Words](./create-markdown-from-docx-in-java-full-aspose-words-guide/)
 Pelajari cara mengonversi file DOCX menjadi markdown menggunakan Aspose.Words for Java dalam panduan langkah demi langkah.
 
-### [Cara menyimpan Markdown sebagai DOCX menggunakan Aspose.Words for Java](./how-to-save-markdown-as-docx-using-aspose-words-for-java/)
+### [Cara menyimpan markdown sebagai docx menggunakan Java](./how-to-save-markdown-as-docx-using-java/)
 Simpan file Markdown sebagai DOCX menggunakan Aspose.Words for Java dengan panduan langkah demi langkah lengkap.
 
 ### [Cara menyimpan dokumen sebagai docx dari file Markdown di Java](./how-to-save-document-as-docx-from-a-markdown-file-in-java/)

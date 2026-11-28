@@ -69,6 +69,9 @@ weight: 22
 Для получения дополнительной информации ознакомьтесь с [Aspose.Words for Java API Documentation](https://reference.aspose.com/words/java/), а чтобы начать, скачайте его [здесь](https://releases.aspose.com/words/java/). Если у вас есть вопросы или нужна помощь, смело обращайтесь к нашему [форуму поддержки](https://forum.aspose.com/).
 
 ## Учебные пособия по конвертации и экспорту документов
+### [How to save markdown as docx using Java](./how-to-save-markdown-as-docx-using-java/)
+
+
 ### [How to convert docx to markdown with table support in Java](./how-to-convert-docx-to-markdown-with-table-support-in-java/)
 
 

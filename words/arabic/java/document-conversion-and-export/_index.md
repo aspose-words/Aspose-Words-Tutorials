@@ -158,10 +158,8 @@ weight: 22
 دليل شامل خطوة بخطوة لتحويل ملفات DOCX إلى تنسيق Markdown باستخدام Aspose.Words for Java.
 
 ### [حفظ docx كـ markdown: تحويل docx إلى markdown باستخدام Aspose.Words](./save-docx-as-markdown-convert-docx-to-markdown-using-aspose/)
-تعلم كيفية حفظ مستندات DOCX كملفات Markdown باستخدام Aspose.Words لجافا.
 
 ### [حفظ المستند كملف TXT – دليل سريع لتصدير معادلات Word Math](./save-document-as-txt-quick-guide-to-exporting-word-math/)
-تعلم كيفية حفظ المستند كملف TXT وتصدير معادلات Word Math بسهولة باستخدام Aspose.Words for Java.
 
 ### [حفظ المستند كملف TXT – تحويل DOCX إلى نص مع LaTeX](./save-document-as-txt-convert-docx-to-text-with-latex/)
 دليل خطوة بخطوة لحفظ مستند DOCX كملف نصي (TXT) مع تصدير المعادلات إلى LaTeX باستخدام Aspose.Words.
@@ -243,7 +241,7 @@ weight: 22
 تعلم كيفية تحويل مستند DOCX إلى PDF قابل للوصول وفق معايير WCAG باستخدام Aspose.Words for Java خطوة بخطوة.
 ### [تصدير DOCX إلى PDF – دليل شامل لإنشاء ملفات PDF قابلة للوصول](./export-docx-to-pdf-complete-guide-to-creating-accessible-pdf/)
 دليل شامل لتصدير مستندات DOCX إلى PDF مع مراعاة إمكانية الوصول.
-### [حفظ مستند Word كنص – تصدير المعادلات إلى LaTeX باستخدام Aspose.Words](./save-word-as-text-export-equations-to-latex-with-aspose-word/)
+### [حفظ مستند Word كنص – تصدير المعادلات إلى LaTeX باستخدام Aspose.Words](./save-word-as-text-export-word-equations-to-latex-with-aspose-word/)
 تعلم كيفية حفظ مستند Word كملف نصي وتصدير المعادلات الرياضية إلى صيغة LaTeX باستخدام Aspose.Words.
 
 ### [تحويل DOCX إلى Markdown – دليل Java مع استخراج الصور](./convert-docx-to-markdown-java-guide-with-image-extraction/)
@@ -286,8 +284,9 @@ weight: 22
 ### [كيفية حفظ DOCX كملف TXT – دليل شامل](./how-to-save-docx-as-txt-complete-guide/)
 تعلم كيفية حفظ ملفات DOCX كملفات TXT باستخدام Aspose.Words for Java خطوة بخطوة.
 
-### [حفظ docx كـ markdown باستخدام Java – دليل خطوة بخطوة كامل](./save-docx-as-markdown-with-java-complete-step-by-step-guide/)
+### [حفظ docx كملف markdown باستخدام Java – دليل خطوة بخطوة كامل](./save-docx-as-markdown-with-java-complete-step-by-step-guide/)
 تعلم كيفية حفظ ملفات DOCX كملفات Markdown باستخدام Java و Aspose.Words في دليل شامل خطوة بخطوة.
+
 ### [إنشاء ملف PDF ميسّر – دليل Java لتحويل مستندات Word](./create-accessible-pdf-java-guide-for-converting-word-documen/)
 دليل خطوة بخطوة لإنشاء ملفات PDF ميسّرة من مستندات Word باستخدام Aspose.Words for Java.
 
@@ -390,10 +389,12 @@ weight: 22
 ### [كيفية حفظ Markdown كملف DOCX باستخدام Aspose.Words للـ Java](./how-to-save-markdown-as-docx-using-aspose-words-for-java/)
 تعلم كيفية تحويل ملفات Markdown إلى مستندات DOCX باستخدام Aspose.Words for Java خطوة بخطوة.
 
+### [كيفية حفظ ملف markdown كـ docx باستخدام Java](./how-to-save-markdown-as-docx-using-java/)
+
 ## الأسئلة المتكررة
 
 **س: كيف يمكنني إضافة علامة مائية إلى ملف PDF موجود باستخدام Aspose.Words؟**  
-ج: حمّل المستند، استخدم `DocumentBuilder.insertWatermarkText` أو `insertWatermarkImage`، ثم احفظه كـ PDF.
+ج: حمّل المستند، استخدم `DocumentBuilder.insertWatermarkText` أو `insertWatermarkImage`, ثم احفظه كـ PDF.
 
 **س: هل يمكنني تحويل ملف DOCX إلى PDF دون فقدان التخطيطات المعقدة؟**  
 ج: نعم. Aspose.Words يحافظ على التخطيط، الخطوط، والرسومات أثناء التحويل.

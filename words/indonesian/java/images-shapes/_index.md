@@ -97,6 +97,7 @@ Panduan lengkap untuk mengelompokkan bentuk dalam dokumen Word menggunakan Aspos
 
 ### [Sembunyikan gambar di Word – panduan langkah‑demi‑langkah Java dengan Aspose](./hide-picture-in-word-step-by-step-java-guide-with-aspose/)
 Panduan lengkap untuk menyembunyikan gambar dalam dokumen Word menggunakan Aspose.Words untuk Java.
+### [Cara menyembunyikan gambar di Word menggunakan Java](./how-to-hide-image-word-in-a-word-document-using-java/)
 ### [Cara menggunakan Aspose untuk menyisipkan gambar dan menyembunyikannya dalam dokumen Word](./how-to-use-aspose-to-insert-image-and-hide-it-in-a-word-docu/)
 
 ### [Cara Mengelompokkan Bentuk dalam Dokumen Word menggunakan Aspose.Words](./how-to-group-shapes-in-a-word-document-using-aspose-words/)
@@ -148,6 +149,8 @@ Pelajari cara membuat dokumen Word kosong dan menambahkan bentuk yang dikelompok
 
 ### [Buat Bentuk Persegi Panjang dalam Dokumen Word menggunakan Java](./create-rectangle-shape-in-a-word-document-using-java/)
 Pelajari cara membuat bentuk persegi panjang dalam dokumen Word menggunakan Aspose.Words untuk Java.
+
+### [Cara menyisipkan bentuk menggunakan DocumentBuilder di C#](./how-to-insert-shape-using-documentbuilder-in-c/)
 
 ## Sumber Daya Tambahan
 

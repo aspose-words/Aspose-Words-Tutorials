@@ -34,6 +34,9 @@ Aspose.Words for Java를 사용하여 이미지 및 도형 작업에 대한 포�
 ### [How to group shapes in Word with C# and DocumentBuilder](./how-to-group-shapes-in-word-with-c-and-documentbuilder/)
 
 
+### [DocumentBuilder를 사용하여 C#에서 도형 삽입하는 방법](./how-to-insert-shape-using-documentbuilder-in-c/)
+
+
 ### [Aspose.Words 콜백을 사용한 Java에서 사용자 정의 페이지 및 이미지 저장](./aspose-words-java-callback-custom-savings/)
 Aspose.Words Java에 대한 코드 튜얼리얼
 
@@ -89,6 +92,10 @@ Aspose.Words for Java를 사용하여 Word 문서에 이미지를 삽입하는 �
 ### [Aspose를 사용하여 Word 문서에 이미지를 삽입하고 숨기는 방법](./how-to-use-aspose-to-insert-image-and-hide-it-in-a-word-docu/)
 
 Aspose.Words for Java를 사용해 이미지 삽입 후 숨기는 방법을 단계별로 안내합니다.
+
+### [Java를 사용하여 Word 문서에서 이미지를 숨기는 방법](./how-to-hide-image-word-in-a-word-document-using-java/)
+
+Java와 Aspose.Words를 사용해 Word 문서에서 이미지를 숨기는 방법을 단계별로 안내합니다.
 
 ### [C#를 사용해 Word에 사각형 도형 삽입 – 완전 가이드](./insert-rectangle-shape-in-word-using-c-complete-guide/)
 C#를 활용해 Word 문서에 사각형 도형을 삽입하고 속성을 설정하는 방법을 단계별로 안내합니다.

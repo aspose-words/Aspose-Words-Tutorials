@@ -134,6 +134,7 @@ Aspose.Words для Java — это мощный и универсальный A
 Узнайте, как вставить простой текстовый элемент управления в документ Word с помощью C# и Aspose.Words.
 ### [Создать пустой документ Word и добавить кнопку ActiveX в C#](./create-a-blank-word-document-and-add-an-activex-button-in-c/)
 Создайте пустой документ Word и вставьте кнопку ActiveX с помощью Aspose.Words для C#.
+### [Как добавить элементы управления ActiveX в документ Word с C#](./how-to-add-activex-controls-to-a-word-document-with-c/)
 ### [Как сохранить DOCX с помощью DocumentBuilder и добавить текст после элемента управления](./how-to-save-docx-with-documentbuilder-and-add-text-after-a-c/)
 Сохраните документ DOCX с DocumentBuilder и вставьте текст сразу после управляющего элемента. 
 ### [Как создать пустой документ Word с помощью Aspose.Words для Java](./how-to-create-blank-word-document-with-aspose-words-for-java/)

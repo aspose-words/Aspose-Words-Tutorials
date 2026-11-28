@@ -214,7 +214,7 @@ Dowiedz się, jak w prosty sposób konwertować pliki DOCX do PDF w Javie przy u
 Dowiedz się, jak zapisać dokument jako PDF w Javie przy użyciu Aspose.Words, krok po kroku.
 
 ### [Zapisz Word jako PDF przy użyciu Aspose.Words – Pełny przewodnik Java](./save-word-as-pdf-with-aspose-words-full-java-guide/)
-Kompletny przewodnik, jak zapisać plik Word jako PDF w Javie przy użyciu Aspose.Words, z przykładami kodu i opcjami konfiguracyjnymi.
+Kompletny przewodnik, jak zapisać plik Word jako PDF w Javie przy użyciu Aspose.Words.
 
 ### [Konwertuj docx do pdf w Javie – Kompletny przewodnik krok po kroku](./convert-docx-to-pdf-in-java-complete-step-by-step-guide/)
 Dowiedz się, jak w pełni skonwertować pliki DOCX do PDF w Javie, krok po kroku z przykładami kodu.
@@ -349,64 +349,7 @@ Dowiedz się, jak wyodrębnić i zapisać obrazy z dokumentów Word oraz konwert
 Dowiedz się, jak przekształcić dokument DOCX w LaTeX i Markdown przy użyciu C# oraz Aspose.Words.
 
 ### [Eksportuj DOCX jako Markdown – Kompletny przewodnik C#](./export-docx-as-markdown-complete-c-guide/)
-Dowiedz się, jak wyeksportować pliki DOCX jako Markdown w C# przy użyciu Aspose.Words. Przewodnik krok po kroku z przykładami kodu.
-
-### [Zapisz docx jako txt – Pełny przewodnik C#](./save-docx-as-txt-full-c-guide/)
-Dowiedz się, jak konwertować pliki DOCX do formatu TXT w C# przy użyciu Aspose.Words, krok po kroku z przykładami kodu.
-
-### [Zapisz dokument jako PDF w Javie – Kompletny przewodnik Aspose](./save-document-as-pdf-with-java-complete-aspose-guide/)
-Dowiedz się, jak w prosty sposób zapisać dokument jako PDF w Javie przy użyciu Aspose.Words, z pełnym przykładem kodu.
-
-### [Konwertuj Word do PDF – Generuj dostępny PDF](./convert-word-to-pdf-generate-accessible-pdf/)
-Dowiedz się, jak konwertować dokumenty Word do PDF, zapewniając ich dostępność zgodnie z wymogami, przy użyciu Aspose.Words for Java.
-
-### [Tworzenie PNG z Worda – Kompletny przewodnik krok po kroku](./create-png-from-word-complete-step-by-step-guide/)
-Dowiedz się, jak wygenerować plik PNG z dokumentu Word przy użyciu Aspose.Words for Java – pełny przewodnik z przykładami kodu.
-
-### [Tworzenie pliku zgodnego z PDF/UA‑1 w Javie – kompletny przewodnik](./create-pdf-ua-1-compliant-file-with-java-complete-guide/)
-Dowiedz się, jak w Javie wygenerować plik PDF/UA‑1 spełniający wymogi dostępności, krok po kroku, z przykładami kodu.
-
-### [Utworzenie dokumentu zgodnego z PDF/UA – kompletny przewodnik Java](./create-pdf-ua-compliant-document-complete-java-guide/)
-Dowiedz się, jak w Javie wygenerować dokument PDF/UA spełniający wymogi dostępności, krok po kroku z przykładami kodu.
-
-### [Zapisz docx jako txt – Kompletny przewodnik C# z eksportem Math](./save-docx-as-txt-complete-c-guide-with-math-export/)
-Dowiedz się, jak konwertować pliki DOCX na tekst w C#, wraz z eksportem obiektów Math.
-
-### [Zapisz docx jako markdown w Javie – pełny przewodnik](./save-docx-as-markdown-with-java-full-guide/)
-Dowiedz się, jak konwertować pliki DOCX do formatu Markdown przy użyciu Aspose.Words for Java. Kompletny przewodnik krok po kroku.
-
-### [Utwórz dostępny PDF z DOCX – Kompletny przewodnik programistyczny](./create-accessible-pdf-from-docx-complete-programming-guide/)
-Dowiedz się, jak przy użyciu Aspose.Words for Java wygenerować PDF spełniający standardy dostępności z pliku DOCX.
-
-### [Tworzenie dostępnego PDF z DOCX przy użyciu Aspose Words](./create-accessible-pdf-from-docx-using-aspose-words/)
-Dowiedz się, jak wygenerować PDF spełniający standardy dostępności z dokumentu DOCX przy użyciu Aspose.Words for Java.
-
-### [Tworzenie dostępnego PDF – przewodnik krok po kroku konwersji Word do PDF](./create-accessible-pdf-step-by-step-guide-to-convert-word-to/)
-Learn how to generate PDF spełniający standardy dostępności z dokumentów Word przy użyciu Aspose.Words for Java.
-
-### [Tworzenie dostępnego PDF – przewodnik Java dla konwersji dokumentów Word](./create-accessible-pdf-java-guide-for-converting-word-documen/)
-Dowiedz się, jak przy użyciu Aspose.Words for Java wygenerować PDF spełniający standardy dostępności z dokumentów Word.
-
-### [Utwórz dokument PDF UA z Aspose.Words – Pełny przewodnik w Javie](./create-pdf-ua-document-with-aspose-words-full-java-guide/)
-Kompletny przewodnik, jak w Javie wygenerować dokument PDF UA przy użyciu Aspose.Words, z przykładami kodu i konfiguracją.
-
-### [Zapisz dokument jako PDF przy użyciu Aspose.Words Java – kompletny przewodnik po dostępności](./save-document-as-pdf-with-aspose-words-java-full-accessibili/)
-Pełny przewodnik, jak zapisać dokument jako PDF z pełną dostępnością przy użyciu Aspose.Words for Java.
-
-### [Zapisz dokument jako DOCX przy użyciu Aspose.Words – Kompletny przewodnik Java](./save-document-as-docx-with-aspose-words-complete-java-guide/)
-Pełny przewodnik, jak zapisać dokument w formacie DOCX przy użyciu Aspose.Words w Javie.
-
-### [Zapisz dokument Word jako PDF przy użyciu Aspose.Words – Kompletny przewodnik Java](./save-word-as-pdf-with-aspose-words-complete-java-guide/)
-Dowiedz się, jak w prosty sposób zapisać dokument Word jako PDF przy użyciu Aspose.Words w Javie, krok po kroku.
-
-### [Zapisz obrazy Word – konwertuj DOCX do Markdown w Javie](./save-word-images-convert-docx-to-markdown-with-java/)
-Dowiedz się, jak wyodrębnić i zapisać obrazy z dokumentów Word oraz konwertować DOCX do Markdown przy użyciem Aspose.Words for Java.
-
-### [Jak wyeksportować LaTeX z DOCX – konwertuj Word na Markdown przy użyciu C#](./how-to-export-latex-from-docx-convert-word-to-markdown-with/)
-Dowiedz się, jak przekształcić dokument DOCX w LaTeX i Markdown przy użyciu C# oraz Aspose.Words.
-
-### [Eksportuj DOCX jako Markdown – Kompletny przewodnik C#](./export-docx-as-markdown-complete-c-guide/)
-Dowiedz się, jak wyeksportować pliki DOCX jako Markdown w C# przy użyciu Aspose.Words. Przewodnik krok po kroku z przykładami kodu.
+Dowiedz się, jak wyeksportować pliki DOCX jako Markdown w C# przy użyciem Aspose.Words. Przewodnik krok po kroku z przykładami kodu.
 
 ### [Zapisz docx jako txt – Pełny przewodnik C#](./save-docx-as-txt-full-c-guide/)
 Dowiedz się, jak konwertować pliki DOCX do formatu TXT w C# przy użyciu Aspose.Words, krok po kroku z przykładami kodu.
@@ -462,6 +405,8 @@ Dowiedz się, jak konwertować pliki Markdown do formatu DOCX w Javie przy pomoc
 
 ### [Jak zapisać dokument jako docx z pliku Markdown w Javie](./how-to-save-document-as-docx-from-a-markdown-file-in-java/)
 Dowiedz się, jak zapisać dokument jako DOCX z pliku Markdown przy użyciu Aspose.Words for Java.
+
+### [Jak zapisać markdown jako docx przy użyciu Javy](./how-to-save-markdown-as-docx-using-java/)
 
 ## Najczęściej zadawane pytania
 

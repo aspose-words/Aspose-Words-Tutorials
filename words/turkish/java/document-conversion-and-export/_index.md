@@ -218,7 +218,7 @@ Aspose.Words for Java kullanarak Word belgelerinden erişilebilir PDF dosyaları
 ### [Word'ü Markdown'a Dışa Aktarma – Tam Java Kılavuzu](./export-word-to-markdown-full-java-guide/)
 Aspose.Words for Java kullanarak Word belgelerini Markdown formatına dönüştürün ve tam kontrol sağlayın.
 
-### [docx'i txt olarak kaydet – LaTeX Matematik Dışa Aktarımlı Hızlı C# Rehberi](./save-docx-as-txt-quick-c-guide-with-latex-math-export/)
+### [docx'i txt olarak kaydet – LaTeX Matematik Dışa Aktarmalı Hızlı C# Rehberi](./save-docx-as-txt-quick-c-guide-with-latex-math-export/)
 C# kullanarak docx dosyasını txt formatına dönüştürün ve LaTeX matematik ifadelerini dışa aktarın.
 
 ### [PDF kaydetme seçenekleri – Java’da DOCX’i PDF’e Tam Kontrol ile Dönüştürme](./pdf-save-options-convert-docx-to-pdf-in-java-with-full-contr/)
@@ -257,7 +257,7 @@ Aspose.Words kullanarak docx dosyalarını markdown formatına nasıl dönüşt�
 ### [C#'ta docx'i markdown’a dönüştürme – Tam Kılavuz](./convert-docx-to-markdown-in-c-complete-guide/)
 Aspose.Words kullanarak C# ile docx dosyalarını markdown formatına nasıl dönüştüreceğinizi adım adım öğrenin.
 
-### [DOCX'i Metin Olarak Kaydetme – Matematik Dışa Aktarımlı DOCX'ten TXT'ye Dönüştürme Tam Kılavuzu](./how-to-save-docx-as-text-complete-guide-to-convert-docx-to-t/)
+### [DOCX'i Metin Olarak Kaydetme – Matematik Dışa Aktarmalı DOCX'ten TXT'ye Dönüştürme Tam Kılavuzu](./how-to-save-docx-as-text-complete-guide-to-convert-docx-to-t/)
 
 ### [Word'den PDF Oluşturma – Java Geliştiricileri İçin Adım‑Adım Kılavuz](./create-pdf-from-word-step-by-step-guide-for-java-developers/)
 Java geliştiricileri için Aspose.Words kullanarak Word belgesinden PDF oluşturmayı adım adım öğrenin.
@@ -271,7 +271,7 @@ Aspose.Words for Java kullanarak DOCX dosyalarını Markdown formatına dönüş
 ### [docx'i markdown olarak kaydet – Java Tam Rehberi](./save-docx-as-markdown-with-java-full-guide/)
 Aspose.Words for Java kullanarak DOCX dosyalarını Markdown formatına kaydetmeyi adım adım öğrenin.
 
-### [docx'i txt olarak kaydet – Matematik Dışa Aktarımlı Tam C# Rehberi](./save-docx-as-txt-complete-c-guide-with-math-export/)
+### [docx'i txt olarak kaydet – Matematik Dışa Aktarmalı Tam C# Rehberi](./save-docx-as-txt-complete-c-guide-with-math-export/)
 Aspose.Words for C# kullanarak docx dosyalarını txt formatına dönüştürmeyi adım adım öğrenin ve matematik nesnelerini dışa aktarmayı adım adım öğrenin.
 
 ### [pdf kaydetme seçenekleri: Şekil Etiketleriyle DOCX'i PDF'e Dönüştürme](./pdf-save-options-convert-docx-to-pdf-with-shape-tags/)
@@ -296,7 +296,7 @@ Aspose.Words for Java kullanarak DOCX dosyalarından LaTeX formatına nasıl dö
 Aspose.Words for Java kullanarak docx dosyasını PDF formatına dönüştürmeyi adım adım öğrenin.
 
 ### [Java ile Word'den Markdown'a Dışa Aktarma – Tam Rehber](./how-to-export-markdown-from-word-using-java-complete-guide/)
-Java ve Aspose.Words kullanarak Word belgelerinden Markdown formatına nasıl dönüştürüleceğini adım adım öğrenin.
+Java ve Aspose.Words kullanarak Word belgelerinden Markdown formatına dönüştürmeyi adım adım öğrenin.
 
 ### [Aspose.Words for Java'da Word'den Erişilebilir PDF Oluşturma](./generate-accessible-pdf-from-word-with-aspose-java/)
 Aspose.Words for Java kullanarak Word belgelerinden erişilebilir PDF dosyaları oluşturmayı adım adım öğrenin.
@@ -306,7 +306,7 @@ Aspose.Words for Java kullanarak Word belgelerinden erişilebilir PDF dosyaları
 ### [Word'ü Markdown'a Dışa Aktarma – Tam Java Kılavuzu](./export-word-to-markdown-full-java-guide/)
 Aspose.Words for Java kullanarak Word belgelerini Markdown formatına dönüştürün ve tam kontrol sağlayın.
 
-### [docx'i txt olarak kaydet – LaTeX Matematik Dışa Aktarımlı Hızlı C# Rehberi](./save-docx-as-txt-quick-c-guide-with-latex-math-export/)
+### [docx'i txt olarak kaydet – LaTeX Matematik Dışa Aktarmalı Hızlı C# Rehberi](./save-docx-as-txt-quick-c-guide-with-latex-math-export/)
 C# kullanarak docx dosyasını txt formatına dönüştürün ve LaTeX matematik ifadelerini dışa aktarın.
 
 ### [PDF kaydetme seçenekleri – Java’da DOCX’i PDF’e Tam Kontrol ile Dönüştürme](./pdf-save-options-convert-docx-to-pdf-in-java-with-full-contr/)
@@ -345,7 +345,7 @@ Aspose.Words kullanarak docx dosyalarını markdown formatına nasıl dönüşt�
 ### [C#'ta docx'i markdown’a dönüştürme – Tam Kılavuz](./convert-docx-to-markdown-in-c-complete-guide/)
 Aspose.Words kullanarak C# ile docx dosyalarını markdown formatına nasıl dönüştüreceğinizi adım adım öğrenin.
 
-### [DOCX'i Metin Olarak Kaydetme – Matematik Dışa Aktarımlı DOCX'ten TXT'ye Dönüştürme Tam Kılavuzu](./how-to-save-docx-as-text-complete-guide-to-convert-docx-to-t/)
+### [DOCX'i Metin Olarak Kaydetme – Matematik Dışa Aktarmalı DOCX'ten TXT'ye Dönüştürme Tam Kılavuzu](./how-to-save-docx-as-text-complete-guide-to-convert-docx-to-t/)
 
 ### [Word'den PDF Oluşturma – Java Geliştiricileri İçin Adım‑Adım Kılavuz](./create-pdf-from-word-step-by-step-guide-for-java-developers/)
 Java geliştiricileri için Aspose.Words kullanarak Word belgesinden PDF oluşturmayı adım adım öğrenin.
@@ -359,8 +359,8 @@ Aspose.Words for Java kullanarak DOCX dosyalarını Markdown formatına dönüş
 ### [docx'i markdown olarak kaydet – Java Tam Rehberi](./save-docx-as-markdown-with-java-full-guide/)
 Aspose.Words for Java kullanarak DOCX dosyalarını Markdown formatına kaydetmeyi adım adım öğrenin.
 
-### [docx'i txt olarak kaydet – Matematik Dışa Aktarımlı Tam C# Rehberi](./save-docx-as-txt-complete-c-guide-with-math-export/)
-Aspose.Words for C# kullanarak docx dosyalarını txt formatına dönüştürmeyi ve matematik nesnelerini dışa aktarmayı adım adım öğrenin.
+### [docx'i txt olarak kaydet – Matematik Dışa Aktarmalı Tam C# Rehberi](./save-docx-as-txt-complete-c-guide-with-math-export/)
+Aspose.Words for C# kullanarak docx dosyalarını txt formatına dönüştürmeyi adım adım öğrenin ve matematik nesnelerini dışa aktarmayı adım adım öğrenin.
 
 ### [pdf kaydetme seçenekleri: Şekil Etiketleriyle DOCX'i PDF'e Dönüştürme](./pdf-save-options-convert-docx-to-pdf-with-shape-tags/)
 PDF kaydetme seçeneklerini kullanarak DOCX dosyasını şekil etiketleriyle PDF'e dönüştürmeyi adım adım öğrenin.
@@ -470,6 +470,8 @@ Aspose.Words kullanarak Word belgelerini Markdown formatına dönüştürmenin t
 
 ### [Word'de pasta grafiği oluşturma ve docx'i PDF olarak kaydetme](./how-to-create-pie-chart-in-word-and-save-docx-as-pdf/)
 Word belgesine pasta grafiği ekleyin ve ardından docx dosyasını PDF olarak kaydedin.
+
+### [Java kullanarak markdown'ı docx olarak kaydetme](./how-to-save-markdown-as-docx-using-java/)
 
 ## Sık Sorulan Sorular
 

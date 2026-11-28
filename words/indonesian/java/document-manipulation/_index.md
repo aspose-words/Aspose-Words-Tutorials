@@ -139,6 +139,8 @@ Pelajari cara membuat dokumen Word kosong menggunakan Aspose.Words untuk Java da
 Pelajari cara menetapkan nama tag dan menambahkan Structured Document Tag (SDT) pada dokumen Word menggunakan C#.
 ### [Membuat dokumen Word kosong dan menambahkan tombol ActiveX di C#](./create-a-blank-word-document-and-add-an-activex-button-in-c/)
 Pelajari cara membuat dokumen Word kosong dan menambahkan tombol ActiveX menggunakan C# dengan Aspose.Words.
+### [Cara menambahkan kontrol ActiveX ke dokumen Word dengan C#](./how-to-add-activex-controls-to-a-word-document-with-c/)
+Pelajari cara menambahkan kontrol ActiveX ke dokumen Word menggunakan C# dengan Aspose.Words.
 ### [Cara menyisipkan kontrol konten teks biasa dalam dokumen Word dengan C#](./how-to-insert-plain-text-content-control-in-a-word-document/)
 Pelajari cara menyisipkan kontrol konten teks biasa ke dalam dokumen Word menggunakan C#.
 ### [Cara menyisipkan kontrol konten, mengatur teks placeholder di Word dengan Java](./how-to-insert-content-control-set-placeholder-text-word-in-j/)

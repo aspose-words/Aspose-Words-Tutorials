@@ -139,6 +139,8 @@ C# में Aspose.Words का उपयोग करके Word दस्त�
 C# में Aspose.Words का उपयोग करके एक खाली Word दस्तावेज़ बनाएं और ActiveX बटन जोड़ें।
 ### [C# के साथ Word दस्तावेज़ में साधारण टेक्स्ट कंटेंट कंट्रोल डालना](./how-to-insert-plain-text-content-control-in-a-word-document/)
 
+### [C# के साथ Word दस्तावेज़ में ActiveX नियंत्रण जोड़ना](./how-to-add-activex-controls-to-a-word-document-with-c/)
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 

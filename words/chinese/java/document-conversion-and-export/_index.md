@@ -65,6 +65,9 @@ Aspose.Words for Java 的关键功能之一是能够 **convert docx to pdf** 并
 欲了解更多信息，请查看 [Aspose.Words for Java API Documentation](https://reference.aspose.com/words/java/)，并从 [here](https://releases.aspose.com/words/java/) 下载开始使用。如有任何问题或需要帮助，请随时前往我们的 [support forum](https://forum.aspose.com/)。
 
 ## 文档转换与导出教程
+### [How to save markdown as docx using Java](./how-to-save-markdown-as-docx-using-java/)
+
+
 ### [在 Aspose.Words for Java 中生成自定义条形码标签](./generating-custom-barcode-labels/)
 
 ### [在 Aspose.Words for Java 中使用条形码生成](./using-barcode-generation/)

@@ -119,12 +119,8 @@ Hướng dẫn tạo PDF có khả năng truy cập bằng cách gắn thẻ n�
 Hướng dẫn chi tiết cách tạo nút ActiveX trong tài liệu docx bằng Aspose.Words for Java.
 ### [Tạo tài liệu Word trống và thêm nút ActiveX trong C#](./create-a-blank-word-document-and-add-an-activex-button-in-c/)
 Hướng dẫn tạo tài liệu Word trống và chèn nút ActiveX bằng Aspose.Words cho C#.
-### [Cách tạo tài liệu Word trong C#](./how-to-create-a-word-document-in-c/)
-Hướng dẫn tạo tài liệu Word trong C# bằng Aspose.Words.
-### [Tạo nút ActiveX docx trong Java – hướng dẫn lập trình đầy đủ](./create-docx-activex-button-in-java-complete-programming-guid/)
-Hướng dẫn chi tiết cách tạo nút ActiveX trong tài liệu docx bằng Aspose.Words cho Java.
-### [Cách tạo tài liệu Word trong C#](./how-to-create-a-word-document-in-c/)
-Hướng dẫn tạo tài liệu Word trong C# bằng Aspose.Words.
+### [Cách thêm điều khiển ActiveX vào tài liệu Word bằng C#](./how-to-add-activex-controls-to-a-word-document-with-c/)
+Hướng dẫn chi tiết cách chèn các điều khiển ActiveX vào tài liệu Word bằng C#.
 ### [Tạo tài liệu trống với nút lệnh tương tác trong Word bằng Java](./create-blank-document-with-an-interactive-command-button-in/)
 Hướng dẫn tạo tài liệu Word trống và chèn nút lệnh tương tác bằng Aspose.Words cho Java.
 ### [Chỉnh sửa tài liệu Word bằng lập trình và thêm nút lệnh](./edit-word-document-programmatically-and-add-a-command-button/)

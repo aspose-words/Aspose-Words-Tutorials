@@ -36,6 +36,7 @@ En el ámbito del procesamiento de documentos, la integración de imágenes y fo
 
 ### [How to group shapes in Word with C# and DocumentBuilder](./how-to-group-shapes-in-word-with-c-and-documentbuilder/)
 
+### [Cómo insertar una forma usando DocumentBuilder en C#](./how-to-insert-shape-using-documentbuilder-in-c/)
 
 ### [Guardado de páginas e imágenes personalizadas en Java con devoluciones de llamada de Aspose.Words](./aspose-words-java-callback-custom-savings/)
 Un tutorial de código para Aspose.Words Java
@@ -214,3 +215,5 @@ Aprenda a insertar una imagen oculta en un documento Word mediante Aspose.Words 
 {{< /blocks/products/pf/main-wrap-class >}}
 
 {{< blocks/products/products-backtop-button >}}
+
+### [Cómo ocultar una imagen en un documento Word usando Java](./how-to-hide-image-word-in-a-word-document-using-java/)

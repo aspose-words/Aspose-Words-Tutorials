@@ -79,7 +79,7 @@ Genereer aangepaste barcodelabels in Aspose.Words for Java. Leer hoe je geperson
 Leer hoe je aangepaste barcodes genereert in Java met Aspose.Words for Java. Stap‑voor‑stap gids met broncode voor barcode‑generatie. Verhoog documentautomatisering met Aspose.Words.
 
 ### [Using Charts in Aspose.Words for Java](./using-charts/)
-Leer hoe je grafieken maakt en aanpast in Aspose.Words for Java. Verken grafiektype, opmaak en as‑eigenschappen voor datavisualisatie.
+Leer hoe je grafieken maakt en aanpast in Aspose.Words for Java. Ontdek grafiektype, opmaak en as‑eigenschappen voor datavisualisatie.
 
 ### [Hoe een cirkeldiagram maken in Word en docx opslaan als PDF](./how-to-create-pie-chart-in-word-and-save-docx-as-pdf/)
 Leer hoe je een cirkeldiagram maakt in Word en het document als PDF opslaat met Aspose.Words for Java.
@@ -143,8 +143,10 @@ Leer hoe je een document opslaat als PDF met Java, stap voor stap, met codevoorb
 
 ### [PDF UA-document maken met Aspose.Words – volledige Java-gids](./create-pdf-ua-document-with-aspose-words-full-java-guide/)
 Leer hoe je een PDF UA-document genereert met Aspose.Words voor Java, inclusief Unicode‑ondersteuning en beveiligingsopties.
+
 ### [Hoe PDF opslaan vanuit Word met Inline Shapes – Complete Gids](./how-to-save-pdf-from-word-with-inline-shapes-complete-guide/)
 Leer hoe je een PDF opslaat vanuit een Word‑document met inline‑afbeeldingen, inclusief behoud van opmaak en kwaliteit.
+
 ### [Word opslaan als PDF met Aspose.Words – Complete Java‑gids](./save-word-as-pdf-with-aspose-words-complete-java-guide/)
 Leer hoe je Word‑documenten met Aspose.Words in één stap als PDF opslaat met volledige Java‑codevoorbeelden.
 
@@ -159,6 +161,7 @@ Leer hoe u met Aspose.Words for Java een toegankelijke PDF maakt van een DOCX, i
 
 ### [Maak Toegankelijke PDF – Stapsgewijze Gids om Word naar PDF te Converteren](./create-accessible-pdf-step-by-step-guide-to-convert-word-to/)
 Leer hoe je met Aspose.Words for Java een toegankelijke PDF maakt van een Word‑document, inclusief tags en structuur voor schermlezers.
+
 ### [Maak Toegankelijke PDF – Java‑gids voor het Converteren van Word‑documenten](./create-accessible-pdf-java-guide-for-converting-word-documen/)
 Leer hoe je met Aspose.Words for Java een toegankelijke PDF maakt van een Word‑document, inclusief tags en structuur voor schermlezers.
 
@@ -318,6 +321,8 @@ Leer hoe je met Aspose.Words for Java een DOCX‑bestand omzet naar Markdown, in
 
 ### [Hoe een document opslaan als docx vanuit een Markdown‑bestand in Java](./how-to-save-document-as-docx-from-a-markdown-file-in-java/)
 Leer hoe je een Markdown‑bestand converteert en opslaat als DOCX met Aspose.Words for Java.
+
+### [Hoe markdown opslaan als docx met Java](./how-to-save-markdown-as-docx-using-java/)
 
 ## Veelgestelde Vragen
 

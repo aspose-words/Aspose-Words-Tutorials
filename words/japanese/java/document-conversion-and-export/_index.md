@@ -236,10 +236,10 @@ Aspose.Words for Java を使用して、docx を markdown に変換し、画像�
 ### [Java で Word を Markdown に保存 – テーブルを HTML にエクスポート](./save-word-as-markdown-export-tables-to-html-in-java/)
 Aspose.Words for Java を使用して、Word 文書を Markdown に変換し、テーブルを HTML 形式でエクスポートする手順を解説します。
 
-### [Word を Markdown に保存する際の解像度設定方法](./how-to-set-resolution-when-saving-word-as-markdown/)
+### [Word を markdown に保存する際の解像度設定方法](./how-to-set-resolution-when-saving-word-as-markdown/)
 Word 文書を Markdown に変換する際、画像や図の解像度を指定する手順をステップバイステップで解説します。
 
-### [Word を Markdown に保存する方法 – 完全 Java ガイド](./how-to-save-markdown-from-word-complete-java-guide/)
+### [Word を markdown に保存する方法 – 完全 Java ガイド](./how-to-save-markdown-from-word-complete-java-guide/)
 Aspose.Words for Java を使用して Word 文書を Markdown に変換し、保存する手順をステップバイステップで解説します。
 
 ### [ドキュメントをTXTとして保存 – Word数式エクスポートのクイックガイド](./save-document-as-txt-quick-guide-to-exporting-word-math/)
@@ -256,7 +256,7 @@ Aspose.Words for Java を使用して、Word 文書を Markdown に変換し、�
 Aspose.Words for Java を使用して DOCX ファイルを Markdown に変換し、数式や画像を正しくエクスポートする完全ガイドです。
 
 ### [ドキュメントをTXTとして保存 – Word数式エクスポートのクイックガイド](./save-document-as-txt-quick-guide-to-export-word-math/)
-Aspose.Words for Java を使用して、Word 文書を TXT 形式で保存し、数式をエクスポートする方法をステップバイステップで解説します。
+Aspose.Words for Java を使用して、Word 文書を TXT 形式で保存し、数式をエクスポートする手順をステップバイステップで解説します。
 ### [docx を txt として保存し LaTeX 数式をエクスポート – 完全 Java ガイド](./save-docx-as-txt-with-latex-math-export-complete-java-guide/)
 ### [Java で PDF/UA‑1 準拠ファイルを作成 – 完全ガイド](./create-pdf-ua-1-compliant-file-with-java-complete-guide/)
 ### [PDF/UA 準拠ドキュメントの作成 – 完全 Java ガイド](./create-pdf-ua-compliant-document-complete-java-guide/)
@@ -282,6 +282,9 @@ Word 文書を Markdown 形式に変換し、数式や画像を適切にエク�
 ### [Aspose.Words for Java で Markdown を DOCX に変換する方法](./how-to-perform-markdown-to-docx-conversion-in-java/)
 Aspose.Words for Java を使用して、Markdown ファイルを DOCX に変換する手順をステップバイステップで解説します。
 
+### [Java で markdown を docx として保存する方法](./how-to-save-markdown-as-docx-using-java/)
+Java で Aspose.Words を使用して markdown を docx として保存する手順を解説します。
+
 ### [Word で円グラフを作成し PNG として保存する方法](./how-to-create-a-pie-chart-in-word-and-save-it-as-png/)
 Word 文書内で円グラフを作成し、画像として PNG 形式でエクスポートする手順を解説します。
 ### [DOCX を markdown に変換 – 完全 Java ガイド](./convert-docx-to-markdown-complete-java-guide/)
@@ -296,7 +299,7 @@ Aspose.Words for Java を使用して、DOCX ファイルを Markdown に変換�
 ### [Aspose.Words for Java で docx を PDF に保存する – 完全な Java ガイド](./save-docx-as-pdf-with-java-complete-step-by-step-guide/)
 Aspose.Words for Java を使用して DOCX ファイルを PDF に変換する手順をステップバイステップで解説します。
 
-### [Aspose.Words for Java を使用して Markdown を DOCX として保存する方法](./how-to-save-markdown-as-docx-using-aspose-words-for-java/)
+### [Aspose.Words for Java を使用して Markdown を DOCX として保存する方法](./how-to-save-markdown-as-docx-using-java/)
 Aspose.Words for Java で Markdown を DOCX に変換し、保存する手順をステップバイステップで解説します。
 
 ---

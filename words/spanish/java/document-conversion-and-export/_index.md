@@ -195,9 +195,9 @@ Aprenda a generar PDFs accesibles a partir de documentos DOCX con Aspose.Words p
 Aprenda a convertir documentos DOCX a Markdown usando Aspose.Words con esta guía paso a paso.
 
 ### [Cómo guardar DOCX como texto – Guía completa para convertir DOCX a TXT con exportación de ecuaciones](./how-to-save-docx-as-text-complete-guide-to-convert-docx-to-t/)
-Aprenda a extraer texto plano de documentos DOCX, incluyendo la exportación de ecuaciones matemáticas, usando C# y Aspose.Words for Java.
+Aprenda a extraer texto plano de documentos DOCX, incluyendo la exportación de ecuaciones LaTeX usando C# y Aspose.Words for Java.
 ### [Guardar documento como TXT – Convertir DOCX a texto con LaTeX](./save-document-as-txt-convert-docx-to-text-with-latex/)
-Aprenda a guardar documentos DOCX como archivos TXT y extraer ecuaciones en formato LaTeX.
+Aprenda a guardar documentos DOCX como archivos TXT y exportar ecuaciones en formato LaTeX.
 ### [Exportar docx a txt con Java – Guía completa de programación](./export-docx-to-txt-with-java-complete-programming-guide/)
 Aprenda a exportar documentos DOCX a archivos TXT usando Aspose.Words for Java con esta guía paso a paso.
 ### [Guardar como texto plano – Guía completa para exportar ecuaciones de Word](./save-as-plain-text-complete-guide-to-export-word-equations/)
@@ -291,7 +291,7 @@ Aprenda a exportar contenido Markdown desde Word usando Aspose.Words for Java co
 ### [Crear PDF/UA en Java – convertir DOCX a PDF](./create-pdf-ua-in-java-convert-docx-to-pdf/)
 Aprenda a generar PDFs accesibles PDF/UA a partir de documentos DOCX usando Aspose.Words for Java.
 ### [Crear PDF accesible desde Word – Guía completa](./create-accessible-pdf-from-word-full-guide/)
-Aprenda a generar PDFs accesibles conforme a PDF/UA a partir de documentos Word con Aspose.Words para Java.
+Aprenda a generar PDFs accesibles conforme a PDF/UA a partir de documentos Word con Aspose.Words for Java.
 ### [Guardar docx como txt – Guía completa en C# con exportación de matemáticas](./save-docx-as-txt-complete-c-guide-with-math-export/)
 Aprende a guardar documentos DOCX como archivos TXT en C#, incluyendo la exportación de ecuaciones matemáticas.
 
@@ -392,3 +392,6 @@ Aprende a convertir archivos Markdown a DOCX usando Aspose.Words para Java en pa
 {{< blocks/products/products-backtop-button >}}
 ### [Cómo guardar Markdown como DOCX usando Aspose.Words para Java](./how-to-save-markdown-as-docx-using-aspose-words-for-java/)
 Aprende a convertir archivos Markdown a DOCX con Aspose.Words para Java en unos simples pasos.
+
+### [Cómo guardar Markdown como DOCX usando Java](./how-to-save-markdown-as-docx-using-java/)
+---

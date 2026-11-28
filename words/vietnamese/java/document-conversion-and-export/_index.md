@@ -173,7 +173,7 @@ Hướng dẫn chi tiết cách chuyển đổi tài liệu Word sang định d�
 Hướng dẫn chi tiết cách chuyển đổi tài liệu Word sang định dạng Markdown bằng Aspose.Words for Java, bao gồm ví dụ mã nguồn và tùy chỉnh.
 
 ### [Chuyển DOCX sang Markdown – Hướng Dẫn Java Toàn Diện](./convert-docx-to-markdown-complete-java-tutorial/)
-Hướng dẫn chi tiết cách chuyển đổi tài liệu DOCX sang định dạng Markdown bằng Aspose.Words cho Java, bao gồm các tùy chọn và ví dụ mã nguồn.
+Hướng dẫn chi tiết cách chuyển đổi tài liệu DOCX sang định dạng Markdown bằng Aspose.Words for Java, bao gồm các tùy chọn và ví dụ mã nguồn.
 
 ### [Chuyển đổi docx sang markdown – Xuất công thức toán sang LaTeX với Aspose.Words](./convert-docx-to-markdown-export-math-equations-to/)
 Chuyển đổi tài liệu DOCX sang Markdown và xuất các công thức toán học dưới dạng LaTeX bằng Aspose.Words.
@@ -361,6 +361,9 @@ Hướng dẫn chi tiết cách chuyển đổi tài liệu DOCX sang Markdown t
 
 ### [Cách tạo biểu đồ tròn trong Word và lưu docx dưới dạng PDF](./how-to-create-pie-chart-in-word-and-save-docx-as-pdf/)
 Hướng dẫn tạo biểu đồ tròn trong Word và lưu tài liệu DOCX dưới dạng PDF bằng Aspose.Words cho Java.
+
+### [Cách lưu markdown thành docx bằng Java](./how-to-save-markdown-as-docx-using-java/)
+Hướng dẫn chi tiết cách chuyển đổi tệp Markdown sang định dạng DOCX bằng Aspose.Words for Java.
 
 ## Câu hỏi thường gặp
 

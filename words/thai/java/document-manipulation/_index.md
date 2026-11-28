@@ -99,7 +99,7 @@ Aspose.Words สำหรับ Java เป็น API ที่มีประ�
 เรียนรู้วิธีโคลนและรวมเอกสารใน Aspose.Words สำหรับ Java คำแนะนำทีละขั้นตอนพร้อมตัวอย่างโค้ดต้นฉบับ
 ### [การสร้างเอกสาร Word ด้วยคอนเทนต์คอนโทรลข้อความธรรมดา](./create-word-document-with-a-plain-text-content-control/)
 เรียนรู้วิธีสร้างเอกสาร Word พร้อมคอนเทนต์คอนโทรลข้อความธรรมดาโดยใช้ Aspose.Words สำหรับ Java
-### [การเปรียบเทียบเอกสารใน Aspose.Words สำหรับ Java](./comparing-documents/)
+### [การเปรียบเทียบเอกสารใน Aspose.Words สำหรับ Java](./compare-documents/)
 เรียนรู้วิธีเปรียบเทียบเอกสารใน Aspose.Words สำหรับ Java ซึ่งเป็นไลบรารี Java ที่ทรงพลังสำหรับการวิเคราะห์เอกสารอย่างมีประสิทธิภาพ 
 ### [การจัดรูปแบบเอกสารใน Aspose.Words สำหรับ Java](./formatting-documents/)
 เรียนรู้ศิลปะแห่งการจัดรูปแบบเอกสารใน Aspose.Words สำหรับ Java ด้วยคู่มือที่ครอบคลุมของเรา สำรวจฟีเจอร์อันทรงพลังและปรับปรุงทักษะการประมวลผลเอกสารของคุณ
@@ -137,6 +137,9 @@ Aspose.Words สำหรับ Java เป็น API ที่มีประ�
 ### [วิธีแทรก Content Control ข้อความธรรมดาในเอกสาร Word ด้วย C#](./how-to-insert-plain-text-content-control-in-a-word-document/)
 เรียนรู้วิธีแทรก Content Control ข้อความธรรมดาในไฟล์ Word ด้วย C# โดยใช้ Aspose.Words
 ### [แก้ไขเอกสาร Word ด้วยโปรแกรมและเพิ่มปุ่มคำสั่ง](./edit-word-document-programmatically-and-add-a-command-button/)
+
+### [วิธีเพิ่มคอนโทรล ActiveX ลงในเอกสาร Word ด้วย C#](./how-to-add-activex-controls-to-a-word-document-with-c/)
+เรียนรู้วิธีเพิ่มคอนโทรล ActiveX ลงในเอกสาร Word ด้วย C#
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
