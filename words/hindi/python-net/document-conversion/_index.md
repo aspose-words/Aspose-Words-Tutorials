@@ -123,10 +123,12 @@ Aspose.Words का उपयोग करके वर्ड दस्ताव
 ### [वर्ड को सुलभ PDF बनाएं – Aspose.Words for Python के साथ](./create-accessible-pdf-from-word-with-aspose-words-for-python/)
 Aspose.Words का उपयोग करके पायथन में Word फ़ाइल को सुलभ PDF में बदलें। चरण‑दर‑स्टेप मार्गदर्शन।
 
+### [docx को markdown और अन्य फ़ॉर्मेट में पायथन के साथ रूपांतरित करें](./convert-docx-to-markdown-and-other-formats-in-python/)
+docx फ़ाइलों को markdown और अन्य फ़ॉर्मेट में पायथन के साथ आसानी से बदलें।
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
 
 {{< blocks/products/products-backtop-button >}}
-
