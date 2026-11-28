@@ -41,7 +41,7 @@ Con estos tutoriales, podrá mejorar sus documentos de Word añadiendo gráficos
 
 {{< tutorial-card link="./customize-x-axis-gridlines/" title="Personalice las líneas de cuadrícula del eje X en un gráfico de columnas usando Aspose.Words for .NET" imgSrc="./customize-x-axis-gridlines/images/thumb.png" >}}
 
-{{< tutorial-card link="./format-secondary-axis/" title="Formatear el eje X secundario y establecer unidades de visualización en miles en gráficos de líneas de Word usando Aspose.Words para .NET" imgSrc="./format-secondary-axis/images/thumb.png" >}}
+{{< tutorial-card link="./format-secondary-axis/" title="Formatear el eje X secundario y establecer unidades de visualización en miles en gráficos de líneas de Word usando Aspose.Words for .NET" imgSrc="./format-secondary-axis/images/thumb.png" >}}
 
 {{< tutorial-card link="./update-chart-title/" title="Actualizar el título del gráfico y alternar la visibilidad de la leyenda en Word usando Aspose.Words for .NET" imgSrc="./update-chart-title/images/thumb.png" >}}
 
@@ -80,6 +80,7 @@ Con estos tutoriales, podrá mejorar sus documentos de Word añadiendo gráficos
 | [Crear un gráfico de radar en un documento de Word – guía completa en C#](./create-radar-chart-in-a-word-document-complete-c-guide/) | Guía completa paso a paso en C# para crear gráficos de radar en documentos de Word con Aspose.Words. |
 | [Crear gráfico de pastel en documento Word con Aspose.Words](./create-pie-chart-word-document-with-aspose-words/) | Aprenda a crear un gráfico de pastel en un documento de Word usando Aspose.Words para .NET con esta guía paso a paso. |
 | [Crear un gráfico de radar y añadirlo a Word con C#](./how-to-create-radar-chart-and-add-chart-to-word-with-c/) Aprenda a crear un gráfico de radar y añadirlo a un documento de Word usando Aspose.Words para .NET con C#. |
+| [Crear gráfico de pastel en Word con Aspose.Words](./create-pie-chart-in-word-with-aspose-words/) Aprenda a crear un gráfico de pastel en un documento Word usando Aspose.Words para .NET paso a paso. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

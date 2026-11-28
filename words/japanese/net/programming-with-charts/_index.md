@@ -46,12 +46,9 @@ Aspose.Words for .NET グラフィックスプログラミングチュートリ�
 
 {{< tutorial-card link="./update-chart-title/" title="Aspose.Words for .NET を使用して Word でチャートタイトルを更新し、凡例の表示を切り替える" imgSrc="./update-chart-title/images/thumb.png" >}}
 
-
-
-
-
 {{< tutorial-card link="./single-chart-series/" title="Aspose.Words for .NET を使用して、Word 文書内の単一のグラフ系列をカスタマイズする方法を学びましょう。ステップバイステップのガイドに従って、シームレスに操作できます。" imgSrc="./single-chart-series/images/thumb.png" >}}
 
+{{< tutorial-card link="./create-pie-chart-in-word-with-aspose-words/" title="Aspose.Words for .NET を使用して Word に円グラフを作成する" imgSrc="./create-pie-chart-in-word-with-aspose-words/images/thumb.png" >}}
 
 | --- | --- |
 | [グラフのデータラベルの数値の書式設定](./format-number-of-data-label/) Aspose.Words for .NET を使用してグラフのデータラベルを書式設定する方法をステップバイステップで解説します。Word文書を簡単に魅力的に仕上げることができます。 |

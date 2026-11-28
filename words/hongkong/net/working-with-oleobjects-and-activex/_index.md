@@ -43,6 +43,7 @@ Aspose.Words for .NET 教學中關於使用 OLE 和 ActiveX 物件進行文字�
 | [在 Word 文件中使用 C# 插入 OLE 命令按鈕](./how-to-insert-ole-command-button-in-a-word-document-using-c/) |透過本指南學習如何使用 C# 在 Word 文件中插入 OLE 命令按鈕。 |
 | [在 C# Word 自動化中建立提交按鈕](./how-to-create-submit-button-in-c-word-automation/) |了解如何在 C# Word 自動化中建立提交按鈕。 |
 | [如何在 C# 中建立含 ActiveX 命令按鈕的 Word 文件](./how-to-create-word-document-c-with-an-activex-command-button/) |透過本教學了解如何使用 Aspose.Words for .NET 在 C# 中建立包含 ActiveX 命令按鈕的 Word 文件。 |
+| [如何在 Word 文件中插入 ActiveX 按鈕 (C#)](./how-to-insert-activex-button-in-a-word-document-c/) |透過本教學了解如何使用 Aspose.Words for .NET 在 C# 中於 Word 文件插入 ActiveX 按鈕。 |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

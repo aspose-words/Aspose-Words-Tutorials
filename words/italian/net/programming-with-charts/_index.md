@@ -79,6 +79,7 @@ Con questi tutorial, potrai migliorare i tuoi documenti Word aggiungendo grafica
 | [Come creare un grafico a torta in un documento Word con Aspose.Words](./how-to-create-pie-chart-in-a-word-document-with-aspose-words/) | Scopri come inserire e personalizzare un grafico a torta in Word usando Aspose.Words per .NET. |
 | [Come formattare le serie in un grafico a linee Word con C#](./how-to-format-series-in-a-word-line-chart-with-c/) | Scopri come formattare le serie di un grafico a linee in Word usando Aspose.Words per .NET e C#. |
 | [Come creare un grafico radar e aggiungerlo a Word con C#](./how-to-create-radar-chart-and-add-chart-to-word-with-c/) | Scopri come creare un grafico radar e inserirlo in un documento Word usando Aspose.Words per .NET con C#. |
+| [Crea un grafico a torta in Word con Aspose.Words](./create-pie-chart-in-word-with-aspose-words/) | Scopri come creare un grafico a torta in Word usando Aspose.Words per .NET con questa guida passo passo. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

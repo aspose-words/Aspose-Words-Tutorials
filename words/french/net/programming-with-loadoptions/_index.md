@@ -49,6 +49,7 @@ Dans ces tutoriels, vous apprendrez à utiliser LoadOptions pour charger des doc
 | [Récupérer un DOCX corrompu – Guide complet C# pour réparer et enregistrer les fichiers](./recover-corrupted-docx-complete-c-guide-to-fix-and-save-file/) | Apprenez à réparer et sauvegarder des fichiers DOCX corrompus avec Aspose.Words pour .NET en C#. Guide étape par étape. |
 | [Définir le rappel d'avertissement Aspose – Guide complet pour le chargement de documents Word](./set-warning-callback-aspose-complete-guide-for-word-document/) | Apprenez à configurer le rappel d'avertissement lors du chargement de documents Word avec Aspose.Words pour .NET. |
 | [Activer le mode de récupération – Récupérer un document Word corrompu](./enable-recovery-mode-recover-corrupted-word-document/) | Apprenez à activer le mode de récupération pour ouvrir et réparer des documents Word corrompus avec Aspose.Words pour .NET. |
+| [Comment convertir le markdown en docx en C# – guide étape par étape](./how-to-convert-markdown-to-docx-in-c-step-by-step-guide/) | Apprenez à convertir du markdown en DOCX avec Aspose.Words pour .NET en C#. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -41,7 +41,7 @@ Aspose.Words for .NET 教學讓您深入探索程式庫的功能，並學習如�
 | [在 Word 文件中使用 Aspose.Words 新增內容控制項](./how-to-add-content-control-word-in-a-word-document-using-asp/) | |
 | [在 C# 中建立新 Word 文件並插入內容控制項](./create-new-word-document-and-insert-content-control-in-c/) |透過本教學了解如何使用 Aspose.Words for .NET 在 C# 中建立 Word 文件並加入內容控制項。 |
 | [在 C# 中建立具有內容控制項的 Word 文件](./how-to-create-word-document-with-content-controls-in-c/) |  |
-
+| [使用 Aspose.Words 在 C# 中建立含純文字控制項的 Word 文件](./create-word-document-with-a-plain-text-control-in-c-using-as/) |  |
 | [程式化建立 Word 文件 – 新增內容控制項與佔位符](./create-word-document-programmatically-add-content-control-an/) |  |
 | [如何在 C# 中使用 Aspose.Words 建立內容控制項](./how-to-create-content-control-in-c-with-aspose-words/) |本教學說明如何使用 Aspose.Words for .NET 在 C# 中建立並設定內容控制項。 |
 

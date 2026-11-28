@@ -49,6 +49,7 @@ En estos tutoriales, aprenderá a usar LoadOptions para cargar documentos de Wor
 | [cómo capturar advertencias – configurar opciones de carga para fuentes faltantes](./how-to-capture-warnings-configure-load-options-for-missing-f/) Aprenda a capturar advertencias y configurar LoadOptions para manejar fuentes faltantes al cargar documentos con Aspose.Words para .NET. |
 | [Recuperar DOCX corrupto – Guía completa en C# para reparar y guardar archivos](./recover-corrupted-docx-complete-c-guide-to-fix-and-save-file/) Aprenda a reparar documentos DOCX dañados y guardarlos correctamente usando Aspose.Words para .NET con C#. |
 | [Habilitar modo de recuperación – Recuperar documento Word dañado](./enable-recovery-mode-recover-corrupted-word-document/) Aprenda a habilitar el modo de recuperación para abrir documentos Word corruptos usando Aspose.Words para .NET. |
+| [Cómo convertir markdown a docx en C# – guía paso a paso](./how-to-convert-markdown-to-docx-in-c-step-by-step-guide/) Aprenda a convertir archivos markdown a documentos DOCX usando Aspose.Words para .NET con C# paso a paso. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

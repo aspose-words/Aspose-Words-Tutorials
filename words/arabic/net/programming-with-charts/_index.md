@@ -83,6 +83,7 @@
 
 | [إنشاء مخطط رادار في مستند Word – دليل C# كامل](./create-radar-chart-in-a-word-document-complete-c-guide/) | تعرّف على كيفية إنشاء مخطط رادار في مستند Word باستخدام Aspose.Words لـ .NET مع مثال كامل بلغة C#. |
 | [إنشاء مخطط دائري في مستند Word باستخدام Aspose.Words](./create-pie-chart-word-document-with-aspose-words/) | تعرّف على كيفية إنشاء مخطط دائري في مستند Word باستخدام Aspose.Words لـ .NET خطوة بخطوة. |
+| [إنشاء مخطط دائري في Word باستخدام Aspose.Words](./create-pie-chart-in-word-with-aspose-words/) | تعلم كيفية إنشاء مخطط دائري في مستند Word باستخدام Aspose.Words للـ .NET خطوة بخطوة. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

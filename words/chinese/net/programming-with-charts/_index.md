@@ -46,12 +46,9 @@ Aspose.Words for .NET 图形编程教程提供了全面的资源，帮助您学�
 
 {{< tutorial-card link="./update-chart-title/" title="使用 Aspose.Words for .NET 在 Word 中更新图表标题并切换图例可见性" imgSrc="./update-chart-title/images/thumb.png" >}}
 
-
-
-
-
 {{< tutorial-card link="./single-chart-series/" title="使用 Aspose.Words for .NET 在 Word 文档中自定义单个图表系列" imgSrc="./single-chart-series/images/thumb.png" >}}
 
+{{< tutorial-card link="./create-pie-chart-in-word-with-aspose-words/" title="使用 Aspose.Words 在 Word 文档中创建饼图" imgSrc="./create-pie-chart-in-word-with-aspose-words/images/thumb.png" >}}
 
 | --- | --- |
 | [图表中数据标签的格式数量](./format-number-of-data-label/) 学习如何使用 Aspose.Words for .NET 格式化图表中的数据标签，并遵循本分步指南。轻松增强您的 Word 文档。|

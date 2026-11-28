@@ -49,6 +49,7 @@ I dessa handledningar lär du dig hur du använder LoadOptions för att läsa in
 | [så här fångar du varningar – konfigurera laddningsalternativ för saknade teckensnitt](./how-to-capture-warnings-configure-load-options-for-missing-f/) | Lär dig hur du fångar varningar för saknade teckensnitt genom att konfigurera LoadOptions i Aspose.Words för .NET. |
 | [Återställ korrupt DOCX – Komplett C#-guide för att reparera och spara filer](./recover-corrupted-docx-complete-c-guide-to-fix-and-save-file/) | Lär dig hur du reparerar skadade DOCX-filer och sparar dem igen med Aspose.Words för .NET i en komplett C#‑guide. |
 | [Aktivera återställningsläge – Återställ korrupt Word-dokument](./enable-recovery-mode-recover-corrupted-word-document/) | Lär dig hur du aktiverar återställningsläge för att återställa korrupta Word-dokument med Aspose.Words för .NET. |
+| [Hur du konverterar markdown till docx i C# – steg‑för‑steg‑guide](./how-to-convert-markdown-to-docx-in-c-step-by-step-guide/) | Lär dig konvertera markdown-filer till DOCX med C# och Aspose.Words i en tydlig steg‑för‑steg‑guide. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

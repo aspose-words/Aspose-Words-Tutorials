@@ -37,6 +37,7 @@ Aspose.Words для .NET — это мощная библиотека, кото�
 | [Заменить текст в таблице](./replace-text-in-table/) | Легко заменяйте текст в таблице Word с помощью Aspose.Words для .NET с помощью этого подробного пошагового руководства. |
 | [Как создать шаблон документа и заполнить его данными в C#](./how-to-generate-document-template-and-fill-it-with-data-in-c/) | Узнайте, как создать шаблон документа Word и заполнить его данными с помощью Aspose.Words для .NET на C#. |
 | [Как заменить заполнители в файлах docx с помощью Aspose.Words](./how-to-replace-placeholders-in-docx-files-with-aspose-words/) | Узнайте, как заменять заполнители в файлах DOCX с помощью Aspose.Words для .NET, используя простой пример кода. |
+| [Как выполнить слияние почты документа с помощью Aspose.Words](./how-to-mail-merge-a-document-with-aspose-words/) | Узнайте, как выполнять слияние почты в документах Word с помощью Aspose.Words для .NET, автоматизируя заполнение шаблонов данными. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

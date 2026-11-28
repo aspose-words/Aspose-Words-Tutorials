@@ -43,6 +43,7 @@ Bahasa Indonesia: --- | --- Bahasa Indonesia:
 | [Cara menambahkan kontrol konten di dokumen Word menggunakan Aspose.Words](./how-to-add-content-control-word-in-a-word-document-using-asp/) | Pelajari cara menambahkan kontrol konten ke dokumen Word dengan Aspose.Words dalam langkah-langkah mudah. |
 | [Buat dokumen Word baru dan sisipkan kontrol konten dalam C#](./create-new-word-document-and-insert-content-control-in-c/) | Pelajari cara membuat dokumen Word baru dan menambahkan kontrol konten menggunakan C# dengan Aspose.Words untuk .NET. |
 | [Cara membuat dokumen Word dengan kontrol konten di C#](./how-to-create-word-document-with-content-controls-in-c/) | Pelajari cara membuat dokumen Word dengan kontrol konten menggunakan C# dan Aspose.Words untuk .NET. |
+| [Buat dokumen Word dengan kontrol teks biasa di C# menggunakan Aspose.Words](./create-word-document-with-a-plain-text-control-in-c-using-as/) | Pelajari cara membuat dokumen Word dengan kontrol teks biasa menggunakan C# dan Aspose.Words. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

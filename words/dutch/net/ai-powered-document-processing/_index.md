@@ -69,11 +69,13 @@ Vergeet ten slotte niet om onze [Werken met samenvattingsopties](./working-with-
 | [Hoe docx naar Frans te vertalen met AI in C#](./how-to-translate-docx-to-french-with-ai-in-c/) | Leer hoe u docx-bestanden automatisch naar het Frans vertaalt met AI in C#. |
 | [Maak een leeg Word-document en vertaal het naar het Frans](./create-a-blank-word-document-and-translate-it-to-french/) | Leer hoe u een leeg Word-document maakt en automatisch naar het Frans vertaalt met Aspose.Words voor .NET. |
 | [Hoe docx naar Frans vertalen in C# – stapsgewijze handleiding](./how-to-translate-docx-to-french-in-c-step-by-step-guide/) | Leer hoe u docx-bestanden automatisch naar het Frans vertaalt in C# met een stap‑voor‑stap gids. |
-| [Hoe een vertaald Word-document opslaan in C# met Google AI](./how-to-save-translated-word-document-in-c-with-google-ai/) | Leer hoe u een vertaald Word-document opslaat in C# met Google AI. |
+| [Hoe een vertaalde Word-document opslaan in C# met Google AI](./how-to-save-translated-word-document-in-c-with-google-ai/) | Leer hoe u een vertaald Word-document opslaat in C# met Google AI. |
 | [Vertaal docx naar Frans met AI in C#](./how-to-translate-docx-to-french-with-ai-in-c/) | Leer hoe u docx-bestanden automatisch naar het Frans vertaalt met AI in C#. |
 | [Hoe een Word-document samenvatten met OpenAI in C#](./how-to-summarize-word-document-with-openai-in-c/) | Leer hoe u Word-documenten automatisch kunt samenvatten met OpenAI in C# met een stapsgewijze handleiding. |
 | [Word-document samenvatten met OpenAI API in C#](./summarize-word-document-with-openai-api-using-c/) | Leer hoe u met Aspose.Words voor .NET en de OpenAI API Word-documenten automatisch kunt samenvatten in C#. |
 | [Hoe tekst vertalen met Google Translate API in C# – stapsgewijze handleiding](./how-to-translate-text-with-google-translate-api-in-c-step-by/) | Leer hoe u met de Google Translate API tekst in C# vertaalt via een stap‑voor‑stap gids. |
+| [Hoe AI Word-document samenvatten met Aspose.Words](./how-to-ai-summarize-word-document-using-aspose-words/) | Leer hoe u met Aspose.Words en AI automatisch Word-documenten kunt samenvatten in C#. |
+| [Hoe docx naar Frans vertalen met Aspose.Words AI](./how-to-translate-docx-to-french-with-aspose-words-ai/) | Leer hoe u docx-bestanden automatisch naar het Frans vertaalt met Aspose.Words AI in C#. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

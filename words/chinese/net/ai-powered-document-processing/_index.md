@@ -48,7 +48,7 @@
 | [使用 C# 修复 DOCX 文件中的语法错误 – 完整分步指南](./how-to-fix-grammar-in-docx-files-with-c-full-step-by-step-gu/) 使用 Aspose.Words for .NET 与 C# 修复 DOCX 文档中的语法错误，提供完整的分步指南。|
 | [如何在 Word 文档中检查语法 – 完整 C# 指南](./how-to-check-grammar-in-word-documents-complete-c-guide/) 使用 Aspose.Words for .NET 和 C# 检查 Word 文档中的语法错误，提升文档质量的完整指南。|
 | [如何使用本地 LLM 检查 C# 语法](./how-to-check-grammar-with-a-local-llm-in-c/) 了解如何在 C# 项目中集成本地大语言模型进行语法检查，提升代码质量。|
-| [使用 Aspose.Words AI 检查语法并汇总 Word 文档](./how-to-check-grammar-and-summarize-word-document-with-aspose/) 使用 Aspose.Words for .NET 与 AI 结合，检查文档语法并生成摘要，提高文档质量与效率。|
+| [使用 Aspose.Words AI 检查语法并汇总 Word 文档](./how-to-check-grammar-and-summarize-word-document-with-aspose-words/) 使用 Aspose.Words for .NET 与 AI 结合，检查文档语法并生成摘要，提高文档质量与效率。|
 | [如何在 C# 中使用 Aspose.Words AI 检查语法](./how-to-check-grammar-in-c-with-aspose-words-ai/) 使用 Aspose.Words AI 在 C# 中进行语法检查，帮助您快速发现并纠正文档中的错误，提高写作质量。|
 | [使用 LLM 与 Aspose.Words – 在 C# 中改写段落](./how-to-use-llm-with-aspose-words-rewrite-paragraphs-in-c/) 学习如何在 C# 中使用大型语言模型与 Aspose.Words 结合，实现段落改写，提高文档质量。|
 | [使用 Aspose.Words AI 检查语法 – 完整指南](./how-to-check-grammar-with-aspose-words-ai-complete-guide/) 使用 Aspose.Words for .NET 的 AI 功能检查文档语法，提升写作质量的完整指南。|
@@ -58,8 +58,8 @@
 | [使用 Aspose.Words AI 汇总 Word 文档 – 完整指南](./summarize-word-document-with-aspose-words-ai-full-guide/) 深入了解如何使用 Aspose.Words AI 完整地汇总 Word 文档，提升效率并获取关键洞察。|
 | [C# 文档摘要完整指南](./ai-document-summarization-in-c-complete-guide/) 使用 Aspose.Words for .NET 与 AI 集成，实现 C# 文档自动摘要的完整步骤指南。|
 | [在 C# 中创建 AI 摘要 – 步骤指南](./create-ai-summary-in-c-step-by-step-guide/) 使用 Aspose.Words for .NET 在 C# 中实现 AI 文档摘要的完整分步指南。|
-| [在 C# 中使用 AI 将 docx 翻译为法语](./how-to-translate-docx-to-french-with-ai-in-c/) 使用 Aspose.Words for .NET 与 AI 在 C# 中实现 docx 文档的法语翻译。提供详细步骤和最佳实践。|
-| [使用 Google 翻译 API 在 C# 中翻译文本 – 步骤指南](./how-to-translate-text-with-google-translate-api-in-c-step-by/) 使用 Aspose.Words for .NET 与 Google 翻译 API 在 C# 中实现文本翻译的完整分步指南。|
+| [在 C# 中使用 AI 将 docx 翻译为法语](./how-to-translate-docx-to-french-with-ai-in-c/) 使用 Aspose.Words for .NET 与 AI 在 C# 实现 docx 文档的法语翻译。提供详细步骤和最佳实践。|
+| [使用 Google 翻译 API 在 C# 中翻译文本 – 步骤指南](./how-to-translate-text-with-google-translate-api-in-c-step-by/) 使用 Aspose.Words for .NET 与 Google 翻译 API 在 C# 实现文本翻译的完整分步指南。|
 | [如何在 C# 中使用翻译器自动化文档翻译](./how-to-use-translator-to-automate-document-translation-in-c/) 使用 Aspose.Words for .NET 与翻译器在 C# 实现文档自动翻译的完整指南。|
 | [在 C# 中使用 AI 将 docx 翻译为法语](./how-to-translate-docx-to-french-with-ai-in-c/) 使用 Aspose.Words for .NET 与 AI 在 C# 中实现 docx 文档的法语翻译，提供详细步骤和最佳实践。|
 | [创建空白 Word 文档并翻译成法语](./create-a-blank-word-document-and-translate-it-to-french/) 使用 Aspose.Words for .NET 创建空白 Word 文档并将其内容翻译为法语的完整指南。|
@@ -67,6 +67,8 @@
 | [如何在 C# 中保存使用 Google AI 翻译的 Word 文档](./how-to-save-translated-word-document-in-c-with-google-ai/) 使用 Aspose.Words for .NET 与 Google AI 在 C# 中保存已翻译的 Word 文档的完整步骤指南。|
 | [如何在 C# 中使用 OpenAI 汇总 Word 文档](./how-to-summarize-word-document-with-openai-in-c/) 使用 Aspose.Words for .NET 与 OpenAI 在 C# 中实现 Word 文档自动摘要的完整指南。|
 | [使用 OpenAI API 在 C# 中汇总 Word 文档](./summarize-word-document-with-openai-api-using-c/) 使用 Aspose.Words for .NET 与 OpenAI API 在 C# 实现 Word 文档自动汇总，提供完整步骤和示例。|
+| [如何使用 Aspose.Words AI 汇总 Word 文档](./how-to-ai-summarize-word-document-using-aspose-words/) 使用 Aspose.Words for .NET 与 AI 集成，实现 Word 文档的自动摘要，提供完整步骤和示例。|
+| [使用 Aspose.Words AI 将 docx 翻译为法语](./how-to-translate-docx-to-french-with-aspose-words-ai/) 使用 Aspose.Words for .NET 与 AI 将 docx 文档翻译为法语的完整指南。|
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
