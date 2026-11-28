@@ -58,21 +58,15 @@
 | [Σύνοψη εγγράφων AI σε C# – πλήρης οδηγός](./ai-document-summarization-in-c-complete-guide/) | Οδηγός βήμα-βήμα για τη σύνοψη εγγράφων με AI σε C# χρησιμοποιώντας Aspose.Words. |
 | [Δημιουργία σύνοψης AI σε C# – οδηγός βήμα‑βήμα](./create-ai-summary-in-c-step-by-step-guide/) | Μάθετε πώς να δημιουργήσετε αυτόματη σύνοψη εγγράφων με AI σε C# χρησιμοποιώντας το Aspose.Words. |
 | [Μετάφραση docx στα Γαλλικά με AI σε C#](./translate-docx-to-french-with-ai-in-c/) | Μάθετε πώς να μεταφράζετε αρχεία docx στα Γαλλικά χρησιμοποιώντας AI σε C# με το Aspose.Words. |
-| [Σύνοψη εγγράφου Word σε C# – βήμα‑βήμα οδηγός με AI](./summarize-word-document-in-c-step-by-step-guide-using-ai/) | Μάθετε πώς να συνοψίζετε έγγραφα Word σε C# με AI, βήμα‑βήμα. |
 | [Πώς να μεταφράσετε DOCX στα γαλλικά και να αυτοματοποιήσετε τη μετάφραση εγγράφων](./how-to-translate-docx-to-french-and-automate-document-transl/) | Μάθετε πώς να μεταφράζετε αρχεία DOCX στα γαλλικά και να αυτοματοποιήσετε τη διαδικασία με το Aspose.Words για .NET. |
-| [Τοπικό LLM Σεμινάριο – Πώς να Καλέσετε ένα Τοπικό LLM και να Εκτελέσετε Έλεγχο Γραμματικής](./local-llm-tutorial-how-to-call-a-local-llm-and-run-grammar-c/) | Μάθετε πώς να ενσωματώσετε ένα τοπικό μοντέλο LLM στο Aspose.Words για .NET και να εκτελέσετε αυτόματο έλεγχο γραμματικής στα έγγραφά σας. |
-| [Δημιουργία αναφοράς σύνοψης σε C# – Πλήρης οδηγός βήμα‑βήμα](./create-summary-report-in-c-complete-step-by-step-guide/) | Μάθετε πώς να δημιουργήσετε αναφορά σύνοψης σε C# με Aspose.Words, ακολουθώντας αναλυτικές οδηγίες βήμα‑βήμα. |
-| [Δημιουργία προσαρμοσμένου μοντέλου AI – Πλήρης οδηγός ελέγχου γραμματικής σε C#](./create-custom-ai-model-full-guide-to-grammar-checking-in-c/) | Μάθετε πώς να δημιουργήσετε προσαρμοσμένο μοντέλο AI για έλεγχο γραμματικής σε C# χρησιμοποιώντας Aspose.Words. |
-| [Πώς να χρησιμοποιήσετε AI σύνοψη εγγράφου σε C#](./how-to-use-an-ai-document-summarizer-in-c/) | Μάθετε πώς να δημιουργήσετε σύνοψη εγγράφων με AI σε C# χρησιμοποιώντας Aspose.Words. |
-| [Πώς να συνοψίσετε έγγραφο Word με παρόχους AI σε C#](./how-to-summarize-word-document-with-ai-providers-in-c/) | Μάθετε πώς να δημιουργήσετε σύνοψη εγγράφων Word σε C# χρησιμοποιώντας διάφορους παρόχους AI. |
-| [Πώς να χρησιμοποιήσετε τον μεταφραστή για αυτοματοποίηση μετάφρασης εγγράφων σε C#](./how-to-use-translator-to-automate-document-translation-in-c/) | Μάθετε πώς να αυτοματοποιήσετε τη μετάφραση εγγράφων Word σε C# χρησιμοποιώντας τον μεταφραστή του Aspose.Words. |
-| [Πώς να μεταφράσετε docx στα γαλλικά με AI σε C#](./how-to-translate-docx-to-french-with-ai-in-c/) | Μάθετε πώς να μεταφράζετε αρχεία docx στα γαλλικά χρησιμοποιώντας AI σε C# και Aspose.Words. |
-| [Δημιουργία κενής εγγράφου Word και μετάφραση στα γαλλικά](./create-a-blank-word-document-and-translate-it-to-french/) | Μάθετε πώς να δημιουργήσετε ένα κενό έγγραφο Word και να το μεταφράσετε αυτόματα στα γαλλικά χρησιμοποιώντας Aspose.Words. |
+| [Πώς να μεταφράσετε docx στα γαλλικά με AI σε C#](./how-to-translate-docx-to-french-with-ai-in-c/) | Μάθετε πώς να μεταφράζετε αρχεία docx στα γαλλικά χρησιμοποιώντας AI σε C# με το Aspose.Words. |
 | [Πώς να μεταφράσετε docx στα γαλλικά σε C# – βήμα‑βήμα οδηγός](./how-to-translate-docx-to-french-in-c-step-by-step-guide/) | Μάθετε πώς να μεταφράσετε αρχεία docx στα γαλλικά σε C# με οδηγίες βήμα‑βήμα. |
 | [Πώς να αποθηκεύσετε μεταφρασμένο έγγραφο Word σε C# με το Google AI](./how-to-save-translated-word-document-in-c-with-google-ai/) | Μάθετε πώς να αποθηκεύσετε ένα Word που μεταφράστηκε με το Google AI χρησιμοποιώντας C#. |
 | [Πώς να συνοψίσετε έγγραφο Word με OpenAI σε C#](./how-to-summarize-word-document-with-openai-in-c/) | Μάθετε πώς να χρησιμοποιήσετε το OpenAI για να δημιουργήσετε σύνοψη εγγράφων Word σε C# με Aspose.Words. |
 | [Σύνοψη εγγράφου Word με OpenAI API χρησιμοποιώντας C#](./summarize-word-document-with-openai-api-using-c/) | Μάθετε πώς να δημιουργήσετε σύνοψη εγγράφων Word σε C# χρησιμοποιώντας το OpenAI API. |
 | [Πώς να μεταφράσετε κείμενο με το Google Translate API σε C# – βήμα‑βήμα οδηγός](./how-to-translate-text-with-google-translate-api-in-c-step-by/) | Μάθετε πώς να χρησιμοποιήσετε το Google Translate API σε C# για αυτόματη μετάφραση κειμένου, βήμα‑βήμα. |
+| [Πώς να συνοψίσετε έγγραφο Word με AI χρησιμοποιώντας το Aspose.Words](./how-to-ai-summarize-word-document-using-aspose-words/) | Μάθετε πώς να δημιουργήσετε αυτόματες περιλήψεις εγγράφων Word με AI μέσω Aspose.Words σε C#. |
+| [Πώς να μεταφράσετε docx στα Γαλλικά με το Aspose.Words AI](./how-to-translate-docx-to-french-with-aspose-words-ai/) | Μάθετε πώς να μεταφράζετε αρχεία docx στα γαλλικά χρησιμοποιώντας το Aspose.Words AI σε C#. |
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

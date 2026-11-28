@@ -74,6 +74,7 @@ Bahasa Indonesia: --- | --- Bahasa Indonesia:
 | [Buat Bagan Radar dalam Dokumen Word – Panduan Lengkap C#](./create-radar-chart-in-a-word-document-complete-c-guide/) | Pelajari cara membuat bagan radar di dokumen Word menggunakan Aspose.Words untuk .NET dengan contoh kode C# lengkap. Bahasa Indonesia:
 | [Buat Bagan Pai dalam Dokumen Word dengan Aspose.Words](./create-pie-chart-word-document-with-aspose-words/) | Pelajari cara membuat bagan pai di dokumen Word menggunakan Aspose.Words untuk .NET dengan panduan langkah demi langkah. Bahasa Indonesia:
 | [Cara Membuat Bagan Radar dan Menambahkan Bagan ke Word dengan C#](./how-to-create-radar-chart-and-add-chart-to-word-with-c/) | Pelajari cara membuat bagan radar dan menambahkannya ke dokumen Word menggunakan C# dengan Aspose.Words. Bahasa Indonesia: |
+| [Membuat diagram pai di Word dengan Aspose.Words](./create-pie-chart-in-word-with-aspose-words/) | Pelajari cara membuat diagram pai dalam dokumen Word menggunakan Aspose.Words dengan contoh kode lengkap. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

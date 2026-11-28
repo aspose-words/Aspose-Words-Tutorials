@@ -47,6 +47,8 @@
 
 {{< tutorial-card link="./update-chart-title/" title="อัปเดตชื่อแผนภูมิและสลับการแสดงผลของคำอธิบายใน Word ด้วย Aspose.Words for .NET" imgSrc="./update-chart-title/images/thumb.png" >}}
 
+{{< tutorial-card link="./create-pie-chart-in-word-with-aspose-words/" title="สร้างแผนภูมิวงกลมใน Word ด้วย Aspose.Words" imgSrc="./create-pie-chart-in-word-with-aspose-words/images/thumb.png" >}}
+
 
 
 

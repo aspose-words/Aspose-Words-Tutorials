@@ -61,17 +61,11 @@ Nakonec nezapomeňte se podívat na naše [Práce s možnostmi shrnutí](./worki
 | [Jak zkontrolovat gramatiku pomocí Aspose.Words AI – Kompletní průvodce](./how-to-check-grammar-with-aspose-words-ai-complete-guide/) | Naučte se, jak pomocí Aspose.Words AI automaticky kontrolovat gramatiku v dokumentech Word a zlepšit tak kvalitu textu. |
 | [Shrňte Word dokument pomocí lokálního LLM – krok za krokem průvodce v C#](./summarize-word-document-with-a-local-llm-step-by-step-c-guid/) | Naučte se, jak pomocí lokálního modelu LLM v C# shrnout Word dokumenty přímo v Aspose.Words pro .NET. |
 | [Shrnutí textu pomocí AI v C# – Kompletní programovací průvodce](./summarize-text-with-ai-in-c-complete-programming-guide/) | Kompletní návod, jak pomocí Aspose.Words a AI vytvořit shrnutí textu v C# během několika kroků. |
-| [Jak zkontrolovat gramatiku v dokumentech Word – Kompletní průvodce v C#](./how-to-check-grammar-in-word-documents-complete-c-guide/) | Naučte se pomocí Aspose.Words pro .NET kontrolovat gramatiku v dokumentech Word pomocí C#. |
-| [Jak zkontrolovat gramatiku pomocí lokálního LLM v C#](./how-to-check-grammar-with-a-local-llm-in-c/) | Naučte se, jak pomocí lokálního LLM v C# kontrolovat gramatiku v dokumentech Word s Aspose.Words. |
-| [Jak zkontrolovat gramatiku a shrnout Word dokument pomocí Aspose.Words AI](./how-to-check-grammar-and-summarize-word-document-with-aspose/) | Naučte se kontrolovat gramatiku a automaticky shrnovat Word dokumenty pomocí AI v Aspose.Words. |
-| [Jak zkontrolovat gramatiku v C# pomocí Aspose.Words AI](./how-to-check-grammar-in-c-with-aspose-words-ai/) | Naučte se, jak pomocí Aspose.Words AI kontrolovat gramatiku v C# a zlepšit kvalitu svých dokumentů. |
-| [Jak použít LLM s Aspose.Words – Přepsat odstavce v C#](./how-to-use-llm-with-aspose-words-rewrite-paragraphs-in-c/) | Naučte se, jak pomocí LLM v Aspose.Words přepsat odstavce v C# pro vylepšený obsah a styl dokumentů. |
-| [Jak zkontrolovat gramatiku pomocí Aspose.Words AI – Kompletní průvodce](./how-to-check-grammar-with-aspose-words-ai-complete-guide/) | Naučte se, jak pomocí Aspose.Words AI automaticky kontrolovat gramatiku v dokumentech Word a zlepšit tak kvalitu textu. |
-| [Shrňte Word dokument pomocí lokálního LLM – krok za krokem průvodce v C#](./summarize-word-document-with-a-local-llm-step-by-step-c-guid/) | Naučte se, jak pomocí lokálního modelu LLM v C# shrnout Word dokumenty přímo v Aspose.Words pro .NET. |
-| [Shrnutí textu pomocí AI v C# – Kompletní programovací průvodce](./summarize-text-with-ai-in-c-complete-programming-guide/) | Kompletní návod, jak pomocí Aspose.Words a AI vytvořit shrnutí textu v C# během několika kroků. |
 | [Jak shrnout Word dokument pomocí OpenAI v C#](./how-to-summarize-word-document-with-openai-in-c/) | Kompletní návod, jak pomocí OpenAI v C# automaticky shrnout Word dokument s Aspose.Words. |
 | [Shrňte Word dokument pomocí OpenAI API v C#](./summarize-word-document-with-openai-api-using-c/) | Kompletní návod, jak pomocí OpenAI API v C# automaticky shrnout Word dokument s Aspose.Words. |
 | [Jak přeložit text pomocí Google Translate API v C# – krok za krokem](./how-to-translate-text-with-google-translate-api-in-c-step-by/) | Kompletní průvodce, jak v C# použít Google Translate API k překladu textu. |
+| [Jak AI shrnout Word dokument pomocí Aspose.Words](./how-to-ai-summarize-word-document-using-aspose-words/) | Kompletní návod, jak pomocí AI v Aspose.Words automaticky shrnout Word dokument v C#. |
+| [Jak přeložit docx do francouzštiny pomocí Aspose.Words AI](./how-to-translate-docx-to-french-with-aspose-words-ai/) | Kompletní průvodce, jak v C# přeložit soubory DOCX do francouzštiny pomocí Aspose.Words AI. |
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

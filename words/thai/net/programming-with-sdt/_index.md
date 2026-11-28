@@ -38,6 +38,7 @@
 - [วิธีเพิ่มการควบคุมเนื้อหาและสร้างเอกสาร Word ด้วย Aspose – คู่มือครบวงจร](./how-to-add-content-control-and-create-word-document-with-asp/) | เรียนรู้ขั้นตอนการเพิ่ม Content Control และสร้างไฟล์ Word ด้วย Aspose.Words สำหรับ .NET อย่างละเอียด
 - [วิธีสร้างการควบคุมเนื้อหาใน C# ด้วย Aspose.Words](./how-to-create-content-control-in-c-with-aspose-words/) | เรียนรู้วิธีสร้างและกำหนดค่าการควบคุมเนื้อหาในเอกสาร Word ด้วย C# และ Aspose.Words อย่างละเอียด
 | [สร้างเอกสาร Word ใหม่และแทรกการควบคุมเนื้อหาใน C#](./create-new-word-document-and-insert-content-control-in-c/) | เรียนรู้วิธีสร้างเอกสาร Word ใหม่และเพิ่มการควบคุมเนื้อหาโดยใช้ C# กับ Aspose.Words |
+- [สร้างเอกสาร Word ด้วยการควบคุมข้อความธรรมดาใน C# โดยใช้ Aspose.Words](./create-word-document-with-a-plain-text-control-in-c-using-as/) | เรียนรู้วิธีสร้างเอกสาร Word พร้อมการควบคุมข้อความธรรมดาใน C# ด้วย Aspose.Words อย่างละเอียด
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

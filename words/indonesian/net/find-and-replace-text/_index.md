@@ -37,6 +37,7 @@ Bahasa Indonesia: --- | --- Bahasa Indonesia:
 | [Ganti Teks Dalam Tabel](./replace-text-in-table/) | Ganti teks dalam tabel Word dengan mudah menggunakan Aspose.Words untuk .NET dengan panduan langkah demi langkah terperinci ini. |
 | [Cara Membuat Templat Dokumen dan Mengisinya dengan Data di C#](./how-to-generate-document-template-and-fill-it-with-data-in-c/) | Pelajari cara membuat templat dokumen dan mengisinya dengan data menggunakan C# dan Aspose.Words untuk .NET. |
 | [Cara mengganti placeholder dalam file DOCX dengan Aspose.Words](./how-to-replace-placeholders-in-docx-files-with-aspose-words/) | Pelajari cara mengganti placeholder dalam file DOCX menggunakan Aspose.Words untuk .NET dengan contoh kode langkah demi langkah. |
+| [Cara melakukan mail merge dokumen dengan Aspose.Words](./how-to-mail-merge-a-document-with-aspose-words/) | Pelajari cara melakukan mail merge dokumen menggunakan Aspose.Words untuk .NET dengan contoh kode langkah demi langkah. Bahasa Indonesia: |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

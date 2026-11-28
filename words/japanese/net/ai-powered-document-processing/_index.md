@@ -73,6 +73,8 @@
 | [OpenAI を使用して C# で Word 文書を要約する方法](./how-to-summarize-word-document-with-openai-in-c/) Aspose.Words for .NET と OpenAI を組み合わせ、C# で Word 文書を自動要約する手順を学びます。 |
 | [OpenAI API を使用して C# で Word 文書を要約する](./summarize-word-document-with-openai-api-using-c/) Aspose.Words for .NET と OpenAI API を組み合わせ、C# で Word 文書を自動要約する方法をステップバイステップで解説します。 |
 | [C# で Google Translate API を使用してテキストを翻訳する – ステップバイステップ ガイド](./how-to-translate-text-with-google-translate-api-in-c-step-by/) Google Translate API を C# で利用し、テキスト翻訳を自動化する手順をステップバイステップで解説します。 |
+| [Aspose.Words を使用した AI による Word 文書の要約方法](./how-to-ai-summarize-word-document-using-aspose-words/) Aspose.Words と AI を組み合わせて、Word 文書を自動的に要約する方法をステップバイステップで解説します。 |
+| [Aspose.Words AI を使用して docx をフランス語に翻訳する方法](./how-to-translate-docx-to-french-with-aspose-words-ai/) Aspose.Words AI を活用し、docx ファイルをフランス語へ自動翻訳する手順をステップバイステップで解説します。 |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

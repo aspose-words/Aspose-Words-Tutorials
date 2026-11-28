@@ -56,6 +56,7 @@ With these tutorials, you will be able to enhance your Word documents by adding 
 {{< tutorial-card link="./uniform-data-labels/" title="Set Uniform Data Labels in a Column Chart Using Aspose.Words for .NET" imgSrc="./uniform-data-labels/images/thumb.png" >}}
 
 
+{{< tutorial-card link="./create-pie-chart-in-word-with-aspose-words/" title="Create pie chart in Word with Aspose.Words" imgSrc="./create-pie-chart-in-word-with-aspose-words/images/thumb.png" >}}
 
 
 

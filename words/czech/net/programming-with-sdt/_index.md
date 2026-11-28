@@ -43,6 +43,7 @@ Ukázky kódu uvedené v tutoriálech vám pomohou pochopit koncepty a procviči
 | [Jak uložit dokument Word s SDT pomocí Aspose.Words v C#](./how-to-save-word-document-with-sdt-using-aspose-words-in-c/) | Naučte se, jak uložit dokument Word s tagy strukturovaných dokumentů pomocí Aspose.Words v C#. |
 | [Jak přidat ovládací prvek obsahu do dokumentu Word pomocí Aspose.Words](./how-to-add-content-control-word-in-a-word-document-using-asp/) | Naučte se, jak pomocí Aspose.Words přidat ovládací prvek obsahu do dokumentu Word. |
 | [Jak vytvořit dokument Word s ovládacími prvky v C#](./how-to-create-word-document-with-content-controls-in-c/) | Naučte se, jak pomocí Aspose.Words pro .NET vytvořit dokument Word s ovládacími prvky v jazyce C#. |
+| [Vytvořit dokument Word s prostým textovým ovládacím prvkem v C# pomocí Aspose.Words](./create-word-document-with-a-plain-text-control-in-c-using-as/) | Naučte se, jak programově vytvořit dokument Word a přidat do něj prostý textový ovládací prvek pomocí Aspose.Words v C#. |
 
 
 {{< /blocks/products/pf/tutorial-page-section >}}

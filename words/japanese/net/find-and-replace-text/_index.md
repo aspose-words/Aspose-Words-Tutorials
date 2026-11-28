@@ -37,6 +37,7 @@ Aspose.Words for .NETは、.NETアプリケーションでWord文書を処理す
 | [表内のテキストを置換](./replace-text-in-table/) この詳細なステップバイステップ ガイドに従って、Aspose.Words for .NET を使用して Word テーブル内のテキストを簡単に置き換えます。 |
 | [C# でドキュメントテンプレートを生成し、データで埋める方法](./how-to-generate-document-template-and-fill-it-with-data-in-c/) Aspose.Words for .NET を使用して、C# でテンプレートを作成しデータを埋め込む手順を学びます。 |
 | [Aspose.Words で docx ファイルのプレースホルダーを置換する方法](./how-to-replace-placeholders-in-docx-files-with-aspose-words/) Aspose.Words for .NET を使用して、docx ファイル内のプレースホルダーを置換する方法を学びます。 |
+| [Aspose.Words でドキュメントをメールマージする方法](./how-to-mail-merge-a-document-with-aspose-words/) Aspose.Words を使用して、ドキュメントをメールマージする手順を学びます。 |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -59,28 +59,16 @@ Cuối cùng, đừng quên kiểm tra [Làm việc với tùy chọn tóm tắt
 | [Tóm tắt tài liệu AI bằng C# – hướng dẫn toàn diện](./ai-document-summarization-in-c-complete-guide/) | Hướng dẫn chi tiết cách sử dụng Aspose.Words cho .NET để tóm tắt tài liệu bằng AI trong C#. |
 | [Tạo tóm tắt AI trong C# – hướng dẫn từng bước](./create-ai-summary-in-c-step-by-step-guide/) | Hướng dẫn chi tiết cách tạo tóm tắt AI trong C# bằng Aspose.Words, từng bước một để nhanh chóng tích hợp tính năng AI. |
 | [Dịch docx sang tiếng Pháp bằng AI trong C#](./translate-docx-to-french-with-ai-in-c/) | Hướng dẫn dịch tài liệu DOCX sang tiếng Pháp bằng AI trong C# sử dụng Aspose.Words. |
-| [Cách kiểm tra ngữ pháp với Aspose.Words AI – Hướng dẫn đầy đủ](./how-to-check-grammar-with-aspose-words-ai-complete-guide/) | Hướng dẫn chi tiết cách sử dụng AI của Aspose.Words để kiểm tra và sửa lỗi ngữ pháp trong tài liệu Word. |
-| [Tóm tắt tài liệu Word bằng LLM cục bộ – Hướng dẫn từng bước C#](./summarize-word-document-with-a-local-llm-step-by-step-c-guid/) | Hướng dẫn chi tiết cách sử dụng LLM cục bộ trong C# để tóm tắt tài liệu Word bằng Aspose.Words. |
-| [Tóm tắt văn bản bằng AI trong C# – Hướng dẫn lập trình đầy đủ](./summarize-text-with-ai-in-c-complete-programming-guide/) | Hướng dẫn chi tiết cách sử dụng Aspose.Words cho .NET và AI để tóm tắt văn bản trong C# một cách hiệu quả. |
-| [Tạo bản tóm tắt tài liệu bằng C# – Hướng dẫn đầy đủ OpenAI](./create-document-summary-in-c-complete-openai-guide/) | Hướng dẫn chi tiết cách sử dụng Aspose.Words cho .NET và OpenAI để tạo bản tóm tắt tài liệu bằng C#. |
-| [Tóm tắt tài liệu Word bằng Aspose.Words AI – Hướng dẫn đầy đủ](./summarize-word-document-with-aspose-words-ai-full-guide/) | Hướng dẫn chi tiết cách sử dụng Aspose.Words AI để tóm tắt tài liệu Word một cách nhanh chóng và hiệu quả. |
-| [Tóm tắt tài liệu AI bằng C# – hướng dẫn toàn diện](./ai-document-summarization-in-c-complete-guide/) | Hướng dẫn chi tiết cách sử dụng Aspose.Words cho .NET để tóm tắt tài liệu bằng AI trong C#. |
-| [Tạo tóm tắt AI trong C# – hướng dẫn từng bước](./create-ai-summary-in-c-step-by-step-guide/) | Hướng dẫn chi tiết cách tạo tóm tắt AI trong C# bằng Aspose.Words, từng bước một để nhanh chóng tích hợp tính năng AI. |
-| [Dịch docx sang tiếng Pháp bằng AI trong C#](./translate-docx-to-french-with-ai-in-c/) | Hướng dẫn dịch tài liệu DOCX sang tiếng Pháp bằng AI trong C# sử dụng Aspose.Words. |
-| [Tóm tắt tài liệu Word trong C# – hướng dẫn từng bước sử dụng AI](./summarize-word-document-in-c-step-by-step-guide-using-ai/) | Hướng dẫn chi tiết cách sử dụng Aspose.Words cho .NET và AI để tóm tắt tài liệu Word bằng C#. |
 | [Cách dịch DOCX sang tiếng Pháp và tự động hoá việc dịch tài liệu](./how-to-translate-docx-to-french-and-automate-document-transl/) | Hướng dẫn sử dụng Aspose.Words cho .NET để dịch tài liệu DOCX sang tiếng Pháp và tự động hoá quy trình dịch. |
-| [Hướng dẫn LLM cục bộ – Cách gọi LLM cục bộ và chạy kiểm tra ngữ pháp](./local-llm-tutorial-how-to-call-a-local-llm-and-run-grammar-c/) | Hướng dẫn cách gọi LLM cục bộ và thực hiện kiểm tra ngữ pháp bằng Aspose.Words. |
-| [Tạo báo cáo tóm tắt bằng C# – Hướng dẫn chi tiết từng bước](./create-summary-report-in-c-complete-step-by-step-guide/) | Hướng dẫn toàn diện tạo báo cáo tóm tắt tài liệu bằng C# với Aspose.Words, từng bước cụ thể và dễ hiểu. |
-| [Tạo mô hình AI tùy chỉnh – Hướng dẫn đầy đủ kiểm tra ngữ pháp trong C#](./create-custom-ai-model-full-guide-to-grammar-checking-in-c/) | Hướng dẫn chi tiết cách tạo mô hình AI tùy chỉnh để kiểm tra ngữ pháp trong tài liệu Word bằng C# và Aspose.Words. |
-| [Cách sử dụng công cụ tóm tắt tài liệu AI trong C#](./how-to-use-an-ai-document-summarizer-in-c/) | Hướng dẫn chi tiết cách tích hợp bộ tóm tắt tài liệu AI vào ứng dụng C# bằng Aspose.Words. |
-| [Cách tóm tắt tài liệu Word với các nhà cung cấp AI trong C#](./how-to-summarize-word-document-with-ai-providers-in-c/) | Hướng dẫn chi tiết cách sử dụng Aspose.Words cho .NET và các nhà cung cấp AI để tóm tắt tài liệu Word bằng C#. |
 | [Cách sử dụng trình dịch để tự động dịch tài liệu trong C#](./how-to-use-translator-to-automate-document-translation-in-c/) | Hướng dẫn sử dụng Aspose.Words và AI để tự động dịch tài liệu Word bằng C#. |
 | [Cách dịch tài liệu docx sang tiếng Pháp bằng AI trong C#](./how-to-translate-docx-to-french-with-ai-in-c/) | Hướng dẫn chi tiết cách sử dụng Aspose.Words cho .NET và AI để dịch tài liệu DOCX sang tiếng Pháp bằng C#. |
 | [Tạo tài liệu Word trống và dịch sang tiếng Pháp](./create-a-blank-word-document-and-translate-it-to-french/) | Tạo tài liệu Word mới và sử dụng Aspose.Words để dịch nội dung sang tiếng Pháp một cách nhanh chóng. |
 | [Cách dịch docx sang tiếng Pháp trong C# – hướng dẫn từng bước](./how-to-translate-docx-to-french-in-c-step-by-step-guide/) | Hướng dẫn chi tiết cách sử dụng Aspose.Words cho .NET để dịch tài liệu DOCX sang tiếng Pháp trong C# một cách tự động. |
 | [Cách lưu tài liệu Word đã dịch trong C# với Google AI](./how-to-save-translated-word-document-in-c-with-google-ai/) | Hướng dẫn lưu tài liệu Word đã dịch bằng C# sử dụng Google AI. |
 | [Cách dịch văn bản bằng Google Translate API trong C# – hướng dẫn từng bước](./how-to-translate-text-with-google-translate-api-in-c-step-by/) | Hướng dẫn chi tiết cách sử dụng Google Translate API trong C# để dịch văn bản từng bước. |
+| [Dịch docx sang tiếng Pháp bằng Aspose.Words AI](./how-to-translate-docx-to-french-with-aspose-words-ai/) | Hướng dẫn sử dụng Aspose.Words AI để dịch tài liệu DOCX sang tiếng Pháp một cách tự động và chính xác. |
 | [Tóm tắt tài liệu Word bằng API OpenAI sử dụng C#](./summarize-word-document-with-openai-api-using-c/) | Hướng dẫn sử dụng API OpenAI trong C# để tóm tắt tài liệu Word một cách nhanh chóng và hiệu quả. |
+| [Cách tóm tắt tài liệu Word bằng AI sử dụng Aspose.Words](./how-to-ai-summarize-word-document-using-aspose-words/) | Hướng dẫn chi tiết cách sử dụng Aspose.Words và AI để tóm tắt tài liệu Word trong C#. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

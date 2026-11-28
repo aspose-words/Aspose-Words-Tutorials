@@ -36,6 +36,7 @@ Che tu debba sostituire parole specifiche, aggiornare modelli di testo o persona
 | [Sostituisci con stringa](./replace-with-string/) | Scopri come sostituire le stringhe nei documenti Word utilizzando Aspose.Words per .NET con questa guida passo passo. Perfetta per gli sviluppatori che desiderano automatizzare la modifica dei documenti. |
 | [Sostituisci testo nella tabella](./replace-text-in-table/) | Sostituisci senza sforzo il testo in una tabella di Word utilizzando Aspose.Words per .NET con questa guida dettagliata e passo dopo passo. |
 | [Come generare un modello di documento e riempirlo con dati in C#](./how-to-generate-document-template-and-fill-it-with-data-in-c/) | Scopri come creare un modello di documento Word e popolarlo con dati usando Aspose.Words per .NET in C#. |
+| [Come eseguire il mail merge di un documento con Aspose.Words](./how-to-mail-merge-a-document-with-aspose-words/) | Scopri come utilizzare la funzionalità di mail merge di Aspose.Words per .NET per generare documenti personalizzati da dati. |
 | [Come sostituire i segnaposto nei file docx con Aspose.Words](./how-to-replace-placeholders-in-docx-files-with-aspose-words/) | Scopri come sostituire i segnaposto nei file DOCX con Aspose.Words per .NET. Guida passo passo. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}

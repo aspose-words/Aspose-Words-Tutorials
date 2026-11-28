@@ -43,6 +43,7 @@ Các hướng dẫn này cung cấp cho bạn cách tiếp cận thực hành, t
 | [Cách chèn nút lệnh OLE vào tài liệu Word bằng C#](./how-to-insert-ole-command-button-in-a-word-document-using-c/) | Hướng dẫn chi tiết cách chèn nút lệnh OLE vào tài liệu Word bằng C# với Aspose.Words. |
 | [Cách tạo tài liệu Word với nút lệnh ActiveX trong C#](./how-to-create-word-document-with-an-activex-command-button-i/) | Hướng dẫn tạo tài liệu Word có nút lệnh ActiveX bằng C# sử dụng Aspose.Words. |
 | [Cách tạo tài liệu Word bằng C# với nút lệnh ActiveX](./how-to-create-word-document-c-with-an-activex-command-button/) | Hướng dẫn tạo tài liệu Word với nút lệnh ActiveX bằng C# sử dụng Aspose.Words. |
+| [Cách chèn nút ActiveX vào tài liệu Word (C#)](./how-to-insert-activex-button-in-a-word-document-c/) | Hướng dẫn cách chèn nút ActiveX vào tài liệu Word bằng C# với Aspose.Words. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

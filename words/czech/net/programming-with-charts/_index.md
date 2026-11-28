@@ -45,6 +45,8 @@ těmito tutoriály budete moci vylepšit své dokumenty Word přidáním vizuál
 
 {{< tutorial-card link="./update-chart-title/" title="Aktualizujte název grafu a přepněte viditelnost legendy ve Wordu pomocí Aspose.Words pro .NET" imgSrc="./update-chart-title/images/thumb.png" >}}
 
+{{< tutorial-card link="./create-pie-chart-in-word-with-aspose-words/" title="Vytvořte koláčový graf ve Wordu pomocí Aspose.Words" imgSrc="./create-pie-chart-in-word-with-aspose-words/images/thumb.png" >}}
+
 
 
 
@@ -70,7 +72,7 @@ těmito tutoriály budete moci vylepšit své dokumenty Word přidáním vizuál
 | [Zaškrtněte zarovnání víceřádkových popisků v grafu](./tick-multi-line-label-alignment/) | Naučte se, jak zaškrtnout zarovnání víceřádkových popisků v grafu pomocí Aspose.Words pro .NET s naším podrobným návodem krok za krokem. Ideální pro vývojáře všech úrovní. |
 | [Přizpůsobení popisku dat grafu](./chart-data-label/) | Naučte se, jak přizpůsobit popisky dat grafu pomocí Aspose.Words pro .NET v podrobném návodu. Ideální pro vývojáře .NET. |
 | [Jak přidat popisky dat do grafu Word v C# – krok za krokem](./how-to-add-data-labels-to-a-word-chart-in-c-step-by-step-gui/) | Naučte se, jak v C# přidat popisky dat do grafu ve Wordu pomocí Aspose.Words krok za krokem. |
-| [Nastavení výchozích možností pro popisky dat v grafu](./default-options-for-data-labels/) | Naučte se, jak nastavit výchozí možnosti pro popisky dat v grafu pomocí Aspose.Words pro .NET. Postupujte podle našeho podrobného návodu a bez námahy si vytvořte a upravte grafy. |
+| [Nastavení výchozích možností pro popisky dat v grafu](./default-options-for-data-labels/) | Naučte se, jak nastavit výchozí možnosti pro popisky dat v grafu pomocí Aspose.Words pro .NET. Postupujte podle našeho podrobného návodu a bez námahy si vytvoříte a upravíte grafy. |
 | [Přizpůsobení jednoho datového bodu v grafu](./single-chart-data-point/) | Naučte se, jak přizpůsobit jednotlivé datové body grafu pomocí Aspose.Words pro .NET v podrobném návodu krok za krokem. Vylepšete své grafy jedinečnými značkami a velikostmi. |
 | [Přizpůsobení jedné série grafů v grafu](./single-chart-series/) | Naučte se, jak přizpůsobit jednotlivé série grafů v dokumentu Word pomocí Aspose.Words pro .NET. Pro bezproblémový zážitek postupujte podle našeho podrobného návodu. |
 | [Explodování výseče koláčového grafu v C# s Aspose.Words – Kompletní průvodce](./explode-pie-chart-slice-in-c-with-aspose-words-full-guide/) | Naučte se, jak explodovat výseč koláčového grafu v C# pomocí Aspose.Words v tomto podrobném průvodci. |

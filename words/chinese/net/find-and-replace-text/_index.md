@@ -37,6 +37,7 @@ Aspose.Words for .NET 是一个功能强大的库，它提供了丰富的功能�
 | [替换表中的文本](./replace-text-in-table/) 按照这份详细的分步指南，使用 Aspose.Words for .NET 轻松替换 Word 表中的文本。|
 | [如何在 C# 中生成文档模板并填充数据](./how-to-generate-document-template-and-fill-it-with-data-in-c/) 了解如何使用 Aspose.Words for .NET 在 C# 中创建文档模板并填充数据。|
 | [使用 Aspose.Words 替换 docx 文件中的占位符](./how-to-replace-placeholders-in-docx-files-with-aspose-words/) |
+| [如何使用 Aspose.Words 进行邮件合并](./how-to-mail-merge-a-document-with-aspose-words/) 了解如何使用 Aspose.Words for .NET 在文档中执行邮件合并，将数据填充到模板中。|
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

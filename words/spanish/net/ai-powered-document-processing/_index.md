@@ -69,10 +69,12 @@ Por último, no olvides visitar nuestra [Trabajar con opciones de resumen](./wor
 | [Cómo resumir documentos Word con proveedores de IA en C#](./how-to-summarize-word-document-with-ai-providers-in-c/) | Aprenda a generar resúmenes de documentos Word en C# usando varios proveedores de IA con Aspose.Words paso a paso. |
 | [Cómo usar el traductor para automatizar la traducción de documentos en C#](./how-to-use-translator-to-automate-document-translation-in-c/) | Aprenda a traducir automáticamente documentos con Aspose.Words y un traductor integrado en C#. |
 | [Cómo traducir docx a francés con IA en C#](./how-to-translate-docx-to-french-with-ai-in-c/) | Aprenda a traducir documentos DOCX al francés usando IA con Aspose.Words para .NET y C# de forma automática. |
+| [Cómo traducir docx a francés con Aspose.Words IA](./how-to-translate-docx-to-french-with-aspose-words-ai/) | Aprenda a traducir archivos DOCX al francés usando la IA de Aspose.Words paso a paso. |
 | [Crear un documento Word en blanco y traducirlo al francés](./create-a-blank-word-document-and-translate-it-to-french/) | Aprenda a crear un documento Word vacío y traducir su contenido al francés usando Aspose.Words para .NET. |
 | [Cómo traducir docx a francés en C# – guía paso a paso](./how-to-translate-docx-to-french-in-c-step-by-step-guide/) | Aprenda a traducir archivos DOCX al francés en C# paso a paso usando Aspose.Words. |
 | [Cómo guardar un documento Word traducido en C# con Google IA](./how-to-save-translated-word-document-in-c-with-google-ai/) | Aprenda a guardar documentos Word traducidos usando C# y la IA de Google con Aspose.Words. |
 | [Cómo traducir texto con la API de Google Translate en C# – guía paso a paso](./how-to-translate-text-with-google-translate-api-in-c-step-by/) | Aprenda a traducir texto en C# usando la API de Google Translate con una guía paso a paso. |
+| [Cómo resumir un documento Word con IA usando Aspose.Words](./how-to-ai-summarize-word-document-using-aspose-words/) | Aprenda a generar resúmenes automáticos de documentos Word con IA y Aspose.Words en C#. |
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

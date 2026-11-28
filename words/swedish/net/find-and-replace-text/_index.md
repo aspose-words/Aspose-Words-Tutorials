@@ -37,7 +37,7 @@ Oavsett om du behöver ersätta specifika ord, uppdatera textmallar eller anpass
 | [Ersätt med sträng](./replace-with-string/) | Lär dig hur du ersätter strängar i Word-dokument med Aspose.Words för .NET med den här steg-för-steg-guiden. Perfekt för utvecklare som vill automatisera dokumentredigering. |
 | [Ersätt text i tabell](./replace-text-in-table/) | Ersätt enkelt text i Word-tabeller med Aspose.Words för .NET med den här detaljerade steg-för-steg-guiden. |
 | [Hur man ersätter platshållare i docx-filer med Aspose.Words](./how-to-replace-placeholders-in-docx-files-with-aspose-words/) | Lär dig att ersätta platshållare i DOCX-filer med Aspose.Words för .NET. |
-
+| [Hur man gör en kopplad utskrift av ett dokument med Aspose.Words](./how-to-mail-merge-a-document-with-aspose-words/) | Lär dig hur du använder Aspose.Words för .NET för att utföra kopplad utskrift och automatiskt fylla dokument med data. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

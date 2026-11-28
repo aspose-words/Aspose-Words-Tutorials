@@ -65,7 +65,8 @@ Với các hướng dẫn này, bạn sẽ có thể cải thiện tài liệu W
 | [Cách tạo biểu đồ radar và chèn biểu đồ vào Word bằng C#](./how-to-create-radar-chart-and-add-chart-to-word-with-c/) | Tìm hiểu cách tạo biểu đồ radar và chèn vào tài liệu Word bằng Aspose.Words cho .NET với C#. |
 | [Chèn biểu đồ phân tán vào tài liệu Word](./insert-scatter-chart/) | Tìm hiểu cách chèn biểu đồ phân tán trong Word bằng Aspose.Words cho .NET. Các bước dễ dàng để tích hợp biểu diễn dữ liệu trực quan vào tài liệu của bạn. |
 | [Xác định Thuộc tính Trục XY Trong Biểu đồ](./define-xyaxis-properties/) | Tìm hiểu cách xác định thuộc tính trục XY trong biểu đồ bằng Aspose.Words cho .NET với hướng dẫn từng bước này. Hoàn hảo cho các nhà phát triển .NET. |
-| [Tạo biểu đồ tròn trong tài liệu Word bằng Aspose.Words](./create-pie-chart-word-document-with-aspose-words/) | Hướng dẫn tạo biểu đồ tròn trong tài liệu Word bằng Aspose.Words cho .NET, bao gồm các bước chi tiết và mã nguồn C#. |
+| [Tạo biểu đồ tròn trong tài liệu Word bằng Aspose.Words](./create-pie-chart-word-document-with-aspose-words/) | Hướng dẫn tạo biểu đồ tròn trong tài liệu Word bằng Aspose.Words. |
+| [Tạo biểu đồ tròn trong Word bằng Aspose.Words](./create-pie-chart-in-word-with-aspose-words/) | Hướng dẫn tạo biểu đồ tròn trong Word bằng Aspose.Words cho .NET. |
 | [Thêm giá trị ngày giờ vào trục của biểu đồ](./date-time-values-to-axis/) | Tìm hiểu cách thêm giá trị ngày và giờ vào trục biểu đồ bằng Aspose.Words cho .NET trong hướng dẫn từng bước toàn diện này. |
 | [Định dạng số cho trục trong biểu đồ](./number-format-for-axis/) | Tìm hiểu cách định dạng số trục biểu đồ bằng Aspose.Words cho .NET với hướng dẫn từng bước này. Nâng cao khả năng đọc và tính chuyên nghiệp của tài liệu của bạn một cách dễ dàng. |
 | [Giới hạn của trục](./bounds-of-axis/) | Tìm hiểu cách thiết lập giới hạn của trục trong biểu đồ bằng Aspose.Words cho .NET để kiểm soát phạm vi giá trị hiển thị trên trục. |

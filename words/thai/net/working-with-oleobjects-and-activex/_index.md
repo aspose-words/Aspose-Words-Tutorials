@@ -41,6 +41,7 @@
 - [วิธีสร้างเอกสาร Word ด้วยปุ่มคำสั่ง ActiveX ใน C#](./how-to-create-word-document-with-an-activex-command-button-i/) | เรียนรู้วิธีสร้างเอกสาร Word ที่มีปุ่มคำสั่ง ActiveX ด้วย C# โดยใช้ Aspose.Words for .NET
 - [วิธีสร้างปุ่มส่งใน Word Automation ด้วย C#](./how-to-create-submit-button-in-c-word-automation/) | เรียนรู้วิธีเพิ่มปุ่มส่งในเอกสาร Word ด้วยการเขียนโค้ด C# และ Aspose.Words |
 - [วิธีสร้างเอกสาร Word ด้วย C# พร้อมปุ่มคำสั่ง ActiveX](./how-to-create-word-document-c-with-an-activex-command-button/) | เรียนรู้วิธีสร้างเอกสาร Word ที่มีปุ่มคำสั่ง ActiveX ด้วย C# และ Aspose.Words -
+- [วิธีแทรกปุ่ม ActiveX ในเอกสาร Word (C#)](./how-to-insert-activex-button-in-a-word-document-c/) | เรียนรู้วิธีแทรกปุ่ม ActiveX ลงในเอกสาร Word ด้วย C# โดยใช้ Aspose.Words for .NET
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

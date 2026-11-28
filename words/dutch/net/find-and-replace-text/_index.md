@@ -36,8 +36,8 @@ Of u nu specifieke woorden moet vervangen, tekstsjablonen moet bijwerken of de i
 | [Vervangen met string](./replace-with-string/) | Leer hoe je strings in Word-documenten vervangt met Aspose.Words voor .NET met deze stapsgewijze handleiding. Perfect voor ontwikkelaars die documentbewerking willen automatiseren. |
 | [Tekst in tabel vervangen](./replace-text-in-table/) | Vervang moeiteloos tekst in een Word-tabel met Aspose.Words voor .NET met deze gedetailleerde, stapsgewijze handleiding. |
 | [Hoe een documenttemplate te genereren en te vullen met gegevens in C#](./how-to-generate-document-template-and-fill-it-with-data-in-c/) | Leer hoe u een documenttemplate maakt en vult met data in C# met Aspose.Words voor .NET. |
-
 | [Hoe placeholders in docx-bestanden te vervangen met Aspose.Words](./how-to-replace-placeholders-in-docx-files-with-aspose-words/) | Leer hoe u placeholders in DOCX-bestanden vervangt met Aspose.Words voor .NET in deze stapsgewijze handleiding. |
+| [Hoe een document te mailen met Aspose.Words](./how-to-mail-merge-a-document-with-aspose-words/) | Leer hoe u met Aspose.Words een document kunt samenvoegen voor massamailing in .NET. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
