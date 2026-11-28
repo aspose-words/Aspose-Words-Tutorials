@@ -1,0 +1,7 @@
+Title: How to add ActiveX controls to a Word document with C#
+Slug: how-to-add-activex-controls-to-a-word-document-with-c
+Category: document-manipulation
+ProcessedDate: 2026-11-28T21:32:46.877365
+SourceRepo: AI Search API
+Keywords: how to add activex, insert activex control, add command button, add interactive button, save document as docx
+PRNumber: 1218
