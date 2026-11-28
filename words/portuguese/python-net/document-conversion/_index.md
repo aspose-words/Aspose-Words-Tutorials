@@ -82,42 +82,8 @@ Aprenda a salvar documentos Word como PDF e converter formas em objetos inline u
 Aprenda a exportar documentos Word como PDF e gerar PDFs acessíveis conforme PDF/UA usando Aspose.Words para Python.
 ### [Salvar Word como PDF – Converter Formas para Inline com Aspose.Words](./save-word-as-pdf-convert-shapes-to-inline-with-aspose-words/)
 Aprenda a salvar documentos Word como PDF e converter formas em objetos inline usando Aspose.Words para Python.
-### [Como exportar Word para PDF e gerar um PDF/UA acessível](./how-to-export-word-to-pdf-and-generate-an-accessible-pdf-ua/)
-Aprenda a exportar documentos Word como PDF e gerar PDFs acessíveis conforme PDF/UA usando Aspose.Words para Python.
-### [Salvar Word como PDF – Converter Formas para Inline com Aspose.Words](./save-word-as-pdf-convert-shapes-to-inline-with-aspose-words/)
-Aprenda a salvar documentos Word como PDF e converter formas em objetos inline usando Aspose.Words para Python.
-### [Como exportar Word para PDF e gerar um PDF/UA acessível](./how-to-export-word-to-pdf-and-generate-an-accessible-pdf-ua/)
-Aprenda a exportar documentos Word como PDF e gerar PDFs acessíveis conforme PDF/UA usando Aspose.Words para Python.
-### [Salvar Word como PDF – Converter Formas para Inline com Aspose.Words](./save-word-as-pdf-convert-shapes-to-inline-with-aspose-words/)
-Aprenda a salvar documentos Word como PDF e converter formas em objetos inline usando Aspose.Words para Python.
-### [Como exportar Word para PDF e gerar um PDF/UA acessível](./how-to-export-word-to-pdf-and-generate-an-accessible-pdf-ua/)
-Aprenda a exportar documentos Word como PDF e gerar PDFs acessíveis conforme PDF/UA usando Aspose.Words para Python.
-### [Salvar Word como PDF – Converter Formas para Inline com Aspose.Words](./save-word-as-pdf-convert-shapes-to-inline-with-aspose-words/)
-Aprenda a salvar documentos Word como PDF e converter formas em objetos inline usando Aspose.Words para Python.
-### [Como exportar Word para PDF e gerar um PDF/UA acessível](./how-to-export-word-to-pdf-and-generate-an-accessible-pdf-ua/)
-Aprenda a exportar documentos Word como PDF e gerar PDFs acessíveis conforme PDF/UA usando Aspose.Words para Python.
-### [Salvar Word como PDF – Converter Formas para Inline com Aspose.Words](./save-word-as-pdf-convert-shapes-to-inline-with-aspose-words/)
-Aprenda a salvar documentos Word como PDF e converter formas em objetos inline usando Aspose.Words para Python.
-### [Como exportar Word para PDF e gerar um PDF/UA acessível](./how-to-export-word-to-pdf-and-generate-an-accessible-pdf-ua/)
-Aprenda a exportar documentos Word como PDF e gerar PDFs acessíveis conforme PDF/UA usando Aspose.Words para Python.
-### [Salvar Word como PDF – Converter Formas para Inline com Aspose.Words](./save-word-as-pdf-convert-shapes-to-inline-with-aspose-words/)
-Aprenda a salvar documentos Word como PDF e converter formas em objetos inline usando Aspose.Words para Python.
-### [Como exportar Word para PDF e gerar um PDF/UA acessível](./how-to-export-word-to-pdf-and-generate-an-accessible-pdf-ua/)
-Aprenda a exportar documentos Word como PDF e gerar PDFs acessíveis conforme PDF/UA usando Aspose.Words para Python.
-### [Salvar Word como PDF – Converter Formas para Inline com Aspose.Words](./save-word-as-pdf-convert-shapes-to-inline-with-aspose-words/)
-Aprenda a salvar documentos Word como PDF e converter formas em objetos inline usando Aspose.Words para Python.
-### [Como exportar Word para PDF e gerar um PDF/UA acessível](./how-to-export-word-to-pdf-and-generate-an-accessible-pdf-ua/)
-Aprenda a exportar documentos Word como PDF e gerar PDFs acessíveis conforme PDF/UA usando Aspose.Words para Python.
-### [Salvar Word como PDF – Converter Formas para Inline com Aspose.Words](./save-word-as-pdf-convert-shapes-to-inline-with-aspose-words/)
-Aprenda a salvar documentos Word como PDF e converter formas em objetos inline usando Aspose.Words para Python.
-### [Como exportar Word para PDF e gerar um PDF/UA acessível](./how-to-export-word-to-pdf-and-generate-an-accessible-pdf-ua/)
-Aprenda a exportar documentos Word como PDF e gerar PDFs acessíveis conforme PDF/UA usando Aspose.Words para Python.
-### [Salvar Word como PDF – Converter Formas para Inline com Aspose.Words](./save-word-as-pdf-convert-shapes-to-inline-with-aspose-words/)
-Aprenda a salvar documentos Word como PDF e converter formas em objetos inline usando Aspose.Words para Python.
-### [Como exportar Word para PDF e gerar um PDF/UA acessível](./how-to-export-word-to-pdf-and-generate-an-accessible-pdf-ua/)
-Aprenda a exportar documentos Word como PDF e gerar PDFs acessíveis conforme PDF/UA usando Aspose.Words para Python.
-### [Salvar Word como PDF – Converter Formas para Inline com Aspose.Words](./save-word-as-pdf-convert-shapes-to-inline-with-aspose-words/)
-Aprenda a salvar documentos Word como PDF e converter formas em objetos inline usando Aspose.Words para Python.
+### [Converter docx para markdown e outros formatos em Python](./convert-docx-to-markdown-and-other-formats-in-python/)
+Aprenda a converter arquivos DOCX para Markdown e outros formatos usando Aspose.Words para Python.
 ### [Como exportar Word para PDF e gerar um PDF/UA acessível](./how-to-export-word-to-pdf-and-generate-an-accessible-pdf-ua/)
 Aprenda a exportar documentos Word como PDF e gerar PDFs acessíveis conforme PDF/UA usando Aspose.Words para Python.
 ### [Salvar Word como PDF – Converter Formas para Inline com Aspose.Words](./save-word-as-pdf-convert-shapes-to-inline-with-aspose-words/)

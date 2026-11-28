@@ -31,6 +31,9 @@
 通过掌握 Aspose.Words for Python 的文档转换功能，开发人员可以简化文档管理流程。本教程提供分步说明、代码示例和实际案例，帮助开发人员在 Python 应用程序中实现强大的文档转换功能。学习这些教程，充分利用 Aspose.Words 的潜力，实现无缝的文档转换和管理。
 
 ## Python 文档转换教程
+### [Convert docx to markdown and other formats in Python](./convert-docx-to-markdown-and-other-formats-in-python/)
+
+
 ### [How to save Word as PDF with shape tagging in Python](./how-to-save-word-as-pdf-with-shape-tagging-in-python/)
 
 

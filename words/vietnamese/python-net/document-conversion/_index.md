@@ -24,7 +24,7 @@ Trong các hướng dẫn này, các nhà phát triển sẽ khám phá cách s�
 
 ## Cải thiện việc xử lý tài liệu Word
 
-Các hướng dẫn tập trung vào việc cải thiện quy trình xử lý tài liệu Word bằng cách chuyển đổi tài liệu. Các nhà phát triển sẽ có được cái nhìn sâu sắc về chuyển đổi hàng loạt, bảo toàn các thành phần tài liệu và xử lý lỗi chuyển đổi. Aspose.Words đơn giản hóa các tác vụ chuyển đổi tài liệu phức tạp, biến nó thành một công cụ vô giá đối với các nhà phát triển Python.
+Các hướng dẫn này tập trung vào việc cải thiện quy trình xử lý tài liệu Word bằng cách chuyển đổi tài liệu. Các nhà phát triển sẽ có được cái nhìn sâu sắc về chuyển đổi hàng loạt, bảo toàn các thành phần tài liệu và xử lý lỗi chuyển đổi. Aspose.Words đơn giản hóa các tác vụ chuyển đổi tài liệu phức tạp, biến nó thành một công cụ vô giá đối với các nhà phát triển Python.
 
 ## Đơn giản hóa việc quản lý tài liệu của bạn
 
@@ -262,7 +262,7 @@ Hướng dẫn lưu PDF và chuyển đổi DOCX sang Markdown bằng Aspose.Wor
 Hướng dẫn chi tiết cách chuyển đổi tệp DOCX sang định dạng Markdown bằng Aspose.Words cho Python.
 
 ### [Cách xuất markdown từ DOCX bằng Aspose.Words cho Python](./how-to-export-markdown-from-a-docx-using-aspose-words-for-py/)
-Hướng dẫn chi tiết cách xuất nội dung markdown từ tệp DOCX bằng Aspose.Words cho Python.
+Hướng dẫn chi tiết cách xuất nội dung markdown từ tài liệu Word bằng Aspose.Words cho Python.
 
 ### [Cách chuyển đổi docx sang markdown với Aspose.Words (Python)](./how-to-convert-docx-to-markdown-with-aspose-words-python/)
 Hướng dẫn chi tiết cách chuyển đổi tệp DOCX sang Markdown bằng Aspose.Words cho Python.
@@ -275,6 +275,9 @@ Hướng dẫn chi tiết cách chuyển đổi tài liệu Word sang PDF bằng
 
 ### [Tạo PDF có khả năng truy cập từ Word với Aspose.Words cho Python](./create-accessible-pdf-from-word-with-aspose-words-for-python/)
 Hướng dẫn chi tiết cách tạo PDF đáp ứng tiêu chuẩn truy cập từ tài liệu Word bằng Aspose.Words cho Python.
+
+### [Chuyển đổi docx sang markdown và các định dạng khác trong Python](./convert-docx-to-markdown-and-other-formats-in-python/)
+Hướng dẫn chi tiết cách chuyển đổi tệp docx sang markdown và các định dạng khác bằng Aspose.Words cho Python.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

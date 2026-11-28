@@ -89,6 +89,9 @@
 ### [將 Word 儲存為 Markdown – 完整 Python 指南](./save-word-as-markdown-complete-python-guide/)
 學習使用 Aspose.Words for Python 將 Word 文件儲存為 Markdown 格式的完整步驟。
 
+### [在 Python 中將 docx 轉換為 Markdown 及其他格式](./convert-docx-to-markdown-and-other-formats-in-python/)
+學習使用 Aspose.Words for Python 將 docx 檔案轉換為 Markdown 以及其他常見格式的完整步驟。
+
 ### [將 DOCX 儲存為 TXT – 使用 LaTeX 轉換 Word 為 TXT](./save-docx-as-txt-convert-word-to-txt-with-latex/)
 學習使用 Aspose.Words for Python 將 DOCX 轉換為 TXT，並利用 LaTeX 進行格式化的完整步驟。
 

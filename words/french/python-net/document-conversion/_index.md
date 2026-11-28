@@ -31,6 +31,9 @@ Ces tutoriels se concentrent sur l'amélioration des flux de travail de traiteme
 En maîtrisant la conversion de documents avec Aspose.Words pour Python, les développeurs peuvent simplifier leurs processus de gestion documentaire. Les tutoriels fournissent des instructions pas à pas, des exemples de code et des exemples pratiques, permettant aux développeurs d'implémenter des fonctionnalités de conversion de documents robustes dans leurs applications Python. Suivez ces tutoriels pour exploiter tout le potentiel d'Aspose.Words et assurer une conversion et une gestion fluides de vos documents.
 
 ## Tutoriels de conversion de documents Python
+### [Convert docx to markdown and other formats in Python](./convert-docx-to-markdown-and-other-formats-in-python/)
+
+
 ### [Conversion de documents Python : le guide complet](./python-document-conversion/)
 Apprenez la conversion de documents Python avec Aspose.Words pour Python. Convertissez, manipulez et personnalisez vos documents sans effort. Boostez votre productivité dès maintenant !
 

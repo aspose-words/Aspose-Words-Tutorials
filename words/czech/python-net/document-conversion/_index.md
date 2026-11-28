@@ -231,6 +231,8 @@ Naučte se převést soubory DOCX do formátu Markdown pomocí Aspose.Words v Py
 Naučte se převést docx na txt a exportovat rovnice jako LaTeX pomocí Aspose.Words pro Python.
 ### [Jak uložit Word jako PDF s označováním tvarů v Pythonu](./how-to-save-word-as-pdf-with-shape-tagging-in-python/)
 Naučte se pomocí Aspose.Words pro Python uložit dokument Word jako PDF a označit tvary pro další zpracování.
+### [Převod docx na markdown a další formáty v Pythonu](./convert-docx-to-markdown-and-other-formats-in-python/)
+Naučte se převést soubory DOCX na markdown a další formáty pomocí Aspose.Words pro Python.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

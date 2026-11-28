@@ -156,6 +156,8 @@ Lär dig hur du exporterar markdown från DOCX-filer med Aspose.Words för Pytho
 Lär dig hur du exporterar docx-filer till markdown med Aspose.Words för Python. Steg‑för‑steg‑instruktioner och kodexempel.
 ### [Skapa PNG‑rutnät från Word-dokument – Komplett steg‑för‑steg‑guide](./create-png-grid-from-word-document-complete-step-by-step-gui/)
 Lär dig hur du skapar ett PNG‑rutnät från ett Word‑dokument med Aspose.Words för Python. Steg‑för‑steg‑instruktioner och kodexempel.
+### [Konvertera docx till markdown och andra format i Python](./convert-docx-to-markdown-and-other-formats-in-python/)
+Lär dig hur du konverterar DOCX-filer till Markdown och flera andra format med Aspose.Words för Python.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

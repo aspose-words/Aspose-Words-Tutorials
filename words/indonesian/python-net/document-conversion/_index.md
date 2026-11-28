@@ -133,7 +133,7 @@ Pelajari cara mengekspor persamaan Word ke format LaTeX menggunakan Aspose.Words
 Pelajari cara mengekspor file DOCX ke PDF yang dapat diakses dengan Aspose.Words untuk Python.
 ### [Konversi docx ke txt di Python – panduan lengkap](./convert-docx-to-txt-in-python-full-guide/)
 Pelajari cara mengonversi file DOCX menjadi TXT menggunakan Aspose.Words untuk Python dengan langkah-langkah lengkap.
-### [Simpan Word sebagai Markdown dengan Aspose.Words untuk Python – Panduan Langkah demi Langkah](./save-word-as-markdown-with-aspose-words-for-python-step-by-s/)
+### [Simpan Word sebagai Markdown dengan Aspose.Words untuk Python – Panduan Langkah demi Langkah](./save-word-as-markdown-with-aspose-words-for-python-step-s/)
 Pelajari cara menyimpan dokumen Word menjadi file Markdown menggunakan Aspose.Words untuk Python dengan panduan langkah demi langkah.
 ### [Simpan Word sebagai PDF dengan Aspose.Words – Panduan Python](./save-word-as-pdf-with-aspose-words-python-guide/)
 Pelajari cara menyimpan dokumen Word menjadi PDF menggunakan Aspose.Words untuk Python dengan langkah-langkah mudah.
@@ -164,6 +164,9 @@ Pelajari cara mengonversi file docx menjadi txt dan mengekspor persamaan ke LaTe
 ### [Cara mengonversi docx ke markdown dengan Aspose.Words (Python)](./how-to-convert-docx-to-markdown-with-aspose-words-python/)
 
 ### [Cara menyimpan Word sebagai PDF dengan penandaan bentuk di Python](./how-to-save-word-as-pdf-with-shape-tagging-in-python/)
+
+### [Mengonversi docx ke markdown dan format lain di Python](./convert-docx-to-markdown-and-other-formats-in-python/)
+Pelajari cara mengonversi file docx menjadi markdown serta format lain menggunakan Aspose.Words untuk Python.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

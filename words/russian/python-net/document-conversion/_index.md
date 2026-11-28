@@ -193,7 +193,7 @@
 ### [Как сохранить документ как PDF с пользовательской прямоугольной фигурой в Python](./how-to-save-document-as-pdf-with-a-custom-rectangle-shape-in/)
 Узнайте, как с помощью Aspose.Words для Python сохранить документ PDF, добавив пользовательскую прямоугольную форму.
 ### [Как восстановить повреждённый DOCX и конвертировать его в Markdown, обычный текст и PDF с помощью Aspose.Words](./how-to-recover-corrupted-docx-and-convert-it-to-markdown-pla/)
-Узнайте, как восстановить поврежённый DOCX и преобразовать его в Markdown, обычный текст и PDF с помощью Aspose.Words.
+Узнайте, как восстановить повреждённый DOCX и преобразовать его в Markdown, обычный текст и PDF с помощью Aspose.Words.
 ### [Сохранить docx как markdown — Полное руководство по конвертации Word в Markdown](./save-docx-as-markdown-complete-guide-to-convert-word-to-mark/)
 Узнайте, как с помощью Aspose.Words для Python сохранять файлы DOCX в формате Markdown, включая настройку и обработку контента.
 ### [Сохранить DOCX как PDF с Aspose.Words – Полное пошаговое руководство](./save-docx-as-pdf-with-aspose-words-complete-step-by-step-gui/)
@@ -221,7 +221,6 @@
 ### [Как сохранить PDF и конвертировать DOCX в Markdown](./how-to-save-pdf-and-convert-docx-to-markdown/)
 Узнайте, как сохранять PDF и преобразовывать DOCX в Markdown с помощью Aspose.Words для Python.
 ### [Конвертировать docx в markdown с Aspose.Words в Python](./convert-docx-to-markdown-with-aspose-words-in-python/)
-Узнайте, как конвертировать файлы docx в markdown с помощью Aspose.Words для Python.
 
 ### [Как конвертировать docx в markdown с Aspose.Words (Python)](./how-to-convert-docx-to-markdown-with-aspose-words-python/)
 Узнайте, как конвертировать docx в markdown с помощью Aspose.Words для Python.
@@ -232,6 +231,8 @@
 ### [Как сохранить Word как PDF с тегированием фигур в Python](./how-to-save-word-as-pdf-with-shape-tagging-in-python/)
 
 ### [Создать доступный PDF из Word с помощью Aspose.Words для Python](./create-accessible-pdf-from-word-with-aspose-words-for-python/)
+
+### [Конвертировать docx в markdown и другие форматы в Python](./convert-docx-to-markdown-and-other-formats-in-python/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
