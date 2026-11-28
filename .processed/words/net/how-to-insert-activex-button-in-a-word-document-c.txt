@@ -1,0 +1,7 @@
+Title: How to insert ActiveX button in a Word document (C#)
+Slug: how-to-insert-activex-button-in-a-word-document-c
+Category: working-with-oleobjects-and-activex
+ProcessedDate: 2026-11-28T20:54:01.688135
+SourceRepo: AI Search API
+Keywords: how to insert activex, add command button, set button caption, generate interactive button, create word document button
+PRNumber: 1217
