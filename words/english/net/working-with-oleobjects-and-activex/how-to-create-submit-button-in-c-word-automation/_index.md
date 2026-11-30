@@ -89,19 +89,20 @@ By the end of the guide you will have a fully functional **create submit button*
 
 ## Step 1: Add an ActiveX button to the document
 
-The first task is to **add activex button** to the Word file. Aspose.Words exposes the `Forms2OleControlType.CommandButton` enum for this purpose.
+The first task is to **add activex button** to the Word file. Aspose.Words provides the `CommandButtonControl` class for this purpose.
 
 ```csharp
 using Aspose.Words;
 using Aspose.Words.Drawing;
+using Aspose.Words.Drawing.Ole;
 
 // Load or create a new document
 Document doc = new Document();
 DocumentBuilder builder = new DocumentBuilder(doc);
 
 // Insert a CommandButton ActiveX control at the cursor position
-Forms2OleControl commandBtn = builder.InsertForms2OleControl(
-    Forms2OleControlType.CommandButton);
+CommandButtonControl commandBtn = new CommandButtonControl();
+Shape shape = builder.InsertForms2OleControl(commandBtn);
 ```
 
 **Why this step matters:**  
@@ -146,6 +147,7 @@ Putting the three steps together gives you a complete routine you can drop into 
 using System;
 using Aspose.Words;
 using Aspose.Words.Drawing;
+using Aspose.Words.Drawing.Ole;
 
 class Program
 {
@@ -156,8 +158,8 @@ class Program
         DocumentBuilder builder = new DocumentBuilder(doc);
 
         // 2. Insert the ActiveX command button
-        Forms2OleControl commandBtn = builder.InsertForms2OleControl(
-            Forms2OleControlType.CommandButton);
+        CommandButtonControl commandBtn = new CommandButtonControl();
+        Shape shape = builder.InsertForms2OleControl(commandBtn);
 
         // 3. Set a meaningful name for later reference
         commandBtn.Name = "btnSubmit";
@@ -166,10 +168,10 @@ class Program
         commandBtn.Caption = "Submit";
 
         // Optional: position the button (in points)
-        commandBtn.Left = 100;   // distance from left margin
-        commandBtn.Top = 200;    // distance from top margin
-        commandBtn.Width = 80;
-        commandBtn.Height = 30;
+        shape.Left = 100;   // distance from left margin
+        shape.Top = 200;    // distance from top margin
+        shape.Width = 80;
+        shape.Height = 30;
 
         // Save the document
         doc.Save("SubmitButton.docx");
@@ -223,7 +225,7 @@ Because you have **set button name** to `btnSubmit`, the macro name follows the 
 | Question | Answer |
 |----------|--------|
 | **Why does the button appear blank?** | Ensure you set the `Caption` property; without it the button shows no text. |
-| **Can I use a different ActiveX control?** | Yes. Replace `Forms2OleControlType.CommandButton` with `CheckBox`, `OptionButton`, etc., but the properties differ. |
+| **Can I use a different ActiveX control?** | Yes. Replace `CommandButtonControl` with `CheckBoxControl`, `OptionButtonControl`, etc., but the properties differ. |
 | **Is this compatible with .NET Core?** | Aspose.Words for .NET supports .NET 6+, so the same code works on .NET Core and .NET Framework. |
 | **What if the document already has a button?** | Use a unique `Name` (e.g., append a GUID) to avoid conflicts. |
 
