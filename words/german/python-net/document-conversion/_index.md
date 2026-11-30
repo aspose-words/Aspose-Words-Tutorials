@@ -61,7 +61,6 @@ Erfahren Sie, wie Sie mit Aspose.Words für Python Word-Dokumente in PDF konvert
 
 ### [Barrierefreies PDF aus Word mit Python – Schritt‑für‑Schritt‑Anleitung](./create-accessible-pdf-from-word-with-python-step-by-step-gui/)
 Erfahren Sie, wie Sie mit Aspose.Words für Python barrierefreie PDFs aus Word-Dokumenten erstellen.
-### [Wie man Word nach PDF exportiert und ein barrierefreies PDF/UA erstellt](./how-to-export-word-to-pdf-and-generate-an-accessible-pdf-ua/)
 Erfahren Sie, wie Sie mit Aspose.Words für Python Word-Dokumente in PDF konvertieren und ein barrierefreies PDF/UA erzeugen.
 ### [Word als Markdown speichern – Vollständige Anleitung mit PDF/A‑UA-Export](./save-word-as-markdown-complete-guide-with-pdf-a-ua-export/)
 Erfahren Sie, wie Sie mit Aspose.Words für Python Word-Dokumente in Markdown konvertieren und gleichzeitig PDF/A‑UA exportieren.
@@ -103,7 +102,6 @@ Erfahren Sie, wie Sie mit Aspose.Words für Python Word-Dokumente in PDF konvert
 
 ### [Barrierefreies PDF aus Word mit Python – Schritt‑für‑Schritt‑Anleitung](./create-accessible-pdf-from-word-with-python-step-by-step-gui/)
 Erfahren Sie, wie Sie mit Aspose.Words für Python barrierefreie PDFs aus Word-Dokumenten erstellen.
-### [Wie man Word nach PDF exportiert und ein barrierefreies PDF/UA erstellt](./how-to-export-word-to-pdf-and-generate-an-accessible-pdf-ua/)
 Erfahren Sie, wie Sie mit Aspose.Words für Python Word-Dokumente in PDF konvertieren und ein barrierefreies PDF/UA erzeugen.
 ### [Word als Markdown speichern – Vollständige Anleitung mit PDF/A‑UA-Export](./save-word-as-markdown-complete-guide-with-pdf-a-ua-export/)
 Erfahren Sie, wie Sie mit Aspose.Words für Python Word-Dokumente in Markdown konvertieren und gleichzeitig PDF/A‑UA exportieren.
@@ -152,7 +150,6 @@ Erfahren Sie, wie Sie mit Aspose.Words für Python Word-Dokumente in PDF konvert
 
 ### [Barrierefreies PDF aus Word mit Python – Schritt‑für‑Schritt‑Anleitung](./create-accessible-pdf-from-word-with-python-step-by-step-gui/)
 Erfahren Sie, wie Sie mit Aspose.Words für Python barrierefreie PDFs aus Word-Dokumenten erstellen.
-### [Wie man Word nach PDF exportiert und ein barrierefreies PDF/UA erstellt](./how-to-export-word-to-pdf-and-generate-an-accessible-pdf-ua/)
 Erfahren Sie, wie Sie mit Aspose.Words für Python Word-Dokumente in PDF konvertieren und ein barrierefreies PDF/UA erzeugen.
 ### [Word als Markdown speichern – Vollständige Anleitung mit PDF/A‑UA-Export](./save-word-as-markdown-complete-guide-with-pdf-a-ua-export/)
 Erfahren Sie, wie Sie mit Aspose.Words für Python Word-Dokumente in Markdown konvertieren und gleichzeitig PDF/A‑UA exportieren.

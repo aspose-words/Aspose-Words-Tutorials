@@ -322,7 +322,6 @@ Aprenda a generar PDFs accesibles desde documentos Word con Aspose.Words para Py
 ### [Convertir docx a markdown y exportar a PDF con Aspose.Words](./convert-docx-to-markdown-and-export-to-pdf-with-aspose-words/)
 Aprenda a convertir archivos DOCX a Markdown y luego exportarlos a PDF usando Aspose.Words para Python.
 
-### [Cómo exportar Word a PDF y generar un PDF/UA accesible](./how-to-export-word-to-pdf-and-generate-an-accessible-pdf-ua/)
 Aprenda a exportar documentos Word a PDF y crear PDFs accesibles conformes a PDF/UA usando Aspose.Words para Python.
 
 ### [Cómo recuperar Word y convertir a Markdown con LaTeX](./how-to-recover-word-and-convert-to-markdown-with-latex/)

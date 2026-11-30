@@ -39,7 +39,6 @@ Lär dig hur du konverterar Word-dokument till Markdown med Aspose.Words för Py
 Lär dig hur du återställer korrupta DOCX-filer och konverterar Word-dokument till Markdown med Aspose.Words för Python.
 ### [Hur man exporterar LaTeX från Word – Konvertera DOCX till Markdown](./how-to-export-latex-from-word-convert-docx-to-markdown/)
 Lär dig hur du exporterar LaTeX från Word och konverterar DOCX-filer till Markdown med Aspose.Words för Python.
-### [Hur man exporterar Word till PDF och genererar en tillgänglig PDF/UA](./how-to-export-word-to-pdf-and-generate-an-accessible-pdf-ua/)
 Lär dig hur du exporterar Word-dokument till PDF och skapar en tillgänglig PDF/UA med Aspose.Words för Python.
 ### [Skapa PDF från Word – Komplett Python-guide med Aspose.Words](./create-pdf-from-word-complete-python-guide-with-aspose-words/)
 Lär dig hur du skapar PDF från Word med Aspose.Words för Python. Steg-för-steg-instruktioner och kodexempel.

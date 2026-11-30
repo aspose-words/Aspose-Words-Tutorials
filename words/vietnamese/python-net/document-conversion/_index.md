@@ -67,7 +67,6 @@ Hướng dẫn chi tiết cách chuyển đổi tài liệu Word sang PDF bằng
 ### [Cách chuyển đổi DOCX sang PDF trong Python bằng Aspose.Words](./how-to-convert-docx-to-pdf-in-python-using-aspose-words/)
 Hướng dẫn chi tiết cách chuyển đổi tệp DOCX sang PDF bằng Aspose.Words cho Python, bao gồm các tùy chọn và ví dụ thực tế.
 
-### [Cách xuất Word sang PDF và tạo PDF/UA có khả năng truy cập](./how-to-export-word-to-pdf-and-generate-an-accessible-pdf-ua/)
 Hướng dẫn chi tiết cách xuất tài liệu Word sang PDF và tạo PDF/UA đáp ứng tiêu chuẩn truy cập, sử dụng Aspose.Words cho Python.
 
 ### [Cách lưu Word thành PDF với Aspose.Words cho Python](./how-to-save-word-as-pdf-with-aspose-words-for-python/)
@@ -267,7 +266,6 @@ Hướng dẫn chi tiết cách xuất nội dung markdown từ tệp DOCX bằn
 ### [Cách chuyển đổi docx sang markdown với Aspose.Words (Python)](./how-to-convert-docx-to-markdown-with-aspose-words-python/)
 Hướng dẫn chi tiết cách chuyển đổi tệp DOCX sang Markdown bằng Aspose.Words cho Python.
 
-### [Cách xuất Word sang PDF và tạo PDF/UA có khả năng truy cập](./how-to-export-word-to-pdf-and-generate-an-accessible-pdf-ua/)
 Hướng dẫn chi tiết cách xuất tài liệu Word sang PDF và tạo PDF/UA đáp ứng tiêu chuẩn truy cập, sử dụng Aspose.Words cho Python.
 
 ### [Cách lưu Word thành PDF với Aspose.Words cho Python](./how-to-save-word-as-pdf-with-aspose-words-for-python/)

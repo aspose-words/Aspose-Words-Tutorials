@@ -68,7 +68,6 @@
 ### [สร้าง PDF ที่เข้าถึงได้จาก Word ด้วย Python – คู่มือขั้นตอนโดยละเอียด](./create-accessible-pdf-from-word-with-python-step-by-step-gui/)
 เรียนรู้วิธีสร้าง PDF ที่เข้าถึงได้จากไฟล์ Word ด้วย Aspose.Words for Python อย่างละเอียดและครบถ้วน
 
-### [วิธีส่งออก Word เป็น PDF และสร้าง PDF/UA ที่เข้าถึงได้](./how-to-export-word-to-pdf-and-generate-an-accessible-pdf-ua/)
 เรียนรู้วิธีส่งออกไฟล์ Word เป็น PDF และสร้าง PDF/UA ที่เข้าถึงได้ด้วย Aspose.Words for Python
 
 ### [สร้าง PDF ที่เข้าถึงได้จาก Word ด้วย Aspose.Words สำหรับ Python](./create-accessible-pdf-from-word-with-aspose-words-for-python/)
