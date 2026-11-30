@@ -30,7 +30,6 @@ Các hướng dẫn này cung cấp cho bạn cách tiếp cận thực hành, t
 | [Đọc Thuộc Tính Active XControl Từ Tệp Word](./read-active-xcontrol-properties/) | Tìm hiểu cách đọc thuộc tính điều khiển ActiveX từ các tệp Word bằng Aspose.Words cho .NET theo hướng dẫn từng bước. Nâng cao kỹ năng tự động hóa tài liệu của bạn. |
 | [Tạo tài liệu Word với nút ActiveX – Hướng dẫn C#](./create-word-document-with-activex-button-c-guide/) | Tìm hiểu cách tạo tài liệu Word có nút ActiveX bằng C# với Aspose.Words cho .NET trong hướng dẫn chi tiết này. |
 | [Tạo tài liệu Word bằng chương trình và thêm nút ActiveX](./create-word-document-programmatically-and-add-activex-button/) | Hướng dẫn tạo tài liệu Word bằng mã và chèn nút ActiveX vào tài liệu. |
-| [Cách tạo nút gửi trong tự động hoá Word bằng C#](./how-to-create-submit-button-in-c-word-automation/) | Hướng dẫn tạo nút submit trong tự động hoá Word bằng C#. |
 | [Tạo tài liệu trống, thêm điều khiển ActiveX với tóm tắt AI](./create-blank-document-add-activex-control-with-ai-summary/) | Hướng dẫn tạo tài liệu Word trống, chèn điều khiển ActiveX và sử dụng AI để tạo tóm tắt nội dung. |
 | [Cách thêm nút ActiveX vào tài liệu Word bằng Aspose.Words](./how-to-add-activex-button-in-a-word-document-with-aspose-wor/) | Hướng dẫn chi tiết cách chèn nút ActiveX vào tài liệu Word bằng Aspose.Words cho .NET. |
 | [Chèn ví dụ OleControlType.CommandButton vào Word](./insert-olecontroltype-commandbutton-example-in-word/) | Hướng dẫn cách chèn đối tượng OleControlType.CommandButton vào tài liệu Word bằng Aspose.Words cho .NET. |

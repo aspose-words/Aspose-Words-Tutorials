@@ -37,7 +37,6 @@ Deze tutorials bieden u een praktische, stapsgewijze aanpak voor tekstverwerking
 | [Hoe een ActiveX-besturingselement in Word toevoegen met C#](./how-to-add-an-activex-control-word-in-word-with-c/) | Leer hoe u een ActiveX-besturingselement in een Word-document kunt invoegen met C# en Aspose.Words voor .NET. |
 | [Hoe OLE-opdrachtknop in een Word-document invoegen met C#](./how-to-insert-ole-command-button-in-a-word-document-using-c/) | Leer hoe u een OLE-opdrachtknop in een Word-document invoegt met C# en Aspose.Words voor .NET. |
 | [Programmamatig Word-document maken en ActiveX-knop toevoegen](./create-word-document-programmatically-and-add-activex-button/) | Leer hoe u met Aspose.Words voor .NET een Word-document maakt en een ActiveX-knop toevoegt via code. |
-| [Hoe een verzendknop te maken in C# Word-automatisering](./how-to-create-submit-button-in-c-word-automation/) | Leer hoe u een verzendknop toevoegt aan een Word-document via C#-automatisering met Aspose.Words. |
 | [Leeg document maken, ActiveX-besturingselement toevoegen met AI‑samenvatting](./create-blank-document-add-activex-control-with-ai-summary/) | Leer hoe u een leeg document maakt en een ActiveX-besturingselement met AI‑samenvatting toevoegt met Aspose.Words voor .NET. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}

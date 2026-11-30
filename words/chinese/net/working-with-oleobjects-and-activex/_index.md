@@ -30,7 +30,6 @@ Aspose.Words for .NET 教程“使用 OLE 和 ActiveX 对象进行文字处理�
 | [从 Word 文件读取 Active XControl 属性](./read-active-xcontrol-properties/) 学习如何使用 Aspose.Words for .NET 从 Word 文件中读取 ActiveX 控件属性，并逐步掌握。提升您的文档自动化技能。|
 | [使用 ActiveX 按钮创建 Word 文档 - C# 指南](./create-word-document-with-activex-button-c-guide/) 学习如何使用 Aspose.Words for .NET 在 C# 中创建包含 ActiveX 按钮的 Word 文档，步骤详尽，帮助提升文档交互性。|
 | [在 Word 文档中使用 Aspose.Words 添加 ActiveX 按钮](./how-to-add-activex-button-in-a-word-document-with-aspose-wor/) 学习如何在 Word 文档中添加 ActiveX 按钮，实现交互功能。|
-| [在 C# Word 自动化中创建提交按钮](./how-to-create-submit-button-in-c-word-automation/) 学习使用 Aspose.Words for .NET 在 C# 中创建 Word 文档的提交按钮，实现交互式表单。|
 | [创建空白文档，添加带 AI 摘要的 ActiveX 控件](./create-blank-document-add-activex-control-with-ai-summary/) 学习如何使用 Aspose.Words for .NET 创建空白文档并插入带 AI 摘要的 ActiveX 控件。|
 
 | [在 Word 中插入 OleControlType.CommandButton 示例](./insert-olecontroltype-commandbutton-example-in-word/) 学习如何使用 Aspose.Words for .NET 在 Word 文档中插入 OleControlType.CommandButton 示例，实现交互式按钮。|
