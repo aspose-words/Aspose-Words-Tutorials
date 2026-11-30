@@ -34,7 +34,6 @@ OLE और ActiveX ऑब्जेक्ट के साथ वर्ड प्
 | [Word में OleControlType.CommandButton उदाहरण डालें](./insert-olecontroltype-commandbutton-example-in-word/) | .NET के लिए Aspose.Words का उपयोग करके Word दस्तावेज़ में OleControlType.CommandButton उदाहरण सम्मिलित करना सीखें। |
 | [C# का उपयोग करके Word में ActiveX कमांड बटन कैसे बनाएं](./how-to-create-activex-command-button-in-word-using-c/) | C# कोड के साथ Word दस्तावेज़ में ActiveX कमांड बटन जोड़ने की चरण‑दर‑चरण प्रक्रिया सीखें। |
 | [प्रोग्रामेटिक रूप से वर्ड दस्तावेज़ बनाएं और ActiveX बटन जोड़ें](./create-word-document-programmatically-and-add-activex-button/) | .NET के लिए Aspose.Words का उपयोग करके प्रोग्रामेटिक रूप से वर्ड दस्तावेज़ बनाएं और ActiveX बटन जोड़ें। |
-| [C# में ActiveX कमांड बटन के साथ Word दस्तावेज़ बनाना](./how-to-create-word-document-with-an-activex-command-button-i/) | .NET के लिए Aspose.Words का उपयोग करके C# में ActiveX कमांड बटन के साथ Word दस्तावेज़ बनाना सीखें। |
 | [खाली दस्तावेज़ बनाकर AI सारांश के साथ ActiveX नियंत्रण जोड़ें](./create-blank-document-add-activex-control-with-ai-summary/) | खाली दस्तावेज़ बनाकर AI सारांश के साथ ActiveX नियंत्रण जोड़ें। |
 | [C# के साथ ActiveX कमांड बटन वाला Word दस्तावेज़ कैसे बनाएं](./how-to-create-word-document-c-with-an-activex-command-button/) | C# में Aspose.Words का उपयोग करके ActiveX कमांड बटन के साथ Word दस्तावेज़ बनाने की चरण‑दर‑स्टेप गाइड। |
 

@@ -33,7 +33,6 @@
 - [ตัวอย่างการแทรก OleControlType.CommandButton ใน Word](./insert-olecontroltype-commandbutton-example-in-word/) | เรียนรู้วิธีแทรก OleControlType.CommandButton ลงในเอกสาร Word ด้วย Aspose.Words for .NET ผ่านตัวอย่างขั้นตอน |
 - [วิธีเพิ่มควบคุม ActiveX ใน Word ด้วย C#](./how-to-add-an-activex-control-word-in-word-with-c/) | เรียนรู้วิธีเพิ่มควบคุม ActiveX ลงในเอกสาร Word ด้วย C# โดยใช้ Aspose.Words for .NET
 - [สร้างเอกสาร Word ด้วยโปรแกรมและเพิ่มปุ่ม ActiveX](./create-word-document-programmatically-and-add-activex-button/) | เรียนรู้วิธีสร้างเอกสาร Word อย่างอัตโนมัติและเพิ่มปุ่ม ActiveX ด้วย Aspose.Words for .NET |
-- [วิธีสร้างเอกสาร Word ด้วยปุ่มคำสั่ง ActiveX ใน C#](./how-to-create-word-document-with-an-activex-command-button-i/) | เรียนรู้วิธีสร้างเอกสาร Word ที่มีปุ่มคำสั่ง ActiveX ด้วย C# โดยใช้ Aspose.Words for .NET
 - [วิธีสร้างเอกสาร Word ด้วย C# พร้อมปุ่มคำสั่ง ActiveX](./how-to-create-word-document-c-with-an-activex-command-button/) | เรียนรู้วิธีสร้างเอกสาร Word ที่มีปุ่มคำสั่ง ActiveX ด้วย C# และ Aspose.Words -
 
 {{< /blocks/products/pf/tutorial-page-section >}}
