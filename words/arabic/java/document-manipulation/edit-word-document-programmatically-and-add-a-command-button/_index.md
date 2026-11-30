@@ -255,7 +255,6 @@ public class WordButtonDemo {
 
 - [كيفية إضافة زر أمر برمجيًا في مستند Word](/words/english/net/working-with-oleobjects-and-activex/how-to-add-a-command-button-programmatically-in-a-word-docum/)
 - [إنشاء مستند Word برمجيًا وإضافة زر ActiveX](/words/english/net/working-with-oleobjects-and-activex/create-word-document-programmatically-and-add-activex-button/)
-- [إضافة زر أمر إلى مستند Word باستخدام Aspose.Words – دليل كامل](/words/english/net/working-with-oleobjects-and-activex/add-command-button-to-word-document-with-aspose-words-comple/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

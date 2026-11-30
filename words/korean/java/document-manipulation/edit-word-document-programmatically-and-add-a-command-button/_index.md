@@ -255,7 +255,6 @@ public class WordButtonDemo {
 
 - [Word 문서에 명령 버튼을 프로그래밍 방식으로 추가하는 방법](/words/english/net/working-with-oleobjects-and-activex/how-to-add-a-command-button-programmatically-in-a-word-docum/)
 - [프로그래밍 방식으로 Word 문서를 생성하고 ActiveX 버튼 추가](/words/english/net/working-with-oleobjects-and-activex/create-word-document-programmatically-and-add-activex-button/)
-- [Aspose.Words를 사용한 Word 문서에 명령 버튼 추가 – 완전 가이드](/words/english/net/working-with-oleobjects-and-activex/add-command-button-to-word-document-with-aspose-words-comple/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

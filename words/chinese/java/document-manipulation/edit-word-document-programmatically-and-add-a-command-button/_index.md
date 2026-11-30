@@ -253,7 +253,6 @@ public class WordButtonDemo {
 
 - [如何在 Word 文档中以编程方式添加命令按钮](/words/english/net/working-with-oleobjects-and-activex/how-to-add-a-command-button-programmatically-in-a-word-docum/)
 - [以编程方式创建 Word 文档并添加 ActiveX 按钮](/words/english/net/working-with-oleobjects-and-activex/create-word-document-programmatically-and-add-activex-button/)
-- [使用 Aspose.Words 向 Word 文档添加命令按钮 – 完整指南](/words/english/net/working-with-oleobjects-and-activex/add-command-button-to-word-document-with-aspose-words-comple/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
