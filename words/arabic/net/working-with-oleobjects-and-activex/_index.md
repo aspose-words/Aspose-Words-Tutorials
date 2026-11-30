@@ -30,7 +30,6 @@
 | [كيفية إدراج زر أمر OLE في مستند Word باستخدام C#](./how-to-insert-ole-command-button-in-a-word-document-using-c/) | تعلم كيفية إدراج زر أمر OLE في مستند Word باستخدام C# مع Aspose.Words لـ .NET. |
 | [قراءة خصائص Active XControl من ملف Word](./read-active-xcontrol-properties/) | تعلّم كيفية قراءة خصائص عناصر تحكم ActiveX من ملفات Word باستخدام Aspose.Words لـ .NET في دليل خطوة بخطوة. حسّن مهاراتك في أتمتة المستندات. |
 | [إنشاء مستند Word بزر ActiveX – دليل C#](./create-word-document-with-activex-button-c-guide/) | تعرّف على إنشاء مستند Word يحتوي على زر ActiveX باستخدام C# ومكتبة Aspose.Words خطوة بخطوة. |
-| [كيفية إضافة عنصر تحكم ActiveX في Word باستخدام Aspose.Words – دليل خطوة بخطوة](./how-to-add-activex-control-in-word-with-aspose-words-step-by/) | تعلم كيفية إضافة عنصر تحكم ActiveX إلى مستندات Word باستخدام Aspose.Words خطوة بخطوة. |
 | [كيفية إنشاء زر إرسال في أتمتة Word باستخدام C#](./how-to-create-submit-button-in-c-word-automation/) | تعلم كيفية إنشاء زر إرسال في مستند Word باستخدام أتمتة C#. |
 | [كيفية إضافة زر ActiveX في مستند Word باستخدام Aspose.Words](./how-to-add-activex-button-in-a-word-document-with-aspose-wor/) | تعلم كيفية إضافة زر ActiveX إلى مستند Word باستخدام Aspose.Words في دليل خطوة بخطوة. |
 | [إدراج مثال OleControlType.CommandButton في Word](./insert-olecontroltype-commandbutton-example-in-word/) | تعلم كيفية إدراج مثال OleControlType.CommandButton في مستند Word باستخدام Aspose.Words لـ .NET. |
