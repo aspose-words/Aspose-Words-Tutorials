@@ -253,7 +253,6 @@ public class WordButtonDemo {
 
 - [如何在 Word 文件中程式化新增指令按鈕](/words/english/net/working-with-oleobjects-and-activex/how-to-add-a-command-button-programmatically-in-a-word-docum/)
 - [程式化建立 Word 文件並新增 ActiveX 按鈕](/words/english/net/working-with-oleobjects-and-activex/create-word-document-programmatically-and-add-activex-button/)
-- [使用 Aspose.Words 為 Word 文件新增指令按鈕 – 完整指南](/words/english/net/working-with-oleobjects-and-activex/add-command-button-to-word-document-with-aspose-words-comple/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

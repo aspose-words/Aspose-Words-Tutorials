@@ -257,7 +257,6 @@ A következő bemutatók szorosan kapcsolódó témákat fednek le, amelyek a je
 
 - [Hogyan adjunk hozzá parancsgombot programozott módon egy Word dokumentumban](/words/english/net/working-with-oleobjects-and-activex/how-to-add-a-command-button-programmatically-in-a-word-docum/)
 - [Word dokumentum programozott létrehozása és ActiveX gomb hozzáadása](/words/english/net/working-with-oleobjects-and-activex/create-word-document-programmatically-and-add-activex-button/)
-- [Parancsgomb hozzáadása Word dokumentumhoz az Aspose.Words segítségével – Teljes útmutató](/words/english/net/working-with-oleobjects-and-activex/add-command-button-to-word-document-with-aspose-words-comple/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
