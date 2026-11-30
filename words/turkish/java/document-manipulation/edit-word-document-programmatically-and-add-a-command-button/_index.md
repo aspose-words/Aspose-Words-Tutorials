@@ -255,7 +255,6 @@ Düğmenin boyutunu, konumunu ve olay işleyişini kendi senaryonuza göre denem
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Word belgesine programlı olarak komut düğmesi ekleme](/words/english/net/working-with-oleobjects-and-activex/how-to-add-a-command-button-programmatically-in-a-word-docum/)
 - [Programlı olarak Word belgesi oluşturma ve ActiveX düğmesi ekleme](/words/english/net/working-with-oleobjects-and-activex/create-word-document-programmatically-and-add-activex-button/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
