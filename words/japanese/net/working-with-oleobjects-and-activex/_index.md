@@ -33,7 +33,6 @@ Aspose.Words for .NET の OLE および ActiveX オブジェクトを使った W
 | [C# を使用して Word に ActiveX コマンド ボタンを作成する方法](./how-to-create-activex-command-button-in-word-using-c/) Aspose.Words for .NET を使い、C# で Word 文書に ActiveX コマンド ボタンを挿入する手順をステップバイステップで解説します。 |
 | [Word文書にコマンドボタンをプログラムで追加する方法](./how-to-add-a-command-button-programmatically-in-a-word-docum/) Aspose.Words for .NET を使用して、Word 文書にコマンドボタンをプログラムで挿入する手順を解説します。 |
 | [プログラムで Word 文書を作成し、ActiveX ボタンを追加する](./create-word-document-programmatically-and-add-activex-button/) |
-| [ActiveX コマンド ボタンを使用して Word 文書を C# で作成する方法](./how-to-create-word-document-with-an-activex-command-button-i/) Aspose.Words for .NET を利用し、C# で ActiveX コマンドボタンを含む Word 文書を作成する手順をステップバイステップで解説します。 |
 | [C# を使用して ActiveX コマンドボタン付き Word 文書を作成する方法](./how-to-create-word-document-c-with-an-activex-command-button/) Aspose.Words for .NET を使い、C# で ActiveX コマンドボタンを含む Word 文書を作成する手順をステップバイステップで解説します。 |
 | [空白ドキュメントを作成し、AI要約付きActiveXコントロールを追加](./create-blank-document-add-activex-control-with-ai-summary/) Aspose.Words for .NET を使用して、空白の Word 文書を作成し、AI が生成した要約を持つ ActiveX コントロールを追加する手順を解説します。 |
 

@@ -37,7 +37,6 @@
 | [كيفية إنشاء زر أمر ActiveX في Word باستخدام C#](./how-to-create-activex-command-button-in-word-using-c/) | تعلّم كيفية إنشاء زر أمر ActiveX في مستند Word باستخدام C# مع Aspose.Words لـ .NET. |
 | [كيفية إضافة عنصر تحكم ActiveX في Word باستخدام C#](./how-to-add-an-activex-control-word-in-word-with-c/) | تعلم كيفية إضافة عنصر تحكم ActiveX إلى مستند Word باستخدام C# و Aspose.Words. |
 | [إنشاء مستند Word برمجيًا وإضافة زر ActiveX](./create-word-document-programmatically-and-add-activex-button/) | تعلّم كيفية إنشاء مستند Word برمجيًا وإضافة زر ActiveX باستخدام Aspose.Words لـ .NET. |
-| [كيفية إنشاء مستند Word مع زر أمر ActiveX في C#](./how-to-create-word-document-with-an-activex-command-button-i/) | تعلم كيفية إنشاء مستند Word يحتوي على زر أمر ActiveX باستخدام C# ومكتبة Aspose.Words. |
 | [إنشاء مستند فارغ، إضافة عنصر تحكم ActiveX مع ملخص AI](./create-blank-document-add-activex-control-with-ai-summary/) | تعرّف على كيفية إنشاء مستند فارغ وإضافة عنصر تحكم ActiveX مع ملخّص ذكي باستخدام Aspose.Words for .NET. |
 | [إضافة زر أمر برمجيًا في مستند Word](./how-to-add-a-command-button-programmatically-in-a-word-docum/) | تعلّم كيفية إضافة زر أمر برمجيًا إلى مستند Word باستخدام Aspose.Words لـ .NET. |
 | [كيفية إنشاء مستند Word C# مع زر أمر ActiveX](./how-to-create-word-document-c-with-an-activex-command-button/) | تعلّم كيفية إنشاء مستند Word باستخدام C# وإضافة زر أمر ActiveX باستخدام Aspose.Words. |
