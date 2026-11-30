@@ -29,7 +29,6 @@ Aspose.Words for .NET 教學中關於使用 OLE 和 ActiveX 物件進行文字�
 | [使用流插入 Ole 物件作為圖標](./insert-ole-object-as-icon-using-stream/) |在本詳細的分步教程中學習如何使用 Aspose.Words for .NET 的流將 OLE 物件插入圖示。 |
 | [從 Word 檔案讀取 Active XControl 屬性](./read-active-xcontrol-properties/) |透過逐步指南了解如何使用 Aspose.Words for .NET 從 Word 檔案中讀取 ActiveX 控制項屬性。增強您的文件自動化技能。 |
 | [使用 ActiveX 按鈕建立 Word 文件 – C# 指南](./create-word-document-with-activex-button-c-guide/) |透過本逐步指南了解如何使用 Aspose.Words for .NET 在 C# 中建立包含 ActiveX 按鈕的 Word 文件。 |
-| [在 Word 中使用 Aspose.Words 添加 ActiveX 控制項 – 步驟指南](./how-to-add-activex-control-in-word-with-aspose-words-step-by/) |透過本分步指南了解如何在 Word 中使用 Aspose.Words 添加 ActiveX 控制項。 |
 | [如何在 Word 文件中使用 Aspose.Words 添加 ActiveX 按鈕](./how-to-add-activex-button-in-a-word-document-with-aspose-wor/) |透過本逐步指南了解如何在 Word 文件中使用 Aspose.Words 添加 ActiveX 按鈕。 |
 | [在 Word 中插入 OleControlType.CommandButton 範例](./insert-olecontroltype-commandbutton-example-in-word/) |透過本教學了解如何在 Word 文件中使用 Aspose.Words for .NET 插入 OleControlType.CommandButton 控制項。 |
 | [在 Word 中使用 C# 建立 ActiveX 命令按鈕](./how-to-create-activex-command-button-in-word-using-c/) |了解如何使用 C# 透過 Aspose.Words for .NET 在 Word 中建立 ActiveX 命令按鈕。 |

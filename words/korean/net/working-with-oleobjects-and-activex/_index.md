@@ -29,7 +29,6 @@ Aspose.Words for .NET 자습서에서는 OLE 및 ActiveX 개체를 사용한 워
 | [스트림을 사용하여 Ole 객체를 아이콘으로 삽입](./insert-ole-object-as-icon-using-stream/) | 이 자세하고 단계별 튜토리얼을 통해 Aspose.Words for .NET의 스트림을 사용하여 OLE 개체를 아이콘으로 삽입하는 방법을 알아보세요. |
 | [Word 파일에서 Active XControl 속성 읽기](./read-active-xcontrol-properties/) | Aspose.Words for .NET을 사용하여 Word 파일에서 ActiveX 컨트롤 속성을 읽는 방법을 단계별 가이드로 알아보세요. 문서 자동화 기술을 향상시키세요. |
 | [ActiveX 버튼으로 Word 문서 만들기 – C# 가이드](./create-word-document-with-activex-button-c-guide/) | Aspose.Words for .NET을 사용하여 ActiveX 버튼이 포함된 Word 문서를 C#으로 만드는 방법을 단계별 가이드로 알아보세요. |
-| [Aspose.Words를 사용하여 Word에 ActiveX 컨트롤 추가하기 – 단계별 가이드](./how-to-add-activex-control-in-word-with-aspose-words-step-by/) | Aspose.Words for .NET을 사용하여 Word 문서에 ActiveX 컨트롤을 삽입하는 방법을 단계별로 안내합니다. |
 | [Aspose.Words를 사용하여 Word 문서에 ActiveX 버튼 추가하는 방법](./how-to-add-activex-button-in-a-word-document-with-aspose-wor/) | Aspose.Words for .NET을 사용해 Word 문서에 ActiveX 버튼을 삽입하고 구성하는 단계별 가이드. |
 | [C#를 사용하여 Word에서 ActiveX 명령 버튼 만들기](./how-to-create-activex-command-button-in-word-using-c/) | Aspose.Words for .NET을 사용해 C#로 Word 문서에 ActiveX 명령 버튼을 삽입하고 설정하는 방법을 단계별로 안내합니다. |
 | [C#를 사용하여 Word 문서에 OLE 명령 버튼 삽입하는 방법](./how-to-insert-ole-command-button-in-a-word-document-using-c/) | Aspose.Words for .NET을 활용해 C#로 Word 문서에 OLE 명령 버튼을 삽입하는 단계별 가이드입니다. |
