@@ -34,7 +34,6 @@ Estos tutoriales le ofrecen un enfoque práctico, paso a paso, para el procesami
 | [Cómo crear un botón de comando ActiveX en Word usando C#](./how-to-create-activex-command-button-in-word-using-c/) Aprenda a crear y configurar un botón de comando ActiveX en documentos de Word mediante C# con Aspose.Words para .NET.
 | [Cómo agregar un control ActiveX en Word con C#](./how-to-add-an-activex-control-word-in-word-with-c/) | Aprenda a agregar un control ActiveX en documentos de Word usando C# y Aspose.Words para .NET con una guía paso a paso. |
 | [Crear documento de Word programáticamente y añadir botón ActiveX](./create-word-document-programmatically-and-add-activex-button/) Aprenda a crear un documento de Word mediante código y agregar un botón ActiveX usando Aspose.Words para .NET.
-| [Cómo crear un documento Word con un botón de comando ActiveX en C#](./how-to-create-word-document-with-an-activex-command-button-i/) Aprenda a crear un documento Word con un botón de comando ActiveX usando C# y Aspose.Words para .NET. |
 | [Cómo crear un documento Word C# con un botón de comando ActiveX](./how-to-create-word-document-c-with-an-activex-command-button/) Guía paso a paso para añadir un botón de comando ActiveX a un documento Word mediante C# y Aspose.Words. |
 | [Crear documento en blanco, añadir control ActiveX con resumen de IA](./create-blank-document-add-activex-control-with-ai-summary/) Aprenda a crear un documento vacío y agregar un control ActiveX que genera un resumen mediante IA usando Aspose.Words para .NET.
 

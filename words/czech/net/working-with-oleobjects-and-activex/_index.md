@@ -34,7 +34,6 @@ Tyto tutoriály vám poskytnou praktický a podrobný přístup ke zpracování 
 | [Jak vytvořit tlačítko příkazu ActiveX ve Wordu pomocí C#](./how-to-create-activex-command-button-in-word-using-c/) | Naučte se, jak pomocí C# vytvořit tlačítko ActiveX v dokumentu Word pomocí Aspose.Words pro .NET. |
 | [Jak přidat ActiveX ovládací prvek do Wordu pomocí C#](./how-to-add-an-activex-control-word-in-word-with-c/) | Naučte se, jak vložit ActiveX ovládací prvek do dokumentu Word pomocí C# a Aspose.Words. |
 | [Vytvořit dokument Word programově a přidat tlačítko ActiveX](./create-word-document-programmatically-and-add-activex-button/) | Naučte se, jak programově vytvořit dokument Word a vložit do něj tlačítko ActiveX pomocí Aspose.Words pro .NET. |
-| [Jak vytvořit dokument Word s tlačítkem ActiveX v C#](./how-to-create-word-document-with-an-activex-command-button-i/) | Naučte se, jak vytvořit dokument Word obsahující tlačítko ActiveX pomocí C# a Aspose.Words pro .NET. |
 | [Vytvořit prázdný dokument, přidat ActiveX ovládací prvek s AI souhrnem](./create-blank-document-add-activex-control-with-ai-summary/) | Naučte se vytvořit prázdný dokument a přidat ActiveX ovládací prvek, který generuje AI souhrn. |
 | [Jak vytvořit dokument Word v C# s tlačítkem příkazu ActiveX](./how-to-create-word-document-c-with-an-activex-command-button/) | Naučte se, jak pomocí Aspose.Words pro .NET v C# vytvořit dokument Word s tlačítkem příkazu ActiveX. |
 
