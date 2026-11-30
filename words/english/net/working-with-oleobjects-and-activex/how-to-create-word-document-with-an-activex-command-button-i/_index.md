@@ -57,14 +57,14 @@ url: /net/working-with-oleobjects-and-activex/how-to-create-word-document-with-a
 
 If you need to **create Word document** programmatically and embed a clickable UI element, this guide shows you exactly how. Using Aspose.Words for .NET you can **create Word document**, **add command button**, and control its appearance—all without opening Microsoft Word.
 
-You’ll learn to **how to insert ActiveX** controls, **set button size**, and make the button behave like an interactive UI component. No prior experience with COM or VBA is required; just a .NET development environment and the Aspose.Words library.
+You’ll learn to **how to insert ActiveX** controls, **set button size**, and add the button to the document. No prior experience with COM or VBA is required; just a .NET development environment and the Aspose.Words library.
 
 ## What you’ll achieve
 
 By the end of this tutorial you will:
 
 * **Create a Word document** from scratch with C#.
-* **Insert an ActiveX command button** (the classic “Click Me” control).
+* **Insert an ActiveX command button** (the “Click Me” control).
 * **Set the button size** and position precisely.
 * Optionally add simple **interactive button** logic (e.g., a macro placeholder).
 * Save the file as a `.docx` that can be opened in Microsoft Word or any compatible viewer.
@@ -100,23 +100,22 @@ The **how to insert activex** part starts with the `InsertForms2OleControl` meth
 ```csharp
 using Aspose.Words;
 using Aspose.Words.Drawing;
-using Aspose.Words.Drawing.Forms;
+using Aspose.Words.Drawing.Ole;
 
 // 1️⃣ Create a blank document and a builder.
 Document doc = new Document();
 DocumentBuilder builder = new DocumentBuilder(doc);
 
 // 2️⃣ Insert an ActiveX CommandButton control.
-//    Parameters: control type, width, height, left, top (all in points).
-Forms2OleControl commandButton = builder.InsertForms2OleControl(
-    OleControlType.CommandButton,   // ActiveX type
-    150,                           // Width (points)
-    100,                           // Height (points)
-    50,                            // Left offset from page margin
-    50);                           // Top offset from page margin
-```
+CommandButtonControl commandButton = new CommandButtonControl();
+Shape shape = builder.InsertForms2OleControl(commandButton);
 
-**Why this works:** `OleControlType.CommandButton` tells Aspose.Words to create the classic VB‑style button. The size and location are expressed in points (1 point = 1/72 inch), which gives precise control over layout.
+// Optionally set initial size and position via the returned shape.
+shape.Width = 150;   // Width in points
+shape.Height = 100;  // Height in points
+shape.Left = 50;     // Left offset from page margin
+shape.Top = 50;      // Top offset from page margin
+```
 
 ## How to add command button and set button size
 
@@ -132,30 +131,21 @@ commandButton.Width = 200;   // New width in points
 commandButton.Height = 80;   // New height in points
 
 // 5️⃣ Move the button if you need a different position.
-commandButton.Left = 100;    // New left offset
-commandButton.Top = 120;     // New top offset
+shape.Left = 100;    // New left offset
+shape.Top = 120;     // New top offset
 ```
 
 **Explanation:**  
 
 * `Caption` is the label displayed on the button.  
 * `Width` and `Height` let you **set button size** after the initial insertion—useful when the size depends on runtime data.  
-* `Left` and `Top` reposition the control without recreating the document.
+* `shape.Left` and `shape.Top` reposition the control.
 
 > **Common pitfall:** Forgetting to use points instead of pixels will cause the button to appear too small or too large. Always convert pixel values (`px * 72 / DPI`) if you start from screen measurements.
 
 ## How to add interactive button (optional)
 
-An ActiveX button can execute a macro when clicked, but embedding VBA code from C# is out of scope for a pure Aspose.Words workflow. Instead, you can add a placeholder property that Word will recognize as a macro name.
-
-```csharp
-// 6️⃣ Assign a macro name (the macro must exist in the Word template).
-commandButton.OleFormat.Object = "MyMacroName";
-```
-
-When the user opens the generated `.docx` in Word, clicking the button will attempt to run `MyMacroName`. If the macro does not exist, Word will prompt the user to create it.
-
-**Why you might use this:** For corporate forms where a macro fills out fields, the C# code only needs to place the button; the macro logic lives in the document’s VBA project.
+An ActiveX button can execute a macro when clicked, but embedding VBA code from C# is out of scope for a pure Aspose.Words workflow. If you need macro functionality, add the macro to the Word template manually and reference its name in the document.
 
 ## Save the document and verify the result
 
@@ -166,7 +156,7 @@ doc.Save(outputPath);
 Console.WriteLine($"Document saved to: {outputPath}");
 ```
 
-**Expected output:** Opening `CommandButton.docx` in Microsoft Word shows a button labeled **Click Me** positioned 100 pts from the left margin and 120 pts from the top. The button’s dimensions are **200 pts × 80 pts**. Clicking the button triggers the macro placeholder (if present).
+**Expected output:** Opening `CommandButton.docx` in Microsoft Word shows a button labeled **Click Me** positioned 100 pts from the left margin and 120 pts from the top. The button’s dimensions are **200 pts × 80 pts**.
 
 ## Full working example
 
@@ -177,7 +167,7 @@ using System;
 using System.IO;
 using Aspose.Words;
 using Aspose.Words.Drawing;
-using Aspose.Words.Drawing.Forms;
+using Aspose.Words.Drawing.Ole;
 
 class Program
 {
@@ -188,22 +178,23 @@ class Program
         DocumentBuilder builder = new DocumentBuilder(doc);
 
         // Insert an ActiveX CommandButton control.
-        Forms2OleControl commandButton = builder.InsertForms2OleControl(
-            OleControlType.CommandButton, // ActiveX type
-            150,                         // Initial width
-            100,                         // Initial height
-            50,                          // Left offset
-            50);                         // Top offset
+        CommandButtonControl commandButton = new CommandButtonControl();
+        Shape shape = builder.InsertForms2OleControl(commandButton);
+
+        // Optionally set initial size and position.
+        shape.Width = 150;   // Initial width in points
+        shape.Height = 100;  // Initial height in points
+        shape.Left = 50;     // Left offset from page margin
+        shape.Top = 50;      // Top offset from page margin
 
         // Set button caption and resize.
         commandButton.Caption = "Click Me";
-        commandButton.Width = 200;   // Set button size (width)
-        commandButton.Height = 80;   // Set button size (height)
-        commandButton.Left = 100;    // Re‑position horizontally
-        commandButton.Top = 120;     // Re‑position vertically
+        commandButton.Width = 200;   // New width in points
+        commandButton.Height = 80;   // New height in points
 
-        // Optional: link to a macro named MyMacroName.
-        commandButton.OleFormat.Object = "MyMacroName";
+        // Re‑position the button if needed.
+        shape.Left = 100;    // New left offset
+        shape.Top = 120;     // New top offset
 
         // Save the document.
         string outputPath = Path.Combine(
@@ -222,9 +213,9 @@ Run the program, then open the generated file. You’ll see the **interactive bu
 | Question | Answer |
 |----------|--------|
 | **Does this work with .NET Core?** | Yes. Aspose.Words supports .NET Standard, so the same code runs on .NET 5/6/7. |
-| **Can I use other ActiveX controls (e.g., CheckBox)?** | Absolutely. Replace `OleControlType.CommandButton` with `OleControlType.CheckBox`, `OleControlType.OptionButton`, etc. |
+| **Can I use other ActiveX controls (e.g., CheckBox)?** | Absolutely. Replace `CommandButtonControl` with the appropriate control class such as `CheckBoxControl` or `OptionButtonControl`. |
 | **What if I need a larger button on a landscape page?** | Adjust the `Width`, `Height`, `Left`, and `Top` properties proportionally. Remember that points remain the same regardless of page orientation. |
-| **Is a macro required for the button to be clickable?** | No. The button is fully functional as a UI element; a macro only adds custom behavior when clicked. |
+| **Is a macro required for the button to be clickable?** | No. The button can be inserted, but without a macro it will not perform any action. |
 
 ## Conclusion
 
