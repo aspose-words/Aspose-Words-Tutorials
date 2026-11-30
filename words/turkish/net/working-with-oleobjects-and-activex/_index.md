@@ -36,7 +36,6 @@ Bu eğitimler size Aspose.Words for .NET'te OLE ve ActiveX nesneleriyle Word İ�
 | [C# Kullanarak Word'de ActiveX Komut Düğmesi Oluşturma](./how-to-create-activex-command-button-in-word-using-c/) | Aspose.Words for .NET ile C# kullanarak Word belgesine ActiveX komut düğmesi eklemeyi adım adım öğrenin. |
 | [C# ile Word'e ActiveX denetimi ekleme](./how-to-add-an-activex-control-word-in-word-with-c/) | Aspose.Words for .NET kullanarak C# ile Word belgesine ActiveX kontrolü eklemeyi adım adım öğrenin. |
 | [Programlı olarak Word belgesi oluştur ve ActiveX düğmesi ekle](./create-word-document-programmatically-and-add-activex-button/) | Aspose.Words for .NET kullanarak programlı şekilde Word belgesi oluşturup ActiveX düğmesi ekleyin. |
-| [C# Word otomasyonunda gönder düğmesi oluşturma](./how-to-create-submit-button-in-c-word-automation/) | Aspose.Words for .NET kullanarak C# ile Word belgelerinde gönder düğmesi eklemeyi öğrenin. |
 | [Boş belge oluştur, AI özetiyle ActiveX denetimi ekle](./create-blank-document-add-activex-control-with-ai-summary/) | Aspose.Words for .NET kullanarak boş bir Word belgesi oluşturup, AI özetine sahip bir ActiveX denetimi ekleyin. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
