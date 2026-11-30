@@ -12,8 +12,7 @@ keywords:
 - insert activex command button
 language: en
 lastmod: 2026-08-10
-og_description: Create word document programmatically using Aspose.Words, then add
-  an ActiveX control word button. Learn how to insert activex command button quickly.
+og_description: Create word document programmatically using Aspose.Words, then add an ActiveX control word button. Learn how to insert activex command button quickly.
 og_image_alt: Screenshot of a Word document created programmatically with an ActiveX
   command button
 og_title: Create word document programmatically – add an ActiveX button in C#
@@ -36,9 +35,9 @@ schemas:
       Ribbon → check Developer`).
   - name: Click **Design Mode**. The button should appear with the label “Submit”.
     text: Click **Design Mode**. The button should appear with the label “Submit”.
-  - name: If you added an `OnAction` macro, click the button while Design Mode is
+  - name: If you added a macro to the button in Word, click the button while Design Mode is
       off to trigger the macro.
-    text: If you added an `OnAction` macro, click the button while Design Mode is
+    text: If you added a macro to the button in Word, click the button while Design Mode is
       off to trigger the macro.
   type: HowTo
 tags:
@@ -140,11 +139,12 @@ The `Document` object is the in‑memory representation of a `.docx` file. `Docu
             // Set the text that appears on the button.
             commandBtn.Caption = "Submit";
 
-            // Optional: assign a macro name that Word will call when the button is clicked.
-            // commandBtn.OnAction = "MyMacroName";
+            // Note: Aspose.Words does not expose an OnAction property.
+            // To assign a macro to the button, open the generated document in Word
+            // and set the macro name via the button’s Properties dialog.
 ```
 
-Setting the `Caption` property is the most common way to label the button. If you need the button to execute a VBA macro, assign the macro name to `OnAction`. This tutorial focuses on the visual part; macro integration is covered in the “Next steps” section.
+Setting the `Caption` property is the most common way to label the button. If you need the button to execute a VBA macro, you must add the macro name manually in Word after the document is generated, because the API does not provide an `OnAction` property.
 
 ## Step 5: Save the document
 
@@ -187,7 +187,8 @@ namespace WordActiveXDemo
                 100, 50, 150, 200);
 
             commandBtn.Caption = "Submit";
-            // commandBtn.OnAction = "MyMacroName";
+            // Note: Aspose.Words does not expose an OnAction property.
+            // Assign a macro manually in Word after the document is created.
 
             string outputPath = @"ActiveX_CommandButton.docx";
             doc.Save(outputPath);
@@ -205,7 +206,7 @@ Running the snippet produces a Word file that contains a clickable **ActiveX com
 1. Open `ActiveX_CommandButton.docx` in Microsoft Word.
 2. Enable the **Developer** tab if it isn’t visible (`File → Options → Customize Ribbon → check Developer`).
 3. Click **Design Mode**. The button should appear with the label “Submit”.
-4. If you added an `OnAction` macro, click the button while Design Mode is off to trigger the macro.
+4. If you added a macro to the button in Word, click the button while Design Mode is off to trigger the macro.
 
 If the button does not show, ensure that Word’s security settings allow ActiveX controls (`File → Options → Trust Center → Trust Center Settings → ActiveX Settings`).
 
@@ -213,8 +214,8 @@ If the button does not show, ensure that Word’s security settings allow Active
 
 | Question | Answer |
 |----------|--------|
-| **Can I insert other ActiveX types?** | Yes. `Forms2OleControlType` enum includes `CheckBox`, `OptionButton`, `ComboBox`, etc. Replace `CommandButton` with the desired enum value
-
+| **Can I insert other ActiveX types?** | Yes. `Forms2OleControlType` enum includes `CheckBox`, `OptionButton`, `ComboBox`, etc. Replace `CommandButton` with the desired enum value |
+| **How do I set a macro to run when the button is clicked?** | The API does not expose an `OnAction` property. After generating the document, open it in Word, add a VBA macro, and assign the macro name to the button via Word’s **Properties** dialog. |
 
 ## What Should You Learn Next?
 
