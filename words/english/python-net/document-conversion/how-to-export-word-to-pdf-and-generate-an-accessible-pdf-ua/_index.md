@@ -64,7 +64,6 @@ Before you start, make sure you have:
 
 | Requirement | Reason |
 |-------------|--------|
-| .NET 6.0 or later | Aspose.Words for .NET targets .NET 6+ and provides the latest PDF/UA engine. |
 | Aspose.Words for .NET (NuGet package `Aspose.Words`) | The library performs the heavy lifting for Word‑to‑PDF conversion. |
 | A Word file you want to convert (e.g., `doc_with_hr.docx`) | The source document that will be loaded and exported. |
 | An IDE such as Visual Studio 2022 or VS Code | Any editor that can compile C# projects works. |
@@ -138,21 +137,27 @@ Running the validator is a best‑practice step that ensures the final PDF meets
 | Pitfall | Symptom | Fix |
 |---------|---------|-----|
 | Missing alt text for images | PAC reports “Image has no alternate description.” | Add alt text in Word (`Right‑click → Edit Alt Text`). |
-| Using custom fonts not embedded | PDF shows fallback fonts on other machines. | Set `PdfSaveOptions.FontEmbeddingMode = PdfFontEmbeddingMode.AlwaysEmbed;` |
+| Using custom fonts not embedded | PDF shows fallback fonts on other machines. | Set `PdfSaveOptions.FontEmbeddingMode = PdfFontEmbeddingMode.EmbedAll;` |
 | Converting a protected Word file | `Document` constructor throws `IncorrectPasswordException`. | Provide the password via `LoadOptions.Password`. |
-| Large documents cause out‑of‑memory errors | Application crashes on save. | Use `doc.Save(..., SaveOutputParameters)` to stream the PDF to a file. |
 
-## Advanced: Adding a custom PDF/UA tag hierarchy
+## Advanced: Exporting document structure for PDF/UA
 
-Sometimes you need to insert additional PDF/UA tags that are not derived from the Word structure. Aspose.Words lets you attach a `PdfTag` to any node:
+Aspose.Words can export the document’s structure as PDF tags by enabling the `ExportDocumentStructure` option. This ensures that the resulting PDF contains the necessary tags for assistive technologies.
 
 ```csharp
-// Add a custom PDF/UA tag to a paragraph
-Paragraph para = (Paragraph)doc.GetChild(NodeType.Paragraph, 0, true);
-para.PdfTag = new PdfTag("Figure", "Fig1");
+// Enable export of document structure (tags) for PDF/UA
+PdfSaveOptions options = new PdfSaveOptions
+{
+    Compliance = PdfCompliance.PdfUa1,
+    ExportDocumentStructure = true,
+    // Optional: embed all fonts to avoid substitution
+    FontEmbeddingMode = PdfFontEmbeddingMode.EmbedAll
+};
+
+doc.Save(@"YOUR_DIRECTORY\ua_compliant.pdf", options);
 ```
 
-This snippet tags the first paragraph as a figure, which improves navigation for assistive technologies. Use the `PdfTag` class sparingly; over‑tagging can confuse screen readers.
+Setting `ExportDocumentStructure` to `true` tells Aspose.Words to write the document’s logical structure (headings, paragraphs, tables, etc.) into the PDF’s tag tree, which improves navigation for screen readers.
 
 ## Full end‑to‑end example
 
@@ -182,8 +187,9 @@ namespace ExportWordToPdf
             PdfSaveOptions options = new PdfSaveOptions
             {
                 Compliance = PdfCompliance.PdfUa1,
+                ExportDocumentStructure = true,
                 // Optional: embed all fonts to avoid substitution
-                FontEmbeddingMode = PdfFontEmbeddingMode.AlwaysEmbed
+                FontEmbeddingMode = PdfFontEmbeddingMode.EmbedAll
             };
 
             // -------------------------------------------------
@@ -226,8 +232,7 @@ These topics naturally involve the secondary keywords *convert docx to pdf* and 
 
 **Summary**
 
-You now know how to **export Word to PDF** and produce a PDF/UA‑compliant file with Aspose.W
-
+You now know how to **export Word to PDF** and produce a PDF/UA‑compliant file with Aspose.Words.
 
 ## What Should You Learn Next?
 
