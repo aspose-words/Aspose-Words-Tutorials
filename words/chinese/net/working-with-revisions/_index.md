@@ -28,7 +28,6 @@
 | [获取单词的修订类型](./get-revision-types/) |了解如何使用 Aspose.Words for .NET 获取 Word 文档中单词的修订类型。本分步指南可帮助您高效地处理文档修订。|
 | [获取修订组](./get-revision-groups/) 学习如何使用 Aspose.Words for .NET 从 Word 文档中检索修订组，本指南内容详尽，一步步讲解。非常适合文档管理。|
 | [删除 PDF 文件中的注释](./remove-comments-in-pdf/) 通过我们的分步指南了解如何使用 Aspose.Words for .NET 从 PDF 文件中删除注释。|
-| [在气球中显示修订](./show-revisions-in-balloons/) 了解如何使用 Aspose.Words for .NET 在气泡框中显示修订内容。本指南将详细指导您完成每个步骤，确保您的文档更改清晰有序。|
 | [获取修订组详细信息](./get-revision-group-details/) 按照本分步指南，使用 Aspose.Words for .NET 轻松获取 Word 文档中的修订组详细信息。非常适合 .NET 开发人员。|
 | [访问修订版本](./access-revised-version/) 了解如何使用 Aspose.Words for .NET 访问和显示文档的修订版本。按照我们的分步指南，实现无缝文档管理。|
 | [在跟踪文档中移动节点](./move-node-in-tracked-document/) 学习如何使用 Aspose.Words for .NET 在跟踪的 Word 文档中移动节点，并遵循我们详细的分步指南。非常适合开发人员。|

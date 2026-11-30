@@ -28,7 +28,6 @@ Words Processing with Revisionsチュートリアルでは、Aspose.Words for .N
 | [単語の修正タイプを取得する](./get-revision-types/) |Aspose.Words for .NET を使用して、Word 文書内の単語の修正タイプを取得する方法を学びます。このステップバイステップガイドは、文書の修正を効率的に処理するのに役立ちます。 |
 | [リビジョングループを取得](./get-revision-groups/) Aspose.Words for .NET を使用してWord文書からリビジョングループを取得する方法を、ステップバイステップでわかりやすく解説したガイドです。ドキュメント管理に最適です。 |
 | [PDFファイル内のコメントを削除する](./remove-comments-in-pdf/) ステップバイステップ ガイドを使用して、Aspose.Words for .NET を使用して PDF ファイルからコメントを削除する方法を学習します。 |
-| [バルーンで変更履歴を表示](./show-revisions-in-balloons/) Aspose.Words for .NET を使用して、バルーンで変更履歴を表示する方法を学びましょう。この詳細なガイドでは、各ステップを詳しく説明し、ドキュメントの変更内容を明確に整理します。 |
 | [リビジョングループの詳細を取得](./get-revision-group-details/) Aspose.Words for .NET を使って、Word 文書内のリビジョングループの詳細を簡単に取得する方法を、ステップバイステップで解説します。.NET 開発者に最適です。 |
 | [改訂版にアクセス](./access-revised-version/) Aspose.Words for .NET を使用して、ドキュメントの修正版にアクセスし、表示する方法を学習します。シームレスなドキュメント管理を実現するステップバイステップガイドをご覧ください。 |
 | [追跡ドキュメント内のノードを移動](./move-node-in-tracked-document/) Aspose.Words for .NET を使用して追跡されたWord文書内のノードを移動する方法を、詳細なステップバイステップガイドで学習します。開発者に最適です。 |
