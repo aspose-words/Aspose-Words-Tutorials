@@ -73,7 +73,6 @@ Aspose.Words for Python kullanarak docx dosyalarını PDF'e dönüştürmeyi ad�
 ### [Word'den Erişilebilir PDF Oluşturma – Python ile Adım Adım Kılavuz](./create-accessible-pdf-from-word-with-python-step-by-step-gui/)
 Aspose.Words for Python kullanarak Word belgelerinden erişilebilir PDF dosyaları oluşturmayı adım adım öğrenin.
 
-### [Word'ü PDF'ye dışa aktarma ve erişilebilir PDF/UA oluşturma](./how-to-export-word-to-pdf-and-generate-an-accessible-pdf-ua/)
 Aspose.Words for Python kullanarak Word belgelerini PDF'ye dönüştürün ve erişilebilir PDF/UA dosyaları oluşturun.
 
 ### [Word'den Markdown Kaydet – PDF/A‑UA Dışa Aktarma ile Tam Kılavuz](./save-word-as-markdown-complete-guide-with-pdf-a-ua-export/)

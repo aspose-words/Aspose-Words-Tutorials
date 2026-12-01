@@ -54,7 +54,6 @@
 Μάθετε πώς να δημιουργείτε PDF από έγγραφα Word χρησιμοποιώντας Aspose.Words για Python. Πλήρης οδηγός.
 ### [Δημιουργία Προσβάσιμου PDF από Word με Python – Οδηγός Βήμα‑βήμα](./create-accessible-pdf-from-word-with-python-step-by-step-gui/)
 Μάθετε πώς να δημιουργήσετε προσάσιμο PDF από έγγραφα Word χρησιμοποιώντας Aspose.Words για Python. Οδηγός βήμα‑βήμα.
-### [Πώς να εξάγετε Word σε PDF και να δημιουργήσετε προσάσιμο PDF/UA](./how-to-export-word-to-pdf-and-generate-an-accessible-pdf-ua/)
 Μάθετε πώς να μετατρέψετε έγγραφα Word σε PDF και να τα κάνετε προσάσιμα σύμφωνα με το πρότυπο PDF/UA χρησιμοποιώντας Aspose.Words για Python.
 ### [Αποθήκευση Word ως Markdown – Πλήρης Οδηγός με Εξαγωγή PDF/A‑UA](./save-word-as-markdown-complete-guide-with-pdf-a-ua-export/)
 Μάθετε πώς να αποθηκεύσετε Word ως Markdown και να εξάγετε PDF/A‑UA με το Aspose.Words για Python.

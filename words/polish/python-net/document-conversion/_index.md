@@ -54,7 +54,6 @@ Dowiedz się, jak przy użyciu Aspose.Words for Python odzyskać uszkodzony plik
 ### [Jak wyeksportować LaTeX z Worda – konwertuj DOCX na Markdown](./how-to-export-latex-from-word-convert-docx-to-markdown/)
 Dowiedz się, jak przy użyciu Aspose.Words for Python wyeksportować dokument Word do LaTeX i przekonwertować go na Markdown.
 
-### [Jak wyeksportować Word do PDF i wygenerować dostępny PDF/UA](./how-to-export-word-to-pdf-and-generate-an-accessible-pdf-ua/)
 Dowiedz się, jak przy użyciu Aspose.Words for Python wyeksportować dokument Word do PDF oraz stworzyć dostępny PDF/UA.
 ### [Jak wyeksportować LaTeX z Worda i przekonwertować DOCX na Markdown](./how-to-export-latex-from-word-and-convert-docx-to-markdown/)
 Dowiedz się, jak przy użyciu Aspose.Words for Python wyeksportować dokument Word do LaTeX i przekonwertować go na Markdown.

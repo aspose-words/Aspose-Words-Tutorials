@@ -70,7 +70,6 @@ Aspose.Words for Python を使用して、Word 文書を PDF に保存し、DOCX
 ### [Python で Aspose.Words を使用して DOCX を PDF に変換する方法](./how-to-convert-docx-to-pdf-in-python-using-aspose-words/)
 Aspose.Words for Python を使って DOCX ファイルを PDF に変換する手順を詳しく解説します。
 
-### [Word から PDF にエクスポートし、アクセシブル PDF/UA を生成する方法 – 完全 Python ガイド](./how-to-export-word-to-pdf-and-generate-an-accessible-pdf-ua/)
 Aspose.Words for Python を使用して、Word 文書を PDF に変換し、アクセシビリティ対応の PDF/UA を生成する手順を解説します。
 
 ### [Aspose.Words for Python を使用して Word からアクセシブル PDF を作成する方法](./create-accessible-pdf-from-word-with-aspose-words-for-python/)

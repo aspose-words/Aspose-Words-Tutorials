@@ -283,7 +283,6 @@ Leer hoe je docx‑bestanden opslaat als txt‑bestanden met Aspose.Words voor P
 ### [Docx converteren naar markdown en exporteren naar PDF met Aspose.Words](./convert-docx-to-markdown-and-export-to-pdf-with-aspose-words/)
 Leer hoe je docx‑bestanden naar markdown converteert en vervolgens als PDF exporteert met Aspose.Words voor Python.
 
-### [Hoe Word exporteren naar PDF en een toegankelijke PDF/UA genereren](./how-to-export-word-to-pdf-and-generate-an-accessible-pdf-ua/)
 Leer hoe je met Aspose.Words voor Python Word-documenten naar PDF exporteert en toegankelijke PDF/UA‑bestanden maakt.
 
 ### [Hoe DOCX naar PDF te converteren in Python met Aspose.Words](./how-to-convert-docx-to-pdf-in-python-using-aspose-words/)
@@ -355,7 +354,6 @@ Leer hoe je docx‑bestanden opslaat als txt‑bestanden met Aspose.Words voor P
 ### [Docx converteren naar markdown en exporteren naar PDF met Aspose.Words](./convert-docx-to-markdown-and-export-to-pdf-with-aspose-words/)
 Leer hoe je docx‑bestanden naar markdown converteert en vervolgens als PDF exporteert met Aspose.Words voor Python.
 
-### [Hoe Word exporteren naar PDF en een toegankelijke PDF/UA genereren](./how-to-export-word-to-pdf-and-generate-an-accessible-pdf-ua/)
 Leer hoe je met Aspose.Words voor Python Word‑documenten naar PDF exporteert en toegankelijke PDF/UA‑bestanden maakt.
 
 ### [Hoe DOCX naar PDF te converteren in Python met Aspose.Words](./how-to-convert-docx-to-pdf-in-python-using-aspose-words/)
@@ -427,7 +425,6 @@ Leer hoe je docx‑bestanden opslaat als txt‑bestanden met Aspose.Words voor P
 ### [Docx converteren naar markdown en exporteren naar PDF met Aspose.Words](./convert-docx-to-markdown-and-export-to-pdf-with-aspose-words/)
 Leer hoe je docx‑bestanden naar markdown converteert en vervolgens als PDF exporteert met Aspose.Words voor Python.
 
-### [Hoe Word exporteren naar PDF en een toegankelijke PDF/UA genereren](./how-to-export-word-to-pdf-and-generate-an-accessible-pdf-ua/)
 Leer hoe je met Aspose.Words voor Python Word‑documenten naar PDF exporteert en toegankelijke PDF/UA‑bestanden maakt.
 
 ### [Hoe DOCX naar PDF te converteren in Python met Aspose.Words](./how-to-convert-docx-to-pdf-in-python-using-aspose-words/)

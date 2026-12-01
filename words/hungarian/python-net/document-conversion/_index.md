@@ -56,7 +56,6 @@ Ismerje meg, hogyan konvertálhatja a DOCX fájlokat PDF formátumba Python és 
 Ismerje meg, hogyan menthet Word dokumentumokat PDF formátumba Python és Aspose.Words használatával.
 ### [Hozzon létre akadálymentes PDF-et Word-ből Python segítségével – Lépésről lépésre útmutató](./create-accessible-pdf-from-word-with-python-step-by-step-gui/)
 Ismerje meg, hogyan hozhat létre akadálymentes PDF-et Word dokumentumokból Python és Aspose.Words használatával.
-### [Hogyan exportáljon Word-et PDF-be, és generáljon akadálymentes PDF/UA-t](./how-to-export-word-to-pdf-and-generate-an-accessible-pdf-ua/)
 Ismerje meg, hogyan exportálhat Word dokumentumot PDF-be, és hozhat létre akadálymentes PDF/UA-t Python és Aspose.Words segítségével.
 ### [Akadálymentes PDF létrehozása Word-ből az Aspose.Words for Python segítségével](./create-accessible-pdf-from-word-with-aspose-words-for-python/)
 Ismerje meg, hogyan hozhat létre akadálymentes PDF-et Word dokumentumokból az Aspose.Words for Python használatával.

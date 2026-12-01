@@ -54,7 +54,6 @@
 Узнайте, как с помощью Aspose.Words сохранить документ DOCX в PDF пошагово.
 ### [Создание доступного PDF из Word с Python – пошаговое руководство](./create-accessible-pdf-from-word-with-python-step-by-step-gui/)
 Узнайте, как с помощью Aspose.Words для Python создать PDF, соответствующий стандартам доступности, из документов Word.
-### [Как экспортировать Word в PDF и создать доступный PDF/UA](./how-to-export-word-to-pdf-and-generate-an-accessible-pdf-ua/)
 Узнайте, как с помощью Aspose.Words для Python экспортировать документы Word в PDF и обеспечить их соответствие требованиям доступности PDF/UA.
 ### [Как экспортировать Word в PDF с соответствием PDF/UA в Python](./how-to-export-word-to-pdf-with-pdf-ua-compliance-in-python/)
 Узнайте, как с помощью Aspose.Words для Python экспортировать документы Word в PDF, соответствующий стандарту PDF/UA.
