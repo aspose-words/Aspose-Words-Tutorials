@@ -63,7 +63,6 @@
 - [สร้าง PDF ที่เข้าถึงได้จาก Word ด้วย Aspose – คู่มือทีละขั้นตอน](./create-accessible-pdf-from-word-with-aspose-step-by-step-gui/) | เรียนรู้วิธีสร้างไฟล์ PDF ที่เข้าถึงได้จากเอกสาร Word ด้วย Aspose ตามขั้นตอนที่อธิบายอย่างละเอียด |
 - [วิธีสร้าง PDF จาก Word ด้วย C# – คู่มือฉบับสมบูรณ์](./how-to-create-pdf-from-word-in-c-complete-guide/) | เรียนรู้ขั้นตอนการแปลงไฟล์ Word เป็น PDF ด้วย C# อย่างละเอียดโดยใช้ Aspose.Words สำหรับ .NET
 - [บันทึก Word เป็น PDF ใน C# – คู่มือเต็มสำหรับแปลง DOCX เป็น PDF พร้อมการส่งออกรูปทรง](./save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/) | เรียนรู้วิธีบันทึกไฟล์ Word เป็น PDF ใน C# พร้อมการส่งออกรูปทรงอย่างละเอียดด้วย Aspose.Words
-- [สร้าง PDF ที่เข้าถึงได้จาก Word – คู่มือทีละขั้นตอน](./create-accessible-pdf-from-word-step-by-step-guide/) | เรียนรู้วิธีสร้าง PDF ที่เข้าถึงได้จากไฟล์ Word ด้วยขั้นตอนละเอียดโดยใช้ Aspose.Words สำหรับ .NET |
 - [บันทึก DOCX เป็น PDF ใน C# – คู่มือ Aspose.Words ฉบับสมบูรณ์](./save-docx-as-pdf-in-c-complete-aspose-words-guide/) | เรียนรู้วิธีบันทึกไฟล์ DOCX เป็น PDF ด้วย C# โดยใช้ Aspose.Words อย่างละเอียดในคู่มือฉบับสมบูรณ์
 - [วิธีตั้งค่าตัวเลือก PDF ใน C# – แปลง Word เป็น PDF](./how-to-set-pdf-options-in-c-convert-word-to-pdf/) | เรียนรู้วิธีตั้งค่าตัวเลือก PDF ใน C# เพื่อแปลงไฟล์ Word เป็น PDF ด้วย Aspose.Words สำหรับ .NET
 - [วิธีส่งออก PDF จาก Word ด้วย Aspose – คู่มือเต็มขั้นตอน](./how-to-export-pdf-from-word-with-aspose-full-step-by-step-gu/) | เรียนรู้วิธีส่งออกไฟล์ PDF จากเอกสาร Word ด้วย Aspose อย่างละเอียดตามขั้นตอนครบถ้วน
