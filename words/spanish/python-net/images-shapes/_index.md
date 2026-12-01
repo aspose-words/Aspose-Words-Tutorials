@@ -31,7 +31,6 @@ Aprenda a analizar tipos de medios, cifrar archivos y validar firmas digitales c
 ### [Cómo agregar sombra en C# – Guía completa de programación](./how-to-add-shadow-in-c-complete-programming-guide/)
 Aprenda a aplicar sombras a objetos en documentos con Aspose.Words y C# paso a paso.
 
-### [Agregar rectángulo a PDF con Aspose.Words – Guía paso a paso](./add-rectangle-to-pdf-with-aspose-words-step-by-step-guide/)
 Aprenda a insertar un rectángulo en documentos PDF usando Aspose.Words con una guía detallada paso a paso.
 ### [Crear forma rectangular en Python – Guía completa de Aspose.Words](./create-rectangle-shape-in-python-complete-aspose-words-guide/)
 Aprenda a crear y personalizar una forma rectangular en documentos Word con Aspose.Words para Python.
