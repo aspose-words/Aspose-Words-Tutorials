@@ -229,7 +229,6 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [Create New Word Document](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Insert Text Input Form Field In Word Document](/words/english/net/add-content-using-documentbuilder/insert-text-input-form-field/)
-- [Create Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-documentbuilder/insert-paragraph/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

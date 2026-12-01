@@ -42,7 +42,6 @@
 | [在Word文档中插入目录](./insert-table-of-contents/) 了解如何使用 Aspose.Words for .NET 在 Word 中插入目录。按照我们的分步指南，实现无缝文档导航。|
 | [在 Word 文档中插入内嵌图像](./insert-inline-image/) 了解如何使用 Aspose.Words for .NET 将内联图像插入 Word 文档。包含代码示例和常见问题解答的分步指南。|
 | [在Word文档中插入浮动图像](./insert-floating-image/) 学习如何使用 Aspose.Words for .NET 在 Word 文档中插入浮动图像，本指南详尽，助您提升文档质量。|
-| [在 Word 文档中插入段落](./insert-paragraph/) 了解如何使用 Aspose.Words for .NET 在 Word 文档中插入段落。遵循我们详细的教程，实现无缝文档操作。|
 | [在 Word 文档中插入 TCField](./insert-tcfield/) | 了解如何使用 Aspose.Words for .NET 在 Word 文档中插入 TC 字段。按照我们的分步指南，实现无缝文档自动化。|
 | [Word 文档中的光标位置](./cursor-position/) 学习如何使用 Aspose.Words for .NET 管理 Word 文档中的光标位置，本指南详细分步说明。非常适合 .NET 开发人员。|
 | [在 Word 文档中移动到文档开头和结尾](./move-to-document-start-end/) 学习如何使用 Aspose.Words for .NET 将光标移动到 Word 文档的开头和结尾。本指南包含分步说明和示例。|

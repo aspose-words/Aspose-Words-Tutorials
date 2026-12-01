@@ -228,7 +228,6 @@ Document saved to C:\YourProject\bin\Debug\net6.0\output.docx
 
 - [新しい Word ドキュメントの作成](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Word ドキュメントにテキスト入力フォームフィールドを挿入](/words/english/net/add-content-using-documentbuilder/insert-text-input-form-field/)
-- [Aspose.Words for .NET を使用した Word ドキュメントの作成](/words/english/net/add-content-using-documentbuilder/insert-paragraph/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

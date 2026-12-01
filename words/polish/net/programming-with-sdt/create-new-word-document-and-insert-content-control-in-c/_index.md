@@ -229,7 +229,6 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 
 - [Utwórz nowy dokument Word](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Wstaw pole formularza tekstowego w dokumencie Word](/words/english/net/add-content-using-documentbuilder/insert-text-input-form-field/)
-- [Utwórz dokument Word za pomocą Aspose.Words for .NET](/words/english/net/add-content-using-documentbuilder/insert-paragraph/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

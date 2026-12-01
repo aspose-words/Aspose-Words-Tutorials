@@ -227,7 +227,6 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 
 - [Buat Dokumen Word Baru](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Sisipkan Formulir Input Teks di Dokumen Word](/words/english/net/add-content-using-documentbuilder/insert-text-input-form-field/)
-- [Buat Dokumen Word dengan Aspose.Words untuk .NET](/words/english/net/add-content-using-documentbuilder/insert-paragraph/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

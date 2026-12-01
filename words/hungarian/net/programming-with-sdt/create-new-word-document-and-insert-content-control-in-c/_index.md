@@ -228,7 +228,6 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 
 - [Új Word dokumentum létrehozása](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Szöveges bemeneti űrlapmező beszúrása Word dokumentumban](/words/english/net/add-content-using-documentbuilder/insert-text-input-form-field/)
-- [Word dokumentum létrehozása Aspose.Words for .NET használatával](/words/english/net/add-content-using-documentbuilder/insert-paragraph/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

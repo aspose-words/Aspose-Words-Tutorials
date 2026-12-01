@@ -228,7 +228,6 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 
 - [Crea nuovo documento Word](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Inserisci campo modulo di input testo in documento Word](/words/english/net/add-content-using-documentbuilder/insert-text-input-form-field/)
-- [Crea documento Word con Aspose.Words per .NET](/words/english/net/add-content-using-documentbuilder/insert-paragraph/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

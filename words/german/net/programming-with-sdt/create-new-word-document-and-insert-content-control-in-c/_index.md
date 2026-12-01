@@ -228,7 +228,6 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 
 - [Neues Word-Dokument erstellen](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Text‑Eingabe‑Formularfeld in Word-Dokument einfügen](/words/english/net/add-content-using-documentbuilder/insert-text-input-form-field/)
-- [Word-Dokument mit Aspose.Words für .NET erstellen](/words/english/net/add-content-using-documentbuilder/insert-paragraph/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

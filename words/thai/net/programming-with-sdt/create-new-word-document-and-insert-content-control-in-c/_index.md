@@ -228,7 +228,6 @@ Document saved to C:\YourProject\bin\Debug\net6.0\output.docx
 
 - [สร้างเอกสาร Word ใหม่](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [แทรกฟิลด์ฟอร์มข้อความในเอกสาร Word](/words/english/net/add-content-using-documentbuilder/insert-text-input-form-field/)
-- [สร้างเอกสาร Word ด้วย Aspose.Words for .NET](/words/english/net/add-content-using-documentbuilder/insert-paragraph/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

@@ -230,7 +230,6 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 
 - [Yeni Word Belgesi Oluştur](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Word Belgesine Metin Girişi Form Alanı Ekle](/words/english/net/add-content-using-documentbuilder/insert-text-input-form-field/)
-- [Aspose.Words for .NET ile Word Belgesi Oluştur](/words/english/net/add-content-using-documentbuilder/insert-paragraph/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

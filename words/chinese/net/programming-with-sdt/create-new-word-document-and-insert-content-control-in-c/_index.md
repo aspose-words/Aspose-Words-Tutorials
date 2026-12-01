@@ -226,7 +226,6 @@ Document saved to C:\YourProject\bin\Debug\net6.0\output.docx
 
 - [创建新 Word 文档](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [在 Word 文档中插入文本输入表单字段](/words/english/net/add-content-using-documentbuilder/insert-text-input-form-field/)
-- [使用 Aspose.Words for .NET 创建 Word 文档](/words/english/net/add-content-using-documentbuilder/insert-paragraph/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

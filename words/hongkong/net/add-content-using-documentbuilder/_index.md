@@ -42,7 +42,6 @@
 | [在Word文檔中插入目錄](./insert-table-of-contents/) |了解如何使用 Aspose.Words for .NET 在 Word 中插入目錄。請按照我們的逐步指南實現無縫文件導航。 |
 | [在 Word 文件中插入內嵌影像](./insert-inline-image/) |了解如何使用 Aspose.Words for .NET 將內嵌影像插入 Word 文件。包含程式碼範例和常見問題的逐步指南。 |
 | [在Word文件中插入浮動影像](./insert-floating-image/) |透過本詳細的逐步指南了解如何使用 Aspose.Words for .NET 在 Word 文件中插入浮動圖像。非常適合增強您的文件。 |
-| [在 Word 文件中插入段落](./insert-paragraph/) |了解如何使用 Aspose.Words for .NET 在 Word 文件中插入段落。按照我們的詳細教程，實現無縫文件操作。 |
 | [在 Word 文件中插入 TCField](./insert-tcfield/) |了解如何使用 Aspose.Words for .NET 在 Word 文件中插入 TC 欄位。按照我們的逐步指南實現無縫文檔自動化。 |
 | [Word 文件中的遊標位置](./cursor-position/) |透過本詳細的逐步指南了解如何使用 Aspose.Words for .NET 管理 Word 文件中的遊標位置。非常適合 .NET 開發人員。 |
 | [在 Word 文件中移動到文件開頭和結尾](./move-to-document-start-end/) |了解如何使用 Aspose.Words for .NET 將遊標移至 Word 文件的開頭和結尾。包含逐步說明和範例的綜合指南。 |

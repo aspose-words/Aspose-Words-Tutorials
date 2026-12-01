@@ -228,7 +228,6 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 
 - [Nieuw Word-document maken](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Tekstinvoerveld invoegen in Word-document](/words/english/net/add-content-using-documentbuilder/insert-text-input-form-field/)
-- [Word-document maken met Aspose.Words for .NET](/words/english/net/add-content-using-documentbuilder/insert-paragraph/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
