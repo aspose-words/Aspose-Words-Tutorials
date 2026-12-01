@@ -57,7 +57,7 @@ To start, create a new console project (or add the code to an existing app). The
 dotnet add package Aspose.Words
 ```
 
-> **Pro tip:** Use the latest stable version (as of this writing, 24.9) to benefit from bug fixes and the newest *aspose pdf save options*.
+> **Pro tip:** Use the latest stable version to benefit from bug fixes and the newest *aspose pdf save options*.
 
 ## Step 2: Load the Source DOCX Containing Floating Shapes
 
@@ -143,7 +143,7 @@ To secure the output, add a password:
 pdfOptions.EncryptionDetails = new PdfEncryptionDetails(
     userPassword: "user123",
     ownerPassword: "owner456",
-    permissions: PdfPermissionsFlags.Print);
+    permissions: PdfPermissions.Printing);
 ```
 
 ### Edge Case 3 – Large Documents
@@ -183,7 +183,7 @@ A: Absolutely. Aspose Words supports `.doc`, `.docx`, `.rtf`, and many other f
 A: Omit the `ExportFloatingShapesAsInlineTag` setting, or explicitly set it to `false` (the default). That keeps Aspose Words the original block-level positioning, which may be preferable for complex designs.
 
 **Q: Is there a way to embed the original DOCX inside the PDF?**  
-A: Yes. Use `PdfSaveOptions.EmbeddedFiles.Add(new EmbeddedFile("input.docx", File.ReadAllBytes("input.docx")));` This creates a PDF attachment that users can extract.
+A: Embedding files is not supported by Aspose.Words.
 
 ## Wrap‑Up
 
