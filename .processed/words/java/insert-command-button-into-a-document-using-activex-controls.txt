@@ -1,0 +1,7 @@
+Title: Insert command button into a document using ActiveX controls
+Slug: insert-command-button-into-a-document-using-activex-controls
+Category: document-manipulation
+ProcessedDate: 2026-12-02T03:15:51.322852
+SourceRepo: AI Search API
+Keywords: insert command button, add interactive button, set button text, how to add button, add activex control
+PRNumber: 1257
