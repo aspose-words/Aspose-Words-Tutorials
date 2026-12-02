@@ -1,6 +1,6 @@
 ---
-title: Words Processing with Shapes
-linktitle: Words Processing with Shapes
+title: Manipulate Shapes with Aspose.Words for .NET
+linktitle: Manipulate Shapes with Aspose.Words for .NET
 second_title: Aspose.Words Document Processing API
 description: Explore shape programming in Aspose.Words for .NET. Learn how to manipulate and customize shapes in your Word documents with step-by-step tutorials and sample code in C#.
 weight: 1560
@@ -22,7 +22,23 @@ Through these tutorials, you will learn how to add shapes to your documents, suc
 
 By using Aspose.Words for .NET and following these tutorials, you will be able to master the manipulation of shapes in your Word documents, allowing you to create visually appealing and professional looking documents. Whether you're a beginner or an experienced developer, these tutorials will walk you through the process and help you unlock the full potential of shape manipulation in Aspose.Words for .NET.
 
- ## Tutorials
+```csharp
+// Add a rectangle shape to a Word document using Aspose.Words for .NET
+var doc = new Aspose.Words.Document();
+var shape = new Aspose.Words.Drawing.Shape(doc, Aspose.Words.Drawing.ShapeType.Rectangle);
+shape.Width = 100;
+shape.Height = 50;
+shape.Left = 50;
+shape.Top = 50;
+shape.FillColor = System.Drawing.Color.LightBlue;
+shape.StrokeColor = System.Drawing.Color.DarkBlue;
+shape.StrokeWeight = 2;
+shape.WrapType = Aspose.Words.Drawing.WrapType.Inline;
+doc.FirstSection.Body.AppendChild(shape);
+doc.Save("RectangleShape.docx");
+```
+
+## Tutorials
 | Title | Description |
 | --- | --- |
 | [Add Group Shape](./add-group-shape/) | Learn how to add group shapes to Word documents using Aspose.Words for .NET with this comprehensive, step-by-step tutorial. |

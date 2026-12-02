@@ -17,7 +17,7 @@ lastmod: 2026-11-22
 og_description: How to load docx and translate word document to French with a complete
   C# example. Learn the document translation example that works out‑of‑the‑box.
 og_image_alt: Screenshot showing how to load docx and translate it in a C# IDE
-og_title: How to load docx and translate it to French in C# – step‑by‑step guide
+og_title: How to load docx and translate it to French in C# using GroupDocs.Translation – step‑by‑step guide
 schemas:
 - author: GroupDocs
   dateModified: '2026-11-22'
@@ -30,7 +30,7 @@ tags:
 - document translation
 - GroupDocs
 - multilingual
-title: How to load docx and translate it to French in C#
+title: How to load docx and translate it to French in C# using GroupDocs.Translation
 url: /net/ai-powered-document-processing/how-to-load-docx-and-translate-it-to-french-in-c/
 ---
 
@@ -261,15 +261,13 @@ Open `translated.docx` in Microsoft Word to verify that all English paragraphs h
 
 You now know **how to load docx** files, perform a *translate docx to french* operation, and save the result—all within a clean, production‑ready *document translation example*. By following the steps above you can extend the solution to other languages, handle large documents, and integrate translation into any C#‑based automation pipeline. Happy coding!
 
+## What should you learn next?
 
-## What Should You Learn Next?
+The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-
-The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
-
-- [How to translate docx to French with AI in C#](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)
-- [How to Load DOCX in C# – Complete Guide](/words/english/net/working-with-fonts/how-to-load-docx-in-c-complete-guide/)
-- [How to Rewrite Document in C# – Load, Extract, and Edit DOCX](/words/english/net/add-content-using-document-builder/how-to-rewrite-document-in-c-load-extract-and-edit-docx/)
+- [How to translate docx to French with AI in C#]({{< relref "../how-to-translate-docx-to-french-with-ai-in-c/_index.md" >}})
+- [How to Load DOCX in C# – Complete Guide]({{< relref "../../working-with-fonts/how-to-load-docx-in-c-complete-guide/_index.md" >}})
+- [How to Rewrite Document in C# – Load, Extract, and Edit DOCX]({{< relref "../../add-content-using-document-builder/how-to-rewrite-document-in-c-load-extract-and-edit-docx/_index.md" >}})
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
