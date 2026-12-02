@@ -149,6 +149,9 @@ Pelajari cara membuat dokumen Word kosong dan menambahkan bentuk yang dikelompok
 ### [Buat Bentuk Persegi Panjang dalam Dokumen Word menggunakan Java](./create-rectangle-shape-in-a-word-document-using-java/)
 Pelajari cara membuat bentuk persegi panjang dalam dokumen Word menggunakan Aspose.Words untuk Java.
 
+### [Cara bekerja dengan bentuk khusus di Word menggunakan C#](./how-to-work-with-custom-shapes-word-in-c/)
+Panduan langkah demi langkah untuk menggunakan bentuk khusus di dokumen Word dengan C#.
+
 ## Sumber Daya Tambahan
 
 ### [Buat dokumen Word kosong dengan bentuk elips tersembunyi](./create-a-blank-word-document-with-a-hidden-ellipse-shape/)

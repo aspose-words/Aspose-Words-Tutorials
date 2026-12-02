@@ -125,6 +125,8 @@ Learn how to compare documents in Aspose.Words for Java, a powerful Java library
 Learn how to create a new Word document and add a Structured Document Tag (SDT) using Aspose.Words for Java with clear code examples.
 ### [Formatting Documents in Aspose.Words for Java]({{< relref "formatting-documents" >}})
 Learn the art of formatting documents in Aspose.Words for Java with our comprehensive guide. Explore powerful features and enhance your document processing skills.
+### [Insert command button into a document using ActiveX controls](./insert-command-button-into-a-document-using-activex-controls/)
+
 ### [Joining and Appending Documents in Aspose.Words for Java]({{< relref "joining-and-appending-documents" >}})
 Learn how to join and append documents effortlessly using Aspose.Words for Java. Preserve formatting, manage headers footers, and more.
 ### [Using Document Options and Settings in Aspose.Words for Java]({{< relref "using-document-options-and-settings" >}})

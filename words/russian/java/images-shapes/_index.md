@@ -218,4 +218,4 @@
 
 ### [Как использовать Aspose для вставки изображения и скрытия его в документе Word](./how-to-use-aspose-to-insert-image-and-hide-it-in-a-word-docu/)
 
-Узнайте, как вставить изображение в документ Word и скрыть его с помощью Aspose.Words для Java.
+### [Как работать с пользовательскими фигурами Word в C#](./how-to-work-with-custom-shapes-word-in-c/)

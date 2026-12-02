@@ -103,6 +103,8 @@
 
 ### [Πώς να χρησιμοποιήσετε το Aspose για να εισάγετε εικόνα και να την κρύψετε σε έγγραφο Word](./how-to-use-aspose-to-insert-image-and-hide-it-in-a-word-docu/)
 
+### [Πώς να εργαστείτε με προσαρμοσμένα σχήματα Word σε C#](./how-to-work-with-custom-shapes-word-in-c/)
+
 ## Πρόσθετοι Πόροι
 
 ### [Δημιουργία κενής εγγραφής Word με κρυφό σχήμα έλλειψης](./create-a-blank-word-document-with-a-hidden-ellipse-shape/)

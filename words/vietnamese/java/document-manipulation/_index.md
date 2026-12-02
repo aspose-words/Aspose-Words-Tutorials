@@ -116,13 +116,23 @@ Tối ưu hóa quản lý tài liệu với Aspose.Words for Java. Tìm hiểu c
 ### [Gắn thẻ khả năng truy cập PDF trong Java – Tạo PDF có thể truy cập](./pdf-accessibility-tagging-in-java-generate-accessible-pdfs/)
 Hướng dẫn tạo PDF có khả năng truy cập bằng cách gắn thẻ nội dung trong Aspose.Words cho Java.
 ### [Tạo nút ActiveX docx trong Java – hướng dẫn lập trình đầy đủ](./create-docx-activex-button-in-java-complete-programming-guid/)
-Hướng dẫn chi tiết cách tạo nút ActiveX trong tài liệu docx bằng Aspose.Words for Java.
+Hướng dẫn chi tiết cách tạo nút ActiveX trong tài liệu docx bằng Aspose.Words cho Java.
+### [Chèn nút lệnh vào tài liệu bằng điều khiển ActiveX](./insert-command-button-into-a-document-using-activex-controls/)
+Hướng dẫn chi tiết cách chèn nút lệnh ActiveX vào tài liệu Word bằng Aspose.Words cho Java.
 ### [Tạo tài liệu Word trống và thêm nút ActiveX trong C#](./create-a-blank-word-document-and-add-an-activex-button-in-c/)
 Hướng dẫn tạo tài liệu Word trống và chèn nút ActiveX bằng Aspose.Words cho C#.
 ### [Cách tạo tài liệu Word trong C#](./how-to-create-a-word-document-in-c/)
 Hướng dẫn tạo tài liệu Word trong C# bằng Aspose.Words.
 ### [Tạo nút ActiveX docx trong Java – hướng dẫn lập trình đầy đủ](./create-docx-activex-button-in-java-complete-programming-guid/)
 Hướng dẫn chi tiết cách tạo nút ActiveX trong tài liệu docx bằng Aspose.Words cho Java.
+### [Tạo tài liệu Word trống trong C#](./create-a-blank-word-document-and-add-an-activex-button-in-c/)
+Hướng dẫn tạo tài liệu Word trống và chèn nút ActiveX bằng Aspose.Words cho C#.
+### [Cách tạo tài liệu Word trong C#](./how-to-create-a-word-document-in-c/)
+Hướng dẫn tạo tài liệu Word trong C# bằng Aspose.Words.
+### [Tạo nút ActiveX docx trong Java – hướng dẫn lập trình đầy đủ](./create-docx-activex-button-in-java-complete-programming-guid/)
+Hướng dẫn chi tiết cách tạo nút ActiveX trong tài liệu docx bằng Aspose.Words cho Java.
+### [Tạo tài liệu Word trống và thêm nút ActiveX trong C#](./create-a-blank-word-document-and-add-an-activex-button-in-c/)
+Hướng dẫn tạo tài liệu Word trống và chèn nút ActiveX bằng Aspose.Words cho C#.
 ### [Cách tạo tài liệu Word trong C#](./how-to-create-a-word-document-in-c/)
 Hướng dẫn tạo tài liệu Word trong C# bằng Aspose.Words.
 ### [Tạo tài liệu trống với nút lệnh tương tác trong Word bằng Java](./create-blank-document-with-an-interactive-command-button-in/)

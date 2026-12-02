@@ -177,6 +177,9 @@ Java kullanarak programlı bir şekilde Word belgesine şekil eklemeyi öğrenin
 
 ### [C# ile Word'de dikdörtgen şekil oluşturma ve şekilleri gruplama](./how-to-create-rectangle-shape-and-group-shapes-in-word-using/)
 
+### [C#'ta Özel Şekillerle Word'de Nasıl Çalışılır](./how-to-work-with-custom-shapes-word-in-c/)
+C# kullanarak Word belgelerinde özel şekiller oluşturma ve yönetme adımları.
+
 ## Ek Kaynaklar
 
 ### [Gizli elips şekliyle boş bir Word belgesi oluşturma](./create-a-blank-word-document-with-a-hidden-ellipse-shape/)

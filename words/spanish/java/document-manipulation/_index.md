@@ -125,6 +125,8 @@ Aprenda a crear un documento Word vacío y añadir un botón ActiveX usando C# y
 Aprenda a generar documentos Word desde cero en Java usando Aspose.Words con ejemplos de código paso a paso.
 ### [Crear documento en blanco con un botón de comando interactivo en Word usando Java](./create-blank-document-with-an-interactive-command-button-in/)
 Cree un documento en blanco con un botón de comando interactivo en Word mediante Java.
+### [Insertar botón de comando en un documento usando controles ActiveX](./insert-command-button-into-a-document-using-activex-controls/)
+Insertar un botón de comando en un documento Word mediante controles ActiveX con Aspose.Words para Java.
 ### [Editar documento Word programáticamente y agregar un botón de comando](./edit-word-document-programmatically-and-add-a-command-button/)
 Aprenda a editar programáticamente un documento Word y añadir un botón de comando usando Aspose.Words para Java.
 ### [Cómo crear un documento Word programáticamente con Aspose.Words](./how-to-create-word-document-programmatically-with-aspose-wor/)

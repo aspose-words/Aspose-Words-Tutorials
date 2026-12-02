@@ -173,6 +173,8 @@ Aspose.Words Java 程式碼教程
 
 示範如何在 Word 文檔中插入圖像並將其隱藏，以實現靈活的內容呈現。
 
+### [如何在 C# 中使用自訂形狀於 Word](./how-to-work-with-custom-shapes-word-in-c/)
+
 ## 其他資源
 
 ### [建立帶隱藏橢圓形的空白 Word 文件](./create-a-blank-word-document-with-a-hidden-ellipse-shape/)

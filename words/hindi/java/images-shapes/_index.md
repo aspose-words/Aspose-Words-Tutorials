@@ -133,6 +133,8 @@ C# में Aspose.Words का उपयोग करके आकृति �
 
 ### [C# का उपयोग करके Word में आयताकार आकार बनाना और आकृतियों को समूहित करना](./how-to-create-rectangle-shape-and-group-shapes-in-word-using/)
 
+### [C# में कस्टम आकृतियों के साथ Word कैसे काम करें](./how-to-work-with-custom-shapes-word-in-c/)
+
 ## अतिरिक्त संसाधन
 
 - [जावा दस्तावेज़ीकरण के लिए Aspose.Words](https://reference.aspose.com/words/java/)

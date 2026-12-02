@@ -161,6 +161,8 @@ JavaでActiveXのCommandButtonを文書に挿入する方法を学びます。
 
 ### [Aspose を使用して画像を挿入し、Word 文書で非表示にする方法](./how-to-use-aspose-to-insert-image-and-hide-it-in-a-word-docu/)
 
+### [C# でカスタムシェイプを使用する方法](./how-to-work-with-custom-shapes-word-in-c/)
+
 ## 追加リソース
 
 ### [隠し楕円形を持つ空白のWord文書を作成する](./create-a-blank-word-document-with-a-hidden-ellipse-shape/)

@@ -170,6 +170,8 @@ Hướng dẫn tạo biểu đồ donut trong tài liệu Word bằng Aspose.Wor
 ### [Cách tạo biểu đồ donut và chèn biểu đồ tròn](./how-to-create-a-doughnut-chart-and-insert-a-pie-chart/)
 Hướng dẫn tạo biểu đồ donut và chèn biểu đồ tròn trong tài liệu Word bằng Aspose.Words cho Java.
 
+### [Cách làm việc với các hình dạng tùy chỉnh trong Word bằng C#](./how-to-work-with-custom-shapes-word-in-c/)
+
 ## Tài nguyên bổ sung
 
 ### [Tạo tài liệu Word trống có hình ellipse ẩn](./create-a-blank-word-document-with-a-hidden-ellipse-shape/)

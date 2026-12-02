@@ -58,6 +58,8 @@ Aspose.Words for Java 是一款功能强大且用途广泛的 API，允许开发
 ## 文档操作教程
 ### [在 Aspose.Words for Java 中创建 docx ActiveX 按钮 – 完整编程指南](./create-docx-activex-button-in-java-complete-programming-guid/)
 完整指南展示如何在 Java 中使用 Aspose.Words 创建带有 ActiveX 按钮的 docx 文档。
+### [在文档中使用 ActiveX 控件插入命令按钮](./insert-command-button-into-a-document-using-activex-controls/)
+展示如何在文档中通过 ActiveX 控件插入命令按钮的完整步骤。
 ### [使用 Aspose.Words 在 Word 文档中添加内容控件](./add-content-control-in-word-document-with-aspose-words/)
 学习如何使用 Aspose.Words 在 Word 文档中添加和管理内容控件。
 ### [如何在 Java 中插入内容控件并设置占位符文本](./how-to-insert-content-control-set-placeholder-text-word-in-j/)
@@ -92,7 +94,6 @@ Aspose.Words for Java 是一款功能强大且用途广泛的 API，允许开发
 使用 Aspose.Words for Java 创建空白的 Word 文档，快速入门示例。
 
 ### [以编程方式编辑 Word 文档并添加命令按钮](./edit-word-document-programmatically-and-add-a-command-button/)
-学习如何使用 Aspose.Words for Java 编程编辑 Word 文档并插入命令按钮。
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -163,6 +163,7 @@ Naučte se, jak programově vytvořit prázdný dokument Word a vložit do něj 
 
 ### [Jak vytvořit prstencový graf v dokumentu Word pomocí Javy](./how-to-create-doughnut-chart-in-a-word-document-with-java/)
 Naučte se, jak programově vytvořit prstencový graf v dokumentu Word pomocí Aspose.Words pro Javu.
+
 ### [Jak vytvořit prázdný dokument Word a seskupit tvary v Javě](./how-to-create-a-blank-word-document-and-group-shapes-in-java/)
 Naučte se, jak vytvořit prázdný dokument Word a seskupit tvary pomocí Aspose.Words pro Javu.
 
@@ -170,6 +171,9 @@ Naučte se, jak vytvořit prázdný dokument Word a seskupit tvary pomocí Aspos
 Naučte se, jak vložit skrytý obrázek do dokumentu Word v Javě pomocí Aspose.Words.
 
 ### [Jak použít Aspose k vložení obrázku a jeho skrytí v dokumentu Word](./how-to-use-aspose-to-insert-image-and-hide-it-in-a-word-docu/)
+
+### [Jak pracovat s vlastními tvary ve Wordu v C#](./how-to-work-with-custom-shapes-word-in-c/)
+Naučte se, jak pracovat s vlastními tvary ve Wordu pomocí Aspose.Words v C#.
 
 ## Další zdroje
 

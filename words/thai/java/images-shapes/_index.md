@@ -114,43 +114,8 @@
 เรียนรู้วิธีสร้างเอกสาร Word ว่างและจัดกลุ่มรูปร่างโดยใช้ Aspose.Words สำหรับ Java
 
 ### [สร้างเอกสาร Word ใหม่พร้อมรูปภาพที่ซ่อนอยู่ – คู่มือขั้นตอนโดยละเอียด](./create-new-word-document-with-a-hidden-picture-step-by-step/)
-เรียนรู้วิธีสร้างเอกสาร Word พร้อมรูปภาพที่ซ่อนอยู่ในขั้นตอนง่ายๆ
 
-### [วิธีสร้างเอกสารเปล่าและเพิ่มรูปร่างด้วย Aspose.Words ใน C#](./how-to-create-blank-document-and-add-shapes-with-aspose-word/)
-เรียนรู้วิธีสร้างเอกสารเปล่าและเพิ่มรูปร่างใน C# ด้วย Aspose.Words
-
-### [วิธีซ่อนรูปร่างในเอกสาร Word ด้วย Java](./how-to-hide-shape-in-a-word-document-using-java/)
-เรียนรู้วิธีซ่อนรูปร่างในเอกสาร Word โดยใช้ Aspose.Words สำหรับ Java
-
-### [วิธีแทรกภาพลงในไฟล์ docx และซ่อนภาพใน Word ด้วย Java](./how-to-insert-image-into-docx-and-hide-image-in-word-with-ja/)
-เรียนรู้วิธีแทรกภาพในไฟล์ docx และซ่อนภาพในเอกสาร Word โดยใช้ Aspose.Words สำหรับ Java
-### [วิธีจัดกลุ่มรูปร่างใน Word ด้วย Java – คู่มือฉบับสมบูรณ์](./how-to-group-shapes-in-word-with-java-complete-guide/)
-เรียนรู้วิธีจัดกลุ่มรูปร่างในเอกสาร Word ด้วย Aspose.Words สำหรับ Java อย่างละเอียด
-
-### [เพิ่มเงาให้รูปทรงใน Java – คู่มือการเขียนโปรแกรมฉบับสมบูรณ์](./add-shadow-to-shape-in-java-complete-programming-guide/)
-เรียนรู้วิธีเพิ่มเงาให้รูปทรงในเอกสาร Word ด้วย Aspose.Words สำหรับ Java
-### [สร้างเอกสาร Word ว่างพร้อมรูปร่างกลุ่ม – คู่มือ Java](./create-blank-word-document-with-grouped-shape-java-guide/)
-เรียนรู้วิธีสร้างเอกสาร Word เปล่าและเพิ่มรูปร่างกลุ่มโดยใช้ Aspose.Words สำหรับ Java
-
-### [สร้างเอกสาร Word ด้วย Java – แทรกและซ่อนรูปภาพด้วย Aspose.Words](./create-word-document-java-insert-and-hide-images-with-aspose/)
-เรียนรู้วิธีแทรกรูปภาพในเอกสาร Word และซ่อนรูปภาพเหล่านั้นโดยใช้ Aspose.Words สำหรับ Java
-
-### [แทรกแผนภูมิวงกลมใน Java – แยกส่วน, หมุนและไฮไลท์สไลซ์](./insert-pie-chart-in-java-explode-rotate-highlight-slices/)
-เรียนรู้วิธีแทรกแผนภูมิวงกลมในเอกสาร Word ด้วย Java พร้อมการแยกส่วน, หมุนและไฮไลท์สไลซ์โดยใช้ Aspose.Words
-
-### [สร้างเอกสาร Word เปล่าพร้อมกลุ่มรูปทรงใน Java](./create-blank-word-document-with-grouped-shapes-in-java/)
-
-### [วิธีแทรกรูปวงรีและสี่เหลี่ยมผืนผ้าในกลุ่มรูปร่างด้วย Aspose.Words](./how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
-
-### [สร้างเอกสาร Word เปล่าและเพิ่มรูปสี่เหลี่ยมผืนผ้า](./create-a-blank-word-document-and-add-a-rectangle-shape/)
-
-### [สร้างเอกสาร Word อย่างโปรแกรมเมติกและเพิ่มรูปทรงใน Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
-
-### [วิธีสร้างแผนภูมิโดนัทและแทรกแผนภูมิวงกลม](./how-to-create-a-doughnut-chart-and-insert-a-pie-chart/)
-
-### [วิธีใช้ Aspose แทรกรูปภาพและซ่อนมันในเอกสาร Word](./how-to-use-aspose-to-insert-image-and-hide-it-in-a-word-docu/)
-
-### [วิธีสร้างรูปสี่เหลี่ยมผืนผ้าและจัดกลุ่มรูปร่างใน Word ด้วย C#](./how-to-create-rectangle-shape-and-group-shapes-in-word-using/)
+### [วิธีทำงานกับรูปทรงกำหนดเองใน Word ด้วย C#](./how-to-work-with-custom-shapes-word-in-c/)
 
 ## แหล่งข้อมูลเพิ่มเติม
 

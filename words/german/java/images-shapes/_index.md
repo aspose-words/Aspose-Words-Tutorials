@@ -160,11 +160,8 @@ Ein Codebeispiel, das zeigt, wie Sie in Aspose.Words für Java ein leeres Dokume
 
 ### [Wie man ein leeres Word-Dokument erstellt und mehrere Formen gruppiert](./how-to-create-blank-word-document-and-group-multiple-shapes/)
 
-### [Word-Dokument programmgesteuert erstellen und eine Form in Java hinzufügen](./create-word-document-programmatically-and-add-a-shape-in-jav/)
-Ein Beispiel, das zeigt, wie man mit Aspose.Words für Java ein Word-Dokument erstellt und programmgesteuert eine Form hinzufügt.
-
-### [Wie man Aspose verwendet, um ein Bild einzufügen und es in einem Word‑Dokument auszublenden](./how-to-use-aspose-to-insert-image-and-hide-it-in-a-word-docu/)
-Erfahren Sie, wie Sie mit Aspose ein Bild in ein Word‑Dokument einfügen und anschließend ausblenden.
+### [Wie man benutzerdefinierte Formen in Word mit C# verwendet](./how-to-work-with-custom-shapes-word-in-c/)
+Ein Leitfaden zum Erstellen und Anpassen benutzerdefinierter Formen in Word-Dokumenten mit C#.
 
 ## Weitere Ressourcen
 
@@ -190,7 +187,7 @@ Erfahren Sie, wie Sie mit Aspose.Words für Java ein Donut-Diagramm in ein Word-
 Erfahren Sie, wie Sie mit Aspose.Words für Java ein leeres Word-Dokument erstellen und mehrere Formen zu einer Gruppe zusammenfassen.
 
 ### [Word-Dokument mit verstecktem Bild in Java mit Aspose.Words erstellen](./create-word-document-with-a-hidden-image-in-java-using-aspos/)
-Erfahren Sie, wie Sie mit Aspose.Words für Java ein Word-Dokument erstellen, das ein verstecktes Bild enthält.
+Erfahren Sie, wie Sie mit Aspose.Words für Java ein Word‑Dokument erstellen, das ein verstecktes Bild enthält.
 
 ## Weitere Ressourcen
 - [Aspose.Words für Java-Dokumentation](https://reference.aspose.com/words/java/)

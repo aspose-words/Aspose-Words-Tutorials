@@ -173,6 +173,8 @@ Aprenda a insertar una imagen oculta en un documento Word mediante Aspose.Words 
 
 ### [How to create rectangle shape and group shapes in Word using C#](./how-to-create-rectangle-shape-and-group-shapes-in-word-using/)
 
+### [Cómo trabajar con formas personalizadas en Word con C#](./how-to-work-with-custom-shapes-word-in-c/)
+
 ## Recursos adicionales
 
 ### [Crear un documento Word en blanco con una forma elíptica oculta](./create-a-blank-word-document-with-a-hidden-ellipse-shape/)

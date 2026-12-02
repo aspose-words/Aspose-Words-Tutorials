@@ -155,6 +155,9 @@ Lär dig hur du snabbt skapar ett tomt Word-dokument i Java med Aspose.Words.
 
 Lär dig hur du sätter taggnamn och lägger till Structured Document Tags i ett Word-dokument med C#.
 
+### [Infoga kommandoknapp i ett dokument med ActiveX-kontroller](./insert-command-button-into-a-document-using-activex-controls/)
+Lär dig hur du lägger till en interaktiv kommandoknapp i ett Word-dokument med ActiveX-kontroller i Java.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 

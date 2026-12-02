@@ -119,6 +119,10 @@ Erstellen Sie ein leeres Word‑Dokument mit einer interaktiven Schaltfläche pe
 
 Erfahren Sie, wie Sie ein Word‑Dokument programmgesteuert bearbeiten und einen Befehlsbutton hinzufügen.
 
+### [ActiveX‑Steuerung: Befehls‑Schaltfläche in ein Dokument einfügen](./insert-command-button-into-a-document-using-activex-controls/)
+
+Erfahren Sie, wie Sie mit ActiveX‑Steuerelementen eine Befehls‑Schaltfläche in ein Word‑Dokument einfügen.
+
 ### [Vergleichen von Dokumenten in Aspose.Words für Java](./comparing-documents/)
 Erfahren Sie, wie Sie Dokumente in Aspose.Words für Java vergleichen, einer leistungsstarken Java‑Bibliothek für effiziente Dokumentanalyse. 
 ### [Formatieren von Dokumenten in Aspose.Words für Java](./formatting-documents/)
