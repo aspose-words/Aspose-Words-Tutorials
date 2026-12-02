@@ -58,6 +58,7 @@
 | [كيفية إنشاء مستند Word فارغ وتجمّع الأشكال في C#](./how-to-create-blank-word-document-and-group-shapes-in-c/) | تعلم كيفية إنشاء مستند Word فارغ وإضافة مجموعة من الأشكال باستخدام Aspose.Words وC#. |
 | [إنشاء مستند Word برمجيًا وتجمّع الأشكال في C#](./create-word-document-programmatically-and-group-shapes-in-c/) | تعلم كيفية إنشاء مستند Word برمجيًا وإضافة مجموعة من الأشكال باستخدام Aspose.Words for .NET وC#. |
 | [إنشاء مستند Word فارغ وإضافة شكل مستطيل](./create-a-blank-word-document-and-add-a-rectangle-shape/) | تعلم كيفية إنشاء مستند Word فارغ وإضافة شكل مستطيل باستخدام Aspose.Words للـ .NET خطوة بخطوة. |
+| [كيفية تجميع الأشكال في Word باستخدام Aspose.Words C#](./how-to-group-shapes-in-word-using-aspose-words-c/) | تعلم كيفية تجميع الأشكال في مستندات Word باستخدام Aspose.Words مع C# خطوة بخطوة. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
