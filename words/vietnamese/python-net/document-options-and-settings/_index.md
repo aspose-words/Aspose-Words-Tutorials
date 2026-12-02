@@ -71,13 +71,13 @@ Tìm hiểu cách phát hiện phông chữ thiếu và tùy chỉnh quá trình
 Hướng dẫn cách bật chế độ khôi phục trong Aspose.Words để sửa chữa và mở lại tài liệu Word bị hỏng.
 ### [Cách khôi phục tệp docx bị hỏng bằng Python](./how-to-recover-corrupted-docx-files-using-python/)
 Hướng dẫn chi tiết cách khôi phục các tệp docx bị hỏng bằng Python.
+### [Cách khôi phục tệp docx bị hỏng trong Python với Aspose.Words](./how-to-recover-corrupted-docx-files-in-python-with-aspose-wo/)
+Hướng dẫn chi tiết cách khôi phục các tệp docx bị hỏng bằng Aspose.Words trong Python, kèm ví dụ mã nguồn.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
-
 
 {{< /blocks/products/pf/main-container >}}
 
 {{< /blocks/products/pf/main-wrap-class >}}
-
 
 {{< blocks/products/products-backtop-button >}}

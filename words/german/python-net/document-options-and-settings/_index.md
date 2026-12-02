@@ -54,7 +54,7 @@ Erfahren Sie, wie Sie Dokumenteigenschaften und Metadaten mit Aspose.Words für 
 ### [PDF barrierefrei machen mit Aspose.Words – Vollständige Schritt‑für‑Schritt‑Anleitung](./make-pdf-accessible-with-aspose-words-complete-step-by-step/)
 Erfahren Sie, wie Sie PDFs mit Aspose.Words barrierefrei gestalten. Schritt‑für‑Schritt‑Anleitung mit Beispielcode.
 ### [Wie man DOCX wiederherstellt – Komplettanleitung mit Aspose.Words](./how-to-recover-docx-complete-guide-with-aspose-words/)
-Erfahren Sie, wie Sie beschädigte DOCX-Dateien mit Aspose.Words wiederherstellen können. Schritt-für-Schritt-Anleitung mit Beispielcode.
+Erfahren Sie, wie Sie beschädigte DOCX-Dateien mit Aspose.Words wiederherstellen können. Schritt‑für‑Schritt‑Anleitung mit Beispielcode.
 ### [Beschädigtes Word-Dokument mit Aspose.Words wiederherstellen – Schritt‑für‑Schritt‑Python‑Anleitung](./recover-corrupted-word-document-with-aspose-words-step-by-st/)
 Erfahren Sie, wie Sie beschädigte Word‑Dateien mit Aspose.Words in Python reparieren. Schritt‑für‑Schritt‑Anleitung mit Codebeispielen.
 
@@ -75,6 +75,9 @@ Erfahren Sie, wie Sie mit dem Aspose Font Warning Handler fehlende Schriftarten 
 Erfahren Sie, wie Sie den Wiederherstellungsmodus aktivieren, um beschädigte Word-Dokumente mit Aspose.Words für Python zu reparieren.
 
 ### [Wie man beschädigte docx-Dateien mit Python wiederherstellt](./how-to-recover-corrupted-docx-files-using-python/)
+Erfahren Sie, wie Sie beschädigte docx-Dateien mit Python und Aspose.Words wiederherstellen können. Schritt‑für‑Schritt‑Anleitung mit Codebeispielen.
+
+### [Wie man beschädigte docx-Dateien in Python mit Aspose.Words wiederherstellt](./how-to-recover-corrupted-docx-files-in-python-with-aspose-wo/)
 Erfahren Sie, wie Sie beschädigte docx-Dateien mit Python und Aspose.Words wiederherstellen können. Schritt‑für‑Schritt‑Anleitung mit Codebeispielen.
 
 {{< /blocks/products/pf/tutorial-page-section >}}

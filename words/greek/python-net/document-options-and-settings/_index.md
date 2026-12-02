@@ -70,6 +70,8 @@
 Μάθετε πώς να εντοπίζετε ελλείπουσες γραμματοσειρές και να προσαρμόζετε τη φόρτωση εγγράφων με το Aspose Font Warning Handler.
 ### [Ενεργοποίηση λειτουργίας ανάκτησης για την αποκατάσταση ενός κατεστραμμένου εγγράφου Word](./enable-recovery-mode-to-recover-a-corrupted-word-document/)
 Μάθετε πώς να ενεργοποιήσετε τη λειτουργία ανάκτησης για την αποκατάσταση κατεστραμμένων εγγράφων Word με το Aspose.Words.
+### [Πώς να ανακτήσετε κατεστραμμένα αρχεία docx σε Python με το Aspose.Words](./how-to-recover-corrupted-docx-files-in-python-with-aspose-wo/)
+Μάθετε πώς να επαναφέρετε κατεστραμμένα αρχεία docx χρησιμοποιώντας το Aspose.Words σε Python.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

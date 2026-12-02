@@ -105,6 +105,8 @@ Scopri come salvare documenti Word in PDF includendo i tag delle forme usando As
 Impara a riparare file DOCX danneggiati e convertirli sia in Markdown che in PDF con Aspose.Words per Python.
 ### [Converti le equazioni Word in LaTeX – Salva come .md](./convert-word-equations-to-latex-save-as-md/)
 Scopri come trasformare le equazioni di Word in codice LaTeX e salvarle in file Markdown con Aspose.Words per Python.
+### [Export Word equations to LaTeX using Python](./export-word-equations-to-latex-using-python/)
+Scopri come esportare le equazioni da documenti Word in formato LaTeX usando Aspose.Words per Python.
 
 ### [Converti DOCX in TXT ed esporta le equazioni da Word come LaTeX – Guida completa](./convert-docx-to-txt-and-export-equations-from-word-as-latex/)
 Scopri come trasformare file DOCX in TXT e convertire le equazioni Word in LaTeX con Aspose.Words per Python.
@@ -172,7 +174,7 @@ Scopri come trasformare file DOCX in PDF rapidamente con Aspose.Words per Python
 ### [Salva Word come Markdown, esporta equazioni in LaTeX – Guida Python](./save-word-as-markdown-export-equations-to-latex-python/)
 Impara a salvare documenti Word in Markdown e a esportare le equazioni in LaTeX usando Aspose.Words per Python.
 
-### [Esporta le equazioni di Word in LaTeX con Aspose.Words – guida passo‑step](./export-word-equations-latex-with-aspose-words-step-by-step-g/)
+### [Esporta le equazioni di Word in LaTeX – guida passo‑step](./export-word-equations-latex-with-aspose-words-step-by-step-g/)
 Scopri come esportare le equazioni da documenti Word a LaTeX usando Aspose.Words per Python, con istruzioni dettagliate passo‑step.
 
 ### [Esporta DOCX in PDF – genera PDF accessibile](./export-docx-to-pdf-generate-accessible-pdf/)
@@ -298,6 +300,9 @@ Scopri come trasformare file DOCX in Markdown usando Aspose.Words per Python con
 
 ### [Come convertire docx in txt ed esportare le equazioni in LaTeX](./how-to-convert-docx-to-txt-and-export-equations-as-latex/)
 Impara a convertire file DOCX in TXT ed esportare le equazioni in LaTeX con Aspose.Words per Python.
+
+### [Come convertire docx in pdf con accessibilità usando Python](./how-to-convert-docx-to-pdf-with-accessibility-using-python/)
+Scopri come convertire file DOCX in PDF mantenendo l'accessibilità con Aspose.Words per Python.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

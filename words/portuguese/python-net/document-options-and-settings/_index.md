@@ -71,6 +71,8 @@ Aprenda a restaurar arquivos DOCX corrompidos usando Python puro, com instruçõ
 Aprenda a detectar fontes ausentes e personalizar o carregamento de documentos com o manipulador de avisos de fonte do Aspose.Words. Guia passo a passo.
 ### [Habilitar modo de recuperação para restaurar um documento Word corrompido](./enable-recovery-mode-to-recover-a-corrupted-word-document/)
 Aprenda a habilitar o modo de recuperação para restaurar documentos Word corrompidos usando Aspose.Words para Python. Guia passo a passo com código-fonte.
+### [Como recuperar arquivos docx corrompidos em Python com Aspose.Words](./how-to-recover-corrupted-docx-files-in-python-with-aspose-wo/)
+Aprenda a restaurar arquivos DOCX corrompidos usando Aspose.Words para Python. Guia passo a passo com exemplos de código.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

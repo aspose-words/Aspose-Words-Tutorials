@@ -124,10 +124,14 @@ Lär dig hur du konverterar docx-filer till markdown med Aspose.Words för Pytho
 Lär dig hur du enkelt konverterar DOCX-filer till PDF med Aspose.Words för Python. Steg‑för‑steg‑instruktioner och kodexempel.
 ### [Spara Word som Markdown, exportera ekvationer till LaTeX – Python](./save-word-as-markdown-export-equations-to-latex-python/)
 Lär dig hur du sparar Word-dokument som Markdown och exporterar ekvationer till LaTeX med Aspose.Words för Python.
-### [Exportera Word‑ekvationer till LaTeX med Aspose.Words – steg‑för‑steg‑guide](./export-word-equations-latex-with-aspose-words-step-by-step-g/)
-Lär dig hur du exporterar ekvationer från Word till LaTeX med Aspose.Words i en detaljerad steg‑för‑steg‑guide.
+### [Exportera Word‑ekvationer till LaTeX med Python](./export-word-equations-to-latex-using-python/)
+Lär dig hur du exporterar Word‑ekvationer till LaTeX med Aspose.Words för Python.
+### [Exportera Word‑ekvationer till LaTeX från Word med Aspose.Words för Python](./export-equations-to-latex-from-word-using-aspose-words-for-p/)
+Lär dig hur du exporterar ekvationer från Word-dokument till LaTeX med Aspose.Words för Python.
 ### [Exportera DOCX till PDF – skapa tillgänglig PDF](./export-docx-to-pdf-generate-accessible-pdf/)
 Lär dig hur du exporterar DOCX-filer till PDF med tillgänglighetsfunktioner med Aspose.Words för Python.
+### [Hur man konverterar docx till pdf med tillgänglighet med Python](./how-to-convert-docx-to-pdf-with-accessibility-using-python/)
+Lär dig hur du konverterar DOCX-filer till PDF med tillgänglighetsfunktioner med Aspose.Words för Python.
 ### [Konvert docx till txt i Python – fullständig guide](./convert-docx-to-txt-in-python-full-guide/)
 Lär dig hur du konverterar DOCX-filer till TXT med Aspose.Words för Python i en komplett guide.
 ### [Spara Word som PDF med Aspose.Words – Python-guide](./save-word-as-pdf-with-aspose-words-python-guide/)

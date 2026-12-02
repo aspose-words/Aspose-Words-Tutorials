@@ -71,6 +71,8 @@ Ismerje meg, hogyan állíthatja helyre a sérült docx fájlokat az Aspose.Word
 Ismerje meg, hogyan kezelheti a hiányzó betűtípusok figyelmeztetéseit, és testreszabhatja a dokumentum betöltését az Aspose.Words for Python segítségével.
 ### [A helyreállítási mód engedélyezése a sérült Word dokumentum helyreállításához](./enable-recovery-mode-to-recover-a-corrupted-word-document/)
 Ismerje meg, hogyan engedélyezheti a helyreállítási módot a sérült Word dokumentumok helyreállításához az Aspose.Words for Python segítségével.
+### [Hogyan állítsuk helyre a sérült docx fájlokat Pythonban az Aspose.Words segítségével](./how-to-recover-corrupted-docx-files-in-python-with-aspose-wo/)
+Tanulja meg, hogyan állíthatja helyre a sérült docx fájlokat Python API-val lépésről lépésre.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

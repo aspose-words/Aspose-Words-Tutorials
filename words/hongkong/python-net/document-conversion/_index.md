@@ -101,7 +101,13 @@
 ### [使用 Aspose.Words for Python 從 Word 建立可存取的 PDF](./create-accessible-pdf-from-word-with-aspose-words-for-python/)
 學習如何使用 Aspose.Words for Python 將 Word 文件轉換為符合可存取性標準的 PDF。
 
+### [使用 Python 匯出 Word 方程式至 LaTeX](./export-word-equations-to-latex-using-python/)
+學習使用 Aspose.Words for Python 將 Word 方程式匯出為 LaTeX 的完整步驟。
+
 ### [將 docx 儲存為 pdf（使用 Aspose.Words）：逐步指南](./save-docx-as-pdf-with-aspose-words-a-step-by-step-guide/)
+
+### [如何使用 Python 將 docx 轉換為具可存取性的 PDF](./how-to-convert-docx-to-pdf-with-accessibility-using-python/)
+學習使用 Aspose.Words for Python 將 docx 檔案轉換為符合可存取性標準的 PDF 的完整步驟。
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

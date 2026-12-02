@@ -64,13 +64,15 @@ Lär dig återställa skadade eller korrupta docx-filer med Aspose.Words för Py
 ### [Aktivera återställningsläge för att öppna ett korrupt Word-dokument](./enable-recovery-mode-to-open-a-corrupted-word-document/)
 Lär dig hur du aktiverar återställningsläget för att öppna och reparera skadade Word-dokument med Aspose.Words för Python.
 ### [Hur du återställer korrupta docx-filer med Aspose.Words i Python](./how-to-recover-corrupted-docx-files-with-aspose-words-in-pyt/)
-Lär dig återställa skadade docx-filer med Aspose.Words i Python. Steg-för-steg-guide med kodexempel.
+Lär dig återställa skadade docx-filer med Aspose.Words i Python. Steg‑för‑steg‑guide med kodexempel.
 ### [Aspose Font-varningshanterare – Upptäck saknade teckensnitt och anpassa dokumentladdning](./aspose-font-warning-handler-detect-missing-fonts-customize-d/)
 Lär dig hur du använder Aspose Font Warning Handler för att identifiera saknade teckensnitt och anpassa hur dokument laddas in.
 ### [Aktivera återställningsläge för att återställa ett skadat Word-dokument](./enable-recovery-mode-to-recover-a-corrupted-word-document/)
-Lär dig hur du aktiverar återställningsläge i Aspose.Words för att reparera korrupta Word-dokument. Steg-för-steg-guide med kodexempel.
+Lär dig hur du aktiverar återställningsläge i Aspose.Words för att reparera korrupta Word-dokument. Steg‑för‑steg‑guide med kodexempel.
 ### [Hur du återställer korrupta docx-filer med Python](./how-to-recover-corrupted-docx-files-using-python/)
 Lär dig återställa skadade docx-filer med Aspose.Words i Python. En detaljerad steg‑för‑steg‑guide med kodexempel.
+### [Hur du återställer korrupta docx-filer i Python med Aspose.Words](./how-to-recover-corrupted-docx-files-in-python-with-aspose-wo/)
+Lär dig återställa skadade docx-filer med Aspose.Words i Python. Steg‑för‑steg‑guide med kodexempel.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

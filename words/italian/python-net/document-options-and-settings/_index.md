@@ -70,6 +70,8 @@ Scopri come gestire gli avvisi di font mancanti e personalizzare il caricamento 
 ### [Abilita la modalità di recupero per ripristinare un documento Word danneggiato](./enable-recovery-mode-to-recover-a-corrupted-word-document/)
 ### [Come recuperare file docx corrotti usando Python](./how-to-recover-corrupted-docx-files-using-python/)
 Scopri come recuperare file DOCX corrotti utilizzando Aspose.Words per Python. Guida passo passo con esempi di codice.
+### [Come recuperare file docx corrotti in Python con Aspose.Words](./how-to-recover-corrupted-docx-files-in-python-with-aspose-wo/)
+Scopri come recuperare file DOCX corrotti con Aspose.Words in Python. Guida passo passo con esempi di codice.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

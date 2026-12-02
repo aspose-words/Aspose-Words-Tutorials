@@ -53,6 +53,9 @@ Aprenda a optimizar la salida SVG con Aspose.Words para Python. Esta guía abarc
     ### [Crear forma de rectángulo en Python – Guía completa para agregar sombras y guardar como PDF](./create-rectangle-shape-in-python-full-guide-to-adding-shadow/)
 Aprenda a crear una forma rectangular, aplicar sombras y exportar el documento como PDF usando Aspose.Words para Python.
 
+### [Crear documento Word en blanco y agregar sombra a una forma en Python](./create-blank-word-document-and-add-shadow-to-shape-in-python/)
+Aprenda a crear un documento Word vacío y aplicar sombra a una forma usando Aspose.Words para Python.
+
 ## Recursos adicionales
 
 - [Documentación de Aspose.Words para Python-net](https://docs.aspose.com/words/python-net/)
