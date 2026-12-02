@@ -55,6 +55,9 @@ Aspose.Words के साथ Word फ़ाइलों को LaTeX फ़ॉ�
 ### [Word को पुनर्प्राप्त करें और LaTeX के साथ Markdown में परिवर्तित करें](./how-to-recover-word-and-convert-to-markdown-with-latex/)
 Word फ़ाइलों को ठीक करके उन्हें LaTeX‑सहायक Markdown में बदलने का चरण‑दर‑स्टेप मार्गदर्शन।
 
+### [Word समीकरणों को LaTeX में निर्यात करें – पायथन का उपयोग करके](./export-word-equations-to-latex-using-python/)
+Word दस्तावेज़ के समीकरणों को LaTeX फ़ॉर्मेट में निर्यात करने के लिए पायथन कोड और चरण‑दर‑स्टेप मार्गदर्शन।
+
 ### [वर्ड से PDF बनाएं – Aspose.Words के साथ पूर्ण पायथन गाइड](./create-pdf-from-word-complete-python-guide-with-aspose-words/)
 Aspose.Words का उपयोग करके पायथन में वर्ड दस्तावेज़ को PDF में बदलने के चरण‑दर‑स्टेप मार्गदर्शन।
 
@@ -117,11 +120,15 @@ DOCX फ़ाइलों को TXT में बदलें और वर्
 
 ### [दोषग्रस्त DOCX को पुनर्प्राप्त करें और Aspose.Words (Python) के साथ PDF में परिवर्तित करें](./recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/)
 दोषग्रस्त DOCX फ़ाइलों को ठीक करें और उन्हें Aspose.Words for Python का उपयोग करके PDF में बदलें। चरण‑दर‑स्टेप मार्गदर्शन।
+
 ### [वर्ड को सुलभ PDF बनाएं – पूर्ण प्रोग्रामिंग गाइड](./create-accessible-pdf-from-word-complete-programming-guide/)
 Aspose.Words का उपयोग करके वर्ड दस्तावेज़ को सुलभ PDF में बदलें। चरण‑बद्ध कोड और सर्वोत्तम प्रथाओं के साथ।
 
 ### [वर्ड को सुलभ PDF बनाएं – Aspose.Words for Python के साथ](./create-accessible-pdf-from-word-with-aspose-words-for-python/)
 Aspose.Words का उपयोग करके पायथन में Word फ़ाइल को सुलभ PDF में बदलें। चरण‑दर‑स्टेप मार्गदर्शन।
+
+### [Python का उपयोग करके docx को PDF में सुलभता के साथ कैसे बदलें](./how-to-convert-docx-to-pdf-with-accessibility-using-python/)
+Aspose.Words के साथ docx को सुलभ PDF में बदलने के चरण‑दर‑स्टेप मार्गदर्शन।
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
@@ -129,4 +136,3 @@ Aspose.Words का उपयोग करके पायथन में Word 
 {{< /blocks/products/pf/main-wrap-class >}}
 
 {{< blocks/products/products-backtop-button >}}
-

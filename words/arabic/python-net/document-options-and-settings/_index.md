@@ -63,13 +63,15 @@
 تعلم طريقة استعادة ملفات docx التالفة باستخدام Aspose.Words للغة بايثون. دليل خطوة بخطوة مع مثال عملي.
 ### [تمكين وضع الاسترداد لفتح مستند Word تالف](./enable-recovery-mode-to-open-a-corrupted-word-document/)
 تعرّف على كيفية تمكين وضع الاسترداد لفتح مستند Word تالف باستخدام Aspose.Words للبايثون. دليل خطوة بخطوة مع الكود المصدري.
-### [كيفية استعادة ملفات docx التالفة باستخدام Aspose.Words في بايثون](./how-to-recover-corrupted-docx-files-with-aspose-words-in-pyt/)
+### [كيفية استعادة ملفات docx التالفة باستخدام Aspose.Words في بايثون](./how-to-recover-corrupted-docx-files-in-pyt/)
 تعلم طريقة استعادة ملفات docx التالفة باستخدام Aspose.Words في بايثون خطوة بخطوة مع مثال عملي.
 ### [معالج تحذير الخطوط في Aspose – اكتشاف الخطوط المفقودة وتخصيص تحميل المستند](./aspose-font-warning-handler-detect-missing-fonts-customize-d/)
 تعلم كيفية التعامل مع تحذيرات الخطوط المفقودة وتخصيص عملية تحميل المستند باستخدام Aspose.Words في بايثون.
 ### [تمكين وضع الاسترداد لاستعادة مستند Word تالف](./enable-recovery-mode-to-recover-a-corrupted-word-document/)
 تعلم كيفية تفعيل وضع الاسترداد لاستعادة مستندات Word التالفة باستخدام Aspose.Words للغة بايثون.
 ### [كيفية استعادة ملفات docx التالفة باستخدام بايثون](./how-to-recover-corrupted-docx-files-using-python/)
+دليل خطوة بخطوة لاستعادة ملفات docx التالفة باستخدام Aspose.Words للغة بايثون.
+### [كيفية استعادة ملفات docx التالفة في بايثون باستخدام Aspose.Words](./how-to-recover-corrupted-docx-files-in-python-with-aspose-wo/)
 دليل خطوة بخطوة لاستعادة ملفات docx التالفة باستخدام Aspose.Words للغة بايثون.
 
 {{< /blocks/products/pf/tutorial-page-section >}}

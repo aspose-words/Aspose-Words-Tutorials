@@ -71,6 +71,8 @@
 学习如何在 Aspose.Words for Python 中启用恢复模式，以修复和恢复损坏的 Word 文档。提供示例代码。
 ### [如何使用 Python 恢复损坏的 docx 文件](./how-to-recover-corrupted-docx-files-using-python/)
 学习使用 Aspose.Words for Python 逐步恢复损坏的 docx 文件，提供完整代码示例。
+### [如何在 Python 中使用 Aspose.Words 恢复损坏的 docx 文件](./how-to-recover-corrupted-docx-files-in-python-with-aspose-wo/)
+学习使用 Aspose.Words for Python 逐步恢复损坏的 docx 文件，提供完整代码示例。
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

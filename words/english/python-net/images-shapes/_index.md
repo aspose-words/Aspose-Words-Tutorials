@@ -82,8 +82,8 @@ Learn how to create a blank Word document and apply shadow effects to shapes usi
 ### [Create Blank Word Document and Add Shadow to Shape – Full Tutorial](./create-blank-word-document-and-add-shadow-to-shape-full-tuto/)
 Learn how to create a blank Word document and add shadow effects to shapes using Aspose.Words for Python-net with detailed code examples.
 
-### [How to create document with a rectangle shape and shadow in Python](./how-to-create-document-with-a-rectangle-shape-and-shadow-in/)
-Learn how to create a Word document with a rectangle shape and shadow using Aspose.Words for Python.
+### [Create blank word document and add shadow to shape in Python](./create-blank-word-document-and-add-shadow-to-shape-in-python/)
+Learn how to create a blank Word document and add shadow to a shape using Aspose.Words for Python-net.
 
 ## Additional Resources
 

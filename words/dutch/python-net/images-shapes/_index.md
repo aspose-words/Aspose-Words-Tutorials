@@ -89,6 +89,9 @@ Volledige gids voor het aanmaken van een leeg Word-document en het toevoegen van
 ### [Hoe een document met een rechthoekvorm en schaduw te maken in Python](./how-to-create-document-with-a-rectangle-shape-and-shadow-in/)
 Leer hoe u een document maakt met een rechthoek en schaduw in Python met Aspose.Words.
 
+### [Leeg Word-document maken en schaduw toevoegen aan vorm in Python](./create-blank-word-document-and-add-shadow-to-shape-in-python/)
+Leer hoe u een nieuw leeg Word-document maakt en een vorm met schaduw toevoegt met Aspose.Words voor Python.
+
 ## Aanvullende bronnen
 
 - [Aspose.Words voor Python-net-documentatie](https://docs.aspose.com/words/python-net/)

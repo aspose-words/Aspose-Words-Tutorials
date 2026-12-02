@@ -38,6 +38,8 @@
 ### [Δημιουργία Κενής Εγγράφου Word και Προσθήκη Σκιάς σε Σχήμα – Πλήρης Οδηγός](./create-blank-word-document-and-add-shadow-to-shape-full-tuto/)
 Μάθετε πώς να δημιουργήσετε ένα κενό έγγραφο Word και να προσθέσετε σκιά σε σχήμα χρησιμοποιώντας Aspose.Words για Python‑net.
 
+### [Δημιουργία κενής εγγράφου Word και προσθήκη σκιάς σε σχήμα με Python](./create-blank-word-document-and-add-shadow-to-shape-in-python/)
+
 Μάθετε πώς να προσθέσετε ένα ορθογώνιο σχήμα σε PDF χρησιμοποιώντας το Aspose.Words για Python‑net, βήμα προς βήμα.
 ### [Δημιουργία σχήματος ορθογωνίου σε Python – Πλήρης Οδηγός για Προσθήκη Σκιών & Αποθήκευση ως PDF](./create-rectangle-shape-in-python-full-guide-to-adding-shadow/)
 Μάθετε πώς να δημιουργήσετε σχήμα ορθογωνίου, να προσθέσετε σκιές και να αποθηκεύσετε το έγγραφο ως PDF χρησιμοποιώντας Aspose.Words για Python-net.
@@ -67,7 +69,7 @@
 ### [Πώς να προσθέσετε σκιά σε σχήμα Word χρησιμοποιώντας Python](./how-to-add-shadow-to-a-word-shape-using-python/)
 Μάθετε πώς να εφαρμόσετε σκιά σε σχήματα Word με χρήση Python και Aspose.Words.
 ### [Πώς να αποθηκεύσετε PNG και να προσθέσετε σκιά σε σχήμα με το Aspose.Words](./how-to-save-png-and-add-shadow-to-shape-with-aspose-words/)
-Μάθετε πώς να αποθηκεύσετε εικόνα PNG και να προσθέσετε σκιά σε σχήμα χρησιμοποιώντας Aspose.Words για Python-net.
+Μάθετε πώς να αποθηκεύσετε εικόνα PNG και να προσθέσετε σκιά σε σχήμα χρησιμοποιώντας Aspose.Words για Python‑net.
 
 ### [Πώς να δημιουργήσετε γράφημα στήλης με Python και Aspose.Words](./how-to-create-column-chart-python-with-aspose-words/)
 Μάθετε πώς να δημιουργήσετε και να προσαρμόσετε γράφημα στήλης σε έγγραφα Word χρησιμοποιώντας Aspose.Words για Python.

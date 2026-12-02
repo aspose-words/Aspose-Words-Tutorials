@@ -72,6 +72,8 @@ Learn how to recover corrupted DOCX files using Python with Aspose.Words. Stepâ€
 Learn how to detect missing fonts and customize document loading using Aspose Font Warning Handler in Python. Step-by-step guide with code examples.
 ### [Enable recovery mode to recover a corrupted Word document](./enable-recovery-mode-to-recover-a-corrupted-word-document/)
 Learn how to enable recovery mode in Aspose.Words for Python to restore corrupted Word documents. Step-by-step guide with code examples.
+### [How to recover corrupted docx files in Python with Aspose.Words](./how-to-recover-corrupted-docx-files-in-python-with-aspose-wo/)
+Learn how to recover corrupted DOCX files using Aspose.Words in Python.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

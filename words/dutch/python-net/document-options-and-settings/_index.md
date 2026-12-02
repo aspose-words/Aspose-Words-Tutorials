@@ -77,6 +77,9 @@ Leer hoe u herstelmodus inschakelt om een beschadigd Word-document te repareren 
 ### [Hoe corrupte docx-bestanden te herstellen met Python](./how-to-recover-corrupted-docx-files-using-python/)
 Leer hoe u corrupte docx-bestanden kunt herstellen met Aspose.Words voor Python. Stapsgewijze handleiding met voorbeeldcode.
 
+### [Hoe corrupte docx-bestanden te herstellen in Python met Aspose.Words](./how-to-recover-corrupted-docx-files-in-python-with-aspose-wo/)
+Leer hoe u corrupte docx-bestanden kunt herstellen met Aspose.Words in Python via een stapsgewijze handleiding.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 

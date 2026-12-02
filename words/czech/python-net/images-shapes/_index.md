@@ -81,12 +81,10 @@ Naučte se, jak pomocí Aspose.Words pro Python vytvořit obdélníkový tvar ve
 Naučte se, jak pomocí Aspose.Words v Pythonu přidat stín do tvarů a vylepšit vizuální vzhled dokumentů.
 ### [Vytvoření prázdného dokumentu Word a přidání stínu k tvaru – Kompletní průvodce v Pythonu](./create-blank-word-document-and-add-shadow-to-shape-full-pyth/)
 Naučte se, jak vytvořit prázdný dokument Word a přidat stín k tvaru pomocí Aspose.Words v Pythonu.
-
 ### [Vytvoření prázdného dokumentu Word a přidání stínu k tvaru – Kompletní průvodce](./create-blank-word-document-and-add-shadow-to-shape-full-tuto/)
 Naučte se, jak vytvořit prázdný dokument Word a přidat stín k tvaru pomocí Aspose.Words.
-
-### [Jak vytvořit dokument s obdélníkovým tvarem a stínem v Pythonu](./how-to-create-document-with-a-rectangle-shape-and-shadow-in/)
-Naučte se, jak v Pythonu pomocí Aspose.Words vytvořit dokument s obdélníkovým tvarem a stínem.
+### [Vytvoření prázdného dokumentu Word a přidání stínu k tvaru v Pythonu](./create-blank-word-document-and-add-shadow-to-shape-in-python/)
+Naučte se, jak v Pythonu pomocí Aspose.Words vytvořit prázdný dokument Word a přidat stín k tvaru.
 
 ## Další zdroje
 

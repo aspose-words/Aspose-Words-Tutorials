@@ -309,12 +309,16 @@ PDF を保存し、DOCX を Markdown に変換する手順を Python で解説�
 ### [docx を txt に変換し、数式を LaTeX にエクスポートする方法](./how-to-convert-docx-to-txt-and-export-equations-as-latex/)
 docx を txt に変換し、数式を LaTeX 形式でエクスポートする手順を詳しく解説します。
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+### [Python で Word の数式を LaTeX にエクスポート](./export-word-equations-to-latex-using-python/)
+Python と Aspose.Words を使用して、Word 文書の数式を LaTeX 形式にエクスポートする手順を解説します。
 
+### [Python を使用したアクセシビリティ対応の docx から pdf への変換方法](./how-to-convert-docx-to-pdf-with-accessibility-using-python/)
+Aspose.Words for Python を使い、docx をアクセシブルな PDF に変換する手順を解説します。
+
+{{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}
 
 {{< /blocks/products/pf/main-wrap-class >}}
-
 
 {{< blocks/products/products-backtop-button >}}

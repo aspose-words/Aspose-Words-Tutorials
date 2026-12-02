@@ -94,6 +94,11 @@ Ismerje meg, hogyan konvertálhat DOCX fájlokat Markdown formátumba az Aspose.
 Ismerje meg, hogyan mentheti a Word dokumentumokat PDF‑be, majd konvertálhatja a DOCX fájlokat Markdown formátumba Python és Aspose.Words segítségével.
 ### [Hogyan konvertálja a docx-et markdown formátumba az Aspose.Words (Python) segítségével](./how-to-convert-docx-to-markdown-with-aspose-words-python/)
 
+### [Hogyan konvertáljon docx-et PDF-be hozzáférhetőséggel Python használatával](./how-to-convert-docx-to-pdf-with-accessibility-using-python/)
+Ismerje meg, hogyan hozhat létre hozzáférhető PDF-et docx fájlokból Python és Aspose.Words segítségével.
+
+### [Word egyenletek exportálása LaTeX-be Python használatával](./export-word-equations-to-latex-using-python/)
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

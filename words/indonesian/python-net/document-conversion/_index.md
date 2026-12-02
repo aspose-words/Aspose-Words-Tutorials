@@ -128,7 +128,11 @@ Pelajari cara mengonversi file DOCX menjadi PDF menggunakan Aspose.Words untuk P
 ### [Simpan Word sebagai Markdown, ekspor persamaan ke LaTeX (Python)](./save-word-as-markdown-export-equations-to-latex-python/)
 Pelajari cara menyimpan dokumen Word menjadi file Markdown dan mengekspor persamaan ke LaTeX menggunakan Aspose.Words untuk Python.
 ### [Ekspor persamaan Word ke LaTeX dengan Aspose.Words – panduan langkah demi langkah](./export-word-equations-latex-with-aspose-words-step-by-step-g/)
-Pelajari cara mengekspor persamaan Word ke format LaTeX menggunakan Aspose.Words dengan panduan langkah demi langkah.
+Pelajari cara mengekspor persamaan Word ke format LaTeX menggunakan Aspose.Words untuk Python secara lengkap.
+### [Ekspor persamaan ke LaTeX dari Word menggunakan Aspose.Words untuk Python](./export-equations-to-latex-from-word-using-aspose-words-for-p/)
+Pelajari cara mengekspor persamaan Word ke format LaTeX menggunakan Aspose.Words untuk Python secara lengkap.
+### [Ekspor persamaan Word ke LaTeX menggunakan Python](./export-word-equations-to-latex-using-python/)
+Pelajari cara mengekspor persamaan dalam dokumen Word menjadi kode LaTeX dengan Aspose.Words untuk Python.
 ### [Ekspor DOCX ke PDF – Hasilkan PDF yang Aksesibel](./export-docx-to-pdf-generate-accessible-pdf/)
 Pelajari cara mengekspor file DOCX ke PDF yang dapat diakses dengan Aspose.Words untuk Python.
 ### [Konversi docx ke txt di Python – panduan lengkap](./convert-docx-to-txt-in-python-full-guide/)
@@ -164,6 +168,8 @@ Pelajari cara mengonversi file docx menjadi txt dan mengekspor persamaan ke LaTe
 ### [Cara mengonversi docx ke markdown dengan Aspose.Words (Python)](./how-to-convert-docx-to-markdown-with-aspose-words-python/)
 
 ### [Cara menyimpan Word sebagai PDF dengan penandaan bentuk di Python](./how-to-save-word-as-pdf-with-shape-tagging-in-python/)
+
+### [Cara Mengonversi DOCX ke PDF dengan Aksesibilitas Menggunakan Python](./how-to-convert-docx-to-pdf-with-accessibility-using-python/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

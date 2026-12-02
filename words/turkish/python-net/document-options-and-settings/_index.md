@@ -70,6 +70,8 @@ Python için Aspose.Words'ü kullanarak eksik yazı tiplerini tespit edin ve bel
 Python için Aspose.Words kullanarak bozulmuş bir Word belgesini kurtarmak için kurtarma modunu nasıl etkinleştireceğinizi öğrenin.
 ### [Python kullanarak bozuk docx dosyalarını kurtarma](./how-to-recover-corrupted-docx-files-using-python/)
 Python ve Aspose.Words ile bozuk docx dosyalarını nasıl kurtaracağınızı adım adım öğrenin.
+### [Python ile Aspose.Words kullanarak bozuk docx dosyalarını kurtarma](./how-to-recover-corrupted-docx-files-in-python-with-aspose-wo/)
+Python ve Aspose.Words ile bozuk docx dosyalarını nasıl kurtaracağınızı adım adım öğrenin.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

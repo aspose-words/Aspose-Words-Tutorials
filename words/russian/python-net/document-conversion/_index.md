@@ -31,6 +31,9 @@
 Освоив преобразование документов с помощью Aspose.Words для Python, разработчики могут упростить свои процессы управления документами. Учебники содержат пошаговые инструкции, примеры кода и практические примеры, позволяющие разработчикам реализовать надежную функциональность преобразования документов в своих приложениях Python. Воспользуйтесь этими учебными пособиями, чтобы использовать весь потенциал Aspose.Words для бесшовного преобразования документов и управления ими.
 
 ## Учебники по преобразованию документов Python
+### [How to convert docx to pdf with accessibility using Python](./how-to-convert-docx-to-pdf-with-accessibility-using-python/)
+
+
 ### [How to convert docx to txt and export equations as LaTeX](./how-to-convert-docx-to-txt-and-export-equations-as-latex/)
 
 
@@ -232,6 +235,8 @@
 ### [Как сохранить Word как PDF с тегированием фигур в Python](./how-to-save-word-as-pdf-with-shape-tagging-in-python/)
 
 ### [Создать доступный PDF из Word с помощью Aspose.Words для Python](./create-accessible-pdf-from-word-with-aspose-words-for-python/)
+
+### [Экспорт уравнений Word в LaTeX с помощью Python](./export-word-equations-to-latex-using-python/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

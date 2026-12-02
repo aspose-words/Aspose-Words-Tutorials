@@ -56,7 +56,13 @@ Dowiedz się, jak przy użyciu Aspose.Words for Python wyeksportować dokument W
 
 ### [Jak wyeksportować Word do PDF i wygenerować dostępny PDF/UA](./how-to-export-word-to-pdf-and-generate-an-accessible-pdf-ua/)
 Dowiedz się, jak przy użyciu Aspose.Words for Python wyeksportować dokument Word do PDF oraz stworzyć dostępny PDF/UA.
+
+### [Jak przekonwertować docx do pdf z dostępnością przy użyciu Pythona](./how-to-convert-docx-to-pdf-with-accessibility-using-python/)
+
 ### [Jak wyeksportować LaTeX z Worda i przekonwertować DOCX na Markdown](./how-to-export-latex-from-word-and-convert-docx-to-markdown/)
+Dowiedz się, jak przy użyciu Aspose.Words for Python wyeksportować dokument Word do LaTeX i przekonwertować go na Markdown.
+
+### [Jak wyeksportować LaTeX z Worda – konwertuj DOCX na Markdown](./how-to-export-latex-from-word-convert-docx-to-markdown/)
 Dowiedz się, jak przy użyciu Aspose.Words for Python wyeksportować dokument Word do LaTeX i przekonwertować go na Markdown.
 
 ### [Jak wyeksportować LaTeX z dokumentów Word przy użyciu Aspose.Words](./how-to-export-latex-from-word-documents-using-aspose-words/)
@@ -82,6 +88,7 @@ Dowiedz się, jak przy użyciu Aspose.Words for Python utworzyć dostępny PDF z
 
 ### [Zapisz Word jako Markdown – kompletny przewodnik z eksportem PDF/A‑UA](./save-word-as-markdown-complete-guide-with-pdf-a-ua/)
 Dowiedz się, jak przy użyciu Aspose.Words for Python zapisać dokument Word jako Markdown i wyeksportować go do PDF/A‑UA.
+
 ### [Zapisz docx jako Markdown – szybki przewodnik Pythona do eksportu równań do LaTeX](./save-docx-as-markdown-quick-python-guide-to-export-equations/)
 Dowiedz się, jak przy użyciu Aspose.Words for Python zapisać dokument DOCX jako Markdown i wyeksportować równania do LaTeX.
 
@@ -122,7 +129,7 @@ Dowiedz się, jak przy użyciu Aspose.Words for Python odzyskać uszkodzony plik
 Dowiedz się, jak przy użyciu Aspose.Words for Python zapisać plik DOCX jako Markdown z zachowaniem równań LaTeX.
 
 ### [Zapisz Word jako PDF z Aspose.Words – Kompletny przewodnik w Pythonie](./save-word-as-pdf-with-aspose-words-complete-python-guide/)
-Dowiedz się, jak przy użyciu Aspose.Words for Python zapisać dokument Word jako plik PDF.
+Dowiedz się, jak przy użyciem Aspose.Words for Python zapisać dokument Word jako plik PDF.
 
 ### [Utwórz dostępny PDF z Worda – kompletny przewodnik programistyczny](./create-accessible-pdf-from-word-complete-programming-guide/)
 Dowiedz się, jak przy użyciu Aspose.Words for Python wygenerować PDF dostępny zgodnie ze standardami WCAG.
@@ -300,6 +307,8 @@ Dowiedz się, jak przy użyciu Aspose.Words for Python zapisać dokument PDF i p
 ### [Jak zapisać Word jako PDF i przekonwertować DOCX na Markdown](./how-to-save-word-as-pdf-and-convert-docx-to-markdown/)
 
 ### [Utwórz dostępny PDF z Worda przy użyciu Aspose.Words dla Pythona](./create-accessible-pdf-from-word-with-aspose-words-for-python/)
+
+### [Eksport równań Word do LaTeX przy użyciu Pythona](./export-word-equations-to-latex-using-python/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

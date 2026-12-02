@@ -63,7 +63,7 @@ Aprenda a convertir archivos DOCX a PDF en Python con Aspose.Words mediante un p
 Aprenda a generar archivos PDF a partir de documentos Word usando Aspose.Words para Python. Guía paso a paso y ejemplos de código.
 
 ### [Crear PDF accesible desde Word – Guía completa de Python con Aspose.Words](./create-accessible-pdf-from-word-complete-python-guide-with-aspose-words/)
-Aprenda a generar PDFs accesibles desde documentos Word usando Aspose.Words para Python. Guía paso a paso y ejemplos de código.
+Aprenda a generar PDFs accesibles desde documentos Word usando Aspose.Words para Python, cumpliendo normas de accesibilidad.
 
 ### [Crear PDF accesible desde Word con Aspose.Words para Python](./create-accessible-pdf-from-word-with-aspose-words-for-python/)
 Aprenda a generar PDFs accesibles desde documentos Word usando Aspose.Words para Python, cumpliendo normas de accesibilidad.
@@ -168,6 +168,9 @@ Aprenda a generar PDFs accesibles a partir de documentos Word usando Aspose.Word
 ### [Cómo renombrar imágenes al convertir DOCX a Markdown](./how-to-rename-images-when-converting-docx-to-markdown/)
 Aprenda a renombrar imágenes automáticamente al convertir archivos DOCX a Markdown con Aspose.Words para Python.
 
+### [Cómo convertir docx a pdf con accesibilidad usando Python](./how-to-convert-docx-to-pdf-with-accessibility-using-python/)
+Aprenda a convertir archivos DOCX a PDF accesibles con Aspose.Words para Python, cumpliendo normas de accesibilidad.
+
 ### [Guardar como PDF con Aspose.Words – Guía completa de programación](./save-as-pdf-with-aspose-words-complete-programming-guide/)
 Aprenda a guardar documentos como PDF usando Aspose.Words para Python. Guía paso a paso y ejemplos de código.
 
@@ -177,7 +180,7 @@ Aprenda a convertir archivos DOCX a PDF de forma sencilla con Aspose.Words para 
 ### [Exportar ecuaciones de Word a LaTeX – Guía paso a paso](./export-word-equations-latex-with-aspose-words-step-by-step-g/)
 Aprenda a exportar ecuaciones de Word a LaTeX usando Aspose.Words paso a paso.
 
-### [Exportar DOCX a PDF – generar PDF accesible](./export-docx-to-pdf-generate-accessible-pdf/)
+### [Exportar Word a PDF – generar PDF accesible](./export-docx-to-pdf-generate-accessible-pdf/)
 Aprenda a convertir archivos DOCX a PDF accesibles con Aspose.Words para Python, conservando la estructura y cumpliendo normas de accesibilidad.
 ### [Guardar Word como Markdown con Aspose.Words para Python – guía paso a paso](./save-word-as-markdown-with-aspose-words-for-python-step-s/)
 Aprenda a guardar documentos de Word como archivos Markdown usando Aspose.Words para Python. Guía paso a paso y ejemplos de código.
@@ -252,7 +255,7 @@ Aprenda a convertir archivos DOCX a PDF de forma sencilla con Aspose.Words para 
 ### [Exportar ecuaciones de Word a LaTeX – Guía paso a paso](./export-word-equations-latex-with-aspose-words-step-by-step-g/)
 Aprenda a exportar ecuaciones de Word a LaTeX usando Aspose.Words paso a paso.
 
-### [Exportar DOCX a PDF – generar PDF accesible](./export-docx-to-pdf-generate-accessible-pdf/)
+### [Exportar Word a PDF – generar PDF accesible](./export-docx-to-pdf-generate-accessible-pdf/)
 Aprenda a convertir archivos DOCX a PDF accesibles con Aspose.Words para Python, conservando la estructura y cumpliendo normas de accesibilidad.
 ### [Guardar Word como Markdown con Aspose.Words para Python – guía paso a paso](./save-word-as-markdown-with-aspose-words-for-python-step-s/)
 Aprenda a guardar documentos de Word como archivos Markdown usando Aspose.Words para Python. Guía paso a paso y ejemplos de código.
@@ -404,6 +407,9 @@ Aprenda a convertir archivos DOCX a Markdown usando Aspose.Words para Python de 
 ### [Guardar DOCX como PDF con Python – convertir DOCX a PDF y exportar formas](./save-docx-as-pdf-with-python-convert-docx-to-pdf-and-export/)
 
 ### [Cómo convertir docx a txt y exportar ecuaciones como LaTeX](./how-to-convert-docx-to-txt-and-export-equations-as-latex/)
+
+### [Exportar Word ecuaciones a LaTeX usando Python](./export-word-equations-to-latex-using-python/)
+Aprenda a extraer ecuaciones de documentos Word y convertirlas a LaTeX con Aspose.Words para Python.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

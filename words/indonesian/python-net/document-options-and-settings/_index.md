@@ -53,7 +53,7 @@ Pelajari cara memperluas fungsionalitas dokumen dengan ekstensi web menggunakan 
 Pelajari cara membuat PDF yang dapat diakses menggunakan Aspose.Words dalam Python. Panduan langkah demi langkah dengan contoh kode.
 ### [Cara Memulihkan DOCX – Panduan Lengkap dengan Aspose.Words](./how-to-recover-docx-complete-guide-with-aspose-words/)
 Pelajari cara memulihkan file DOCX yang rusak menggunakan Aspose.Words dengan panduan langkah demi langkah lengkap.
-### [Memulihkan Dokumen Word Rusak dengan Aspose.Words – Panduan Langkah demi Langkah Python](./recover-corrupted-word-document-with-aspose-words-step-by-st/)
+### [Memulihkan Dokumen Word Rusak dengan Aspose.Words – Panduan Langkah demi Langkah Python](./recover-corrupted-word-document-with-aspose-words-step-st/)
 Pelajari cara memulihkan dokumen Word yang rusak menggunakan Aspose.Words dalam Python dengan panduan langkah demi langkah.
 ### [Cara Memulihkan File docx di Python – Panduan Langkah demi Langkah](./how-to-recover-docx-files-in-python-step-by-step-guide/)
 Pelajari cara memulihkan file docx yang rusak menggunakan Aspose.Words untuk Python dengan panduan langkah demi langkah.
@@ -70,6 +70,8 @@ Pelajari cara memulihkan file docx yang rusak menggunakan Aspose.Words untuk Pyt
 Pelajari cara menangani peringatan font, mendeteksi font yang hilang, dan menyesuaikan proses pemuatan dokumen dengan Aspose.Words untuk Python.
 ### [Aktifkan mode pemulihan untuk memulihkan dokumen Word yang rusak](./enable-recovery-mode-to-recover-a-corrupted-word-document/)
 Pelajari cara mengaktifkan mode pemulihan di Aspose.Words untuk memperbaiki dokumen Word yang rusak secara otomatis.
+### [Cara Memulihkan File docx Rusak dengan Python menggunakan Aspose.Words](./how-to-recover-corrupted-docx-files-in-python-with-aspose-wo/)
+Pelajari cara memulihkan file docx yang rusak menggunakan Aspose.Words untuk Python dengan panduan langkah demi langkah.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

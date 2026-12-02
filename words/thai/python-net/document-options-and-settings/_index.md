@@ -75,6 +75,8 @@
 เรียนรู้วิธีเปิดโหมดการกู้คืนเพื่อกู้ไฟล์ Word ที่เสียหายโดยใช้ Aspose.Words สำหรับ Python
 ### [วิธีกู้คืนไฟล์ docx ที่เสียหายโดยใช้ Python](./how-to-recover-corrupted-docx-files-using-python/)
 เรียนรู้วิธีกู้คืนไฟล์ docx ที่เสียหายใน Python ด้วยขั้นตอนละเอียดและโค้ดตัวอย่าง
+### [วิธีกู้คืนไฟล์ docx ที่เสียหายใน Python ด้วย Aspose.Words](./how-to-recover-corrupted-docx-files-in-python-with-aspose-wo/)
+เรียนรู้วิธีกู้คืนไฟล์ docx ที่เสียหายใน Python ด้วย Aspose.Words พร้อมขั้นตอนและตัวอย่างโค้ด
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

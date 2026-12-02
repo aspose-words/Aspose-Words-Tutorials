@@ -42,6 +42,9 @@ Aprenda a criar um documento Word vazio e aplicar sombra a formas usando Aspose.
 ### [Criar Documento Word em Branco e Adicionar Sombra a Forma – Tutorial Completo](./create-blank-word-document-and-add-shadow-to-shape-full-tuto/)
 Aprenda a criar um documento Word vazio e aplicar sombra a formas usando Aspose.Words para Python-net, passo a passo.
 
+### [Criar documento Word em branco e adicionar sombra a forma em Python](./create-blank-word-document-and-add-shadow-to-shape-in-python/)
+Aprenda a criar um documento Word vazio e aplicar sombra a formas usando Aspose.Words para Python.
+
 ### [Como adicionar sombra em C# – Guia completo de programação](./how-to-add-shadow-in-c-complete-programming-guide/)
 Aprenda a aplicar sombras a objetos em documentos Word usando Aspose.Words para C# com este guia completo.
 

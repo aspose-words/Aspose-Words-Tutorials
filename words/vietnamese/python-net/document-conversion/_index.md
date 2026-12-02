@@ -56,10 +56,13 @@ Hướng dẫn chi tiết cách nhúng hình ảnh trong quá trình chuyển DO
 Hướng dẫn chi tiết cách nhúng hình ảnh khi chuyển đổi tài liệu DOCX sang Markdown bằng Aspose.Words cho Python.
 
 ### [Cách xuất LaTeX từ Word và chuyển DOCX sang Markdown](./how-to-export-latex-from-word-and-convert-docx-to-markdown/)
-Hướng dẫn chi tiết cách xuất LaTeX từ tài liệu Word và chuyển đổi DOCX sang định dạng Markdown bằng Aspose.Words cho Python.
+Hướng dẫn chi tiết cách xuất LaTeX từ tài liệu Word và chuyển DOCX sang định dạng Markdown bằng Aspose.Words cho Python.
 
 ### [Cách xuất LaTeX từ tài liệu Word bằng Aspose.Words](./how-to-export-latex-from-word-documents-using-aspose-words/)
 Hướng dẫn chi tiết cách xuất LaTeX từ tài liệu Word bằng Aspose.Words cho Python.
+
+### [Xuất các phương trình Word sang LaTeX bằng Python](./export-word-equations-to-latex-using-python/)
+Hướng dẫn chi tiết cách xuất các phương trình Word sang LaTeX bằng Aspose.Words cho Python.
 
 ### [Tạo PDF từ Word – Hướng dẫn Python đầy đủ](./create-pdf-from-word-complete-python-guide-with-aspose-words/)
 Hướng dẫn chi tiết cách chuyển đổi tài liệu Word sang PDF bằng Aspose.Words cho Python, bao gồm các tùy chọn và ví dụ thực tế.
@@ -276,6 +279,7 @@ Hướng dẫn chi tiết cách chuyển đổi tài liệu Word sang PDF bằng
 ### [Tạo PDF có khả năng truy cập từ Word với Aspose.Words cho Python](./create-accessible-pdf-from-word-with-aspose-words-for-python/)
 Hướng dẫn chi tiết cách tạo PDF đáp ứng tiêu chuẩn truy cập từ tài liệu Word bằng Aspose.Words cho Python.
 
+### [Cách chuyển đổi docx sang pdf với khả năng truy cập bằng Python](./how-to-convert-docx-to-pdf-with-accessibility-using-python/)
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}
