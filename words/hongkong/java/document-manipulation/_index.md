@@ -117,6 +117,8 @@ Aspose.Words for Java 是一個功能強大且用途廣泛的 API，可讓開發
 示範如何使用 DocumentBuilder 儲存 docx 檔案，並在內容控制項之後插入文字。
 ### [以程式方式編輯 Word 文件並新增指令按鈕](./edit-word-document-programmatically-and-add-a-command-button/)
 
+### [在文件中使用 ActiveX 控制項插入指令按鈕](./insert-command-button-into-a-document-using-activex-controls/)
+
 ### [在 Aspose.Words for Java 中複製和合併文檔](./cloning-and-combining-documents/)
 了解如何在 Aspose.Words for Java 中複製和合併文件。帶有原始程式碼範例的分步指南。
 
@@ -160,7 +162,7 @@ Aspose.Words for Java 是一個功能強大且用途廣泛的 API，可讓開發
 ### [在 C# 中於 Word 文件插入純文字內容控制](./how-to-insert-plain-text-content-control-in-a-word-document/)
 
 ### [在 C# 中建立空白 Word 文件並加入 ActiveX 按鈕](./create-a-blank-word-document-and-add-an-activex-button-in-c/)
-示範如何在 C# 使用 Aspose.Words 建立空白 Word 文件，並添加可點擊的 ActiveX 按鈕。
+示篕如何在 C# 使用 Aspose.Words 建立空白 Word 文件，並添加可點擊的 ActiveX 按鈕。
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

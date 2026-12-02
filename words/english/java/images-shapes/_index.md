@@ -207,6 +207,9 @@ Learn how to embed a hidden image in a Word document using Aspose.Words for Java
 
 
 
+### [How to work with custom shapes word in C#](./how-to-work-with-custom-shapes-word-in-c/)
+
+
 ### [How to create rectangle shape and group shapes in Word using C#](./how-to-create-rectangle-shape-and-group-shapes-in-word-using/)
 
 

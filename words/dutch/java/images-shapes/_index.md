@@ -162,6 +162,8 @@ Leer hoe u een leeg Word-document maakt en meerdere vormen groept met Aspose.Wor
 
 ### [Hoe Aspose te gebruiken om een afbeelding in te voegen en te verbergen in een Word-document](./how-to-use-aspose-to-insert-image-and-hide-it-in-a-word-docu/)
 
+### [Hoe aangepaste vormen in Word te gebruiken met C#](./how-to-work-with-custom-shapes-word-in-c/)
+
 ## Aanvullende bronnen
 
 ### [Maak een leeg Word-document met een verborgen ellipsvorm](./create-a-blank-word-document-with-a-hidden-ellipse-shape/)

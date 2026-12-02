@@ -144,6 +144,8 @@ Apprenez à modifier un document Word via le code Java et à y insérer un bouto
 ### [Créer un document Word vierge et ajouter un bouton ActiveX en C#](./create-a-blank-word-document-and-add-an-activex-button-in-c/)
 Apprenez à créer un document Word vierge et à y ajouter un bouton ActiveX en C# avec Aspose.Words.
 
+### [Insérer un bouton de commande dans un document à l'aide de contrôles ActiveX](./insert-command-button-into-a-document-using-activex-controls/)
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 

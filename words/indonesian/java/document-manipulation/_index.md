@@ -127,6 +127,9 @@ Pelajari cara menandai PDF untuk aksesibilitas menggunakan Aspose.Words untuk Ja
 ### [Buat tombol ActiveX docx di Java – panduan pemrograman lengkap](./create-docx-activex-button-in-java-complete-programming-guid/)
 Panduan lengkap untuk membuat tombol ActiveX dalam dokumen docx menggunakan Java.
 
+### [Menyisipkan tombol perintah ke dalam dokumen menggunakan kontrol ActiveX](./insert-command-button-into-a-document-using-activex-controls/)
+Pelajari cara menyisipkan tombol perintah ke dalam dokumen Word menggunakan kontrol ActiveX dengan Aspose.Words untuk Java.
+
 ### [Cara membuat dokumen Word di Java dengan Aspose.Words](./how-to-create-a-word-document-in-java-with-aspose-words/)
 Panduan langkah demi langkah untuk membuat dokumen Word menggunakan Aspose.Words di Java. 
 ### [Menambahkan Kontrol Konten dalam Dokumen Word dengan Aspose.Words](./add-content-control-in-word-document-with-aspose-words/)

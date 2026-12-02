@@ -97,7 +97,9 @@ Leer hoe je documenten opsplitst in HTML-pagina's met Aspose.Words voor Java. Vo
 ### [Inhoud toevoegen met DocumentBuilder in Aspose.Words voor Java](./adding-content-using-documentbuilder/)
 Creëer documenten met Aspose.Words voor Java. Een stapsgewijze handleiding voor het toevoegen van tekst, tabellen, afbeeldingen en meer. Maak moeiteloos verbluffende Word-documenten.
 ### [Docx ActiveX-knop maken in Java – volledige programmeergids](./create-docx-activex-button-in-java-complete-programming-guid/)
-Leer hoe u een ActiveX-knop in een DOCX-document toevoegt met Java, stap‑voor‑stapt codevoorbeelden en volledige uitleg.
+Leer hoe u een ActiveX‑knop in een DOCX-document toevoegt met Java, stap‑voor‑stapt codevoorbeelden en volledige uitleg.
+### [ActiveX‑opdrachtknop invoegen in een document](./insert-command-button-into-a-document-using-activex-controls/)
+Leer hoe u een ActiveX‑opdrachtknop in een Word‑document kunt invoegen met Aspose.Words voor Java.
 ### [Word-document programmatically bewerken en een opdrachtknop toevoegen](./edit-word-document-programmatically-and-add-a-command-button/)
 Leer hoe u een Word-document programmatically bewerkt en een opdrachtknop toevoegt met Aspose.Words voor Java.
 ### [Een leeg Word-document maken en een ActiveX-knop toevoegen in C#](./create-a-blank-word-document-and-add-an-activex-button-in-c/)

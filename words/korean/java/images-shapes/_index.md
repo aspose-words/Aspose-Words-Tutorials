@@ -177,6 +177,8 @@ Aspose.Words for Java를 활용해 숨겨진 이미지를 포함한 Word 문서�
 
 ### [C#를 사용하여 Word에서 사각형 도형을 만들고 도형을 그룹화하는 방법](./how-to-create-rectangle-shape-and-group-shapes-in-word-using/)
 
+### [C#에서 사용자 정의 도형으로 Word 작업하기](./how-to-work-with-custom-shapes-word-in-c/)
+
 ## 추가 자료
 
 - [Java 문서용 Aspose.Words](https://reference.aspose.com/words/java/)

@@ -80,8 +80,8 @@ Aspose.Words for Java में दस्तावेज़ श्रेणी �
 Aspose.Words for Java का उपयोग करके Word दस्तावेज़ में कंटेंट कंट्रोल जोड़ने की प्रक्रिया सीखें।
 ### [Java के लिए Aspose.Words में कंटेंट कंट्रोल डालना, प्लेसहोल्डर टेक्स्ट सेट करना](./how-to-insert-content-control-set-placeholder-text-word-in-j/)
 Java में Aspose.Words का उपयोग करके कंटेंट कंट्रोल डालें और प्लेसहोल्डर टेक्स्ट सेट करने का तरीका सीखें।
-### [नया Word दस्तावेज़ बनाएं – संरचित टैग जोड़ने के लिए चरण-दर-चरण गाइड](./create-new-word-document-step-by-step-guide-to-adding-a-stru/)
-Aspose.Words for Java का उपयोग करके नया Word दस्तावेज़ बनाएं और संरचित टैग जोड़ें। चरण-दर-चरण कोड उदाहरण।
+### [नया Word दस्तावेज़ बनाएं – संरचित टैग जोड़ने के लिए चरण-दर-स्टेप गाइड](./create-new-word-document-step-by-step-guide-to-adding-a-stru/)
+Aspose.Words for Java का उपयोग करके नया Word दस्तावेज़ बनाएं और संरचित टैग जोड़ें। चरण-दर-स्टेप कोड उदाहरण।
 ### [Java के लिए Aspose.Words में स्टाइल्स और थीम्स का उपयोग करना](./using-styles-and-themes/)
 Aspose.Words for Java के साथ दस्तावेज़ स्वरूपण को बेहतर बनाने का तरीका जानें। स्रोत कोड उदाहरणों के साथ इस व्यापक गाइड में शैलियों, थीम और बहुत कुछ का अन्वेषण करें।
 ### [Java के लिए Aspose.Words में विषय-सूची तैयार करना](./generating-table-of-contents/)
@@ -113,7 +113,9 @@ Java के लिए Aspose.Words में वेब एक्सटेंश�
 ### [Java में PDF एक्सेसिबिलिटी टैगिंग – सुलभ PDFs बनाना](./pdf-accessibility-tagging-in-java-generate-accessible-pdfs/)
 Java के लिए Aspose.Words के साथ PDF में एक्सेसिबिलिटी टैग जोड़ें और सुलभ PDFs जनरेट करें।
 ### [Java में docx ActiveX बटन बनाना – पूर्ण प्रोग्रामिंग गाइड](./create-docx-activex-button-in-java-complete-programming-guid/)
-Java में docx फ़ाइल में ActiveX बटन जोड़ने की पूरी मार्गदर्शिका।
+Aspose.Words for Java का उपयोग करके docx फ़ाइल में ActiveX बटन जोड़ने की पूरी मार्गदर्शिका।
+### [ActiveX नियंत्रणों का उपयोग करके दस्तावेज़ में कमांड बटन डालना](./insert-command-button-into-a-document-using-activex-controls/)
+ActiveX नियंत्रणों के साथ Word दस्तावेज़ में कमांड बटन जोड़ने की प्रक्रिया सीखें।
 ### [Java में Aspose.Words के साथ Word दस्तावेज़ बनाना](./how-to-create-a-word-document-in-java-with-aspose-words/)
 Aspose.Words for Java का उपयोग करके नया Word दस्तावेज़ बनाने के चरण-दर-स्टेप मार्गदर्शक।
 ### [Java का उपयोग करके Word में एक इंटरैक्टिव कमांड बटन के साथ खाली दस्तावेज़ बनाएं](./create-blank-document-with-an-interactive-command-button-in/)

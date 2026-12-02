@@ -116,7 +116,8 @@ Aspose.Words สำหรับ Java เป็น API ที่มีประ�
 ### [สร้างปุ่ม ActiveX ใน docx ด้วย Java – คู่มือการเขียนโปรแกรมเต็มรูปแบบ](./create-docx-activex-button-in-java-complete-programming-guid/)
 เรียนรู้วิธีสร้างปุ่ม ActiveX ในไฟล์ docx ด้วย Java พร้อมตัวอย่างโค้ดเต็มขั้น
 ### [สร้างเอกสาร Word ว่างและเพิ่มปุ่ม ActiveX ด้วย C#](./create-a-blank-word-document-and-add-an-activex-button-in-c/)
-สร้างเอกสาร Word ว่างและเพิ่มปุ่ม ActiveX ด้วย C# โดยใช้ Aspose.Words
+สร้างเอกสาร Word ว่างและเพิ่มปุ่ม ActiveXด้วย C# โดยใช้ Aspose.Words
+### [แทรกปุ่มคำสั่งลงในเอกสารโดยใช้ควบคุม ActiveX](./insert-command-button-into-a-document-using-activex-controls/)
 ### [วิธีสร้างเอกสาร Word ใน Java ด้วย Aspose.Words](./how-to-create-a-word-document-in-java-with-aspose-words/)
 เรียนรู้ขั้นตอนการสร้างไฟล์ Word ด้วย Aspose.Words สำหรับ Java อย่างง่ายดาย
 ### [การเพิ่ม Content Control ในเอกสาร Word ด้วย Aspose.Words](./add-content-control-in-word-document-with-aspose-words/)

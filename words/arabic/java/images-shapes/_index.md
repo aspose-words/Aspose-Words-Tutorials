@@ -110,7 +110,7 @@
 تعلم كيفية إخفاء الأشكال في مستندات Word باستخدام C# و Aspose.Words
 
 ### [كيفية إنشاء مستند Word فارغ وتجميع الأشكال في Java](./how-to-create-blank-word-document-and-group-shapes-in-java/)
-تعلم كيفية إنشاء مستند Word فارغ وإضافة مجموعة من الأشكال وتنسيقها باستخدام Aspose.Words لجافا.
+تعلم كيفية إنشاء مستند Word فارغ وإضافة مجموعة من الأشكال وتنسيقها باستخدام Aspose.Words لجافا
 
 ### [إنشاء مستند Word جديد بصورة مخفية – دليل خطوة بخطوة](./create-new-word-document-with-a-hidden-picture-step-by-step/)
 تعلم كيفية إنشاء مستند Word وإدراج صورة مخفية به خطوة بخطوة باستخدام Aspose.Words لجافا.
@@ -170,6 +170,9 @@
 
 ### [كيفية إنشاء شكل مستطيل وتجميع الأشكال في Word باستخدام C#](./how-to-create-rectangle-shape-and-group-shapes-in-word-using/)
 دليل خطوة بخطوة لإنشاء شكل مستطيل وتجميع الأشكال في مستند Word باستخدام C#
+
+### [كيفية العمل مع الأشكال المخصصة في Word باستخدام C#](./how-to-work-with-custom-shapes-word-in-c/)
+دليل خطوة بخطوة للعمل مع الأشكال المخصصة في Word باستخدام C#
 
 ## موارد إضافية
 

@@ -142,6 +142,9 @@ Aspose.Words для Java — это мощный и универсальный A
 ### [Редактировать документ Word программно и добавить кнопку команды](./edit-word-document-programmatically-and-add-a-command-button/)
 Узнайте, как программно редактировать документ Word и добавить кнопку команды с помощью Aspose.Words для Java.
 
+### [Вставка кнопки команды в документ с использованием ActiveX‑элементов управления](./insert-command-button-into-a-document-using-activex-controls/)
+Узнайте, как добавить кнопку команды в документ Word, используя элементы управления ActiveX, с помощью Aspose.Words для Java.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

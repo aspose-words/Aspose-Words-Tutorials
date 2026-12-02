@@ -97,6 +97,8 @@ Apprenez à insérer des images dans un document Word en Java avec Aspose.Words 
 Guide complet pour insérer une forme rectangle dans un document Word en C# avec Aspose.Words.
 ### [Créer un document Word vierge avec ombre en Java – Guide complet](./create-blank-word-with-shadow-in-java-full-guide/)
 Apprenez à créer un document Word vierge avec effet d'ombre en Java en suivant ce guide complet.
+### [Group
+
 ### [Regrouper des formes dans Word – guide complet de programmation](./group-shapes-in-word-complete-programming-guide/)
 Guide complet pour regrouper des formes dans Word avec Aspose.Words pour Java.
 
@@ -165,6 +167,8 @@ Apprenez à insérer et gérer des formes groupées dans vos documents Word avec
 ### [Créer une forme rectangle dans un document Word en Java](./create-rectangle-shape-in-a-word-document-using-java/)
 
 ### [Comment utiliser Aspose pour insérer une image et la masquer dans un document Word](./how-to-use-aspose-to-insert-image-and-hide-it-in-a-word-docu/)
+
+### [Comment travailler avec des formes personnalisées Word en C#](./how-to-work-with-custom-shapes-word-in-c/)
 
 ## Ressources supplémentaires
 

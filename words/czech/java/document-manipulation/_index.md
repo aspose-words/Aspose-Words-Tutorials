@@ -170,6 +170,8 @@ Naučte se, jak pomocí Aspose.Words pro Javu vytvořit prázdný dokument Word.
 ### [Upravit dokument Word programově a přidat příkazové tlačítko](./edit-word-document-programmatically-and-add-a-command-button/)
 Naučte se, jak pomocí Aspose.Words pro Javu programově upravit dokument Word a vložit do něj příkazové tlačítko.
 
+### [Vložení příkazového tlačítka do dokumentu pomocí ActiveX ovládacích prvků](./insert-command-button-into-a-document-using-activex-controls/)
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

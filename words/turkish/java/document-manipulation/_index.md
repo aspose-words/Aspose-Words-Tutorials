@@ -116,16 +116,13 @@ Aspose.Words for Java ile belge yönetimini optimize edin. Bu kapsamlı eğitimd
 ### [Java için PDF erişilebilirlik etiketleme – Erişilebilir PDF'ler Oluşturma](./pdf-accessibility-tagging-in-java-generate-accessible-pdfs/)
 Aspose.Words for Java kullanarak PDF'leri erişilebilir hale getirmek için etiket eklemeyi ve yapılandırmayı öğrenin.
 ### [Java'da docx ActiveX Düğmesi Oluşturma – Tam Programlama Rehberi](./create-docx-activex-button-in-java-complete-programming-guid/)
-Java'da Aspose.Words kullanarak docx dosyalarına ActiveX düğmesi eklemeyi adım adım öğrenin.
 ### [Java ile Aspose.Words kullanarak Word belgesi oluşturma](./how-to-create-a-word-document-in-java-with-aspose-words/)
-Java ve Aspose.Words ile sıfırdan Word belgesi oluşturmayı adım adım öğrenin.
 ### [Aspose.Words ile Word belgesine içerik denetimi ekleme](./add-content-control-in-word-document-with-aspose-words/)
-Aspose.Words kullanarak Word belgelerinde içerik denetimlerini nasıl ekleyeceğinizi ve yapılandıracağınızı öğrenin.
 ### [Java için Aspose.Words'de içerik denetimi ekleme ve yer tutucu metin ayarlama](./how-to-insert-content-control-set-placeholder-text-word-in-j/)
-Java'da içerik denetimi ekleyip yer tutucu metni ayarlamayı adım adım öğrenin.
 ### [Java ile Word'de etkileşimli komut düğmesiyle boş belge oluşturma](./create-blank-document-with-an-interactive-command-button-in/)
-
 ### [Word belgesini programlı olarak düzenleyin ve bir komut düğmesi ekleyin](./edit-word-document-programmatically-and-add-a-command-button/)
+
+### [ActiveX denetimlerini kullanarak bir belgeye komut düğmesi ekleme](./insert-command-button-into-a-document-using-activex-controls/)
 
 ### [Metin Kontrolü Kullanarak Boş Word Belgesi Oluşturma](./how-to-create-a-blank-word-document-with-a-text-control/)
 ### [Java için Aspose.Words ile programlı olarak Word belgesi oluşturma](./how-to-create-word-document-programmatically-with-aspose-wor/)
