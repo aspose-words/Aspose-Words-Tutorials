@@ -1,6 +1,6 @@
 ---
-title: Words Processing with OleObjects and ActiveX
-linktitle: Words Processing with OleObjects and ActiveX
+title: Manipulating OLE Objects and ActiveX Controls with Aspose.Words for .NET
+linktitle: Manipulating OLE Objects and ActiveX Controls with Aspose.Words for .NET
 second_title: Aspose.Words Document Processing API
 description: Learn how to work with OLE and ActiveX objects in Word documents with Aspose.Words for .NET. Detailed tutorials with code examples.
 weight: 1080
@@ -21,7 +21,28 @@ The Aspose.Words for .NET tutorials on Words Processing with OLE and ActiveX obj
 
 These tutorials give you a hands‑on, step‑by‑step approach to Words Processing with OLE and ActiveX objects in Aspose.Words for .NET. You will learn how to manipulate these objects using the different classes and methods provided by the Aspose.Words library. The clear and commented code examples will help you understand and practice the concepts presented. With this knowledge, you will be able to fully exploit the functionality of OLE and ActiveX objects in your Word documents, adding interactivity and visual richness to them.
 
- ## Tutorials
+Below is a simple example that demonstrates how to insert an OLE object (an Excel worksheet) into a Word document using Aspose.Words for .NET:
+
+```csharp
+using Aspose.Words;
+using Aspose.Words.Drawing;
+
+// Load or create a new document
+Document doc = new Document();
+DocumentBuilder builder = new DocumentBuilder(doc);
+
+// Insert an OLE object (Excel worksheet) as an icon
+builder.InsertOleObject(
+    "application/vnd.ms-excel",          // OLE format
+    "SampleData.xls",                    // Path to the source file
+    true,                                // Insert as icon
+    "Excel Worksheet",                   // Icon caption
+    null);                               // Optional stream
+
+doc.Save("OleObjectExample.docx");
+```
+
+## Tutorials
 | Title | Description |
 | --- | --- |
 | [Add Command Button to Word Document with Aspose.Words – Complete Guide](./add-command-button-to-word-document-with-aspose-words-comple/) | Learn how to add a command button to Word documents using Aspose.Words for .NET in a comprehensive step‑by‑step guide. |

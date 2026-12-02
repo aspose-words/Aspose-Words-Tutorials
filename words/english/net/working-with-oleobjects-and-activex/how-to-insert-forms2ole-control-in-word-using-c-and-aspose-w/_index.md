@@ -24,13 +24,13 @@ schemas:
   dateModified: '2026-11-22'
   description: Learn to insert a Forms2Ole control in Word with C#. This step‑by‑step
     guide covers DocumentBuilder, command button placement, and saving the .docx.
-  headline: How to insert Forms2Ole control in Word using C# and Aspose.Words
+  headline: Insert Forms2Ole control in Word using C# and Aspose.Words
   type: TechArticle
 tags:
 - Aspose.Words
 - C#
 - Word automation
-title: How to insert Forms2Ole control in Word using C# and Aspose.Words
+title: Insert Forms2Ole control in Word using C# and Aspose.Words
 url: /net/working-with-oleobjects-and-activex/how-to-insert-forms2ole-control-in-word-using-c-and-aspose-w/
 ---
 
@@ -38,7 +38,7 @@ url: /net/working-with-oleobjects-and-activex/how-to-insert-forms2ole-control-in
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# How to insert Forms2Ole control in Word using C# and Aspose.Words
+# Insert Forms2Ole control in Word using C# and Aspose.Words
 
 If you need to **insert Forms2Ole control in Word**, this tutorial shows you exactly how to do it with C#. Whether you’re building a fillable template or automating form creation, the solution below lets you add a command button programmatically.
 
@@ -201,15 +201,13 @@ You now know how to **insert Forms2Ole control in Word** using C# and Aspose.Wor
 
 Happy coding, and enjoy building richer Word documents with C# and Aspose.Words!
 
+## What should you learn next?
 
-## What Should You Learn Next?
+The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-
-The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
-
-- [How to insert OLE command button in a Word document using C#](/words/english/net/working-with-oleobjects-and-activex/how-to-insert-ole-command-button-in-a-word-document-using-c/)
-- [how to add activex control in Word with Aspose.Words – step‑by‑step guide](/words/english/net/working-with-oleobjects-and-activex/how-to-add-activex-control-in-word-with-aspose-words-step-by/)
-- [Add Command Button to Word Document with Aspose.Words – Complete Guide](/words/english/net/working-with-oleobjects-and-activex/add-command-button-to-word-document-with-aspose-words-comple/)
+- [How to insert OLE command button in a Word document using C#]({{< relref "../how-to-insert-ole-command-button-in-a-word-document-using-c/" >}})
+- [How to add ActiveX control in Word with Aspose.Words – step‑by‑step guide]({{< relref "../how-to-add-activex-control-in-word-with-aspose-words-step-by/" >}})
+- [Add Command Button to Word Document with Aspose.Words – Complete Guide]({{< relref "../add-command-button-to-word-document-with-aspose-words-comple/" >}})
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

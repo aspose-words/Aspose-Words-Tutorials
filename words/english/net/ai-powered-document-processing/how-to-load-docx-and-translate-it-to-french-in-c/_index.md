@@ -30,7 +30,7 @@ tags:
 - document translation
 - GroupDocs
 - multilingual
-title: How to load docx and translate it to French in C# using GroupDocs.Translation
+title: How to load a DOCX and translate it to French in C# using the GroupDocs.Translation API
 url: /net/ai-powered-document-processing/how-to-load-docx-and-translate-it-to-french-in-c/
 ---
 

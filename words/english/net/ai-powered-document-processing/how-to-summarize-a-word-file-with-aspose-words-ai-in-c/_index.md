@@ -23,11 +23,11 @@ schemas:
   dateModified: '2026-11-22'
   description: Learn to summarize word file using Aspose.Words.AI and summarize large
     document AI techniques. Follow a step‑by‑step guide with complete C# code.
-  headline: How to summarize a Word file with Aspose.Words.AI in C#
+  headline: How to summarize a DOCX Word file with Aspose.Words.AI in C#
   type: TechArticle
 - description: Learn to summarize word file using Aspose.Words.AI and summarize large
     document AI techniques. Follow a step‑by‑step guide with complete C# code.
-  name: How to summarize a Word file with Aspose.Words.AI in C#
+  name: How to summarize a DOCX Word file with Aspose.Words.AI in C#
   steps:
   - name: Why use `SummarizerEngine.OpenAI`?
     text: '* **State‑of‑the‑art language model** – OpenAI’s GPT‑4 (or newer) provides
@@ -67,7 +67,7 @@ tags:
 - AI
 - C#
 - .NET
-title: How to summarize a Word file with Aspose.Words.AI in C#
+title: How to summarize a DOCX Word file with Aspose.Words.AI in C#
 url: /net/ai-powered-document-processing/how-to-summarize-a-word-file-with-aspose-words-ai-in-c/
 ---
 
@@ -175,7 +175,7 @@ The report outlines Q3 sales performance, highlighting a 12% increase in revenue
 
 The exact wording depends on the source document and the AI model’s interpretation, but the output will always be a short, human‑readable summary.
 
-## Handling Large Documents Efficiently
+## Handling large documents efficiently
 
 When the source file exceeds 10 MB or contains more than 30 000 words, the summarizer automatically:
 
@@ -226,7 +226,7 @@ namespace WordSummarizerDemo
 {
     class Program
     {
-        static void Main()
+        static Main()
         {
             // -------------------------------------------------
             // 1️⃣  Define the path to the Word document
@@ -318,7 +318,7 @@ Ready to explore further? Try:
 Happy coding, and enjoy the power of AI‑driven document summarization!
 
 
-## What Should You Learn Next?
+## What should you learn next?
 
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.

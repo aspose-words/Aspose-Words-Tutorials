@@ -1,12 +1,11 @@
 ---
-title: Manipulate Shapes with Aspose.Words for .NET
-linktitle: Manipulate Shapes with Aspose.Words for .NET
+title: Create and Manipulate Shapes with Aspose.Words for .NET API
+linktitle: Create and Manipulate Shapes with Aspose.Words for .NET API
 second_title: Aspose.Words Document Processing API
 description: Explore shape programming in Aspose.Words for .NET. Learn how to manipulate and customize shapes in your Word documents with step-by-step tutorials and sample code in C#.
 weight: 1560
 url: /net/programming-with-shapes/
 ---
-
 
 {{< blocks/products/pf/main-wrap-class >}}
 
@@ -21,6 +20,8 @@ The Aspose.Words for .NET tutorials on Words Processing with shapes offer a comp
 Through these tutorials, you will learn how to add shapes to your documents, such as rectangles, circles, lines, and arrows, to improve layout and information visualization. You'll also learn how to manipulate shape properties, such as rotation, transparency, and fill, to suit your specific needs.
 
 By using Aspose.Words for .NET and following these tutorials, you will be able to master the manipulation of shapes in your Word documents, allowing you to create visually appealing and professional looking documents. Whether you're a beginner or an experienced developer, these tutorials will walk you through the process and help you unlock the full potential of shape manipulation in Aspose.Words for .NET.
+
+## Sample Code
 
 ```csharp
 // Add a rectangle shape to a Word document using Aspose.Words for .NET
@@ -52,12 +53,12 @@ doc.Save("RectangleShape.docx");
 | [Programmatically create a Word document with a group shape](./programmatically-create-a-word-document-with-a-group-shape/) | Learn how to programmatically create a Word document with a group shape using Aspose.Words for .NET in this step‑by‑step tutorial. |
 | [Insert Shape](./insert-shape/) | Learn how to insert and manipulate shapes in Word documents using Aspose.Words for .NET with our step-by-step guide. |
 | [Aspect Ratio Locked](./aspect-ratio-locked/) | Learn how to lock the aspect ratio of shapes in Word documents using Aspose.Words for .NET. Follow this step-by-step guide to keep your images and shapes proportionate. |
-| [Layout In Cell](./layout-in-cell/) | Learn how to set the layout in cell using Aspose.Words for .NET with this comprehensive, guide. Perfect for developers looking to customize Word documents. |
+| [Layout In Cell](./layout-in-cell/) | Learn how to set the layout in cell using Aspose.Words for .NET with this comprehensive guide. Perfect for developers looking to customize Word documents. |
 | [Save docx file with grouped shapes in Word using C#](./save-docx-file-with-grouped-shapes-in-word-using-c/) | Learn how to save a DOCX file containing grouped shapes in Word using Aspose.Words for .NET with C#. |
 | [Add Corners Snipped](./add-corners-snipped/) | Learn how to add a corners snipped shape to your Word documents using Aspose.Words for .NET. This step-by-step guide ensures you can enhance your documents easily. |
 | [Get Actual Shape Bounds Points](./get-actual-shape-bounds-points/) | Discover how to get the actual shape bounds points in Word documents using Aspose.Words for .NET. Learn precise shape manipulation with this detailed guide. |
-| [Vertical Anchor](./vertical-anchor/) | Learn how to set vertical anchor positions for textboxes in Word documents using Aspose.Words for .NET. Easy step-by-step guide included.|
-| [Detect Smart Art Shape](./detect-smart-art-shape/) | Learn how to detect SmartArt shapes in Word documents using Aspose.Words for .NET with this comprehensive, guide. Perfect for automating your document workflow. |
+| [Vertical Anchor](./vertical-anchor/) | Learn how to set vertical anchor positions for textboxes in Word documents using Aspose.Words for .NET. Easy step-by-step guide included. |
+| [Detect Smart Art Shape](./detect-smart-art-shape/) | Learn how to detect SmartArt shapes in Word documents using Aspose.Words for .NET with this comprehensive guide. Perfect for automating your document workflow. |
 | [Update Smart Art Drawing](./update-smart-art-drawing/) | Learn how to update Smart Art drawings in Word documents using Aspose.Words for .NET with this step-by-step guide. Ensure your visuals are always accurate. |
 | [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](./create-rectangle-shape-in-word-with-aspose-words-step-by-ste/) | Learn how to create rectangle shapes in Word documents using Aspose.Words for .NET with this step‑by‑step guide. |
 | [Create rectangle shape and group multiple shapes in C#](./create-rectangle-shape-and-group-multiple-shapes-in-c/) | Learn how to create a rectangle shape and group multiple shapes in a Word document using Aspose.Words for .NET with C#. |
@@ -108,10 +109,8 @@ doc.Save("RectangleShape.docx");
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
-
 {{< /blocks/products/pf/main-container >}}
 
 {{< /blocks/products/pf/main-wrap-class >}}
-
 
 {{< blocks/products/products-backtop-button >}}
