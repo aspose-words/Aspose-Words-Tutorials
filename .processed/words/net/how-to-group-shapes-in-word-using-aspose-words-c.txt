@@ -1,0 +1,7 @@
+Title: How to group shapes in Word using Aspose.Words C#
+Slug: how-to-group-shapes-in-word-using-aspose-words-c
+Category: programming-with-shapes
+ProcessedDate: 2026-12-02T02:49:12.013388
+SourceRepo: AI Search API
+Keywords: how to group shapes in word
+PRNumber: 1256
