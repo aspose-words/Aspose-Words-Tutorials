@@ -26,6 +26,7 @@ Dengan menggunakan Aspose.Words untuk .NET dan mengikuti tutorial ini, Anda akan
 Bahasa Indonesia: --- | --- Bahasa Indonesia:
 | [Tambahkan Bentuk Grup](./add-group-shape/) | Pelajari cara menambahkan bentuk grup ke dokumen Word menggunakan Aspose.Words untuk .NET dengan tutorial langkah demi langkah yang komprehensif ini. Bahasa Indonesia:
 | [Cara mengelompokkan bentuk di Word dan menambahkan bentuk ke dokumen Word](./how-to-group-shapes-in-word-and-add-shapes-to-word-document/) | Pelajari cara mengelompokkan bentuk dan menambahkannya ke dokumen Word menggunakan Aspose.Words untuk .NET. Bahasa Indonesia:
+| [Cara mengelompokkan bentuk di Word menggunakan Aspose.Words C#](./how-to-group-shapes-in-word-using-aspose-words-c/) | Pelajari cara mengelompokkan bentuk di dokumen Word menggunakan Aspose.Words untuk .NET dengan contoh kode C# langkah demi langkah. |
 | [Sisipkan Bentuk](./insert-shape/) | Pelajari cara menyisipkan dan memanipulasi bentuk dalam dokumen Word menggunakan Aspose.Words untuk .NET dengan panduan langkah demi langkah kami. Bahasa Indonesia:
 | [Rasio Aspek Terkunci](./aspect-ratio-locked/) | Pelajari cara mengunci rasio aspek bentuk dalam dokumen Word menggunakan Aspose.Words untuk .NET. Ikuti panduan langkah demi langkah ini untuk menjaga gambar dan bentuk Anda tetap proporsional. Bahasa Indonesia:
 | [Tata Letak Dalam Sel](./layout-in-cell/) | Pelajari cara mengatur tata letak dalam sel menggunakan Aspose.Words untuk .NET dengan panduan lengkap ini. Sempurna bagi pengembang yang ingin menyesuaikan dokumen Word. Bahasa Indonesia:

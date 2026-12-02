@@ -26,6 +26,7 @@ Aspose.Words for .NET 教學中關於使用形狀進行文字處理的教學提�
 | --- | --- |
 | [新增群組形狀](./add-group-shape/) |透過本全面的逐步教學學習如何使用 Aspose.Words for .NET 將群組形狀新增至 Word 文件。 |
 | [在 Word 中使用 C# 與 Aspose.Words 進行形狀分組](./how-to-group-shapes-in-word-using-c-and-aspose-words/) |了解如何使用 Aspose.Words for .NET 於 C# 中將多個形狀分組於 Word 文件。 |
+| [使用 Aspose.Words C# 在 Word 中分組形狀](./how-to-group-shapes-in-word-using-aspose-words-c/) |了解如何使用 Aspose.Words for .NET 在 C# 中將形狀分組於 Word 文件。 |
 | [在 Word 中使用 C# 進行群組形狀 – 完整程式指南](./group-shapes-in-word-using-c-complete-programming-guide/) |完整的 C# 程式指南，說明如何在 Word 中將形狀分組。 |
 | [在 Word 中使用 Aspose.Words 群組形狀 – 完整 C# 指南](./group-shapes-in-word-with-aspose-words-complete-c-guide/) |本完整 C# 教程說明如何在 Word 文件中使用 Aspose.Words 進行群組形狀的建立與管理。 |
 | [刀片形狀](./insert-shape/) |透過我們的逐步指南了解如何使用 Aspose.Words for .NET 在 Word 文件中插入和操作形狀。 |
@@ -55,7 +56,7 @@ Aspose.Words for .NET 教學中關於使用形狀進行文字處理的教學提�
 | [在 Word 中使用 C# 插入矩形形狀 – 完整指南](./insert-rectangle-shape-in-word-with-c-complete-guide/) |透過本完整指南學習如何在 Word 中使用 C# 插入矩形形狀。 |
 | [建立空白 Word 文件並新增矩形形狀](./create-a-blank-word-document-and-add-a-rectangle-shape/) |透過本逐步教學了解如何建立空白 Word 文件並新增矩形形狀。 |
 
-| [使用 Aspose.Words 建立空白 Word 文件並新增彩色形狀](./create-a-blank-word-document-and-add-colored-shapes-with-asp/) |  |
+| [使用 Aspose.Words 建立空白 Word 文件並新增彩色形狀](./create-a-blank-word-document-and-add-colored-shapes-with-aspose/) |  |
 | [如何使用 Aspose.Words 在 C# 中建立隱藏形狀的 docx](./how-to-create-hidden-shape-docx-with-aspose-words-in-c/) |了解如何在 C# 使用 Aspose.Words 建立包含隱藏形狀的 docx 文件。 |
 {{< /blocks/products/pf/tutorial-page-section >}}
 
