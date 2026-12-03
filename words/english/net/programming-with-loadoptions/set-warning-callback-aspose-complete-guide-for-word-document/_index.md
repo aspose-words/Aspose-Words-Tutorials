@@ -82,7 +82,7 @@ Below is the complete, self‑contained program. Save it as `Program.cs`, restor
 ```csharp
 using System;
 using Aspose.Words;
-using Aspose.Words.LoadOptions;
+using Aspose.Words.Loading;
 using Aspose.Words.Fonts;
 
 // ------------------------------------------------------------
@@ -94,7 +94,7 @@ class FontSubstitutionWarningHandler : IWarningCallback
     public void Warning(WarningInfo info)
     {
         // We only care about font‑substitution warnings.
-        if (info.Type == WarningType.FontSubstitution)
+        if (info.WarningType == WarningType.FontSubstitution)
         {
             // The Description property tells you which font was substituted.
             Console.WriteLine($"Font substitution: {info.Description}");
@@ -177,7 +177,7 @@ FontSettings fontSettings = new FontSettings();
 fontSettings.SetFontsFolder(@"C:\Corporate\Fonts", recursive: true);
 
 // Optionally, map a missing font to a specific substitute.
-fontSettings.SubstitutionSettings.FontSubstitutionTable.AddSubstitutes(
+fontSettings.SubstitutionSettings.TableSubstitution.AddSubstitutes(
     "MissingFont", new[] { "Arial", "Times New Roman" });
 ```
 
@@ -202,7 +202,7 @@ class CollectingWarningHandler : IWarningCallback
 
     public void Warning(WarningInfo info)
     {
-        if (info.Type == WarningType.FontSubstitution)
+        if (info.WarningType == WarningType.FontSubstitution)
             Messages.Add(info.Description);
     }
 }
@@ -283,7 +283,6 @@ Give it a try with your own DOCX files, tweak the `FontSettings`, and watch the 
 ## Related Tutorials
 
 - [Capture Font Substitution Warnings in Java with Aspose.Words – Complete Guide](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
-- [Enable Font Substitution Warnings in Aspose.Words – Complete Guide](/words/english/net/working-with-fonts/enable-font-substitution-warnings-in-aspose-words-complete-g/)
 - [How to Set LoadOptions in Aspose.Words for Java](/words/english/java/document-loading-and-saving/using-load-options/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}

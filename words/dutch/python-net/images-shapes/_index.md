@@ -40,7 +40,6 @@ Leer hoe u met Aspose.Words voor Python een Word-document maakt en een vorm scha
 ### [Hoe schaduw toe te voegen in C# – Complete programmeergids](./how-to-add-shadow-in-c-complete-programming-guide/)
 Leer hoe u schaduweffecten aan tekst of vormen toevoegt in C# met Aspose.Words.
 
-### [Rechthoek toevoegen aan PDF met Aspose.Words – Stapsgewijze gids](./add-rectangle-to-pdf-with-aspose-words-step-by-step-guide/)
 Leer hoe u een rechthoek toevoegt aan een PDF met Aspose.Words via een duidelijke stap‑voor‑stap gids.
 ### [Rechthoekvorm maken in Python – Volledige gids voor het toevoegen van schaduwen en opslaan als PDF](./create-rectangle-shape-in-python-full-guide-to-adding-shadow/)
 Leer hoe u een rechthoekige vorm toevoegt, schaduweffecten toepast en het document als PDF opslaat met Aspose.Words voor Python.
@@ -89,6 +88,9 @@ Volledige gids voor het aanmaken van een leeg Word-document en het toevoegen van
 
 ### [Hoe een document met een rechthoekvorm en schaduw te maken in Python](./how-to-create-document-with-a-rectangle-shape-and-shadow-in/)
 Leer hoe u een document maakt met een rechthoek en schaduw in Python met Aspose.Words.
+
+### [Voorbeeld van vormschaduw met Aspose.Words in Python](./aspose-words-shape-shadow-example-in-python/)
+Leer hoe u een schaduweffect toevoegt aan een vorm in een Word-document met Aspose.Words voor Python.
 
 ## Aanvullende bronnen
 

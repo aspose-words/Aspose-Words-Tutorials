@@ -42,7 +42,6 @@ Tìm hiểu cách thêm bóng đổ vào các hình dạng trong tài liệu Wor
 ### [Cách Thêm Bóng Đổ trong C# – Hướng Dẫn Lập Trình Đầy Đủ](./how-to-add-shadow-in-c-complete-programming-guide/)
 Hướng dẫn chi tiết cách thêm hiệu ứng bóng cho đối tượng trong tài liệu Word bằng C# và Aspose.Words.
 
-### [Thêm hình chữ nhật vào PDF với Aspose.Words – Hướng dẫn từng bước](./add-rectangle-to-pdf-with-aspose-words-step-by-step-guide/)
 Hướng dẫn chi tiết cách chèn hình chữ nhật vào tài liệu PDF bằng Aspose.Words trong Python-net.
 ### [Tạo hình chữ nhật trong Python – Hướng dẫn đầy đủ về Thêm bóng và Lưu dưới dạng PDF](./create-rectangle-shape-in-python-full-guide-to-adding-shadow/)
 Hướng dẫn chi tiết cách tạo hình chữ nhật, áp dụng hiệu ứng bóng và lưu tài liệu dưới dạng PDF bằng Aspose.Words cho Python-net.
@@ -86,7 +85,8 @@ Hướng dẫn chi tiết cách tạo tài liệu Word trống và áp dụng hi
 Hướng dẫn chi tiết cách tạo tài liệu Word trống và áp dụng hiệu ứng bóng đổ cho hình dạng bằng Aspose.Words cho Python-net.
 
 ### [Cách tạo tài liệu với hình chữ nhật và bóng đổ trong Python](./how-to-create-document-with-a-rectangle-shape-and-shadow-in/)
-Hướng dẫn chi tiết cách tạo tài liệu Word với hình chữ nhật và hiệu ứng bóng đổ bằng Aspose.Words cho Python-net.
+
+### [Ví dụ bóng đổ hình dạng Aspose.Words trong Python](./aspose-words-shape-shadow-example-in-python/)
 
 ## Tài nguyên bổ sung
 

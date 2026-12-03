@@ -38,34 +38,20 @@ Aspose.Words for .NET 教程为希望掌握使用 LoadOptions 进行文字处理
 | [如何恢复 DOCX – 损坏文件的分步指南](./how-to-recover-docx-step-by-step-guide-for-corrupt-files/) 按照本分步指南，使用 Aspose.Words for .NET 修复损坏的 DOCX 文件。|
 | [Aspose Load Options – 使用自定义字体设置加载 DOCX](./aspose-load-options-load-docx-with-custom-font-settings/) 了解如何使用 Aspose.Words for .NET 的 LoadOptions 在加载 DOCX 时自定义字体设置，确保文档正确渲染。|
 | [恢复受损的 Word 文档 – 完整 C# 指南](./recover-damaged-word-document-complete-c-guide/) 按照本分步指南，使用 Aspose.Words for .NET 在 C# 中恢复受损的 Word 文档，确保完整恢复。|
-| [恢复损坏的 Word 文件 – 打开损坏的 DOCX 完整指南并获取页数](./recover-damaged-word-file-complete-guide-to-open-corrupted-d/) 了解如何使用 Aspose.Words for .NET 恢复损坏的 Word 文件，打开损坏的 DOCX 并获取页数。分步指南。|
 | [恢复损坏的 Word 文件 – 打开损坏的 DOCX 完整指南并获取页数](./recover-damaged-word-file-complete-guide-to-open-corrupted-docx/) 了解如何使用 Aspose.Words for .NET 恢复损坏的 Word 文件，打开损坏的 DOCX 并获取页数。分步指南。|
 | [恢复损坏的 Word 文件 – 设置恢复模式完整指南](./recover-damaged-word-file-complete-guide-to-setting-recovery/) 了解如何在 Aspose.Words for .NET 中设置恢复模式以打开和修复损坏的 Word 文件，提供完整分步指南。|
 | [恢复损坏的 Word 文件 – 打开损坏的 DOCX 完整指南并获取页数](./recover-damaged-word-file-complete-guide-to-open-corrupted-doc/) 了解如何使用 Aspose.Words for .NET 恢复损坏的 Word 文件，打开损坏的 DOCX 并获取页数。分步指南。|
 | [恢复损坏的 Word 文件 – 打开损坏的 DOCX 完整指南并获取页数](./recover-damaged-word-file-complete-guide-to-open-corrupted-word-d/) 了解如何使用 Aspose.Words for .NET 恢复损坏的 Word 文件，打开损坏的 DOCX 并获取页数。分步指南。|
 | [在 C# 中打开损坏的 Word 文件 – 完整指南](./open-corrupted-word-file-in-c-complete-guide/) 了解如何在 C# 使用 Aspose.Words 打开并恢复损坏的 Word 文件，完整分步指南。|
 | [恢复损坏的 Word 文件 – 打开损坏的 DOCX 完整指南并获取页数](./recover-damaged-word-file-complete-guide-to-open-corrupted-word-fi/) 了解如何使用 Aspose.Words for .NET 恢复损坏的 Word 文件，打开损坏的 DOCX 并获取页数。分步指南。|
-| [恢复损坏的 docx – 加载受损 Word 文件的完整指南（C#）](./recover-corrupted-docx-full-guide-to-loading-damaged-word-fi/) 按照本完整指南，使用 Aspose.Words for .NET 在 C# 中加载并恢复受损的 docx 文件。|
 | [如何恢复 docx – C# 损坏 Word 文件指南](./how-to-recover-docx-c-guide-for-corrupted-word-files/) 了解如何使用 Aspose.Words for .NET 在 C# 中恢复受损的 docx 文件，步骤详尽，帮助您修复损坏的 Word 文档。|
-| [使用 Aspose.Words 在 C# 中恢复 Word 文档](./recover-word-document-with-aspose-words-in-c/) 了解如何使用 Aspose.Words for .NET 在 C# 中恢复受损的 Word 文档，分步指南帮助您快速修复文件。|
 | [如何恢复 docx – 设置恢复模式并打开受损的 Word 文件](./how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/) 了解如何使用 Aspose.Words for .NET 设置恢复模式并打开受损的 Word 文件，确保文档完整性。|
-| [在 C# 中恢复损坏文档 – 设置恢复模式并提示用户](./recover-corrupted-document-in-c-set-recovery-mode-prompt-use/) 了解如何在 C# 使用 Aspose.Words 设置恢复模式并提示用户，以恢复损坏的文档。|
 | [恢复损坏的 Word 文档 – 完整 C# 指南](./recover-corrupted-word-document-complete-c-guide/) 了解如何使用 Aspose.Words for .NET 在 C# 中恢复损坏的 Word 文档，提供完整的分步指南。|
-| [使用 Aspose.Words 恢复损坏的 DOCX 文件](./recover-damaged-docx-file-using-aspose-words/) 通过分步指南，使用 Aspose.Words for .NET 恢复受损的 DOCX 文档。|
-| [在 C# 中恢复损坏的 DOCX 文件 – 完整指南](./recover-corrupted-docx-files-in-c-complete-guide/) 按照本完整分步指南，使用 Aspose.Words for .NET 在 C# 中恢复受损的 DOCX 文件，确保文档完整性。|
-| [恢复损坏的 Word 文件 – C# 开发者分步指南](./recover-corrupted-word-files-step-by-step-guide-for-c-develo/) 按照本分步指南，使用 Aspose.Words for .NET 为 C# 开发者恢复损坏的 Word 文件。|
-| [使用 Aspose.Words 恢复损坏的 DOCX – 完整 C# 指南](./recover-corrupted-docx-with-aspose-words-complete-c-guide/) 按照本分步指南，使用 Aspose.Words for .NET 在 C# 中恢复损坏的 DOCX 文档。|
 | [加载损坏的 Word 文档 – 检测问题并在 C# 中恢复受损的 docx](./load-corrupted-word-document-detect-issues-recover-damaged-d/) 了解如何使用 Aspose.Words for .NET 在 C# 中检测并恢复损坏的 Word 文档（docx），一步步指导修复过程。|
 | [在 C# 中加载损坏的 DOCX – 完整的 Aspose.Words 指南](./load-corrupted-docx-in-c-complete-aspose-words-guide/) 了解如何使用 Aspose.Words for .NET 在 C# 中加载并修复损坏的 DOCX 文件的完整步骤指南。|
-| [恢复损坏的 Word 文件 – 使用 Aspose 打开损坏的 docx](./recover-damaged-word-file-open-corrupted-docx-using-aspose/) 了解如何使用 Aspose.Words for .NET 打开并恢复损坏的 docx 文件，分步指南帮助您修复文档。|
 | [在 C# 中配置文档加载选项 – 完整指南](./configure-document-load-options-in-c-complete-guide/) 本完整指南详细演示如何在 Aspose.Words for .NET 中使用 LoadOptions 配置文档加载选项，实现自定义加载行为。|
 | [如何使用 LoadOptions 检测缺失字体](./how-to-use-loadoptions-to-detect-missing-fonts/) 了解如何使用 Aspose.Words for .NET 的 LoadOptions 检测文档中缺失的字体，并进行相应处理。|
-| [使用 Aspose.Words 修复损坏的 docx – 完整 C# 指南](./repair-damaged-docx-with-aspose-words-complete-c-guide/) 按照本完整分步指南，使用 Aspose.Words for .NET 在 C# 中修复损坏的 docx 文件，确保文档恢复。|
-| [使用 Aspose.Words 完整分步指南恢复损坏的 docx](./recover-corrupted-docx-with-aspose-words-complete-step-by-st/) 了解如何使用 Aspose.Words 完整分步恢复损坏的 docx 文档，确保文档完整性。|
-| [在 Aspose.Words 中注册警告回调 – 完整编程指南](./register-warning-callback-in-aspose-words-complete-programmi/) 学习如何在 Aspose.Words for .NET 中注册警告回调，确保文档处理的稳健性。|
-| [在 C# 中恢复损坏的 Word 文件并显示恢复模式](./recover-corrupted-word-file-and-display-recovery-mode-in-c/) 了解如何使用 Aspose.Words for .NET 在 C# 中恢复损坏的 Word 文件并显示恢复模式，提供分步指南。|
 | [恢复损坏的 DOCX – 完整的 C# 修复与保存指南](./recover-corrupted-docx-complete-c-guide-to-fix-and-save-file/) 了解如何使用 Aspose.Words for .NET 在 C# 中恢复损坏的 DOCX 文件并保存修复后的文档。分步指南。|
-| [使用 Aspose.Words C# 恢复损坏的 Word 文档](./recover-corrupted-word-document-using-aspose-words-c/) 了解如何使用 Aspose.Words for .NET 在 C# 中恢复损坏的 Word 文档，提供分步指南。|
 | [启用恢复模式 – 恢复损坏的 Word 文档](./enable-recovery-mode-recover-corrupted-word-document/) 了解如何在 Aspose.Words for .NET 中启用恢复模式，以打开并修复损坏的 Word 文档。|
 
 {{< /blocks/products/pf/tutorial-page-section >}}

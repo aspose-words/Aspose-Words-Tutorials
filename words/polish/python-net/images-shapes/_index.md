@@ -40,7 +40,6 @@ Dowiedz się, jak utworzyć prostokątny kształt w dokumentach Word przy użyci
 ### [Jak dodać cień w C# – Kompletny przewodnik programistyczny](./how-to-add-shadow-in-c-complete-programming-guide/)
 Dowiedz się, jak dodać cienie do obiektów w C# przy użyciu Aspose.Words, krok po kroku.
 
-### [Dodaj prostokąt do PDF za pomocą Aspose.Words – Przewodnik krok po kroku](./add-rectangle-to-pdf-with-aspose-words-step-by-step-guide/)
 Dowiedz się, jak dodać prostokąt do pliku PDF przy użyciu Aspose.Words w prostych krokach.
 ### [Tworzenie prostokątnego kształtu w Python – Kompletny przewodnik dodawania cieni i zapisywania jako PDF](./create-rectangle-shape-in-python-full-guide-to-adding-shadow/)
 Dowiedz się, jak utworzyć prostokątny kształt, dodać cień i zapisać dokument jako PDF przy użyciu Aspose.Words dla Python-net.
@@ -87,6 +86,8 @@ Dowiedz się, jak utworzyć pusty dokument Word i dodać cień do kształtu przy
 
 ### [Jak utworzyć dokument z prostokątnym kształtem i cieniem w Pythonie](./how-to-create-document-with-a-rectangle-shape-and-shadow-in/)
 Dowiedz się, jak w Pythonie utworzyć dokument z prostokątnym kształtem i dodać cień, korzystając z Aspose.Words.
+
+### [Przykład cienia kształtu Aspose.Words w Pythonie](./aspose-words-shape-shadow-example-in-python/)
 
 ## Dodatkowe zasoby
 

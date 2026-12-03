@@ -148,7 +148,7 @@ Console.WriteLine($"Success! PDF saved to {outputPath}");
 | **Missing fonts** on the build server | Set `EmbedFullFonts = true` (as shown) or install the required fonts on the server. |
 | **Large batch conversion** (hundreds of DOCX files) | Wrap the above logic in a `foreach` loop; reuse a single `PdfSaveOptions` instance to reduce allocation overhead. |
 | **License not set** | Before loading any document, call `License license = new License(); license.SetLicense("Aspose.Words.lic");` to avoid the evaluation watermark. |
-| **Need to add a custom tag** (e.g., a PDF/UA “artifact”) | Use `PdfSaveOptions.CustomProperties` to inject additional metadata. |
+| **Need to add a custom tag** (e.g., a PDF/UA “artifact”) | Use `PdfSaveOptions.CustomPropertiesExport` to export existing custom document properties to the PDF. Adding arbitrary custom tags is not supported via `PdfSaveOptions`. |
 | **Performance bottleneck** | Stream the source file (`new Document(stream)`) and write directly to a `MemoryStream` when you don’t need a physical file. |
 
 These notes help you move from a single‑file demo to a production‑grade pipeline.
@@ -178,7 +178,6 @@ Give it a try, tweak the options, and let your PDFs speak to everyone—screen r
 
 ## Related Tutorials
 
-- [Create Accessible PDF from Word with C# – Step‑by‑Step Guide](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-with-c-step-by-step-guide/)
 - [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}

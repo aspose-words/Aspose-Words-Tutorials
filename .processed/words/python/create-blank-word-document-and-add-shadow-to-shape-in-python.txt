@@ -1,0 +1,7 @@
+Title: Create blank word document and add shadow to shape in Python
+Slug: create-blank-word-document-and-add-shadow-to-shape-in-python
+Category: images-shapes
+ProcessedDate: 2026-12-02T04:23:19.394181
+SourceRepo: AI Search API
+Keywords: create blank word document, how to add shadow, add shadow to shape, apply shadow effect, change shadow opacity
+PRNumber: 1258

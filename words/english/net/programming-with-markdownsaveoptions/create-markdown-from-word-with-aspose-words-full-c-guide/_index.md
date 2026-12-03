@@ -31,7 +31,7 @@ url: /net/programming-with-markdownsaveoptions/create-markdown-from-word-with-as
 
 Ever needed to **create markdown from word** but weren’t sure where to start? You’re not alone; many developers hit the same wall when a project demands a clean Markdown version of a .docx file, complete with images in the right folder.  
 
-In this tutorial we’ll walk through a practical, end‑to‑end solution that **converts word to markdown**, extracts every picture, and saves the result in a tidy folder structure. By the end you’ll know exactly how to **export docx to markdown** and **save docx as markdown** without hunting through the API docs.  
+In this tutorial we’ll walk through a practical, end‑to‑end solution that **converts word to markdown**, extracts every picture, and saves the result in a tidy folder structure. By the end you’ll know exactly how to **export docx to markdown** and **save docx as markdown**—without hunting through the API docs.  
 
 ## What You’ll Learn  
 
@@ -87,7 +87,7 @@ Loading the file gives you a `Document` object that represents every paragraph, 
 
 ## Step 2: Configure MarkdownSaveOptions with a Resource‑Saving Callback  
 
-The magic happens when you tell Aspose.Words where to put external resources. The `MarkdownSaveOptions` class accepts an `IResourceSavingCallback` implementation that fires for each image, chart, or embedded file.
+The magic happens when you tell Aspose.Words where to put external resources. The `MarkdownSaveOptions` class accepts an `IResourceSavingCallback` implementation that fires for each image.
 
 ```csharp
 using Aspose.Words.Saving;
@@ -127,8 +127,9 @@ public class ResourceSavingCallback : IResourceSavingCallback
 {
     public void ResourceSaving(ResourceSavingArgs args)
     {
-        // Build a subfolder called "img" inside the same directory as the .md file.
-        string imageFolder = Path.Combine(args.DocumentDirectory, "img");
+        // Determine a folder for images. Here we use the current working directory,
+        // but you can compute the path based on your own output location.
+        string imageFolder = Path.Combine(Directory.GetCurrentDirectory(), "img");
         Directory.CreateDirectory(imageFolder); // No error if it already exists.
 
         // Full path where the image will be written.
@@ -137,7 +138,7 @@ public class ResourceSavingCallback : IResourceSavingCallback
         // Copy the resource stream (the image) to the file system.
         using (FileStream fs = new FileStream(imagePath, FileMode.Create))
         {
-            args.Stream.CopyTo(fs);
+            args.ResourceStream.CopyTo(fs);
         }
 
         // Update the name that will be inserted into the Markdown file.
@@ -149,10 +150,10 @@ public class ResourceSavingCallback : IResourceSavingCallback
 
 **Explanation of each line**
 
-- `args.DocumentDirectory` – the folder where the Markdown file is being saved.  
-- `Path.Combine(..., "img")` – creates a platform‑independent path to the images folder.  
+- `args.ResourceFileName` – the original file name that Aspose.Words proposes for the image.  
+- `Path.Combine(Directory.GetCurrentDirectory(), "img")` – creates a platform‑independent path to the images folder. Adjust this logic if you need the folder relative to the Markdown file location.  
 - `Directory.CreateDirectory` – safely creates the folder; does nothing if it already exists.  
-- `args.Stream.CopyTo(fs)` – writes the raw image bytes to disk.  
+- `args.ResourceStream.CopyTo(fs)` – writes the raw image bytes to disk.  
 - `args.ResourceFileName = Path.Combine("img", args.ResourceFileName)` – rewrites the Markdown link so it points to `img/yourimage.png` instead of just `yourimage.png`.  
 
 ## Step 4: Run the Converter and Verify the Output  
@@ -183,18 +184,15 @@ That line proves the **extract images from docx** step worked and the links are 
 | Large DOCX with dozens of high‑resolution images | Disk space may balloon quickly. | Consider down‑scaling images in the callback (`System.Drawing` or `ImageSharp`). |
 | Images with duplicate filenames | The callback will overwrite earlier files. | Append a GUID or increment a counter to `args.ResourceFileName`. |
 | Need PDF or HTML in addition to Markdown | Same callback pattern works for `PdfSaveOptions` and `HtmlSaveOptions`. | Swap `MarkdownSaveOptions` for the desired format; keep the callback. |
-| Want relative paths that go up a level (`../assets/img`) | The default `DocumentDirectory` points to the Markdown folder. | Modify `args.ResourceFileName` accordingly (`Path.Combine("../assets/img", args.ResourceFileName)`). |
+| Want relative paths that go up a level (`../assets/img`) | The callback does not provide the Markdown folder directly; you must compute the desired relative path yourself. | Modify `args.ResourceFileName` accordingly (`Path.Combine("../assets/img", args.ResourceFileName)`). |
 
 ## Frequently Asked Questions  
 
 **Does this work with .NET Core on Linux?**  
 Absolutely. Aspose.Words is cross‑platform; just ensure you have the proper runtime installed and the file paths use forward slashes or `Path.Combine` as shown.
 
-**What if my DOCX contains SVG images?**  
-Aspose.Words converts SVG to PNG by default when saving to Markdown, so the callback will receive a PNG stream. No extra code needed.
-
 **Can I embed the images as base64 instead of separate files?**  
-Yes, set `markdownOptions.ImagesExportFormat = ImageExportFormat.Base64` and skip the callback. However, the resulting Markdown will be larger and less human‑readable.
+Yes, set `markdownOptions.ExportImagesAsBase64 = true` and skip the callback. This will embed each image directly in the Markdown file as a Base64 data URI.
 
 ## Conclusion  
 
