@@ -30,7 +30,7 @@ tags:
 - Aspose.Words
 - C#
 - Word automation
-title: Insert Forms2Ole control in Word using C# and Aspose.Words
+title: How to programmatically insert a Forms2Ole control in Word using C# and Aspose.Words
 url: /net/working-with-oleobjects-and-activex/how-to-insert-forms2ole-control-in-word-using-c-and-aspose-w/
 ---
 
@@ -38,7 +38,7 @@ url: /net/working-with-oleobjects-and-activex/how-to-insert-forms2ole-control-in
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Insert Forms2Ole control in Word using C# and Aspose.Words
+# How to programmatically insert a Forms2Ole control in Word using C# and Aspose.Words
 
 If you need to **insert Forms2Ole control in Word**, this tutorial shows you exactly how to do it with C#. Whether you’re building a fillable template or automating form creation, the solution below lets you add a command button programmatically.
 

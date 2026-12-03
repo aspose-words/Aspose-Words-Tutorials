@@ -1,8 +1,7 @@
 ---
 category: general
 date: 2026-11-22
-description: How to load docx and translate word document to French using C#. Follow
-  this document translation example for quick multilingual automation.
+description: Use GroupDocs.Translation API to load a DOCX and translate the document to French with a complete C# example for quick multilingual automation.
 draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
@@ -30,7 +29,7 @@ tags:
 - document translation
 - GroupDocs
 - multilingual
-title: How to load a DOCX and translate it to French in C# using the GroupDocs.Translation API
+title: Use GroupDocs.Translation API to load a DOCX and translate it to French in C#
 url: /net/ai-powered-document-processing/how-to-load-docx-and-translate-it-to-french-in-c/
 ---
 
