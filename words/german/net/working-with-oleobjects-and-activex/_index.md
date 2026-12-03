@@ -35,6 +35,7 @@ Diese Tutorials bieten Ihnen eine praktische Schritt-für-Schritt-Anleitung zur 
 | [Leeres Dokument erstellen, ActiveX-Steuerelement mit KI-Zusammenfassung hinzufügen](./create-blank-document-add-activex-control-with-ai-summary/) | Erfahren Sie, wie Sie mit Aspose.Words für .NET ein leeres Dokument erstellen und ein ActiveX-Steuerelement mit KI-generierter Zusammenfassung einfügen. |
 | [Word-Dokument programmgesteuert erstellen und ActiveX-Schaltfläche hinzufügen](./create-word-document-programmatically-and-add-activex-button/) | Erfahren Sie, wie Sie mit Aspose.Words für .NET ein Word-Dokument programmgesteuert erstellen und eine ActiveX-Schaltfläche hinzufügen. |
 | [Wie man ein Word-Dokument in C# mit einer ActiveX-Befehlsschaltfläche erstellt](./how-to-create-word-document-c-with-an-activex-command-button/) | Erfahren Sie, wie Sie mit Aspose.Words für .NET ein Word-Dokument in C# erstellen und eine ActiveX-Befehlsschaltfläche hinzufügen. |
+| [Wie man das Forms2Ole-Steuerelement in Word mit C# und Aspose.Words einfügt](./how-to-insert-forms2ole-control-in-word-using-c-and-aspose-w/) | Erfahren Sie, wie Sie mit Aspose.Words für .NET das Forms2Ole-Steuerelement in ein Word-Dokument einfügen. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

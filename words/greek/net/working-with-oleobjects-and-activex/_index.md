@@ -34,6 +34,7 @@
 | [Πώς να προσθέσετε έναν έλεγχο ActiveX σε Word με C#](./how-to-add-an-activex-control-word-in-word-with-c/) | Μάθετε πώς να προσθέσετε έναν έλεγχο ActiveX σε έγγραφα Word χρησιμοποιώντας C# και Aspose.Words. |
 | [Δημιουργία εγγράφου Word προγραμματιστικά και προσθήκη κουμπιού ActiveX](./create-word-document-programmatically-and-add-activex-button/) | Μάθετε πώς να δημιουργήσετε ένα έγγραφο Word προγραμματιστικά και να προσθέσετε κουμπί ActiveX χρησιμοποιώντας το Aspose.Words για .NET. |
 | [Πώς να δημιουργήσετε έγγραφο Word C# με κουμπί εντολής ActiveX](./how-to-create-word-document-c-with-an-activex-command-button/) | Μάθετε πώς να προσθέσετε προγραμματιστικά ένα κουμπί εντολής ActiveX σε έγγραφο Word χρησιμοποιώντας C# και Aspose.Words. |
+| [Πώς να εισαγάγετε έλεγχο Forms2Ole στο Word χρησιμοποιώντας C# και Aspose.Words](./how-to-insert-forms2ole-control-in-word-using-c-and-aspose-w/) | Μάθετε πώς να ενσωματώσετε τον έλεγχο Forms2Ole σε έγγραφα Word με C# και Aspose.Words. |
 | [Δημιουργία κενού εγγράφου, προσθήκη ελέγχου ActiveX με περίληψη AI](./create-blank-document-add-activex-control-with-ai-summary/) |  |
 
 {{< /blocks/products/pf/tutorial-page-section >}}

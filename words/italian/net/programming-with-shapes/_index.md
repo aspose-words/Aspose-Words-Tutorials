@@ -56,13 +56,11 @@ Utilizzando Aspose.Words per .NET e seguendo questi tutorial, imparerai a manipo
 | [Raggruppa forme in Word usando C# – guida completa di programmazione](./group-shapes-in-word-using-c-complete-programming-guide/) | Scopri come raggruppare forme in Word con C# usando Aspose.Words, passo dopo passo con esempi di codice. |
 | [Crea documento Word programmaticamente e raggruppa forme in C#](./create-word-document-programmatically-and-group-shapes-in-c/) | Scopri come creare un documento Word e raggruppare le forme programmaticamente usando C# con Aspose.Words. |
 | [Crea un documento Word vuoto e aggiungi una forma rettangolare](./create-a-blank-word-document-and-add-a-rectangle-shape/) | Scopri come creare un documento Word vuoto e inserire una forma rettangolare usando Aspose.Words per .NET. |
-
+| [Crea programmaticamente un documento Word con forme in C#](./programmatically-create-word-document-with-shapes-in-c/) | Scopri come creare programmaticamente un documento Word contenente forme usando Aspose.Words per .NET con C#. |
 {{< /blocks/products/pf/tutorial-page-section >}}
-
 
 {{< /blocks/products/pf/main-container >}}
 
 {{< /blocks/products/pf/main-wrap-class >}}
-
 
 {{< blocks/products/products-backtop-button >}}

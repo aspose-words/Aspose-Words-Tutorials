@@ -41,7 +41,6 @@ Aspose.Words for .NET'i kullanarak ve bu eğitimleri takip ederek, Word belgeler
 | [Aspose.Words ile Word'de Dikdörtgen Şekil Oluşturma – Adım Adım Kılavuz](./create-rectangle-shape-in-word-with-aspose-words-step-by-ste/) | Aspose.Words for .NET kullanarak Word belgesine dikdörtgen şekil eklemeyi ve özelliklerini ayarlamayı adım adım öğrenin. |
 | [Gölgelikli Dikdörtgen ile Word Belgesi Oluşturma – Adım Adım Kılavuz](./create-word-document-with-a-shadowed-rectangle-step-by-step/) | Aspose.Words for .NET kullanarak gölgelikli bir dikdörtgenle Word belgesi oluşturmayı adım adım öğrenin. |
 | [C# ile Aspose.Words kullanarak dikdörtgen şekil ekleme – adım adım kılavuz](./insert-rectangle-shape-in-c-with-aspose-words-step-by-step-g/) | C# ve Aspose.Words ile dikdörtgen şekil eklemeyi adım adım öğrenin. |
-
 | [C# ile Word'e Dikdörtgen Şekil Ekleme – Tam Kılavuz](./insert-rectangle-shape-in-word-with-c-complete-guide/) | C# kullanarak Word belgesine dikdörtgen şekil eklemeyi adım adım öğrenin. |
 | [Aspose.Words ile Boş Word Belgesi Oluşturma – Adım Adım Kılavuz](./create-blank-word-document-with-aspose-words-step-by-step-gu/) | Aspose.Words for .NET kullanarak boş bir Word belgesi oluşturmayı adım adım öğrenin. |
 | [Word Belgesi Oluşturma – Dikdörtgen Şekil ve Gölge Ekle](./create-word-document-how-to-add-rectangle-shape-and-shadow/) | Aspose.Words for .NET kullanarak Word belgesine dikdörtgen şekil ve gölge eklemeyi adım adım öğrenin. |
@@ -57,6 +56,7 @@ Aspose.Words for .NET'i kullanarak ve bu eğitimleri takip ederek, Word belgeler
 | [C# ile Boş Word Belgesi ve Grup Şekilleri Oluşturma](./how-to-create-blank-word-document-and-group-shapes-in-c/) | C# ve Aspose.Words kullanarak boş bir Word belgesi oluşturup grup şekilleri eklemeyi adım adım öğrenin. |
 | [C# ile Word'de Grup Şekilleri – Tam Programlama Kılavuzu](./group-shapes-in-word-using-c-complete-programming-guide/) | C# ile Aspose.Words kullanarak Word belgelerinde grup şekillerini ekleme ve yönetme adımlarını öğrenin. |
 | [Boş bir Word belgesi oluşturun ve dikdörtgen şekil ekleyin](./create-a-blank-word-document-and-add-a-rectangle-shape/) | Boş bir Word belgesi oluşturup içine dikdörtgen şekil eklemeyi adım adım öğrenin. |
+| [C# ile programlı olarak şekilli Word belgesi oluşturma](./programmatically-create-word-document-with-shapes-in-c/) | Aspose.Words for .NET kullanarak C# ile programlı bir şekilde şekilli Word belgesi oluşturmayı adım adım öğrenin. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -30,11 +30,12 @@ Dessa handledningar ger dig en praktisk steg-för-steg-metod för ordbehandling 
 | [Läs Active XControl-egenskaper från Word-fil](./read-active-xcontrol-properties/) | Lär dig hur du läser ActiveX-kontrollegenskaper från Word-filer med Aspose.Words för .NET i en steg-för-steg-guide. Förbättra dina kunskaper inom dokumentautomation. |
 | [Skapa Word-dokument med ActiveX-knapp – C#-guide](./create-word-document-with-activex-button-c-guide/) | Lär dig hur du skapar ett Word-dokument med en ActiveX-knapp i C# med Aspose.Words för .NET. |
 | [Hur man lägger till en ActiveX-knapp i ett Word-dokument med Aspose.Words](./how-to-add-activex-button-in-a-word-document-with-aspose-wor/) | Lär dig hur du infogar en ActiveX-knapp i ett Word-dokument med Aspose.Words för .NET i en steg-för-steg-guide. |
-| [Skapa ActiveX-kommandoknapp i Word med C#](./how-to-create-activex-command-button-in-word-using-c/) | Lär dig hur du skapar en ActiveX-kommandoknapp i ett Word-dokument med C# i Aspose.Words för .NET. |
-| [Skapa Word-dokument programatiskt och lägg till ActiveX-knapp](./create-word-document-programmatically-and-add-activex-button/) | Lär dig hur du programatiskt skapar ett Word-dokument och lägger till en ActiveX-knapp med Aspose.Words för .NET. |
+| [Skapa ActiveX-kommandoknapp i Word med C#](./how-to-create-activex-command-button-in-word-using-c/) | Lär dig hur du skapar en ActiveX‑kommandoknapp i ett Word‑dokument med C# i Aspose.Words för .NET. |
+| [Skapa Word-dokument programatiskt och lägg till ActiveX-knapp](./create-word-document-programmatically-and-add-activex-button/) | Lär dig hur du programatiskt skapar ett Word-dokument och lägger till en ActiveX‑knapp med Aspose.Words för .NET. |
 | [Skapa tomt dokument, lägg till ActiveX-kontroll med AI-sammanfattning](./create-blank-document-add-activex-control-with-ai-summary/) | Lär dig hur du skapar ett tomt dokument och lägger till en ActiveX‑kontroll med en AI‑genererad sammanfattning i Aspose.Words för .NET. |
 | [Hur man lägger till en ActiveX‑kontroll i Word med C#](./how-to-add-an-activex-control-word-in-word-with-c/) | Lär dig hur du lägger till en ActiveX‑kontroll i ett Word‑dokument med C# och Aspose.Words för .NET. |
 | [Hur man skapar Word-dokument i C# med en ActiveX‑kommandoknapp](./how-to-create-word-document-c-with-an-activex-command-button/) | Lär dig hur du skapar ett Word-dokument i C# med en ActiveX‑kommandoknapp med Aspose.Words för .NET. |
+| [Hur man infogar Forms2Ole‑kontroll i Word med C# och Aspose.Words](./how-to-insert-forms2ole-control-in-word-using-c-and-aspose-w/) | Lär dig hur du infogar en Forms2Ole‑kontroll i ett Word‑dokument med C# och Aspose.Words. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
