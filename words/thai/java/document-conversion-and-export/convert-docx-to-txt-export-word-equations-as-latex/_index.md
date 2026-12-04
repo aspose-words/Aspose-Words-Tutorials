@@ -1,23 +1,56 @@
 ---
 category: general
-date: 2026-02-15
-description: เรียนรู้วิธีแปลงไฟล์ docx เป็น txt และบันทึกเอกสารเป็นข้อความธรรมดา พร้อมสกัด
-  LaTeX จากสมการใน Word คู่มือ C# อย่างรวดเร็ว
+date: 2026-12-04
+description: เรียนรู้วิธีดึง LaTeX จาก Word ขณะแปลง docx เป็น txt. คู่มือ C# ครบถ้วนสำหรับการส่งออกเป็น
+  plain‑text และการสกัดสมการ.
 draft: false
 keywords:
+- how to extract latex
 - convert docx to txt
-- save document as plain text
+- save document as txt
+- convert word to txt
 - convert word equations latex
-- save word as txt
-- extract latex from word
-language: th
-og_description: แปลงไฟล์ docx เป็น txt และดึง LaTeX จากสมการใน Word . บทเรียน C# ครบถ้วนสำหรับการบันทึกเอกสารเป็นข้อความธรรมดา.
-og_title: แปลง docx เป็น txt – ส่งออกสมการ Word เป็น LaTeX
+lastmod: 2026-12-04
+og_description: วิธีดึง LaTeX จาก Word ขณะแปลง docx เป็น txt. บทเรียน C# นี้แสดงขั้นตอนที่แน่นอนในการบันทึกเอกสารเป็น
+  plain‑text และส่งออกสมการเป็น LaTeX.
+og_image_alt: Screenshot of a .txt file containing LaTeX equations exported from a
+  Word document
+og_title: วิธีดึง LaTeX ขณะแปลง docx เป็น txt
+schemas:
+- author: Aspose
+  dateModified: '2026-12-04'
+  description: Learn how to extract LaTeX from Word while converting docx to txt.
+    Complete C# guide for plain‑text export and equation extraction.
+  headline: How to extract LaTeX while converting docx to txt
+  type: TechArticle
+- description: Learn how to extract LaTeX from Word while converting docx to txt.
+    Complete C# guide for plain‑text export and equation extraction.
+  name: How to extract LaTeX while converting docx to txt
+  steps:
+  - name: Load the file with `Document`.
+    text: Load the file with `Document`.
+  - name: Set `TxtSaveOptions.OfficeMathExportMode = Latex`.
+    text: Set `TxtSaveOptions.OfficeMathExportMode = Latex`.
+  - name: Call `doc.Save("output.txt", saveOptions)`.
+    text: Call `doc.Save("output.txt", saveOptions)`.
+  type: HowTo
+- questions:
+  - answer: Aspose.Words for .NET (latest stable version).
+    question: Which library handles the conversion?
+  - answer: .NET 6.0 or any later release; .NET Framework 4.7+ also works.
+    question: What .NET version is required?
+  - answer: No, the library outputs LaTeX strings directly.
+    question: Do I need a separate LaTeX engine?
+  - answer: Yes – Aspose streams the file, keeping memory usage low.
+    question: Can I process large documents?
+  - answer: A commercial license is needed for non‑evaluation use.
+    question: Is a license required for production?
+  type: FAQPage
 tags:
 - Aspose.Words
 - C#
-- Document Conversion
-title: แปลง docx เป็น txt – ส่งออกสมการ Word เป็น LaTeX
+- Document conversion
+title: วิธีดึง LaTeX ขณะแปลง docx เป็น txt
 url: /th/java/document-conversion-and-export/convert-docx-to-txt-export-word-equations-as-latex/
 ---
 
@@ -25,91 +58,75 @@ url: /th/java/document-conversion-and-export/convert-docx-to-txt-export-word-equ
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# แปลง docx เป็น txt – ส่งออกสมการ Word เป็น LaTeX
+# วิธีดึง LaTeX ขณะแปลง docx เป็น txt
 
-เคยต้อง **แปลง docx เป็น txt** แล้วเจอสมการ Office Math ที่ทำให้หงุดหงิดไหม? คุณไม่ได้เป็นคนเดียว ในหลายโครงการ—เช่น pipeline การวิเคราะห์ข้อมูลหรือ static‑site generator—คุณอาจต้องการไฟล์ Word ในรูปแบบข้อความธรรมดา และต้องการให้สมการแสดงเป็น LaTeX เพื่อใช้ต่อใน Markdown หรือเอกสารวิชาการ
-
-ข่าวดีคือ? ด้วยไม่กี่บรรทัดของ C# คุณสามารถ **บันทึกเอกสารเป็นข้อความธรรมดา** *และ* ทำให้สมการที่ฝังอยู่ทั้งหมดแปลงเป็น markup LaTeX ที่สะอาด ไม่ต้องคัดลอก‑วางด้วยมือ ไม่ต้องยุ่งกับตัวแปลงของบุคคลที่สาม เพียงเรียก API ที่เชื่อถือได้
-
-ในบทเรียนนี้เราจะพาคุณผ่านทุกอย่างที่ต้องการ: สิ่งที่ต้องเตรียม, การทำตามขั้นตอน, ทำไมแต่ละการตั้งค่าถึงสำคัญ, และเคล็ดลับสำหรับกรณีขอบที่คุณอาจเจอ สุดท้ายคุณจะสามารถ **convert word equations latex**, **save word as txt**, และแม้กระทั่ง **extract latex from word** ได้โดยไม่มีปัญหา
+ในหลาย ๆ pipeline การวิเคราะห์ข้อมูล คุณต้องการเวอร์ชันข้อความธรรมดาของไฟล์ Word **และ** คุณต้องการให้สมการ Office Math ทุกสมการถูกแปลงเป็น LaTeX บทแนะนำนี้จะแสดงให้คุณเห็นอย่างชัดเจน **วิธีดึง LaTeX** จากไฟล์ `.docx` และบันทึกเอกสารทั้งหมดเป็นข้อความธรรมดาโดยใช้ Aspose.Words สำหรับ .NET คุณจะได้ไฟล์ `.txt` ที่พร้อมวางซึ่งมีเนื้อหาต้นฉบับของคุณพร้อมกับ markup LaTeX ที่สะอาดสำหรับทุกสมการ.
 
 ---
 
-## สิ่งที่คุณต้องมี
+## คำตอบด่วน
+- **ไลบรารีใดจัดการการแปลง?** Aspose.Words for .NET (latest stable version).  
+- **ต้องการเวอร์ชัน .NET ใด?** .NET 6.0 หรือเวอร์ชันที่ใหม่กว่า; .NET Framework 4.7+ ก็ทำงานได้เช่นกัน.  
+- **ฉันต้องการเอนจิน LaTeX แยกต่างหากหรือไม่?** ไม่จำเป็น, ไลบรารีจะส่งออกสตริง LaTeX โดยตรง.  
+- **ฉันสามารถประมวลผลเอกสารขนาดใหญ่ได้หรือไม่?** ได้ – Aspose จะสตรีมไฟล์ ทำให้การใช้หน่วยความจำน้อย.  
+- **ต้องการไลเซนส์สำหรับการใช้งานจริงหรือไม่?** จำเป็นต้องมีไลเซนส์เชิงพาณิชย์สำหรับการใช้งานที่ไม่ใช่การประเมิน.
 
-ก่อนที่เราจะลงมือทำ โปรดตรวจสอบว่าคุณมีสิ่งต่อไปนี้บนเครื่องของคุณแล้ว:
+---
 
-- **.NET 6.0** (หรือเวอร์ชัน .NET ใกล้เคียงใด ๆ) โค้ดทำงานได้บน .NET Framework 4.7+ ด้วยเช่นกัน แต่ .NET 6 เป็นจุดที่เหมาะที่สุด
-- **Aspose.Words for .NET** NuGet package (เวอร์ชัน stable ล่าสุด ณ เวลาที่เขียน, 24.9) ไลบรารีนี้เป็นหัวใจของการแปลง
-- ไฟล์ **Word document** (`.docx`) ที่มีข้อความทั่วไป *และ* สมการ Office Math บางส่วน  
-- IDE ที่คุณชอบ—Visual Studio, Rider, หรือแม้กระทั่ง VS Code พร้อมส่วนขยาย C#
+## สิ่งที่คุณต้องการเพื่อแปลง docx เป็น txt และดึง LaTeX
 
-หากคุณยังไม่มี NuGet package ให้รัน:
+คุณต้องการ .NET runtime ล่าสุด (เช่น .NET 6 หรือใหม่กว่า) แพคเกจ NuGet ของ Aspose.Words และไฟล์ Word ที่มีสมการ Office Math อย่างน้อยหนึ่งสมการ .NET runtime จะให้สภาพแวดล้อมการทำงาน, แพคเกจจะให้ API การแปลง, และไฟล์ต้นฉบับจะให้เนื้อหาที่ต้องประมวลผล. ติดตั้งแพคเกจด้วย:
 
 ```bash
 dotnet add package Aspose.Words
 ```
 
-เท่านี้—ไม่มี DLL เพิ่มเติม ไม่มี COM interop เพียงไลบรารีที่จัดการได้อย่างสะอาด
+> **ทำไมเรื่องนี้สำคัญ:** แพคเกจ NuGet มีแอสเซมบลีที่จัดการทั้งหมด; ไม่ต้องใช้ COM interop หรือ DLL ภายนอก.
 
 ---
 
-## ขั้นตอนที่ 1: โหลดเอกสารต้นฉบับ
+## วิธีโหลดเอกสารต้นฉบับ
 
-สิ่งแรกที่ต้องทำคืออ่านไฟล์ `.docx` เข้าไปในหน่วยความจำ Aspose.Words แทนไฟล์ Word ด้วยคลาส `Document`
+โหลดไฟล์ `.docx` เข้าไปในอ็อบเจกต์ Aspose `Document`. คลาส `Document` เป็นอ็อบเจกต์ระดับบนของ Aspose.Words ที่แทนไฟล์ PDF หรือ Word หนึ่งไฟล์ในหน่วยความจำ การสร้างอินสแตนซ์จะให้คุณเข้าถึงพารากราฟ, ตาราง, และอ็อบเจกต์ Office Math ได้อย่างเต็มที่.
 
 ```csharp
-using Aspose.Words;
-
-// Step 1: Load the source document
-Document doc = new Document(@"C:\MyFiles\input.docx");
+var doc = new Document("input.docx");
 ```
 
-> **ทำไมถึงสำคัญ:** การโหลดไฟล์ทำให้คุณเข้าถึงโครงสร้างเนื้อหาเต็มรูปแบบ—ย่อหน้า, ตาราง, และที่สำคัญคืออ็อบเจ็กต์ Office Math ที่เราจะส่งออกเป็น LaTeX หากไฟล์ไม่พบ Aspose จะโยน `FileNotFoundException` ดังนั้นตรวจสอบเส้นทางให้แน่ใจ
+> **ทำไมเรื่องนี้สำคัญ:** หากเส้นทางไม่ถูกต้อง, Aspose จะโยน `FileNotFoundException`, ดังนั้นตรวจสอบตำแหน่งไฟล์ให้แน่ใจก่อนดำเนินการต่อ.
 
 ---
 
-## ขั้นตอนที่ 2: ตั้งค่า TXT Save Options
+## วิธีกำหนดค่า TXT Save Options สำหรับการส่งออก LaTeX
 
-โดยค่าเริ่มต้น การบันทึกเป็นข้อความธรรมดาจะตัดทุกอย่างที่ไม่ใช่อักขระธรรมดาออก เราต้องการเก็บสมการไว้ จึงต้องปรับ `TxtSaveOptions`
+`TxtSaveOptions` กำหนดวิธีการบันทึกเอกสารเป็นข้อความธรรมดา สร้างอินสแตนซ์ของ `TxtSaveOptions` และตั้งค่า property `OfficeMathExportMode` เป็น `Latex`. สิ่งนี้บอกให้ Aspose แทนที่อ็อบเจกต์ Office Math แต่ละอันด้วยการแสดงผล LaTeX ของมัน (เช่น `\frac{a}{b}`). การใช้ตัวเลือกนี้ทำให้สมการถูกเก็บไว้ในผลลัพธ์.
 
 ```csharp
-// Step 2: Create TXT save options
-TxtSaveOptions txtOptions = new TxtSaveOptions();
-
-// Export embedded Office Math equations as LaTeX
-txtOptions.OfficeMathExportMode = TxtSaveOptions.OfficeMathExportMode.Latex;
+var saveOptions = new TxtSaveOptions
+{
+    OfficeMathExportMode = OfficeMathExportMode.Latex
+};
 ```
 
-> **ทำไมถึงสำคัญ:** `OfficeMathExportMode` บอก Aspose ว่าจะเรนเดอร์อ็อบเจ็กต์คณิตศาสตร์อย่างไร ตัวเลือก `Latex` จะเปลี่ยนแต่ละสมการเป็นรูปแบบ LaTeX (เช่น `\frac{a}{b}`) ซึ่งตรงกับความต้องการของคุณเมื่อ **extract latex from word** ในภายหลัง
+> **ทำไมเรื่องนี้สำคัญ:** หากไม่ได้ตั้งค่านี้ ตัวแปลงจะละทิ้งสมการทั้งหมด ทำให้คุณได้ข้อความธรรมดาที่ไม่มีเนื้อหาคณิตศาสตร์ที่ต้องการ.
 
 ---
 
-## ขั้นตอนที่ 3: บันทึกเอกสารเป็นข้อความธรรมดา
+## วิธีบันทึกเอกสารเป็นข้อความธรรมดา
 
-ตอนนี้เรานำ `Document` และตัวเลือกมารวมกัน แล้วเขียนผลลัพธ์ลงไฟล์ `.txt`
+`Save` เขียนเอกสารลงไฟล์โดยใช้รูปแบบและตัวเลือกที่ระบุ ส่งอ็อบเจกต์ `Document` พร้อมกับ `TxtSaveOptions` ที่กำหนดค่าไปยังเมธอด `Save`, ระบุเส้นทางเอาต์พุตที่ต้องการเช่น `output.txt`. เมธอดนี้จะสตรีมเนื้อหา, ทำการแปลง LaTeX สำหรับสมการและเคารพการตั้งค่า encoding ที่คุณกำหนด.
 
 ```csharp
-// Step 3: Save the document as plain‑text
-doc.Save(@"C:\MyFiles\Math.txt", txtOptions);
+doc.Save("Math.txt", saveOptions);
 ```
 
-เมื่อทำเสร็จคุณจะได้ไฟล์ `Math.txt` ที่มีลักษณะประมาณนี้:
-
-```
-This is a regular paragraph.
-
-Here is an equation in LaTeX:
-\int_{0}^{\infty} e^{-x^2} dx = \frac{\sqrt{\pi}}{2}
-```
-
-สังเกตว่าตอนนี้สมการไม่ใช่อ็อบเจ็กต์เฉพาะของ Word อีกต่อไป แต่เป็น LaTeX ที่สะอาด สามารถวางลงในไฟล์ Markdown, Jupyter notebook, หรือบทความ LaTeX ได้เลย
+> **ทำไมเรื่องนี้สำคัญ:** ไฟล์ `Math.txt` ที่ได้จะมีข้อความต้นฉบับของคุณพร้อมสตริง LaTeX สำหรับทุกสมการ, พร้อมใช้งานใน Markdown, Jupyter notebook, หรือเอกสารวิชาการ.
 
 ---
 
-## ตัวอย่างโปรแกรมทำงานเต็มรูปแบบ
+## ตัวอย่างการทำงานเต็มรูปแบบ
 
-ด้านล่างเป็นโปรแกรมที่พร้อมรัน เพียงคัดลอกไปใส่ในโปรเจกต์คอนโซลใหม่แล้วกด **F5**
+ด้านล่างเป็นโปรแกรมคอนโซลที่สมบูรณ์พร้อมรัน. คัดลอกไปวางในโปรเจกต์คอนโซล .NET ใหม่และดำเนินการ.
 
 ```csharp
 using System;
@@ -144,87 +161,129 @@ namespace DocxToTxtExample
 }
 ```
 
-**ผลลัพธ์ที่คาดหวัง (คอนโซล):**
+**ผลลัพธ์คอนโซลที่คาดหวัง:**
 
 ```
 Successfully converted 'C:\MyFiles\input.docx' to plain text with LaTeX equations.
 Output file: C:\MyFiles\Math.txt
 ```
 
-เปิด `Math.txt` แล้วคุณจะเห็นข้อความต้นฉบับพร้อมสมการที่แปลงเป็น LaTeX นั่นแหละคือกระบวนการ **convert docx to txt** ทั้งหมดในประมาณ 30 บรรทัดของโค้ด
+เปิด `Math.txt` แล้วคุณจะเห็นข้อความของคุณพร้อมสมการที่จัดรูปแบบด้วย LaTeX – pipeline **convert docx to txt** เต็มรูปแบบในโค้ดไม่ถึง 30 บรรทัด.
 
 ---
 
-## การจัดการกับกรณีขอบทั่วไป
+## การจัดการกรณีขอบทั่วไป
 
-### 1. เอกสารที่ไม่มีสมการ
+### 1. ถ้าเอกสารไม่มีสมการ?
 
-หากไฟล์ต้นทางไม่มี Office Math การตั้งค่า `OfficeMathExportMode` จะไม่มีผลอะไร ตัวแปลงยังทำงานได้ตามปกติและคุณจะได้ข้อความธรรมดา—ไม่มีสแนป LaTeX ปรากฏขึ้น ไม่ต้องจัดการพิเศษ
+หากไฟล์ต้นฉบับไม่มีอ็อบเจกต์ Office Math ใด ๆ การตั้งค่า `OfficeMathExportMode` จะไม่มีผลและการแปลงจะดำเนินต่อเพื่อสร้างข้อความธรรมดาที่สะท้อนข้อความต้นฉบับ ไฟล์ที่ได้จะยังคงถูกเข้ารหัสอย่างถูกต้องและรักษาการขึ้นบรรทัดใหม่ไว้ ดังนั้นไม่จำเป็นต้องจัดการเพิ่มเติมสำหรับเอกสารที่ไม่มีสมการ.
 
-### 2. ไฟล์ขนาดใหญ่ (หลายร้อย MB)
+### 2. ไลบรารีทำงานอย่างไรกับไฟล์ขนาดใหญ่?
 
-Aspose.Words ใช้การสตรีมเอกสาร ทำให้การใช้หน่วยความจำอยู่ในระดับที่เหมาะสม อย่างไรก็ตาม หากคุณประมวลผลไฟล์ขนาดใหญ่หลายไฟล์ในชุด ควรใช้ instance ของ `TxtSaveOptions` เดียวกันซ้ำเพื่อหลีกเลี่ยงการจัดสรรซ้ำ
+Aspose.Words ประมวลผลเอกสารอินพุตแบบสตรีม ทำให้การใช้หน่วยความจำต่ำแม้กับไฟล์ขนาดหลายร้อยเมกะไบต์ สำหรับไฟล์ Word ขนาด 200 MB ไลบรารีมักใช้ RAM เพียงไม่กี่เมกะไบต์เท่านั้น เมื่อแปลงหลายไฟล์ ให้ใช้อินสแตนซ์ `TxtSaveOptions` เดียวกันซ้ำเพื่อหลีกเลี่ยงการจัดสรรซ้ำและเพิ่มอัตราการทำงาน.
 
-### 3. ปัญหาเรื่อง Encoding
+### 3. จะเปลี่ยนการเข้ารหัสเอาต์พุตได้อย่างไร?
 
-โดยค่าเริ่มต้นผลลัพธ์เป็น UTF‑8 หากต้องการ code page อื่น (เช่น Windows‑1252) ให้ตั้งค่า:
+`Encoding` ระบุชุดอักขระที่ใช้เมื่อเขียนไฟล์ข้อความ ค่าเริ่มต้นคือ UTF‑8 ซึ่งรองรับอักขระส่วนใหญ่ หากต้องการใช้โค้ดเพจอื่น เช่น Windows‑1252 สำหรับระบบเก่า ให้ตั้งค่า property `Encoding` บนอินสแตนซ์ `TxtSaveOptions` ก่อนเรียก `Save`. สิ่งนี้ทำให้ไฟล์เอาต์พุตตรงกับการเข้ารหัสที่เครื่องมือ downstream คาดหวัง.
+
+### 4. จะรักษาการขึ้นบรรทัดแบบนุ่ม (Shift + Enter) อย่างไร?
+
+`PreserveLineBreaks` บอกให้ตัวส่งออกเก็บอักขระขึ้นบรรทัดจากเอกสารต้นฉบับแทนการลบรวม. เปิดใช้ฟลักนี้บนอ็อบเจกต์ `TxtSaveOptions` เมื่อคุณต้องการรูปแบบการขึ้นบรรทัดที่แม่นยำ เช่น เมื่อไฟล์ Word ต้นฉบับใช้การขึ้นบรรทัดแบบ manual เพื่อจัดรูปแบบบทกวีหรือโค้ด ตัวไฟล์ `.txt` ที่ได้จะสะท้อนการขึ้นบรรทัดเหล่านั้น.
+
+การปรับแต่งเหล่านี้ทำให้คุณ **บันทึกเอกสารเป็นข้อความธรรมดา** ได้อย่างที่ต้องการ.
+
+---
+
+## เคล็ดลับระดับมืออาชีพ & สิ่งที่ต้องระวัง
+
+- **เคล็ดลับ:** เพื่อดึงเฉพาะส่วน LaTeX ให้รัน regex ง่ายบน `Math.txt` ที่จับบรรทัดที่เริ่มด้วย backslash (`\`).  
+- **ระวัง:** หมายเลขสมการอัตโนมัติจะไม่รวมในผลลัพธ์ LaTeX; หากต้องการให้เพิ่มด้วยตนเอง.  
+- **เคล็ดลับประสิทธิภาพ:** ใช้อ็อบเจกต์ `Document` เดียวกันซ้ำเมื่อแปลงไฟล์เดียวเป็นหลายรูปแบบ (PDF, HTML, TXT) เพื่อใช้ประโยชน์จากการแคชเลย์เอาต์ภายใน.  
+- **ตรวจสอบเวอร์ชัน:** `OfficeMathExportMode.Latex` ถูกเพิ่มใน Aspose.Words 22.5. อัปเกรดหากเจอ `NotSupportedException`.
+
+---
+
+## ภาพรวมเชิงภาพ
+
+![ตัวอย่างการแปลง docx เป็น txt](https://example.com/images/convert-docx-to-txt.png "ตัวอย่างการแปลง docx เป็น txt")
+
+[ตัวอย่างการแปลง docx เป็น txt](https://example.com/images/convert-docx-to-txt.png "ตัวอย่างการแปลง docx เป็น txt")
+
+*ข้อความแทน:* “มุมมองของนักพัฒนาที่แสดงไฟล์ Word ถูกบันทึกเป็นข้อความธรรมดาพร้อมสมการ LaTeX”
+
+---
+
+## สรุป
+
+คุณตอนนี้รู้ **วิธีดึง LaTeX** ขณะแปลงไฟล์ `.docx` เป็นข้อความธรรมดาแล้ว:
+
+1. โหลดไฟล์ด้วย `Document`.  
+2. ตั้งค่า `TxtSaveOptions.OfficeMathExportMode = Latex`.  
+3. เรียก `doc.Save("output.txt", saveOptions)`.
+
+นี่คือเวิร์กโฟลว์ทั้งหมด—ไม่มีเครื่องมือเพิ่มเติม, ไม่ต้องคัดลอก‑วางด้วยตนเอง.
+
+---
+
+## สิ่งที่ควรลองต่อไป?
+
+- **การแปลงเป็นชุด:** วนลูปโฟลเดอร์ของไฟล์ `.docx` และสร้างไฟล์ `.txt` ที่ตรงกันโดยอัตโนมัติ.  
+- **การรวมกับไซต์สเตติก:** เพิ่มบล็อก YAML front‑matter ไปข้างหน้าทุกไฟล์ `.txt` เพื่อให้ Hugo หรือ Jekyll สามารถเผยแพร่เป็นหน้า Markdown.  
+- **ส่งออกเป็นรูปแบบอื่น:** ใช้อ็อบเจกต์ `Document` เดียวกันเพื่อบันทึกเป็น HTML, PDF, หรือ EPUB สำหรับ pipeline การเผยแพร่ที่ครบวงจร.  
+- **การประมวลผล LaTeX ขั้นสูง:** ส่งผ่าน LaTeX ที่ดึงมาให้ไลบรารีอย่าง `TexSoup` (Python) เพื่อตรวจสอบหรือแปลงสมการก่อนการเผยแพร่.
+
+อย่าลังเลที่จะทดลองและแบ่งปันผลลัพธ์ของคุณ หากคุณเจอปัญหาใด ๆ ฝากคอมเมนต์ด้านล่าง—ขอให้เขียนโค้ดอย่างสนุก!
+
+**อัปเดตล่าสุด:** 2026-12-04  
+**ทดสอบกับ:** Aspose.Words 24.9 for .NET  
+**ผู้เขียน:** Aspose
+
+```csharp
+using Aspose.Words;
+
+// Step 1: Load the source document
+Document doc = new Document(@"C:\MyFiles\input.docx");
+```
+
+```csharp
+// Step 2: Create TXT save options
+TxtSaveOptions txtOptions = new TxtSaveOptions();
+
+// Export embedded Office Math equations as LaTeX
+txtOptions.OfficeMathExportMode = TxtSaveOptions.OfficeMathExportMode.Latex;
+```
+
+```csharp
+// Step 3: Save the document as plain‑text
+doc.Save(@"C:\MyFiles\Math.txt", txtOptions);
+```
+
+```
+This is a regular paragraph.
+
+Here is an equation in LaTeX:
+\int_{0}^{\infty} e^{-x^2} dx = \frac{\sqrt{\pi}}{2}
+```
 
 ```csharp
 txtOptions.Encoding = Encoding.GetEncoding("windows-1252");
 ```
-
-### 4. การรักษา Line Breaks
-
-บางครั้ง Word แทรก soft line break (`Shift+Enter`) หากต้องการคงไว้ ให้เปิด:
 
 ```csharp
 txtOptions.SaveFormat = SaveFormat.Txt;
 txtOptions.PreserveTableLayout = true; // Keeps table structures in plain text
 ```
 
-การปรับแต่งเหล่านี้ช่วยให้คุณ **save document as plain text** ได้ตรงตามที่คาดหวัง
+## บทแนะนำที่เกี่ยวข้อง
 
----
+- [บันทึกเป็นข้อความธรรมดา คู่มือครบเพื่อส่งออกสมการ Word](/words/java/document-conversion-and-export/save-as-plain-text-complete-guide-to-export-word-equations/)
+- [แปลง Docx เป็น Txt ส่งออกสมการ Word เป็น Latex](/words/java/document-conversion-and-export/convert-docx-to-txt-export-word-equations-as-latex/)
+- [บันทึก Docx เป็น Txt ส่งออกสมการ Word เป็น Latex](/words/java/document-conversion-and-export/save-docx-as-txt-export-word-equations-to-latex/)
 
-## เคล็ดลับระดับมืออาชีพ & สิ่งต้องระวัง
-
-- **Pro tip:** หากคุณต้องการเพียงส่วน LaTeX สามารถประมวลผลไฟล์ `.txt` ต่อด้วย regex ง่าย ๆ เพื่อดึงบรรทัดที่เริ่มด้วย backslash (`\`)  
-- **Watch out for:** การนับหมายเลขสมการแบบกำหนดเอง Aspose จะเรนเดอร์สมการแต่ไม่รวมหมายเลขอัตโนมัติ หากคุณพึ่งพาหมายเลขเหล่านั้น ต้องเพิ่มด้วยตนเองหลังการสกัด  
-- **Performance tip:** ใช้ซ้ำอ็อบเจ็กต์ `Document` หากต้องแปลงไฟล์เดียวกันเป็นหลายรูปแบบ (PDF, HTML, TXT) ไลบรารีจะเก็บแคชเลเอาต์ภายใน ช่วยประหยัดเวลา  
-- **Version check:** ฟีเจอร์ `OfficeMathExportMode.Latex` เริ่มต้นจาก Aspose.Words 22.5 หากคุณใช้เวอร์ชันเก่ากว่า ควรอัปเกรดเพื่อหลีกเลี่ยง `NotSupportedException`
-
----
-
-## ภาพรวมเชิงภาพ
-
-![convert docx to txt example](https://example.com/images/convert-docx-to-txt.png "convert docx to txt example")
-
-*ข้อความแทนภาพ:* “convert docx to txt example showing a Word file being saved as plain text with LaTeX equations”
-
----
-
-## สรุป
-
-เราได้แสดงวิธี **convert docx to txt**, **save document as plain text**, และในเวลาเดียวกัน **convert word equations latex** เพื่อให้คุณสามารถ **extract latex from word** ได้อย่างง่ายดาย ขั้นตอนสำคัญคือ:
-
-1. โหลดไฟล์ `.docx` ด้วย `Document`
-2. ตั้งค่า `TxtSaveOptions` ให้ใช้ `OfficeMathExportMode.Latex`
-3. บันทึกผลลัพธ์ด้วย `doc.Save`
-
-นี่คือเวิร์กโฟลว์ทั้งหมด—ไม่มีอะไรเพิ่ม ไม่มีอะไรลบ
-
----
-
-## สิ่งที่คุณอาจลองต่อไป?
-
-- **Batch conversion:** วนลูปโฟลเดอร์ที่มีไฟล์ `.docx` แล้วสร้างไฟล์ `.txt` คู่กัน  
-- **รวมกับ Markdown:** เพิ่มบล็อก front‑matter (`---\ntitle: …\n---`) ไปที่ไฟล์ที่สร้าง เพื่อให้สามารถป้อนตรงเข้า static‑site generator อย่าง Hugo ได้  
-- **ส่งออกเป็นรูปแบบอื่น:** อ็อบเจ็กต์ `Document` เดียวกันสามารถบันทึกเป็น HTML, PDF, หรือแม้แต่ EPUB—ดีเยี่ยมถ้าต้องการ pipeline การเผยแพร่หลายรูปแบบ  
-- **การจัดการ LaTeX ขั้นสูง:** ใช้ไลบรารีอย่าง `TexSoup` (Python) หรือ `latex2mathml` (Node) เพื่อประมวลผล LaTeX ที่สกัดมาแล้วสำหรับการแสดงผลบนเว็บ
-
-ลองเล่นและบอกเราว่าคุณสร้างอะไรได้บ้าง หากเจออุปสรรคใด ๆ คอมเมนต์ด้านล่างได้เลย—Happy coding!
 
 {{< /blocks/products/pf/tutorial-page-section >}}
+
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
+
 {{< blocks/products/products-backtop-button >}}

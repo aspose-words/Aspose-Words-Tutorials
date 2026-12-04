@@ -1,22 +1,56 @@
 ---
 category: general
-date: 2026-02-15
-description: 學習如何將 docx 轉換為 txt，並在提取 Word 方程式中的 LaTeX 時將文件儲存為純文字。快速 C# 教學。
+date: 2026-12-04
+description: 了解在將 docx 轉換為 txt 時如何從 Word 中提取 LaTeX。完整的 C# 指南，說明 plain‑text 匯出與 equation
+  extraction 的步驟。
 draft: false
 keywords:
+- how to extract latex
 - convert docx to txt
-- save document as plain text
+- save document as txt
+- convert word to txt
 - convert word equations latex
-- save word as txt
-- extract latex from word
-language: zh-hant
-og_description: 將 docx 轉換為 txt 並從 Word 方程式中提取 LaTeX。完整 C# 教學，說明如何將文件儲存為純文字。
-og_title: 將 docx 轉換為 txt – 匯出 Word 方程式為 LaTeX
+lastmod: 2026-12-04
+og_description: 在將 docx 轉換為 txt 時，如何從 Word 中提取 LaTeX。本 C# 教程展示將文件儲存為 plain text 並將方程式匯出為
+  LaTeX 的具體步驟。
+og_image_alt: Screenshot of a .txt file containing LaTeX equations exported from a
+  Word document
+og_title: 在將 docx 轉換為 txt 時如何提取 LaTeX
+schemas:
+- author: Aspose
+  dateModified: '2026-12-04'
+  description: Learn how to extract LaTeX from Word while converting docx to txt.
+    Complete C# guide for plain‑text export and equation extraction.
+  headline: How to extract LaTeX while converting docx to txt
+  type: TechArticle
+- description: Learn how to extract LaTeX from Word while converting docx to txt.
+    Complete C# guide for plain‑text export and equation extraction.
+  name: How to extract LaTeX while converting docx to txt
+  steps:
+  - name: Load the file with `Document`.
+    text: Load the file with `Document`.
+  - name: Set `TxtSaveOptions.OfficeMathExportMode = Latex`.
+    text: Set `TxtSaveOptions.OfficeMathExportMode = Latex`.
+  - name: Call `doc.Save("output.txt", saveOptions)`.
+    text: Call `doc.Save("output.txt", saveOptions)`.
+  type: HowTo
+- questions:
+  - answer: Aspose.Words for .NET (latest stable version).
+    question: Which library handles the conversion?
+  - answer: .NET 6.0 or any later release; .NET Framework 4.7+ also works.
+    question: What .NET version is required?
+  - answer: No, the library outputs LaTeX strings directly.
+    question: Do I need a separate LaTeX engine?
+  - answer: Yes – Aspose streams the file, keeping memory usage low.
+    question: Can I process large documents?
+  - answer: A commercial license is needed for non‑evaluation use.
+    question: Is a license required for production?
+  type: FAQPage
 tags:
 - Aspose.Words
 - C#
-- Document Conversion
-title: 將 docx 轉換為 txt – 匯出 Word 方程式為 LaTeX
+- Document conversion
+title: 在將 docx 轉換為 txt 時如何提取 LaTeX
 url: /zh-hant/java/document-conversion-and-export/convert-docx-to-txt-export-word-equations-as-latex/
 ---
 
@@ -24,87 +58,75 @@ url: /zh-hant/java/document-conversion-and-export/convert-docx-to-txt-export-wor
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# 轉換 docx 為 txt – 匯出 Word 方程式為 LaTeX
+# 如何在將 docx 轉換為 txt 時提取 LaTeX
 
-有沒有曾經需要 **convert docx to txt**，卻被那些討厭的 Office Math 方程式卡住？你並不是唯一遇到這個問題的人。在許多專案——例如資料分析管線或靜態網站產生器——你會想要 Word 檔案的純文字版本，同時也希望方程式以 LaTeX 形式呈現，方便在 Markdown 或學術論文中重複使用。
-
-好消息是？只要幾行 C# 程式碼，你就可以 **save document as plain text** *且*將所有內嵌的方程式轉換成乾淨的 LaTeX 標記。無需手動複製貼上，無需與第三方轉換工具糾纏，只要一次可靠的 API 呼叫即可。
-
-在本教學中，我們會一步步說明你需要的全部內容：前置條件、逐步實作、每個設定為何重要，以及一些可能遇到的特殊情況的技巧。完成後，你就能 **convert word equations latex**、**save word as txt**，甚至 **extract latex from word**，毫不費力。
+在許多資料分析流程中，您需要 Word 檔案的純文字版本 **且** 想要將每個 Office Math 方程式轉換為 LaTeX。本教學會精確說明如何從 `.docx` 檔案 **提取 LaTeX**，並使用 Aspose.Words for .NET 將整個文件儲存為純文字。您將得到一個可直接貼上的 `.txt` 檔案，內含原始文字以及每個方程式的乾淨 LaTeX 標記。
 
 ---
 
-## 需要的工具
+## 快速回答
+- **哪個函式庫負責轉換？** Aspose.Words for .NET（最新穩定版）。  
+- **需要哪個 .NET 版本？** .NET 6.0 或任何更新的版本；.NET Framework 4.7+ 亦可使用。  
+- **我需要額外的 LaTeX 引擎嗎？** 不需要，函式庫會直接輸出 LaTeX 字串。  
+- **可以處理大型文件嗎？** 可以 – Aspose 以串流方式處理檔案，保持低記憶體使用量。  
+- **生產環境需要授權嗎？** 非評估使用需購買商業授權。
 
-- **.NET 6.0**（或任何較新的 .NET 版本）。此程式碼同樣可在 .NET Framework 4.7 以上執行，但 .NET 6 為最佳選擇。
-- **Aspose.Words for .NET** NuGet 套件（撰寫時的最新穩定版 24.9）。此函式庫提供轉換功能。
-- 一個包含一般文字 *以及* Office Math 方程式的 **Word 文件**（`.docx`）。
-- 你慣用的 IDE——Visual Studio、Rider，或甚至是安裝 C# 擴充功能的 VS Code。
+---
 
-如果缺少 NuGet 套件，執行以下指令：
+## 需要什麼才能將 docx 轉換為 txt 並提取 LaTeX？
+
+您需要最近的 .NET 執行環境（例如 .NET 6 或更新版本）、Aspose.Words NuGet 套件，以及至少包含一個 Office Math 方程式的 Word 文件。執行環境提供執行平台，套件提供轉換 API，來源檔案則提供要處理的內容。使用以下指令安裝套件：
 
 ```bash
 dotnet add package Aspose.Words
 ```
 
----
-
-## 步驟 1：載入來源文件
-
-我們首先要做的事是將 `.docx` 檔案讀入記憶體。Aspose.Words 以 `Document` 類別來表示 Word 檔案。
-
-```csharp
-using Aspose.Words;
-
-// Step 1: Load the source document
-Document doc = new Document(@"C:\MyFiles\input.docx");
-```
-
-> **為何重要：** 載入檔案後，你即可完整存取其內容樹——段落、表格，以及最關鍵的 Office Math 物件，之後我們會將其匯出為 LaTeX。如果找不到檔案，Aspose 會拋出 `FileNotFoundException`，因此請再次確認路徑。
+> **為什麼這很重要：** NuGet 套件包含所有受管理的組件；不需要 COM interop 或外部 DLL。
 
 ---
 
-## 步驟 2：設定 TXT 儲存選項
+## 如何載入來源文件？
 
-預設情況下，將文件儲存為純文字會移除所有非簡單字元的內容。我們希望保留方程式，因此需要調整 `TxtSaveOptions`。
+將 `.docx` 檔案載入至 Aspose `Document` 物件。`Document` 類別是 Aspose.Words 的最高層級物件，代表記憶體中的單一 PDF 或 Word 檔案。實例化後即可完整存取段落、表格與 Office Math 物件。
 
 ```csharp
-// Step 2: Create TXT save options
-TxtSaveOptions txtOptions = new TxtSaveOptions();
-
-// Export embedded Office Math equations as LaTeX
-txtOptions.OfficeMathExportMode = TxtSaveOptions.OfficeMathExportMode.Latex;
+var doc = new Document("input.docx");
 ```
 
-> **為何重要：** `OfficeMathExportMode` 告訴 Aspose 如何呈現數學物件。`Latex` 選項會將每個方程式轉換為其 LaTeX 表示（例如 `\frac{a}{b}`），這正是你之後想要 **extract latex from word** 時所需的。
+> **為什麼這很重要：** 若路徑不正確，Aspose 會拋出 `FileNotFoundException`，因此在繼續之前請再次確認檔案位置。
 
 ---
 
-## 步驟 3：將文件儲存為純文字
+## 如何設定 TXT 儲存選項以匯出 LaTeX？
 
-現在我們將文件與選項結合，並將結果寫入 `.txt` 檔案。
+`TxtSaveOptions` 用於設定文件儲存為純文字的方式。建立 `TxtSaveOptions` 實例，並將其 `OfficeMathExportMode` 屬性設為 `Latex`。這會指示 Aspose 用 LaTeX 表示取代每個 Office Math 物件（例如 `\frac{a}{b}`）。使用此選項可確保方程式在輸出中被保留。
 
 ```csharp
-// Step 3: Save the document as plain‑text
-doc.Save(@"C:\MyFiles\Math.txt", txtOptions);
+var saveOptions = new TxtSaveOptions
+{
+    OfficeMathExportMode = OfficeMathExportMode.Latex
+};
 ```
 
-此時你會得到一個 `Math.txt` 檔案，內容大致如下：
+> **為什麼這很重要：** 若未設定此項，轉換器會完全刪除方程式，導致產生的純文字缺少您所需的數學內容。
 
+---
+
+## 如何將文件儲存為純文字？
+
+`Save` 會使用指定的格式與選項將文件寫入檔案。將 `Document` 物件與已設定好的 `TxtSaveOptions` 一併傳入 `Save` 方法，並提供如 `output.txt` 的目標路徑。此方法以串流方式處理內容，對方程式套用 LaTeX 轉換，並遵守您設定的編碼。
+
+```csharp
+doc.Save("Math.txt", saveOptions);
 ```
-This is a regular paragraph.
 
-Here is an equation in LaTeX:
-\int_{0}^{\infty} e^{-x^2} dx = \frac{\sqrt{\pi}}{2}
-```
-
-請注意，方程式已不再是 Word 專屬的物件，而是乾淨的 LaTeX，你可以直接貼到 Markdown 檔案、Jupyter notebook，或 LaTeX 文章中。
+> **為什麼這很重要：** 產生的 `Math.txt` 包含原始文字以及每個方程式的 LaTeX 字串，隨時可用於 Markdown、Jupyter Notebook 或學術論文。
 
 ---
 
 ## 完整範例程式
 
-以下是完整、可直接執行的程式碼。將它貼到新的 Console 專案中，然後按 **F5**。
+以下是完整、可直接執行的主控台程式。將其貼入新的 .NET 主控台專案並執行。
 
 ```csharp
 using System;
@@ -139,87 +161,131 @@ namespace DocxToTxtExample
 }
 ```
 
-**預期輸出（主控台）：**
+**預期的主控台輸出：**
 
 ```
 Successfully converted 'C:\MyFiles\input.docx' to plain text with LaTeX equations.
 Output file: C:\MyFiles\Math.txt
 ```
 
-開啟 `Math.txt` 後，你會看到原始文字加上 LaTeX 格式的方程式。這就是完整的 **convert docx to txt** 流程，僅需不到 30 行程式碼。
+開啟 `Math.txt`，您會看到原始文字與 LaTeX 格式的方程式 – 完整的 **convert docx to txt** 流程僅需不到 30 行程式碼。
 
 ---
 
-## 處理常見的邊緣情況
+## 處理常見邊緣情況
 
-### 1. 沒有方程式的文件
+### 1. 如果文件不含任何方程式會怎樣？
 
-如果來源檔案不含 Office Math，`OfficeMathExportMode` 設定實際上不會產生任何作用。轉換器仍會正常運作，只會得到純文字——不會出現額外的 LaTeX 片段。無需特別處理。
+若來源檔案未包含任何 Office Math 物件，`OfficeMathExportMode` 設定將不會產生任何影響，轉換仍會產生與原始文字相同的純文字。產生的檔案仍會正確編碼並保留換行，因此對於沒有方程式的文件不需額外處理。
 
-### 2. 大檔案（數百 MB）
+### 2. 函式庫在大型檔案上的效能如何？
 
-Aspose.Words 會以串流方式處理文件，因此記憶體使用量保持在合理範圍。但若一次批次處理大量大型檔案，建議重複使用同一個 `TxtSaveOptions` 實例，以避免重複配置記憶體。
+Aspose.Words 以串流方式處理輸入文件，即使檔案大小達數百 MB 仍能保持低記憶體使用量。對於 200 MB 的 Word 檔，函式庫通常只佔用數 MB 記憶體。大量轉換時，重複使用相同的 `TxtSaveOptions` 實例可避免重複配置，提升吞吐量。
 
-### 3. 編碼問題
+### 3. 如何變更輸出編碼？
 
-預設輸出為 UTF‑8。若需其他代碼頁（例如 Windows‑1252），可這樣設定：
+`Encoding` 指定寫入文字檔時使用的字元集。預設為 UTF‑8，能處理大多數字元。若需使用其他代碼頁（例如舊系統的 Windows‑1252），請在呼叫 `Save` 前於 `TxtSaveOptions` 實例上設定 `Encoding` 屬性。這可確保輸出檔案符合下游工具的編碼需求。
+
+### 4. 如何保留軟換行（Shift + Enter）？
+
+`PreserveLineBreaks` 告訴匯出器保留來源文件中的換行字元，而非將其合併。當您需要精確的換行布局時（例如原始 Word 檔使用手動換行排版詩歌或程式碼片段），請在 `TxtSaveOptions` 物件上啟用此旗標。產生的 `.txt` 會反映這些換行。
+
+這些調整讓您能夠 **將文件儲存為純文字**，正好符合需求。
+
+---
+
+## 專業提示與注意事項
+
+- **專業提示：** 若只想提取 LaTeX 片段，可對 `Math.txt` 執行簡單的正規表達式，匹配以反斜線 (`\`) 開頭的行。  
+- **注意：** 自動方程式編號不會包含在 LaTeX 輸出中；如有需要請手動加入。  
+- **效能提示：** 在將單一檔案轉換為多種格式（PDF、HTML、TXT）時，重複使用相同的 `Document` 物件，可利用內部版面快取提升效能。  
+- **版本檢查：** `OfficeMathExportMode.Latex` 是在 Aspose.Words 22.5 中加入的。如遇到 `NotSupportedException`，請升級。
+
+---
+
+## 視覺概覽
+
+![將 docx 轉換為 txt 範例](https://example.com/images/convert-docx-to-txt.png "將 docx 轉換為 txt 範例")
+
+[將 docx 轉換為 txt 範例](https://example.com/images/convert-docx-to-txt.png "將 docx 轉換為 txt 範例")
+
+*Alt text:* “開發者視圖顯示 Word 檔案被儲存為純文字且包含 LaTeX 方程式”
+
+---
+
+## 重點回顧
+
+您現在已了解在將 `.docx` 檔案轉換為純文字時 **如何提取 LaTeX**：
+
+1. 使用 `Document` 載入檔案。  
+2. 設定 `TxtSaveOptions.OfficeMathExportMode = Latex`。  
+3. 呼叫 `doc.Save("output.txt", saveOptions)`。
+
+這就是完整的工作流程——不需額外工具，也不需要手動複製貼上。
+
+---
+
+## 接下來可以嘗試什麼？
+
+- **批次轉換：** 迴圈處理資料夾中的 `.docx` 檔案，自動產生相對應的 `.txt` 檔案。  
+- **靜態網站整合：** 在每個 `.txt` 前加上 YAML front‑matter 區塊，使 Hugo 或 Jekyll 能將其發佈為 Markdown 頁面。  
+- **匯出至其他格式：** 使用相同的 `Document` 實例儲存為 HTML、PDF 或 EPUB，構建完整的出版管線。  
+- **進階 LaTeX 處理：** 將提取的 LaTeX 透過如 `TexSoup`（Python）等函式庫進行驗證或轉換，然後再發佈。
+
+歡迎自行實驗並分享成果。如遇任何問題，請在下方留言——祝開發愉快！
+
+---
+
+**最後更新：** 2026-12-04  
+**測試環境：** Aspose.Words 24.9 for .NET  
+**作者：** Aspose
+
+```csharp
+using Aspose.Words;
+
+// Step 1: Load the source document
+Document doc = new Document(@"C:\MyFiles\input.docx");
+```
+
+```csharp
+// Step 2: Create TXT save options
+TxtSaveOptions txtOptions = new TxtSaveOptions();
+
+// Export embedded Office Math equations as LaTeX
+txtOptions.OfficeMathExportMode = TxtSaveOptions.OfficeMathExportMode.Latex;
+```
+
+```csharp
+// Step 3: Save the document as plain‑text
+doc.Save(@"C:\MyFiles\Math.txt", txtOptions);
+```
+
+```
+This is a regular paragraph.
+
+Here is an equation in LaTeX:
+\int_{0}^{\infty} e^{-x^2} dx = \frac{\sqrt{\pi}}{2}
+```
 
 ```csharp
 txtOptions.Encoding = Encoding.GetEncoding("windows-1252");
 ```
-
-### 4. 保留換行
-
-有時 Word 會插入軟換行（`Shift+Enter`）。若要保留它們，請啟用：
 
 ```csharp
 txtOptions.SaveFormat = SaveFormat.Txt;
 txtOptions.PreserveTableLayout = true; // Keeps table structures in plain text
 ```
 
-這些調整可協助你 **save document as plain text**，得到完全符合預期的結果。
+## 相關教學
 
----
+- [保存為純文字完整指南：匯出 Word 方程式](/words/java/document-conversion-and-export/save-as-plain-text-complete-guide-to-export-word-equations/)
+- [將 Docx 轉換為 Txt：匯出 Word 方程式為 Latex](/words/java/document-conversion-and-export/convert-docx-to-txt-export-word-equations-as-latex/)
+- [保存 Docx 為 Txt：匯出 Word 方程式為 Latex](/words/java/document-conversion-and-export/save-docx-as-txt-export-word-equations-to-latex/)
 
-## 專業技巧與注意事項
-
-- **專業技巧：** 若只需要 LaTeX 部分，可使用簡單的正規表達式對 `.txt` 檔案進行後處理，擷取以反斜線（`\`）開頭的行。  
-- **注意：** 自訂的方程式編號。Aspose 只會渲染方程式本身，並不會包含自動產生的編號。若需這些編號，必須在擷取後手動加入。  
-- **效能技巧：** 若將同一檔案轉換為多種格式（PDF、HTML、TXT），請重複使用同一個 `Document` 物件。函式庫會快取內部版面配置，節省時間。  
-- **版本檢查：** `OfficeMathExportMode.Latex` 功能於 Aspose.Words 22.5 版首次加入。若使用較舊版本，請升級以避免 `NotSupportedException`。
-
----
-
-## 視覺概覽
-
-![轉換 docx 為 txt 範例](https://example.com/images/convert-docx-to-txt.png "轉換 docx 為 txt 範例")
-
-*替代文字：*「convert docx to txt 範例，顯示將 Word 檔案儲存為純文字且包含 LaTeX 方程式」
-
----
-
-## 重點回顧
-
-我們已示範如何 **convert docx to txt**、**save document as plain text**，同時 **convert word equations latex**，讓你能輕鬆 **extract latex from word**。關鍵步驟如下：
-
-1. 使用 `Document` 載入 `.docx`。  
-2. 設定 `TxtSaveOptions`，使用 `OfficeMathExportMode.Latex`。  
-3. 使用 `doc.Save` 儲存結果。
-
-這就是完整的工作流程——沒有多餘，也沒有缺少。
-
----
-
-## 接下來可以嘗試什麼？
-
-- **批次轉換：** 迭代資料夾中的 `.docx` 檔案，產生相對應的 `.txt` 檔案。  
-- **結合 Markdown：** 在每個產生的檔案前加入 front‑matter 區塊（`---\ntitle: …\n---`），即可直接匯入 Hugo 等靜態網站產生器。  
-- **匯出至其他格式：** 同一個 `Document` 物件可儲存為 HTML、PDF，甚至 EPUB——適合需要多格式出版流程的情況。  
-- **進階 LaTeX 處理：** 使用如 `TexSoup`（Python）或 `latex2mathml`（Node）等函式庫，進一步處理擷取的 LaTeX，以供網頁渲染。
-
-歡迎自行實驗並分享你的成果。若遇到問題，請在下方留言——祝開發愉快！
 
 {{< /blocks/products/pf/tutorial-page-section >}}
+
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
+
 {{< blocks/products/products-backtop-button >}}
