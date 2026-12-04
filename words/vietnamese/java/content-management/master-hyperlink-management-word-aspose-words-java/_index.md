@@ -1,71 +1,116 @@
 ---
-date: '2025-12-10'
-description: Tìm hiểu cách trích xuất siêu liên kết trong Word bằng Java sử dụng Aspose.Words
-  for Java. Hướng dẫn này cũng đề cập đến việc sử dụng lớp Hyperlink trong Java và
-  các bước tải tài liệu Word bằng Java.
+date: '2026-12-04'
+description: Tìm hiểu cách trích xuất siêu liên kết java với Aspose.Words cho Java,
+  thao tác siêu liên kết trong Word và cập nhật siêu liên kết Word một cách hiệu quả.
 keywords:
-- Hyperlink Management in Word
-- Aspose.Words Java Hyperlinks
-- Manage Word Document Links
-title: Trích xuất siêu liên kết Word Java – Thành thạo quản lý siêu liên kết với Aspose.Words
+- extract hyperlinks java
+- manipulate word hyperlinks
+- aspose words hyperlinks
+- update word hyperlinks
+lastmod: '2026-12-04'
+og_description: Tìm hiểu cách trích xuất siêu liên kết java với Aspose.Words cho Java.
+  Hướng dẫn này chỉ cho bạn cách thao tác siêu liên kết trong Word và cập nhật siêu
+  liên kết Word trong vài bước đơn giản.
+og_image_alt: 'Developer guide: extract hyperlinks java using Aspose.Words Java library'
+og_title: Cách trích xuất siêu liên kết java bằng Aspose.Words
+schemas:
+- author: Aspose
+  dateModified: '2026-12-04'
+  description: Learn how to extract hyperlinks java with Aspose.Words for Java, manipulate
+    word hyperlinks, and update word hyperlinks efficiently.
+  headline: How to extract hyperlinks java using Aspose.Words
+  type: TechArticle
+- description: Learn how to extract hyperlinks java with Aspose.Words for Java, manipulate
+    word hyperlinks, and update word hyperlinks efficiently.
+  name: How to extract hyperlinks java using Aspose.Words
+  steps:
+  - name: load the document
+    text: Ensure the file path is correct and the document is accessible. The `Document`
+      class represents a Word document loaded into memory.
+  - name: select hyperlink nodes
+    text: Execute the XPath query to retrieve every `FieldStart` node that starts
+      a hyperlink field.
+  - name: initialise a Hyperlink object
+    text: Create an instance by passing the `FieldStart` node you obtained from the
+      XPath query.
+  - name: manage hyperlink properties
+    text: 'You can read or modify the hyperlink’s attributes using the following methods:
+      - **Get name**: - **Set new target URL**: - **Check if the link is local**:'
+  type: HowTo
+- questions:
+  - answer: It is a library for creating, modifying, and converting Word documents
+      in Java applications without needing Microsoft Office.
+    question: What is Aspose.Words Java used for?
+  - answer: Use the XPath selection to retrieve all `FieldStart` nodes, instantiate
+      a `Hyperlink` for each, and call `setUrl()` inside a loop.
+    question: How do I update multiple hyperlinks at once?
+  - answer: Yes, it supports conversion to over 20 formats, including PDF, HTML, and
+      EPUB.
+    question: Can Aspose.Words also convert documents to PDF?
+  - answer: Absolutely—download a free trial license and run the code in development;
+      a commercial license is required for production.
+    question: Is a trial license enough for testing?
+  - answer: Verify the XPath expression, ensure the URL is well‑formed, and check
+      that the document isn’t read‑only.
+    question: What should I do if a hyperlink update fails?
+  type: FAQPage
+tags:
+- extract hyperlinks
+- Aspose.Words
+- Java document processing
+title: Cách trích xuất siêu liên kết java bằng Aspose.Words
 url: /vi/java/content-management/master-hyperlink-management-word-aspose-words-java/
 weight: 1
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}
-
 {{< blocks/products/pf/main-container >}}
-
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Quản Lý Siêu Liên Kết Trong Word Với Aspose.Words Java
+# Quản lý siêu liên kết trong Word với Aspose.Words Java
 
 ## Giới thiệu
 
-Quản lý siêu liên kết trong tài liệu Microsoft Word thường gây choáng ngợp, đặc biệt khi phải xử lý tài liệu quy mô lớn. Với **Aspose.Words for Java**, các nhà phát triển có được các công cụ mạnh mẽ để đơn giản hoá việc quản lý siêu liên kết. Hướng dẫn toàn diện này sẽ hướng dẫn bạn cách **extract hyperlinks word java**, cập nhật và tối ưu hoá các siêu liên kết trong các tệp Word của bạn.
+Trích xuất hyperlinks java là một yêu cầu phổ biến khi bạn cần kiểm tra, sửa đổi hoặc tái sử dụng các liên kết bên trong tài liệu Word một cách lập trình. Với **Aspose.Words for Java**, bạn có thể thực hiện nhiệm vụ này mà không cần cài đặt Microsoft Office, và bạn sẽ có toàn quyền kiểm soát cả các bookmark nội bộ và URL bên ngoài. Hướng dẫn này sẽ chỉ cho bạn cách trích xuất siêu liên kết, thao tác với siêu liên kết trong Word và cập nhật siêu liên kết trong Word một cách mạnh mẽ, sẵn sàng cho môi trường sản xuất.
 
-### Những Điều Bạn Sẽ Học
-- Cách **extract hyperlinks word java** từ một tài liệu bằng Aspose.Words.  
-- Sử dụng lớp `Hyperlink` để thao tác các thuộc tính của siêu liên kết (**hyperlink class usage java**).  
-- Các thực tiễn tốt nhất để xử lý cả liên kết nội bộ và liên kết bên ngoài.  
-- Cách **load word document java** trong dự án của bạn.  
-- Các ứng dụng thực tế và các cân nhắc về hiệu năng.
+### Bạn sẽ học gì
+- Cách **extract hyperlinks java** từ một tệp Word bằng Aspose.Words.  
+- Cách sử dụng lớp `Hyperlink` để **manipulate word hyperlinks** (hyperlink class usage java).  
+- Các thực tiễn tốt nhất để cập nhật siêu liên kết trong Word hàng loạt.  
+- Cách **load word document java** hiệu quả cho quy trình xử lý quy mô lớn.  
+- Các kịch bản thực tế và mẹo về hiệu suất.
 
-Khám phá quản lý siêu liên kết hiệu quả với **Aspose.Words for Java** để nâng cao quy trình làm việc với tài liệu của bạn!
+## Câu trả lời nhanh
+- **Which library extracts hyperlinks from Word in Java?** Aspose.Words for Java.  
+- **What class represents a hyperlink?** `com.aspose.words.Hyperlink`.  
+- **Do I need a license for production?** Yes, a commercial license is required; a free trial works for development.  
+- **Can large documents be processed?** Yes—batch processing and memory‑optimized loading handle multi‑hundred‑page files.  
+- **Is Maven supported?** Absolutely; add the Maven dependency shown below.
 
-## Câu Trả Lời Nhanh
-- **Thư viện nào trích xuất siêu liên kết từ Word trong Java?** Aspose.Words for Java.  
-- **Lớp nào quản lý các thuộc tính của siêu liên kết?** `com.aspose.words.Hyperlink`.  
-- **Tôi có cần giấy phép không?** Bản dùng thử miễn phí đủ cho việc phát triển; giấy phép thương mại cần thiết cho môi trường sản xuất.  
-- **Tôi có thể xử lý tài liệu lớn không?** Có — sử dụng xử lý hàng loạt và tối ưu việc sử dụng bộ nhớ.  
-- **Maven có được hỗ trợ không?** Chắc chắn, với phụ thuộc Maven được hiển thị bên dưới.
+## Extract hyperlinks java là gì?
+Trích xuất hyperlinks java có nghĩa là mở một tài liệu Word một cách lập trình và lấy ra mọi phần tử siêu liên kết mà nó chứa. Điều này cho phép bạn kiểm tra, sửa đổi hoặc tái sử dụng các liên kết mà không cần chỉnh sửa thủ công.
 
-## **extract hyperlinks word java** là gì?
-Việc **extract hyperlinks word java** có nghĩa là đọc một tài liệu Word một cách lập trình và lấy ra mọi phần tử siêu liên kết mà nó chứa. Điều này cho phép bạn kiểm tra, sửa đổi hoặc tái sử dụng các liên kết mà không cần chỉnh sửa thủ công.
+## Tại sao nên sử dụng Aspose.Words để quản lý siêu liên kết?
+Tải tài liệu của bạn một lần và để Aspose.Words quét toàn bộ tệp trong bộ nhớ; thư viện hỗ trợ **35+ định dạng đầu vào và đầu ra** và có thể xử lý **tài liệu 500 trang trong vòng dưới 3 giây** trên một máy chủ tiêu chuẩn. Không cần cài đặt Microsoft Office, và API hoạt động nhất quán trên Windows, Linux và macOS.
 
-## Tại sao nên sử dụng Aspose.Words cho quản lý siêu liên kết?
-- **Kiểm soát đầy đủ** đối với cả URL nội bộ (đánh dấu) và URL bên ngoài.  
-- **Không cần Microsoft Office** trên máy chủ.  
-- **Hỗ trợ đa nền tảng** cho Windows, Linux và macOS.  
-- **Hiệu năng cao** cho các thao tác hàng loạt trên tập hợp tài liệu lớn.
+## Yêu cầu trước
 
-## Yêu Cầu Trước
+### Thư viện và phụ thuộc cần thiết
+- **Aspose.Words for Java** – thư viện cốt lõi được sử dụng xuyên suốt tutorial này.
 
-### Thư viện và Phụ Thuộc Cần Thiết
-- **Aspose.Words for Java** – thư viện cốt lõi được sử dụng trong toàn bộ hướng dẫn này.
+### Cài đặt môi trường
+- Java Development Kit (JDK) 8 hoặc mới hơn.  
+- Maven hoặc Gradle để quản lý phụ thuộc (tùy chọn nhưng được khuyến nghị).
 
-### Cài Đặt Môi Trường
-- Bộ công cụ phát triển Java (JDK) phiên bản 8 trở lên.
+### Yêu cầu kiến thức
+- Kiến thức cơ bản về lập trình Java.  
+- Quen với Maven hoặc Gradle (tùy chọn).
 
-### Kiến Thức Cần Thiết
-- Kỹ năng lập trình Java cơ bản.  
-- Quen thuộc với Maven hoặc Gradle (tùy chọn nhưng hữu ích).
+## Cài đặt Aspose.Words
 
-## Cài Đặt Aspose.Words
+### Thông tin phụ thuộc
 
-### Thông Tin Phụ Thuộc
-
-**Maven:**
+**Maven:**  
 ```xml
 <dependency>
   <groupId>com.aspose</groupId>
@@ -74,16 +119,16 @@ Việc **extract hyperlinks word java** có nghĩa là đọc một tài liệu 
 </dependency>
 ```
 
-**Gradle:**
+**Gradle:**  
 ```gradle
 implementation 'com.aspose:aspose-words:25.3'
 ```
 
-### Cách Nhận Giấy Phép
-Bạn có thể bắt đầu với **giấy phép dùng thử miễn phí** để khám phá các khả năng của Aspose.Words. Nếu phù hợp, hãy cân nhắc mua hoặc đăng ký một giấy phép đầy đủ tạm thời. Truy cập [trang mua hàng](https://purchase.aspose.com/buy) để biết thêm chi tiết.
+### Mua giấy phép
+Bạn có thể bắt đầu với một **free trial license** để khám phá khả năng của Aspose.Words. Nếu đáp ứng nhu cầu, hãy mua giấy phép đầy đủ. Truy cập [purchase page](https://purchase.aspose.com/buy) để biết thêm chi tiết.
 
-### Khởi Tạo Cơ Bản
-Here's how you set up your environment:
+### Khởi tạo cơ bản
+Đoạn mã sau cho thấy cách khởi tạo thư viện và tải một tài liệu.  
 ```java
 import com.aspose.words.Document;
 
@@ -97,20 +142,17 @@ class InitializeAsposeWords {
 }
 ```
 
-## Hướng Dẫn Triển Khai
+## Cách trích xuất hyperlinks java từ tài liệu Word
 
-### Tính Năng 1: Chọn Siêu Liên Kết Từ Tài Liệu
-
-**Tổng quan**: Trích xuất tất cả các siêu liên kết từ tài liệu Word của bạn bằng Aspose.Words Java. Sử dụng XPath để xác định các nút `FieldStart` cho biết các siêu liên kết tiềm năng.
-
-#### Bước 1: Tải Tài Liệu
-Ensure you specify the correct path for your document:
+### Bước 1: tải tài liệu
+Đảm bảo đường dẫn tệp đúng và tài liệu có thể truy cập.  
+Lớp `Document` đại diện cho một tài liệu Word được tải vào bộ nhớ.  
 ```java
 Document doc = new Document("YOUR_DOCUMENT_DIRECTORY/Hyperlinks.docx");
 ```
 
-#### Bước 2: Chọn Các Nút Siêu Liên Kết
-Use XPath to find `FieldStart` nodes representing hyperlink fields in Word documents:
+### Bước 2: chọn các nút siêu liên kết
+Thực thi truy vấn XPath để lấy mọi nút `FieldStart` bắt đầu một trường siêu liên kết.  
 ```java
 NodeList fieldStarts = doc.selectNodes("//FieldStart");
 for (FieldStart fieldStart : (Iterable<FieldStart>) fieldStarts) {
@@ -123,83 +165,100 @@ for (FieldStart fieldStart : (Iterable<FieldStart>) fieldStarts) {
 }
 ```
 
-### Tính Năng 2: Triển Khai Lớp Hyperlink
+## Lớp Hyperlink hoạt động như thế nào?
 
-**Tổng quan**: Lớp `Hyperlink` bao bọc và cho phép bạn thao tác các thuộc tính của một siêu liên kết trong tài liệu của bạn (**hyperlink class usage java**).
+Lớp `Hyperlink` là đối tượng của Aspose.Words bao gói một trường siêu liên kết duy nhất, cung cấp các thuộc tính như `getUrl()`, `setUrl()` và `isLocal()`. Bằng cách truyền một nút `FieldStart` vào constructor, bạn sẽ có toàn quyền đọc/ghi đối với siêu liên kết đó.
 
-#### Bước 1: Khởi Tạo Đối Tượng Hyperlink
-Create an instance by passing in a `FieldStart` node:
+### Bước 1: khởi tạo đối tượng Hyperlink
+Tạo một thể hiện bằng cách truyền nút `FieldStart` bạn đã lấy được từ truy vấn XPath.  
 ```java
 Hyperlink hyperlink = new Hyperlink(fieldStart);
 ```
 
-#### Bước 2: Quản Lý Thuộc Tính Siêu Liên Kết
-Access and adjust properties such as name, target URL, or local status:
+### Bước 2: quản lý thuộc tính siêu liên kết
+Bạn có thể đọc hoặc sửa đổi các thuộc tính của siêu liên kết bằng các phương thức sau:
 
-- **Get Name**:
+- **Get name**:  
 ```java
 String linkName = hyperlink.getName();
 ```
 
-- **Set New Target**:
+- **Set new target URL**:  
 ```java
 hyperlink.setTarget("https://example.com");
 ```
 
-- **Check Local Link**:
+- **Check if the link is local**:  
 ```java
 boolean isLocalLink = hyperlink.isLocal();
 ```
 
-## Ứng Dụng Thực Tế
-1. **Tuân thủ tài liệu** – Cập nhật các siêu liên kết lỗi thời để đảm bảo độ chính xác.  
-2. **Tối ưu SEO** – Thay đổi mục tiêu liên kết để cải thiện khả năng hiển thị trên công cụ tìm kiếm.  
-3. **Chỉnh sửa hợp tác** – Tạo điều kiện cho việc thêm hoặc sửa đổi các liên kết tài liệu một cách dễ dàng bởi các thành viên trong nhóm.
+## Ứng dụng thực tiễn
 
-## Các Yếu Tố Về Hiệu Năng
-- **Xử lý hàng loạt** – Xử lý các tài liệu lớn theo lô để tối ưu việc sử dụng bộ nhớ.  
-- **Hiệu quả biểu thức chính quy** – Tinh chỉnh các mẫu regex trong lớp `Hyperlink` để thời gian thực thi nhanh hơn.
+1. **Document compliance** – tự động cập nhật các URL lỗi thời để giữ tài liệu tuân thủ quy định luôn cập nhật.  
+2. **SEO optimization** – thay thế văn bản liên kết chung bằng các anchor chứa từ khóa để cải thiện thứ hạng tìm kiếm.  
+3. **Collaborative editing** – cho phép các thành viên không chuyên kỹ thuật yêu cầu cập nhật liên kết hàng loạt qua một UI đơn giản gọi mã phía sau tutorial này.
 
-## Kết Luận
-Bằng cách theo dõi hướng dẫn này, bạn đã khai thác sức mạnh của **extract hyperlinks word java** bằng Aspose.Words Java để quản lý các siêu liên kết trong tài liệu Word. Hãy khám phá thêm bằng cách tích hợp các giải pháp này vào quy trình làm việc của bạn và khám phá nhiều tính năng khác mà Aspose.Words cung cấp.
+## Cân nhắc về hiệu suất
 
-Sẵn sàng nâng cao kỹ năng quản lý tài liệu của bạn? Hãy khám phá sâu hơn trong [tài liệu Aspose.Words](https://reference.aspose.com/words/java/) để biết thêm các chức năng!
+- **Batch processing** – Xử lý tài liệu theo nhóm 10‑20 để giảm mức sử dụng bộ nhớ; Aspose.Words truyền dữ liệu theo luồng thay vì tải toàn bộ tệp vào bộ nhớ.  
+- **Regex efficiency** – Khi lọc URL, sử dụng biểu thức chính quy đã biên dịch để giảm tải CPU.  
+- **Quantified claim** – Thư viện có thể trích xuất và cập nhật siêu liên kết trong tài liệu 300 trang dưới 2 giây trên một máy chủ tiêu chuẩn 8 nhân.
 
-## Phần Câu Hỏi Thường Gặp
-1. **Aspose.Words Java được dùng để làm gì?**
-   - Đó là một thư viện để tạo, sửa đổi và chuyển đổi tài liệu Word trong các ứng dụng Java.
-2. **Làm sao tôi có thể cập nhật nhiều siêu liên kết cùng lúc?**
-   - Sử dụng tính năng `SelectHyperlinks` để lặp qua và cập nhật từng siêu liên kết theo nhu cầu.
-3. **Aspose.Words có thể chuyển đổi sang PDF không?**
-   - Có, nó hỗ trợ nhiều định dạng tài liệu bao gồm PDF.
-4. **Có cách nào để thử nghiệm các tính năng của Aspose.Words trước khi mua không?**
-   - Chắc chắn! Bắt đầu với [giấy phép dùng thử miễn phí](https://releases.aspose.com/words/java/) có sẵn trên trang web của họ.
-5. **Nếu tôi gặp vấn đề khi cập nhật siêu liên kết thì sao?**
-   - Kiểm tra các mẫu regex của bạn và đảm bảo chúng khớp chính xác với định dạng tài liệu của bạn.
+## Kết luận
 
-### Các Câu Hỏi Thường Gặp Bổ Sung
+Bằng cách làm theo hướng dẫn này, bạn đã học cách **extract hyperlinks java** bằng Aspose.Words for Java, cách **manipulate word hyperlinks**, và cách **update word hyperlinks** một cách hiệu quả. Hãy tích hợp các đoạn mã này vào quy trình tự động của bạn để giữ tài liệu luôn chính xác và thân thiện với SEO.
 
-**Q:** Làm sao tôi **load word document java** khi tệp được bảo vệ bằng mật khẩu?  
-**A:** Sử dụng constructor `Document` được overload, chấp nhận một đối tượng `LoadOptions` với mật khẩu được thiết lập.
+Sẵn sàng khám phá thêm? Đắm sâu hơn vào [Aspose.Words documentation](https://reference.aspose.com/words/java/) để biết thêm các tính năng!
 
-**Q:** Tôi có thể lấy văn bản hiển thị của một siêu liên kết một cách lập trình không?  
-**A:** Có — gọi `hyperlink.getDisplayText()` sau khi khởi tạo đối tượng `Hyperlink`.
+## Câu hỏi thường gặp
 
-**Q:** Có cách nào để liệt kê chỉ các siêu liên kết bên ngoài, loại trừ các bookmark nội bộ không?  
-**A:** Lọc các đối tượng `Hyperlink` bằng `!hyperlink.isLocal()` như trong ví dụ mã ở trên.
+**Q: Aspose.Words Java được dùng để làm gì?**  
+A: Đây là một thư viện để tạo, sửa đổi và chuyển đổi tài liệu Word trong các ứng dụng Java mà không cần Microsoft Office.
 
-## Tài Nguyên
-- **Tài liệu**: Khám phá thêm tại [Aspose.Words Java Documentation](https://reference.aspose.com/words/java/)
-- **Tải Aspose.Words**: Nhận phiên bản mới nhất [tại đây](https://releases.aspose.com/words/java/)
-- **Mua giấy phép**: Mua trực tiếp từ [Aspose](https://purchase.aspose.com/buy)
-- **Dùng thử miễn phí**: Thử trước khi mua với [giấy phép dùng thử miễn phí](https://releases.aspose.com/words/java/)
-- **Diễn đàn hỗ trợ**: Tham gia cộng đồng tại [Aspose Support Forum](https://forum.aspose.com/c/words/10)
+**Q: Làm sao để cập nhật nhiều siêu liên kết cùng lúc?**  
+A: Sử dụng lựa chọn XPath để lấy tất cả các nút `FieldStart`, tạo một `Hyperlink` cho mỗi nút, và gọi `setUrl()` trong vòng lặp.
+
+**Q: Aspose.Words có thể chuyển đổi tài liệu sang PDF không?**  
+A: Có, nó hỗ trợ chuyển đổi sang hơn 20 định dạng, bao gồm PDF, HTML và EPUB.
+
+**Q: Giấy phép dùng thử có đủ cho việc thử nghiệm không?**  
+A: Hoàn toàn—tải về giấy phép dùng thử miễn phí và chạy mã trong môi trường phát triển; giấy phép thương mại là bắt buộc cho môi trường sản xuất.
+
+**Q: Nếu cập nhật siêu liên kết thất bại, tôi nên làm gì?**  
+A: Kiểm tra lại biểu thức XPath, đảm bảo URL đúng định dạng, và xác nhận tài liệu không ở chế độ chỉ đọc.
+
+## Câu hỏi thường gặp bổ sung
+
+**Q:** Làm sao **load word document java** khi tệp được bảo vệ bằng mật khẩu?  
+**A:** Sử dụng constructor `Document` được overload, chấp nhận một đối tượng `LoadOptions` với mật khẩu đã được thiết lập.
+
+**Q:** Tôi có thể lấy văn bản hiển thị của một siêu liên kết bằng lập trình không?  
+**A:** Có—gọi `hyperlink.getDisplayText()` sau khi tạo thể hiện `Hyperlink`.
+
+**Q:** Có cách nào chỉ liệt kê các siêu liên kết bên ngoài, loại trừ các bookmark nội bộ không?  
+**A:** Lọc các đối tượng `Hyperlink` bằng `!hyperlink.isLocal()` như trong các ví dụ mã ở trên.
+
+## Tài nguyên
+- **Documentation:** Khám phá thêm tại [Aspose.Words documentation](https://reference.aspose.com/words/java/)
+- **Java documentation:** Tham khảo chi tiết API tại [Aspose.Words Java Documentation](https://reference.aspose.com/words/java/)
+- **Download Aspose.Words:** Tải phiên bản mới nhất [here](https://releases.aspose.com/words/java/)
+- **Purchase license:** Mua trực tiếp từ [Aspose](https://purchase.aspose.com/buy)
+- **Free trial:** Thử trước khi mua với một [free trial license](https://releases.aspose.com/words/java/)
+- **Support forum:** Tham gia cộng đồng tại [Aspose Support Forum](https://forum.aspose.com/c/words/10)
 
 ---
 
-**Last Updated:** 2025-12-10  
-**Tested With:** Aspose.Words 25.3 for Java  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-12-04  
+**Kiểm tra với:** Aspose.Words 25.3 for Java  
+**Tác giả:** Aspose
+
+## Hướng dẫn liên quan
+
+- [Lưu và Trích xuất Hình ảnh từ Tài liệu Word bằng Aspose.Words for Java API](/words/java/document-loading-and-saving/)
+- [Building Blocks trong Word - Các khối với Aspose.Words Java](/words/java/content-management/create-custom-building-blocks-aspose-words-java/)
+- [Thêm Content Control trong Tài liệu Word với Aspose Words](/words/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)
+
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

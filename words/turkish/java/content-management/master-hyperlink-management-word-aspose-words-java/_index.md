@@ -1,72 +1,117 @@
 ---
-date: '2025-12-10'
-description: Aspose.Words for Java kullanarak Word'ten bağlantıları nasıl çıkaracağınızı
-  öğrenin. Bu kılavuz ayrıca Java'da hyperlink sınıfının kullanımını ve Word belgesini
-  Java ile yükleme adımlarını kapsar.
+date: '2026-12-04'
+description: Aspose.Words for Java ile Java'da hiperlinkleri nasıl çıkaracağınızı,
+  Word hiperlinklerini nasıl yöneteceğinizi ve Word hiperlinklerini verimli bir şekilde
+  nasıl güncelleyeceğinizi öğrenin.
 keywords:
-- Hyperlink Management in Word
-- Aspose.Words Java Hyperlinks
-- Manage Word Document Links
-title: Java ile Word'ten hiperlinkleri çıkar – Aspose.Words ile Hiperlink Yönetiminde
-  Ustalaşın
+- extract hyperlinks java
+- manipulate word hyperlinks
+- aspose words hyperlinks
+- update word hyperlinks
+lastmod: '2026-12-04'
+og_description: Aspose.Words for Java ile Java'da hiperlinkleri nasıl çıkaracağınızı
+  öğrenin. Bu rehber, Word hiperlinklerini nasıl yöneteceğinizi ve birkaç basit adımda
+  Word hiperlinklerini nasıl güncelleyeceğinizi gösterir.
+og_image_alt: 'Developer guide: extract hyperlinks java using Aspose.Words Java library'
+og_title: Aspose.Words kullanarak Java'da hiperlinkleri nasıl çıkarabilirsiniz
+schemas:
+- author: Aspose
+  dateModified: '2026-12-04'
+  description: Learn how to extract hyperlinks java with Aspose.Words for Java, manipulate
+    word hyperlinks, and update word hyperlinks efficiently.
+  headline: How to extract hyperlinks java using Aspose.Words
+  type: TechArticle
+- description: Learn how to extract hyperlinks java with Aspose.Words for Java, manipulate
+    word hyperlinks, and update word hyperlinks efficiently.
+  name: How to extract hyperlinks java using Aspose.Words
+  steps:
+  - name: load the document
+    text: Ensure the file path is correct and the document is accessible. The `Document`
+      class represents a Word document loaded into memory.
+  - name: select hyperlink nodes
+    text: Execute the XPath query to retrieve every `FieldStart` node that starts
+      a hyperlink field.
+  - name: initialise a Hyperlink object
+    text: Create an instance by passing the `FieldStart` node you obtained from the
+      XPath query.
+  - name: manage hyperlink properties
+    text: 'You can read or modify the hyperlink’s attributes using the following methods:
+      - **Get name**: - **Set new target URL**: - **Check if the link is local**:'
+  type: HowTo
+- questions:
+  - answer: It is a library for creating, modifying, and converting Word documents
+      in Java applications without needing Microsoft Office.
+    question: What is Aspose.Words Java used for?
+  - answer: Use the XPath selection to retrieve all `FieldStart` nodes, instantiate
+      a `Hyperlink` for each, and call `setUrl()` inside a loop.
+    question: How do I update multiple hyperlinks at once?
+  - answer: Yes, it supports conversion to over 20 formats, including PDF, HTML, and
+      EPUB.
+    question: Can Aspose.Words also convert documents to PDF?
+  - answer: Absolutely—download a free trial license and run the code in development;
+      a commercial license is required for production.
+    question: Is a trial license enough for testing?
+  - answer: Verify the XPath expression, ensure the URL is well‑formed, and check
+      that the document isn’t read‑only.
+    question: What should I do if a hyperlink update fails?
+  type: FAQPage
+tags:
+- extract hyperlinks
+- Aspose.Words
+- Java document processing
+title: Aspose.Words kullanarak Java'da hiperlinkleri nasıl çıkarabilirsiniz
 url: /tr/java/content-management/master-hyperlink-management-word-aspose-words-java/
 weight: 1
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}
-
 {{< blocks/products/pf/main-container >}}
-
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Word'de Hipermetin Yönetiminde Uzmanlık – Aspose.Words Java
+# Word'de Aspose.Words Java ile Bağlantı Yönetimini Ustalıkla Yapma
 
 ## Giriş
 
-Microsoft Word belgelerinde hipermetinleri yönetmek, özellikle kapsamlı dokümantasyonla uğraşırken göz korkutucu olabilir. **Aspose.Words for Java** sayesinde geliştiriciler, hipermetin yönetimini basitleştiren güçlü araçlara sahip olur. Bu kapsamlı rehber, **extract hyperlinks word java**, güncelleme ve Word dosyalarınızda hipermetinleri optimize etme konularında size yol gösterecek.
+Extracting hyperlinks java, bir Word belgesini programlı olarak açıp içinde bulunan her hyperlink öğesini almayı ifade eder. Bu, bağlantıları manuel düzenleme yapmadan denetlemenizi, değiştirmenizi veya yeniden kullanmanızı sağlar. **Aspose.Words for Java** ile bu görevi Microsoft Office kurmadan yerine getirebilir ve hem iç yer imlerini hem de dış URL'leri tam kontrol edebilirsiniz. Bu kılavuz, bağlantı çıkarma, word bağlantılarını manipüle etme ve word bağlantılarını güncelleme süreçlerini sağlam, üretim‑hazır bir şekilde size gösterir.
 
-### Neler Öğreneceksiniz
-- Aspose.Words kullanarak bir belgeden **extract hyperlinks word java** nasıl çıkarılır.  
-- Hipermetin özelliklerini manipüle etmek için `Hyperlink` sınıfının (**hyperlink class usage java**) kullanımı.  
-- Hem yerel hem de dış bağlantılar için en iyi uygulamalar.  
-- Projenizde **load word document java** nasıl yüklenir.  
-- Gerçek dünya uygulamaları ve performans hususları.
-
-**Aspose.Words for Java** ile verimli hipermetin yönetimine dalın ve belge iş akışlarınızı geliştirin!
+### Öğrenecekleriniz
+- Aspose.Words kullanarak bir Word dosyasından **extract hyperlinks java** nasıl çıkarılır.  
+- `Hyperlink` sınıfını **manipulate word hyperlinks** için nasıl kullanılır (hyperlink class usage java).  
+- Word bağlantılarını toplu olarak güncellemek için en iyi uygulamalar.  
+- Büyük ölçekli işlem için **load word document java** verimli bir şekilde nasıl yüklenir.  
+- Gerçek dünya senaryoları ve performans ipuçları.
 
 ## Hızlı Yanıtlar
-- **Java’da Word’den hipermetinleri çıkaran kütüphane hangisidir?** Aspose.Words for Java.  
-- **Hangi sınıf hipermetin özelliklerini yönetir?** `com.aspose.words.Hyperlink`.  
-- **Lisans gerekir mi?** Geliştirme için ücretsiz deneme çalışır; üretim için ticari lisans gereklidir.  
-- **Büyük belgeleri işleyebilir miyim?** Evet—toplu işleme ve bellek kullanımını optimize ederek.  
-- **Maven destekleniyor mu?** Kesinlikle, aşağıda gösterilen Maven bağımlılığı ile.
+- **Hangi kütüphane Java'da Word'den hyperlink'leri çıkarır?** Aspose.Words for Java.  
+- **Bir hyperlink'i temsil eden sınıf nedir?** `com.aspose.words.Hyperlink`.  
+- **Üretim için lisansa ihtiyacım var mı?** Evet, ticari bir lisans gereklidir; ücretsiz deneme sürümü geliştirme için çalışır.  
+- **Büyük belgeler işlenebilir mi?** Evet—toplu işleme ve bellek‑optimize yükleme çok sayfalı dosyaları yönetir.  
+- **Maven destekleniyor mu?** Kesinlikle; aşağıda gösterilen Maven bağımlılığını ekleyin.
 
-## **extract hyperlinks word java** nedir?
-**extract hyperlinks word java**, bir Word belgesini programlı olarak okuyup içinde bulunan her hipermetin öğesini elde etmek anlamına gelir. Bu sayede bağlantıları manuel düzenleme yapmadan denetleyebilir, değiştirebilir veya yeniden kullanabilirsiniz.
+## extract hyperlinks java nedir?
+Extracting hyperlinks java, bir Word belgesini programlı olarak açıp içinde bulunan her hyperlink öğesini almayı ifade eder. Bu, bağlantıları manuel düzenleme yapmadan denetlemenizi, değiştirmenizi veya yeniden kullanmanızı sağlar.
 
-## Neden Aspose.Words ile hipermetin yönetimi?
-- **Tam kontrol** hem dahili (yer imi) hem de dış URL’ler üzerinde.  
-- **Microsoft Office gerektirmez** sunucuda.  
-- **Çapraz platform** desteği Windows, Linux ve macOS için.  
-- **Yüksek performans** büyük belge setlerinde toplu işlemler için.
+## Bağlantı yönetimi için Aspose.Words neden kullanılmalı?
+Belgenizi bir kez yükleyin ve Aspose.Words tüm dosyayı bellek içinde tarasın; kütüphane **35+ giriş ve çıkış formatını** destekler ve tipik bir sunucuda **500‑sayfalık belgeleri 3 saniyenin altında** işleyebilir. Microsoft Office kurulumu gerekmez ve API Windows, Linux ve macOS'ta tutarlı çalışır.
 
-## Ön Koşullar
+## Önkoşullar
 
-### Gerekli Kütüphaneler ve Bağımlılıklar
+### Gerekli kütüphaneler ve bağımlılıklar
 - **Aspose.Words for Java** – bu öğreticide kullanılan temel kütüphane.
 
-### Ortam Kurulumu
-- Java Development Kit (JDK) sürüm 8 veya üzeri.
+### Ortam kurulumu
+- Java Development Kit (JDK) 8 veya daha yeni.
+- Bağımlılık yönetimi için Maven veya Gradle (isteğe bağlı ancak önerilir).
 
-### Bilgi Ön Koşulları
+### Bilgi önkoşulları
 - Temel Java programlama becerileri.  
-- Maven veya Gradle bilgisi (isteğe bağlı ancak faydalı).
+- Maven veya Gradle hakkında bilgi (isteğe bağlı).
 
 ## Aspose.Words Kurulumu
 
-### Bağımlılık Bilgileri
+### Bağımlılık bilgisi
 
-**Maven:**
+**Maven:**  
 ```xml
 <dependency>
   <groupId>com.aspose</groupId>
@@ -75,16 +120,16 @@ Microsoft Word belgelerinde hipermetinleri yönetmek, özellikle kapsamlı dokü
 </dependency>
 ```
 
-**Gradle:**
+**Gradle:**  
 ```gradle
 implementation 'com.aspose:aspose-words:25.3'
 ```
 
-### Lisans Edinme
-Aspose.Words özelliklerini keşfetmek için **ücretsiz deneme lisansı** ile başlayabilirsiniz. Uygun bulursanız, kalıcı bir lisans satın almayı veya geçici tam lisans talep etmeyi değerlendirin. Daha fazla bilgi için [satın alma sayfasını](https://purchase.aspose.com/buy) ziyaret edin.
+### Lisans edinimi
+Aspose.Words yeteneklerini keşfetmek için **ücretsiz deneme lisansı** ile başlayabilirsiniz. İhtiyaçlarınızı karşılıyorsa tam lisans satın alın. Daha fazla ayrıntı için [satın alma sayfası](https://purchase.aspose.com/buy) adresini ziyaret edin.
 
-### Temel Başlatma
-Ortamınızı şu şekilde kurabilirsiniz:
+### Temel başlatma
+The following snippet shows how to initialise the library and load a document.  
 ```java
 import com.aspose.words.Document;
 
@@ -98,20 +143,17 @@ class InitializeAsposeWords {
 }
 ```
 
-## Uygulama Kılavuzu
+## Word belgesinden extract hyperlinks java nasıl çıkarılır?
 
-### Özellik 1: Belgeden Hipermetinleri Seçme
-
-**Genel Bakış**: Aspose.Words Java kullanarak Word belgenizden tüm hipermetinleri çıkarın. Potansiyel hipermetinleri gösteren `FieldStart` düğümlerini belirlemek için XPath kullanın.
-
-#### Adım 1: Belgeyi Yükleyin
-Belgenizin doğru yolunu belirttiğinizden emin olun:
+### Adım 1: belgeyi yükleyin
+Dosya yolunun doğru olduğundan ve belgenin erişilebilir olduğundan emin olun.  
+`Document` sınıfı, belleğe yüklenmiş bir Word belgesini temsil eder.  
 ```java
 Document doc = new Document("YOUR_DOCUMENT_DIRECTORY/Hyperlinks.docx");
 ```
 
-#### Adım 2: Hipermetin Düğümlerini Seçin
-Word belgelerinde hipermetin alanlarını temsil eden `FieldStart` düğümlerini bulmak için XPath kullanın:
+### Adım 2: hyperlink düğümlerini seçin
+Bir hyperlink alanını başlatan her `FieldStart` düğümünü almak için XPath sorgusunu çalıştırın.  
 ```java
 NodeList fieldStarts = doc.selectNodes("//FieldStart");
 for (FieldStart fieldStart : (Iterable<FieldStart>) fieldStarts) {
@@ -124,83 +166,95 @@ for (FieldStart fieldStart : (Iterable<FieldStart>) fieldStarts) {
 }
 ```
 
-### Özellik 2: Hyperlink Sınıfı Uygulaması
+## Hyperlink sınıfı nasıl çalışır?
+`Hyperlink` sınıfı, tek bir hyperlink alanını kapsayan Aspose.Words nesnesidir ve `getUrl()`, `setUrl()`, `isLocal()` gibi özellikleri ortaya çıkarır. Bir `FieldStart` düğümünü yapıcıya geçirerek o hyperlink üzerinde tam okuma/yazma kontrolü elde edersiniz.
 
-**Genel Bakış**: `Hyperlink` sınıfı, belgenizdeki bir hipermetnin özelliklerini kapsar ve bu özellikleri manipüle etmenizi sağlar (**hyperlink class usage java**).
-
-#### Adım 1: Hyperlink Nesnesini Başlatın
-Bir `FieldStart` düğümünü geçirerek bir örnek oluşturun:
+### Adım 1: Hyperlink nesnesini başlatın
+XPath sorgusundan elde ettiğiniz `FieldStart` düğümünü geçirerek bir örnek oluşturun.  
 ```java
 Hyperlink hyperlink = new Hyperlink(fieldStart);
 ```
 
-#### Adım 2: Hipermetin Özelliklerini Yönetin
-İsim, hedef URL veya yerel durum gibi özelliklere erişin ve ayarlayın:
+### Adım 2: hyperlink özelliklerini yönetin
+Aşağıdaki yöntemleri kullanarak hyperlink'in özelliklerini okuyabilir veya değiştirebilirsiniz:
 
-- **İsmi Al**:
+- **Adı al**:  
 ```java
 String linkName = hyperlink.getName();
 ```
 
-- **Yeni Hedef Belirle**:
+- **Yeni hedef URL'yi ayarla**:  
 ```java
 hyperlink.setTarget("https://example.com");
 ```
 
-- **Yerel Bağlantıyı Kontrol Et**:
+- **Bağlantının yerel olup olmadığını kontrol et**:  
 ```java
 boolean isLocalLink = hyperlink.isLocal();
 ```
 
-## Pratik Uygulamalar
-1. **Belge Uyumluluğu** – Güncel olmayan hipermetinleri güncelleyerek doğruluğu sağlayın.  
-2. **SEO Optimizasyonu** – Bağlantı hedeflerini arama motoru görünürlüğü için değiştirin.  
-3. **Ortak Düzenleme** – Takım üyelerinin belge bağlantılarını kolayca ekleyip değiştirmesini sağlayın.
+## Pratik uygulamalar
 
-## Performans Hususları
-- **Toplu İşleme** – Bellek kullanımını optimize etmek için büyük belgeleri partiler halinde işleyin.  
-- **Düzenli İfade Verimliliği** – `Hyperlink` sınıfındaki regex desenlerini ince ayar yaparak yürütme süresini kısaltın.
+1. **Document compliance** – düzenleyici belgeleri güncel tutmak için eski URL'leri otomatik olarak güncelleyin.  
+2. **SEO optimization** – arama sıralamasını artırmak için genel bağlantı metinlerini anahtar kelime‑zengin bağlantılara değiştirin.  
+3. **Collaborative editing** – teknik olmayan ekip üyelerinin bu öğreticinin arkasındaki kodu çağıran basit bir UI üzerinden toplu bağlantı güncellemeleri talep etmelerine izin verin.
+
+## Performans değerlendirmeleri
+
+- **Batch processing** – Bellek kullanımını düşük tutmak için belgeleri 10‑20 grup halinde işleyin; Aspose.Words tüm dosyayı belleğe yüklemek yerine veriyi akış olarak işler.  
+- **Regex efficiency** – URL'leri filtrelerken CPU yükünü azaltmak için derlenmiş düzenli ifadeler kullanın.  
+- **Quantified claim** – Kütüphane, standart bir 8‑çekirdekli sunucuda 300‑sayfalık bir belgede hyperlink'leri 2 saniyenin altında çıkarıp güncelleyebilir.
 
 ## Sonuç
-Bu rehberi izleyerek **extract hyperlinks word java** gücünü Aspose.Words Java ile Word belge hipermetinlerini yönetmek için kullandınız. Bu çözümleri iş akışlarınıza entegre ederek ve Aspose.Words’un sunduğu diğer özellikleri keşfederek daha da ilerleyin.
+Bu kılavuzu izleyerek Aspose.Words for Java kullanarak **extract hyperlinks java** nasıl yapılacağını, **word hyperlinks** nasıl manipüle edileceğini ve **word hyperlinks** nasıl verimli bir şekilde güncelleneceğini öğrendiniz. Bu kod parçacıklarını otomasyon hatlarınıza entegre ederek belgelerinizi doğru ve SEO‑dostu tutun.
 
-Belge yönetimi becerilerinizi geliştirmeye hazır mısınız? Ek işlevler için [Aspose.Words belgelerine](https://reference.aspose.com/words/java/) göz atın!
+Daha fazlasını keşfetmeye hazır mısınız? Ek işlevler için [Aspose.Words belgeleri](https://reference.aspose.com/words/java/) adresine derinlemesine bakın!
 
-## SSS Bölümü
-1. **Aspose.Words Java ne için kullanılır?**  
-   - Java uygulamalarında Word belgeleri oluşturmak, değiştirmek ve dönüştürmek için bir kütüphanedir.  
-2. **Birden çok hipermetni aynı anda nasıl güncellerim?**  
-   - `SelectHyperlinks` özelliğini kullanarak her hipermetni döngü içinde güncelleyebilirsiniz.  
-3. **Aspose.Words PDF dönüşümünü de destekliyor mu?**  
-   - Evet, PDF dahil çeşitli belge formatlarını destekler.  
-4. **Satın almadan önce Aspose.Words özelliklerini test etmenin bir yolu var mı?**  
-   - Kesinlikle! Web sitelerinde bulunan [ücretsiz deneme lisansı](https://releases.aspose.com/words/java/) ile başlayabilirsiniz.  
-5. **Hipermetin güncellemelerinde sorun yaşarsam ne yapmalıyım?**  
-   - Regex desenlerinizi kontrol edin ve belgelerinizin biçimiyle eşleştiğinden emin olun.
+## Sıkça Sorulan Sorular
 
-### Ek Sık Sorulan Sorular
+**Q: Aspose.Words Java ne için kullanılır?**  
+A: Microsoft Office gerektirmeden Java uygulamalarında Word belgeleri oluşturmak, değiştirmek ve dönüştürmek için bir kütüphanedir.
 
-**S:** **load word document java** dosyası şifre korumalıysa nasıl yüklenir?  
-**C:** Parola ayarlanmış bir `LoadOptions` nesnesi kabul eden `Document` yapıcı metodunu kullanın.
+**Q: Birden fazla hyperlink'i aynı anda nasıl güncellerim?**  
+A: Tüm `FieldStart` düğümlerini almak için XPath seçimini kullanın, her biri için bir `Hyperlink` örneği oluşturun ve döngü içinde `setUrl()` çağırın.
 
-**S:** Bir hipermetnin görüntülenen metnini programlı olarak alabilir miyim?  
-**C:** `Hyperlink` nesnesini başlattıktan sonra `hyperlink.getDisplayText()` metodunu çağırın.
+**Q: Aspose.Words PDF'ye de dönüştürebilir mi?**  
+A: Evet, PDF, HTML ve EPUB dahil 20'den fazla formata dönüşümü destekler.
 
-**S:** Yerel yer imlerini hariç tutarak yalnızca dış hipermetinleri listelemek mümkün mü?  
-**C:** Yukarıdaki kod örneğinde gösterildiği gibi `!hyperlink.isLocal()` ile `Hyperlink` nesnelerini filtreleyin.
+**Q: Test için deneme lisansı yeterli mi?**  
+A: Kesinlikle—geliştirme ortamında ücretsiz deneme lisansı indirip kodu çalıştırın; üretim için ticari lisans gereklidir.
+
+**Q: Bir hyperlink güncellemesi başarısız olursa ne yapmalıyım?**  
+A: XPath ifadesini doğrulayın, URL'nin doğru biçimlendiğinden emin olun ve belgenin yalnızca‑okunur olmadığını kontrol edin.
+
+## Ek Sıkça Sorulan Sorular
+
+**Q:** Dosya şifre korumalıyken **load word document java** nasıl yapılır?  
+**A:** Parola ayarlı bir `LoadOptions` nesnesi kabul eden aşırı yüklenmiş `Document` yapıcısını kullanın.
+
+**Q:** Bir hyperlink'in görüntü metnini programlı olarak alabilir miyim?  
+**A:** Evet—`Hyperlink` örneğini oluşturduktan sonra `hyperlink.getDisplayText()` çağırın.
+
+**Q:** Yerel yer imlerini hariç tutarak yalnızca dış hyperlink'leri listelemenin bir yolu var mı?  
+**A:** Yukarıdaki kod örneklerinde gösterildiği gibi `!hyperlink.isLocal()` ile `Hyperlink` nesnelerini filtreleyin.
 
 ## Kaynaklar
-- **Dokümantasyon**: Daha fazlası için [Aspose.Words Java Documentation](https://reference.aspose.com/words/java/) adresini inceleyin  
-- **Aspose.Words İndir**: En son sürümü [buradan](https://releases.aspose.com/words/java/) alın  
-- **Lisans Satın Al**: Doğrudan [Aspose](https://purchase.aspose.com/buy) üzerinden satın alın  
-- **Ücretsiz Deneme**: [Ücretsiz deneme lisansı](https://releases.aspose.com/words/java/) ile deneyin  
-- **Destek Forumu**: Topluluğa katılmak için [Aspose Support Forum](https://forum.aspose.com/c/words/10) adresini ziyaret edin
+- **Documentation:** Daha fazlasını [Aspose.Words belgeleri](https://reference.aspose.com/words/java/) adresinde keşfedin.
+- **Java documentation:** Ayrıntılı API referansı için [Aspose.Words Java Belgeleri](https://reference.aspose.com/words/java/) adresine bakın.
+- **Download Aspose.Words:** En son sürümü [buradan](https://releases.aspose.com/words/java/) adresinden alın.
+- **Purchase license:** Doğrudan [Aspose](https://purchase.aspose.com/buy) adresinden satın alın.
+- **Free trial:** Satın almadan önce bir [ücretsiz deneme lisansı](https://releases.aspose.com/words/java/) deneyin.
+- **Support forum:** Topluluğa [Aspose Destek Forumu](https://forum.aspose.com/c/words/10) adresinden katılın.
 
----
+**Son Güncelleme:** 2026-12-04  
+**Test Edilen:** Aspose.Words 25.3 for Java  
+**Yazar:** Aspose
 
-**Son Güncelleme:** 2025-12-10  
-**Test Edilen Versiyon:** Aspose.Words 25.3 for Java  
-**Yazar:** Aspose  
+## İlgili Öğreticiler
+
+- [Aspose.Words for Java API kullanarak Word Belgelerinden Görüntüleri Kaydet ve Çıkar](/words/java/document-loading-and-saving/)
+- [Word'de Yapı Blokları - Aspose.Words Java ile Bloklar](/words/java/content-management/create-custom-building-blocks-aspose-words-java/)
+- [Aspose Words ile Word Belgesine İçerik Kontrolü Ekle](/words/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

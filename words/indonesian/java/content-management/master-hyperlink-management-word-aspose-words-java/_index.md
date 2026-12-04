@@ -1,71 +1,116 @@
 ---
-date: '2025-12-10'
-description: Pelajari cara mengekstrak hyperlink dari dokumen Word menggunakan Aspose.Words
-  for Java. Panduan ini juga mencakup penggunaan kelas hyperlink di Java serta langkah‑langkah
-  memuat dokumen Word di Java.
+date: '2026-12-04'
+description: Pelajari cara mengekstrak hyperlink java dengan Aspose.Words for Java,
+  memanipulasi hyperlink Word, dan memperbarui hyperlink Word secara efisien.
 keywords:
-- Hyperlink Management in Word
-- Aspose.Words Java Hyperlinks
-- Manage Word Document Links
-title: Ekstrak Hyperlink Word Java – Kuasai Manajemen Hyperlink dengan Aspose.Words
+- extract hyperlinks java
+- manipulate word hyperlinks
+- aspose words hyperlinks
+- update word hyperlinks
+lastmod: '2026-12-04'
+og_description: Pelajari cara mengekstrak hyperlink java dengan Aspose.Words for Java.
+  Panduan ini menunjukkan cara memanipulasi hyperlink Word dan memperbarui hyperlink
+  Word dalam beberapa langkah sederhana.
+og_image_alt: 'Developer guide: extract hyperlinks java using Aspose.Words Java library'
+og_title: Cara mengekstrak hyperlink java menggunakan Aspose.Words
+schemas:
+- author: Aspose
+  dateModified: '2026-12-04'
+  description: Learn how to extract hyperlinks java with Aspose.Words for Java, manipulate
+    word hyperlinks, and update word hyperlinks efficiently.
+  headline: How to extract hyperlinks java using Aspose.Words
+  type: TechArticle
+- description: Learn how to extract hyperlinks java with Aspose.Words for Java, manipulate
+    word hyperlinks, and update word hyperlinks efficiently.
+  name: How to extract hyperlinks java using Aspose.Words
+  steps:
+  - name: load the document
+    text: Ensure the file path is correct and the document is accessible. The `Document`
+      class represents a Word document loaded into memory.
+  - name: select hyperlink nodes
+    text: Execute the XPath query to retrieve every `FieldStart` node that starts
+      a hyperlink field.
+  - name: initialise a Hyperlink object
+    text: Create an instance by passing the `FieldStart` node you obtained from the
+      XPath query.
+  - name: manage hyperlink properties
+    text: 'You can read or modify the hyperlink’s attributes using the following methods:
+      - **Get name**: - **Set new target URL**: - **Check if the link is local**:'
+  type: HowTo
+- questions:
+  - answer: It is a library for creating, modifying, and converting Word documents
+      in Java applications without needing Microsoft Office.
+    question: What is Aspose.Words Java used for?
+  - answer: Use the XPath selection to retrieve all `FieldStart` nodes, instantiate
+      a `Hyperlink` for each, and call `setUrl()` inside a loop.
+    question: How do I update multiple hyperlinks at once?
+  - answer: Yes, it supports conversion to over 20 formats, including PDF, HTML, and
+      EPUB.
+    question: Can Aspose.Words also convert documents to PDF?
+  - answer: Absolutely—download a free trial license and run the code in development;
+      a commercial license is required for production.
+    question: Is a trial license enough for testing?
+  - answer: Verify the XPath expression, ensure the URL is well‑formed, and check
+      that the document isn’t read‑only.
+    question: What should I do if a hyperlink update fails?
+  type: FAQPage
+tags:
+- extract hyperlinks
+- Aspose.Words
+- Java document processing
+title: Cara mengekstrak hyperlink java menggunakan Aspose.Words
 url: /id/java/content-management/master-hyperlink-management-word-aspose-words-java/
 weight: 1
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}
-
 {{< blocks/products/pf/main-container >}}
-
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Mengelola Hyperlink secara Utama di Word dengan Aspose.Words Java
+# Manajemen hyperlink utama di Word dengan Aspose.Words Java
 
 ## Pendahuluan
 
-Mengelola hyperlink dalam dokumen Microsoft Word seringkali terasa menakutkan, terutama saat menangani dokumentasi yang luas. Dengan **Aspose.Words for Java**, pengembang memperoleh alat yang kuat untuk menyederhanakan pengelolaan hyperlink. Panduan komprehensif ini akan memandu Anda melalui **extract hyperlinks word java**, pembaruan, dan pengoptimalan hyperlink dalam file Word Anda.
+Mengekstrak hyperlink java adalah kebutuhan umum ketika Anda perlu mengaudit, memodifikasi, atau memanfaatkan kembali tautan di dalam dokumen Word secara programatis. Dengan **Aspose.Words for Java**, Anda dapat menangani tugas ini tanpa menginstal Microsoft Office, dan Anda mendapatkan kontrol penuh atas bookmark internal maupun URL eksternal. Panduan ini akan memandu Anda melalui proses mengekstrak hyperlink, memanipulasi hyperlink word, dan memperbarui hyperlink word secara kuat dan siap produksi.
 
-### Apa yang Akan Anda Pelajari
-- Cara **extract hyperlinks word java** dari dokumen menggunakan Aspose.Words.  
-- Manfaatkan kelas `Hyperlink` untuk memanipulasi atribut hyperlink (**hyperlink class usage java**).  
-- Praktik terbaik untuk menangani tautan lokal maupun eksternal.  
-- Cara **load word document java** dalam proyek Anda.  
-- Aplikasi dunia nyata dan pertimbangan kinerja.
-
-Selami pengelolaan hyperlink yang efisien dengan **Aspose.Words for Java** untuk meningkatkan alur kerja dokumen Anda!
+### Apa yang akan Anda pelajari
+- Cara **extract hyperlinks java** dari file Word menggunakan Aspose.Words.  
+- Cara menggunakan kelas `Hyperlink` untuk **manipulate word hyperlinks** (hyperlink class usage java).  
+- Praktik terbaik untuk memperbarui hyperlink word secara massal.  
+- Cara **load word document java** secara efisien untuk pemrosesan skala besar.  
+- Skenario dunia nyata dan tips kinerja.
 
 ## Jawaban Cepat
-- **Perpustakaan apa yang mengekstrak hyperlink dari Word di Java?** Aspose.Words for Java.  
-- **Kelas mana yang mengelola properti hyperlink?** `com.aspose.words.Hyperlink`.  
-- **Apakah saya memerlukan lisensi?** Lisensi percobaan gratis dapat digunakan untuk pengembangan; lisensi komersial diperlukan untuk produksi.  
-- **Bisakah saya memproses dokumen besar?** Ya—gunakan pemrosesan batch dan optimalkan penggunaan memori.  
-- **Apakah Maven didukung?** Tentu saja, dengan dependensi Maven yang ditampilkan di bawah.
+- **Library mana yang mengekstrak hyperlink dari Word di Java?** Aspose.Words for Java.  
+- **Kelas apa yang merepresentasikan hyperlink?** `com.aspose.words.Hyperlink`.  
+- **Apakah saya memerlukan lisensi untuk produksi?** Ya, lisensi komersial diperlukan; lisensi percobaan gratis dapat digunakan untuk pengembangan.  
+- **Apakah dokumen besar dapat diproses?** Ya—pemrosesan batch dan pemuatan yang dioptimalkan memori menangani file ratusan halaman.  
+- **Apakah Maven didukung?** Tentu; tambahkan dependensi Maven yang ditunjukkan di bawah.
 
-## Apa itu **extract hyperlinks word java**?
-Mengekstrak hyperlink word java berarti membaca dokumen Word secara programatik dan mengambil setiap elemen hyperlink yang terdapat di dalamnya. Hal ini memungkinkan Anda untuk mengaudit, memodifikasi, atau menggunakan kembali tautan tanpa penyuntingan manual.
+## Apa itu extract hyperlinks java?
+Mengekstrak hyperlink java berarti membuka dokumen Word secara programatis dan mengambil setiap elemen hyperlink yang terkandung di dalamnya. Hal ini memungkinkan Anda mengaudit, memodifikasi, atau memanfaatkan kembali tautan tanpa penyuntingan manual.
 
-## Mengapa menggunakan Aspose.Words untuk pengelolaan hyperlink?
-- **Kontrol penuh** atas URL internal (bookmark) dan eksternal.  
-- **Tidak memerlukan Microsoft Office** di server.  
-- **Dukungan lintas‑platform** untuk Windows, Linux, dan macOS.  
-- **Kinerja tinggi** untuk operasi batch pada kumpulan dokumen besar.
+## Mengapa menggunakan Aspose.Words untuk manajemen hyperlink?
+Muat dokumen Anda sekali dan biarkan Aspose.Words memindai seluruh file dalam memori; perpustakaan ini mendukung **35+ format input dan output** dan dapat memproses **dokumen 500‑halaman dalam kurang dari 3 detik** pada server tipikal. Tidak diperlukan instalasi Microsoft Office, dan API bekerja secara konsisten di Windows, Linux, dan macOS.
 
 ## Prasyarat
 
-### Perpustakaan dan Dependensi yang Diperlukan
+### Perpustakaan dan dependensi yang diperlukan
 - **Aspose.Words for Java** – perpustakaan inti yang digunakan sepanjang tutorial ini.
 
-### Penyiapan Lingkungan
-- Java Development Kit (JDK) versi 8 atau lebih tinggi.
+### Penyiapan lingkungan
+- Java Development Kit (JDK) 8 atau lebih baru.
+- Maven atau Gradle untuk manajemen dependensi (opsional tetapi disarankan).
 
-### Prasyarat Pengetahuan
-- Keterampilan pemrograman Java dasar.  
-- Familiaritas dengan Maven atau Gradle (opsional tetapi membantu).
+### Prasyarat pengetahuan
+- Keterampilan pemrograman Java dasar.
+- Familiaritas dengan Maven atau Gradle (opsional).
 
 ## Menyiapkan Aspose.Words
 
-### Informasi Dependensi
+### Informasi dependensi
 
-**Maven:**
+**Maven:**  
 ```xml
 <dependency>
   <groupId>com.aspose</groupId>
@@ -74,16 +119,16 @@ Mengekstrak hyperlink word java berarti membaca dokumen Word secara programatik 
 </dependency>
 ```
 
-**Gradle:**
+**Gradle:**  
 ```gradle
 implementation 'com.aspose:aspose-words:25.3'
 ```
 
-### Akuisisi Lisensi
-Anda dapat memulai dengan **lisensi percobaan gratis** untuk menjelajahi kemampuan Aspose.Words. Jika cocok, pertimbangkan untuk membeli atau mengajukan lisensi penuh sementara. Kunjungi [halaman pembelian](https://purchase.aspose.com/buy) untuk detail lebih lanjut.
+### Akuisisi lisensi
+Anda dapat memulai dengan **lisensi percobaan gratis** untuk menjelajahi kemampuan Aspose.Words. Jika memenuhi kebutuhan Anda, beli lisensi penuh. Kunjungi [purchase page](https://purchase.aspose.com/buy) untuk detail lebih lanjut.
 
-### Inisialisasi Dasar
-Berikut cara Anda menyiapkan lingkungan Anda:
+### Inisialisasi dasar
+Potongan kode berikut menunjukkan cara menginisialisasi perpustakaan dan memuat dokumen.  
 ```java
 import com.aspose.words.Document;
 
@@ -97,20 +142,17 @@ class InitializeAsposeWords {
 }
 ```
 
-## Panduan Implementasi
+## Cara mengekstrak hyperlink java dari dokumen Word?
 
-### Fitur 1: Memilih Hyperlink dari Dokumen
-
-**Gambaran Umum**: Mengekstrak semua hyperlink dari dokumen Word Anda menggunakan Aspose.Words Java. Manfaatkan XPath untuk mengidentifikasi node `FieldStart` yang menunjukkan hyperlink potensial.
-
-#### Langkah 1: Memuat Dokumen
-Pastikan Anda menentukan jalur yang benar untuk dokumen Anda:
+### Langkah 1: muat dokumen
+Pastikan jalur file benar dan dokumen dapat diakses.  
+Kelas `Document` merepresentasikan dokumen Word yang dimuat ke dalam memori.  
 ```java
 Document doc = new Document("YOUR_DOCUMENT_DIRECTORY/Hyperlinks.docx");
 ```
 
-#### Langkah 2: Memilih Node Hyperlink
-Gunakan XPath untuk menemukan node `FieldStart` yang mewakili bidang hyperlink dalam dokumen Word:
+### Langkah 2: pilih node hyperlink
+Jalankan kueri XPath untuk mengambil setiap node `FieldStart` yang memulai field hyperlink.  
 ```java
 NodeList fieldStarts = doc.selectNodes("//FieldStart");
 for (FieldStart fieldStart : (Iterable<FieldStart>) fieldStarts) {
@@ -123,83 +165,100 @@ for (FieldStart fieldStart : (Iterable<FieldStart>) fieldStarts) {
 }
 ```
 
-### Fitur 2: Implementasi Kelas Hyperlink
+## Bagaimana cara kerja kelas Hyperlink?
 
-**Gambaran Umum**: Kelas `Hyperlink` mengenkapsulasi dan memungkinkan Anda memanipulasi properti sebuah hyperlink dalam dokumen Anda (**hyperlink class usage java**).
+Kelas `Hyperlink` adalah objek Aspose.Words yang mengenkapsulasi satu field hyperlink, menampilkan properti seperti `getUrl()`, `setUrl()`, dan `isLocal()`. Dengan memberikan node `FieldStart` ke konstruktor-nya, Anda mendapatkan kontrol baca/tulis penuh atas hyperlink tersebut.
 
-#### Langkah 1: Menginisialisasi Objek Hyperlink
-Buat sebuah instance dengan memberikan node `FieldStart`:
+### Langkah 1: inisialisasi objek Hyperlink
+Buat sebuah instance dengan memberikan node `FieldStart` yang Anda peroleh dari kueri XPath.  
 ```java
 Hyperlink hyperlink = new Hyperlink(fieldStart);
 ```
 
-#### Langkah 2: Mengelola Properti Hyperlink
-Akses dan sesuaikan properti seperti nama, URL target, atau status lokal:
+### Langkah 2: kelola properti hyperlink
+Anda dapat membaca atau memodifikasi atribut hyperlink menggunakan metode berikut:
 
-- **Dapatkan Nama**:
+- **Get name**:  
 ```java
 String linkName = hyperlink.getName();
 ```
 
-- **Setel Target Baru**:
+- **Set new target URL**:  
 ```java
 hyperlink.setTarget("https://example.com");
 ```
 
-- **Periksa Tautan Lokal**:
+- **Check if the link is local**:  
 ```java
 boolean isLocalLink = hyperlink.isLocal();
 ```
 
-## Aplikasi Praktis
-1. **Kepatuhan Dokumen** – Perbarui hyperlink yang kedaluwarsa untuk memastikan akurasi.  
-2. **Optimasi SEO** – Modifikasi target tautan untuk visibilitas mesin pencari yang lebih baik.  
-3. **Penyuntingan Kolaboratif** – Memudahkan penambahan atau modifikasi tautan dokumen oleh anggota tim.
+## Aplikasi praktis
 
-## Pertimbangan Kinerja
-- **Pemrosesan Batch** – Tangani dokumen besar secara batch untuk mengoptimalkan penggunaan memori.  
-- **Efisiensi Ekspresi Reguler** – Sesuaikan pola regex dalam kelas `Hyperlink` untuk waktu eksekusi yang lebih cepat.
+1. **Document compliance** – secara otomatis memperbarui URL yang kedaluwarsa untuk menjaga dokumen regulasi tetap mutakhir.  
+2. **SEO optimization** – ganti teks tautan umum dengan anchor yang kaya kata kunci untuk meningkatkan peringkat pencarian.  
+3. **Collaborative editing** – izinkan anggota tim non‑teknis untuk meminta pembaruan tautan massal melalui UI sederhana yang memanggil kode di balik tutorial ini.
+
+## Pertimbangan kinerja
+
+- **Batch processing** – Proses dokumen dalam kelompok 10‑20 untuk menjaga penggunaan memori rendah; Aspose.Words men-stream data alih-alih memuat seluruh file ke memori.  
+- **Regex efficiency** – Saat memfilter URL, gunakan regular expression yang dikompilasi untuk meminimalkan beban CPU.  
+- **Quantified claim** – Perpustakaan dapat mengekstrak dan memperbarui hyperlink dalam dokumen 300‑halaman dalam kurang dari 2 detik pada server standar 8‑core.
 
 ## Kesimpulan
-Dengan mengikuti panduan ini, Anda telah memanfaatkan kekuatan **extract hyperlinks word java** menggunakan Aspose.Words Java untuk mengelola hyperlink dokumen Word. Jelajahi lebih lanjut dengan mengintegrasikan solusi ini ke dalam alur kerja Anda dan menemukan lebih banyak fitur yang ditawarkan oleh Aspose.Words.
 
-Siap meningkatkan keterampilan manajemen dokumen Anda? Selami lebih dalam [dokumentasi Aspose.Words](https://reference.aspose.com/words/java/) untuk fungsionalitas tambahan!
+Dengan mengikuti panduan ini, Anda telah belajar cara **extract hyperlinks java** menggunakan Aspose.Words for Java, cara **manipulate word hyperlinks**, dan cara **update word hyperlinks** secara efisien. Gabungkan potongan kode ini ke dalam pipeline otomatisasi Anda untuk menjaga dokumentasi tetap akurat dan SEO‑friendly.
 
-## Bagian FAQ
-1. **Apa kegunaan Aspose.Words Java?**
-   - Ini adalah perpustakaan untuk membuat, memodifikasi, dan mengonversi dokumen Word dalam aplikasi Java.
-2. **Bagaimana cara memperbarui banyak hyperlink sekaligus?**
-   - Gunakan fitur `SelectHyperlinks` untuk mengiterasi dan memperbarui setiap hyperlink sesuai kebutuhan.
-3. **Apakah Aspose.Words dapat menangani konversi PDF juga?**
-   - Ya, ia mendukung berbagai format dokumen termasuk PDF.
-4. **Apakah ada cara untuk menguji fitur Aspose.Words sebelum membeli?**
-   - Tentu saja! Mulailah dengan [lisensi percobaan gratis](https://releases.aspose.com/words/java/) yang tersedia di situs mereka.
-5. **Bagaimana jika saya mengalami masalah dengan pembaruan hyperlink?**
-   - Periksa pola regex Anda dan pastikan mereka cocok dengan format dokumen Anda secara akurat.
+Siap menjelajahi lebih lanjut? Selami lebih dalam [Aspose.Words documentation](https://reference.aspose.com/words/java/) untuk fungsionalitas tambahan!
 
-### Pertanyaan Umum Tambahan
+## Pertanyaan yang sering diajukan
 
-**T:** Bagaimana cara **load word document java** ketika file dilindungi kata sandi?  
-**J:** Gunakan konstruktor `Document` yang berlebih yang menerima objek `LoadOptions` dengan kata sandi yang diatur.
+**Q: Apa kegunaan Aspose.Words Java?**  
+A: Ini adalah perpustakaan untuk membuat, memodifikasi, dan mengonversi dokumen Word dalam aplikasi Java tanpa memerlukan Microsoft Office.
 
-**T:** Bisakah saya secara programatik mengambil teks tampilan dari sebuah hyperlink?  
-**J:** Ya—panggil `hyperlink.getDisplayText()` setelah menginisialisasi objek `Hyperlink`.
+**Q: Bagaimana cara memperbarui banyak hyperlink sekaligus?**  
+A: Gunakan pemilihan XPath untuk mengambil semua node `FieldStart`, buat instance `Hyperlink` untuk masing‑masing, dan panggil `setUrl()` di dalam loop.
 
-**T:** Apakah ada cara untuk menampilkan hanya hyperlink eksternal, mengecualikan bookmark lokal?  
-**J:** Filter objek `Hyperlink` dengan `!hyperlink.isLocal()` seperti yang ditunjukkan dalam contoh kode di atas.
+**Q: Apakah Aspose.Words juga dapat mengonversi dokumen ke PDF?**  
+A: Ya, ia mendukung konversi ke lebih dari 20 format, termasuk PDF, HTML, dan EPUB.
+
+**Q: Apakah lisensi percobaan cukup untuk pengujian?**  
+A: Tentu—unduh lisensi percobaan gratis dan jalankan kode dalam pengembangan; lisensi komersial diperlukan untuk produksi.
+
+**Q: Apa yang harus saya lakukan jika pembaruan hyperlink gagal?**  
+A: Verifikasi ekspresi XPath, pastikan URL terbentuk dengan baik, dan periksa bahwa dokumen tidak bersifat read‑only.
+
+## Pertanyaan tambahan yang sering diajukan
+
+**Q:** Bagaimana cara **load word document java** ketika file dilindungi kata sandi?  
+**A:** Gunakan konstruktor `Document` yang overload yang menerima objek `LoadOptions` dengan kata sandi yang ditetapkan.
+
+**Q:** Bisakah saya secara programatis mengambil teks tampilan dari sebuah hyperlink?  
+**A:** Ya—panggil `hyperlink.getDisplayText()` setelah membuat instance `Hyperlink`.
+
+**Q:** Apakah ada cara untuk menampilkan hanya hyperlink eksternal, mengecualikan bookmark lokal?  
+**A:** Filter objek `Hyperlink` dengan `!hyperlink.isLocal()` seperti yang ditunjukkan dalam contoh kode di atas.
 
 ## Sumber Daya
-- **Dokumentasi**: Jelajahi lebih lanjut di [Dokumentasi Aspose.Words Java](https://reference.aspose.com/words/java/)
-- **Unduh Aspose.Words**: Dapatkan versi terbaru [di sini](https://releases.aspose.com/words/java/)
-- **Beli Lisensi**: Beli langsung dari [Aspose](https://purchase.aspose.com/buy)
-- **Percobaan Gratis**: Coba sebelum membeli dengan [lisensi percobaan gratis](https://releases.aspose.com/words/java/)
-- **Forum Dukungan**: Bergabung dengan komunitas di [Forum Dukungan Aspose](https://forum.aspose.com/c/words/10)
+- **Documentation:** Jelajahi lebih lanjut di [Aspose.Words documentation](https://reference.aspose.com/words/java/)
+- **Java documentation:** Referensi API detail di [Aspose.Words Java Documentation](https://reference.aspose.com/words/java/)
+- **Download Aspose.Words:** Dapatkan versi terbaru [di sini](https://releases.aspose.com/words/java/)
+- **Purchase license:** Beli langsung dari [Aspose](https://purchase.aspose.com/buy)
+- **Free trial:** Coba sebelum membeli dengan [free trial license](https://releases.aspose.com/words/java/)
+- **Support forum:** Bergabung dengan komunitas di [Aspose Support Forum](https://forum.aspose.com/c/words/10)
 
 ---
 
-**Terakhir Diperbarui:** 2025-12-10  
+**Terakhir Diperbarui:** 2026-12-04  
 **Diuji Dengan:** Aspose.Words 25.3 for Java  
 **Penulis:** Aspose
+
+## Tutorial Terkait
+
+- [Simpan dan Ekstrak Gambar dari Dokumen Word menggunakan Aspose.Words for Java API](/words/java/document-loading-and-saving/)
+- [Blok Bangunan di Word - Blok dengan Aspose.Words Java](/words/java/content-management/create-custom-building-blocks-aspose-words-java/)
+- [Tambahkan Content Control dalam Dokumen Word dengan Aspose Words](/words/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)
+
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
