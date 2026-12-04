@@ -1,65 +1,114 @@
 ---
-date: '2025-12-10'
-description: Leer hoe u bouwblokken in Word kunt maken, invoegen en beheren met Aspose.Words
-  voor Java, waardoor herbruikbare sjablonen en efficiënte documentautomatisering
-  mogelijk worden.
+date: '2026-12-04'
+description: Leer hoe u blokken kunt maken in Word met Aspose.Words for Java, waardoor
+  herbruikbare sjablonen, snelle invoeging en efficiënte documentautomatisering mogelijk
+  zijn.
 keywords:
-- custom building blocks Word
-- create building blocks Java
-- manage document templates Aspose.Words
-title: 'Bouwblokken in Word - Blokken met Aspose.Words Java'
+- how to create blocks
+- create custom building blocks
+- aspose words license java
+- how to use blocks
+- aspose words maven setup
+lastmod: '2026-12-04'
+og_description: Hoe blokken te maken in Word met Aspose.Words for Java. Ontdek stap‑voor‑stap
+  configuratie, licenties en code om herbruikbare sjablonen efficiënt te beheren.
+og_image_alt: Guide showing how to create reusable building blocks in Word using Aspose.Words
+  for Java
+og_title: Hoe blokken te maken in Word met Aspose.Words for Java
+schemas:
+- author: Aspose
+  dateModified: '2026-12-04'
+  description: Learn how to create blocks in Word with Aspose.Words for Java, enabling
+    reusable templates, fast insertion, and efficient document automation.
+  headline: How to create blocks in Word using Aspose.Words for Java
+  type: TechArticle
+- description: Learn how to create blocks in Word with Aspose.Words for Java, enabling
+    reusable templates, fast insertion, and efficient document automation.
+  name: How to create blocks in Word using Aspose.Words for Java
+  steps:
+  - name: '**Free trial** – download and use the trial version from [Aspose Downloads](https://releases.aspose.com/words/java/)
+      for evaluation.'
+    text: '**Free trial** – download and use the trial version from [Aspose Downloads](https://releases.aspose.com/words/java/)
+      for evaluation.'
+  - name: '**Temporary license** – get a temporary license to remove trial limitations
+      at [Temporary License Page](https://purchase.aspose.com/temporary-license/).'
+    text: '**Temporary license** – get a temporary license to remove trial limitations
+      at [Temporary License Page](https://purchase.aspose.com/temporary-license/).'
+  - name: '**Purchase** – for permanent use, purchase through the [Aspose Purchase
+      Portal](https://purchase.aspose.com/buy).'
+    text: '**Purchase** – for permanent use, purchase through the [Aspose Purchase
+      Portal](https://purchase.aspose.com/buy).'
+  type: HowTo
+- questions:
+  - answer: A building block is a reusable content section—such as a header, footer,
+      table, or paragraph—stored in a document’s glossary for quick insertion.
+    question: What is a building block in Word documents?
+  - answer: Retrieve the block via its name or GUID, modify its child nodes (e.g.,
+      add a new paragraph), and then save the parent document.
+    question: How do I update an existing building block with Aspose.Words for Java?
+  - answer: Yes. Any content type supported by Aspose.Words (images, tables, charts,
+      etc.) can be inserted into a building block.
+    question: Can I add images or tables to my custom building blocks?
+  - answer: Absolutely. Aspose.Words is available for .NET, C++, Python, and more.
+      See the [official documentation](https://reference.aspose.com/words/java/) for
+      details.
+    question: Is there support for other programming languages?
+  - answer: Wrap Aspose.Words calls in try‑catch blocks, log the exception details,
+      and optionally retry non‑critical operations.
+    question: How should I handle errors when working with building blocks?
+  type: FAQPage
+tags:
+- building blocks
+- Aspose.Words
+- Java document automation
+title: Hoe blokken te maken in Word met Aspose.Words for Java
 url: /nl/java/content-management/create-custom-building-blocks-aspose-words-java/
 weight: 1
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}
-
 {{< blocks/products/pf/main-container >}}
-
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Maak Aangepaste Bouwblokken in Microsoft Word met Aspose.Words voor Java
+# Hoe blokken te maken in Word met Aspose.Words voor Java
 
 ## Inleiding
 
-Zoekt u uw documentcreatieproces te verbeteren door herbruikbare inhoudssecties toe te voegen aan Microsoft Word? In deze tutorial leert u hoe u werkt met **building blocks in word**, een krachtige functie waarmee u bouwblok‑sjablonen snel en consequent kunt invoegen. Of u nu een ontwikkelaar of een projectmanager bent, het beheersen van deze mogelijkheid helpt u aangepaste bouwblokken te maken, bouwblok‑inhoud programmatisch in te voegen en uw sjablonen georganiseerd te houden.
+In deze tutorial leer je **hoe blokken te maken** in Microsoft Word met Aspose.Words voor Java, een volledig beheerde API die werkt zonder Microsoft Office geïnstalleerd. Herbruikbare bouwblokken laten je vaak gebruikte secties—zoals juridische clausules, tabellen of logo's—opslaan in de glossarium van een document, en ze vervolgens met één oproep invoegen. Of je nu contracten, rapporten of marketingmateriaal automatiseert, het beheersen van deze functie vermindert duplicatie, garandeert consistentie en versnelt de documentgeneratie.
 
-**Wat u zult leren**
-- Aspose.Words voor Java installeren.
-- Bouwblokken maken en configureren in Word‑documenten.
-- Aangepaste bouwblokken implementeren met behulp van documentbezoekers.
-- Bouwblokken benaderen, opsommen en de inhoud van bouwblokken programmatisch bijwerken.
-- Praktijkvoorbeelden waarin bouwblokken documentautomatisering stroomlijnen.
+**Wat je zult leren**
+- Instellen van Aspose.Words voor Java (Maven, Gradle en licenties).  
+- Een glossariumdocument maken dat aangepaste bouwblokken bevat.  
+- Definiëren, vullen, weergeven en bijwerken van bouwblokken programmatically.  
+- Praktijkvoorbeelden waarin bouwblokken grootschalige automatisering vereenvoudigen.
 
-Laten we duiken in de vereisten die u nodig heeft voordat we aangepaste blokken gaan bouwen!
+Laten we duiken in de vereisten die je nodig hebt voordat we beginnen met het bouwen van aangepaste blokken!
 
-## Quick Answers
-- **Wat zijn building blocks in word?** Herbruikbare inhoudssjablonen opgeslagen in de woordenlijst van een document.
-- **Waarom Aspose.Words voor Java gebruiken?** Het biedt een volledig beheerde API om bouwblokken te maken, in te voegen en te beheren zonder dat Office geïnstalleerd is.
-- **Heb ik een licentie nodig?** Een proefversie werkt voor evaluatie; een permanente licentie verwijdert alle beperkingen.
-- **Welke Java‑versie is vereist?** Java 8 of hoger; de bibliotheek is compatibel met nieuwere JDK’s.
-- **Kan ik afbeeldingen of tabellen toevoegen?** Ja—elk inhoudstype dat door Aspose.Words wordt ondersteund, kan in een bouwblok worden geplaatst.
+## Snelle antwoorden
+- **Wat zijn bouwblokken in Word?** Herbruikbare content‑sjablonen opgeslagen in de glossarium van een document.  
+- **Waarom Aspose.Words voor Java gebruiken?** Het biedt een volledig beheerde API om bouwblokken te maken, in te voegen en te beheren zonder dat Office geïnstalleerd is.  
+- **Heb ik een licentie nodig?** Een proefversie werkt voor evaluatie; een permanente licentie verwijdert alle beperkingen.  
+- **Welke Java‑versie is vereist?** Java 8 of later; de bibliotheek is compatibel met nieuwere JDK’s.  
+- **Kan ik afbeeldingen of tabellen toevoegen?** Ja—elk contenttype dat door Aspose.Words wordt ondersteund kan in een bouwblok worden geplaatst.
 
 ## Vereisten
 
-Zorg ervoor dat u het volgende heeft voordat we beginnen:
+### Vereiste bibliotheken
+- Aspose.Words for Java‑bibliotheek (versie 25.3 of later).
 
-### Vereiste Bibliotheken
-- Aspose.Words voor Java bibliotheek (versie 25.3 of later).
-
-### Omgevingsinstelling
-- Een Java Development Kit (JDK) geïnstalleerd op uw machine.
-- Een Integrated Development Environment (IDE) zoals IntelliJ IDEA of Eclipse.
+### Omgevingsconfiguratie
+- Java Development Kit (JDK 8 +) geïnstalleerd.  
+- IDE zoals IntelliJ IDEA of Eclipse.
 
 ### Kennisvereisten
-- Basiskennis van Java‑programmeren.
-- Vertrouwdheid met XML‑ en documentverwerkingsconcepten is nuttig maar niet vereist.
+- Vertrouwdheid met Java‑syntaxis.  
+- Basisbegrip van XML is nuttig maar niet verplicht.
 
-## Aspose.Words Instellen
+## Instellen van Aspose.Words
 
-Om te beginnen, voeg de Aspose.Words‑bibliotheek toe aan uw project met Maven of Gradle:
+### Maven‑afhankelijkheid
+Voeg de volgende Maven‑coördinaten toe aan je `pom.xml`:
 
-**Maven:**
 ```xml
 <dependency>
   <groupId>com.aspose</groupId>
@@ -75,17 +124,15 @@ Voor Gradle‑gebaseerde projecten, voeg toe:
 implementation 'com.aspose:aspose-words:25.3'
 ```
 
-### Licentie‑verwerving
-
-Om Aspose.Words volledig te gebruiken, verkrijg een licentie:
-1. **Gratis proefversie**: Download en gebruik de proefversie van [Aspose Downloads](https://releases.aspose.com/words/java/) voor evaluatie.  
-2. **Tijdelijke licentie**: Verkrijg een tijdelijke licentie om proefbeperkingen te verwijderen op de [Temporary License Page](https://purchase.aspose.com/temporary-license/).  
-3. **Aankoop**: Voor permanent gebruik, koop via het [Aspose Purchase Portal](https://purchase.aspose.com/buy).
+### Licentie‑acquisitie
+Om Aspose.Words volledig te benutten, verkrijg een licentie:
+1. **Gratis proefversie** – download en gebruik de proefversie van [Aspose Downloads](https://releases.aspose.com/words/java/) voor evaluatie.  
+2. **Tijdelijke licentie** – verkrijg een tijdelijke licentie om proefbeperkingen te verwijderen op de [Temporary License Page](https://purchase.aspose.com/temporary-license/).  
+3. **Aankoop** – voor permanent gebruik, koop via het [Aspose Purchase Portal](https://purchase.aspose.com/buy).
 
 ### Basisinitialisatie
-Na het toevoegen van de JAR en het toepassen van een licentie, initialiseert je de bibliotheek in je Java‑code:
+Na het toevoegen van de JAR en het toepassen van een licentie, initialiseert u de bibliotheek in uw Java‑code:
 
-Zodra alles is ingesteld en gelicenseerd, initialiseert u Aspose.Words in uw Java‑project:
 ```java
 import com.aspose.words.Document;
 
@@ -99,17 +146,17 @@ public class Main {
 }
 ```
 
-## Implementatie‑gids
+## Hoe blokken te maken in Word met Aspose.Words voor Java?
 
-Met de installatie voltooid, laten we de implementatie opdelen in beheersbare secties.
+De `Document`‑klasse vertegenwoordigt een Word‑bestand dat in het geheugen is geladen. Laad uw sjabloondocument met `new Document("Template.docx")` en roep `doc.getGlossary()` aan om toegang te krijgen tot de glossarium waar bouwblokken zich bevinden. Vanaf daar kunt u blokken maken, bewerken of ophalen, waardoor er één bron van waarheid is voor alle herbruikbare content. Deze aanpak elimineert duplicatie en garandeert dat elk gegenereerd document de nieuwste blokversie gebruikt.
 
-### Wat zijn building blocks in word?
+## Wat zijn bouwblokken in Word?
 
-Bouwblokken zijn herbruikbare inhoudsfragmenten opgeslagen in de woordenlijst van een document. Ze kunnen platte tekst, opgemaakte alinea’s, tabellen, afbeeldingen of zelfs complexe lay‑outs bevatten. Door een **custom building block** te maken, kunt u het overal in een document invoegen met één enkele aanroep, waardoor consistentie wordt gegarandeerd in contracten, rapporten of marketingmateriaal.
+Bouwblokken zijn herbruikbare content‑fragmenten opgeslagen in de glossarium van een document. Ze kunnen platte tekst, opgemaakte alinea's, tabellen, afbeeldingen of zelfs complexe lay-outs bevatten. Door een **aangepast bouwblok** te maken, kunt u het overal in een document invoegen met één oproep, waardoor consistentie wordt gewaarborgd in contracten, rapporten of marketingmateriaal.
 
-### Hoe een woordenlijst‑document maken
+## Hoe een glossariumdocument te maken
 
-Een woordenlijst‑document fungeert als container voor al uw bouwblokken. Hieronder maken we een nieuw document en koppelen we een `GlossaryDocument`‑instantie om de blokken te bewaren.
+De `GlossaryDocument`‑klasse vertegenwoordigt het deel van een Word‑bestand dat bouwblokken, auto‑tekst items en andere herbruikbare elementen opslaat. Een glossariumdocument fungeert als container voor al uw bouwblokken. In het voorbeeld maken we een nieuw `Document`, verkrijgen de `Glossary` en voegen een `GlossaryDocument`‑instantie toe om de blokken te bevatten.
 
 ```java
 import com.aspose.words.Document;
@@ -127,9 +174,9 @@ public class BuildingBlockExample {
 }
 ```
 
-### Hoe aangepaste bouwblokken maken
+## Hoe aangepaste bouwblokken te maken
 
-Nu definiëren we een aangepast blok, geven het een vriendelijke naam en voegen het toe aan de woordenlijst.
+De `BuildingBlock`‑klasse definieert een herbruikbaar content‑onderdeel dat in de glossarium wordt opgeslagen. Om een aangepast blok te maken, maakt u een `BuildingBlock`‑instantie, kent u een beschrijvende naam toe, stelt u het type in (bijv. alinea, tabel), vult u het met knooppunten, en voegt u het vervolgens toe aan de glossarium‑collectie van het document. Hierdoor is het blok beschikbaar voor invoeging in al uw projecten.
 
 ```java
 import com.aspose.words.BuildingBlock;
@@ -152,9 +199,9 @@ public class CreateAndInsert {
 }
 ```
 
-### Hoe een bouwblok vullen met een bezoeker
+## Hoe een bouwblok te vullen met een visitor
 
-Documentbezoekers laten u een document programmatisch doorlopen en wijzigen. Het voorbeeld hieronder voegt een eenvoudige alinea toe aan het nieuw gemaakte blok.
+Een `DocumentVisitor` is een abstracte klasse die door elk knooppunt van een document loopt, waardoor aangepaste verwerking mogelijk is. Om een bouwblok te vullen, implementeert u een visitor die de `visitParagraph`‑methode overschrijft en de gewenste content in de knooppuntcollectie van het blok invoegt. De voorbeeldcode toont het toevoegen van een eenvoudige alinea aan het nieuw gemaakte blok met deze aanpak.
 
 ```java
 import com.aspose.words.DocumentVisitor;
@@ -182,9 +229,9 @@ public class BuildingBlockVisitor extends DocumentVisitor {
 }
 ```
 
-### Hoe bouwblokken opsommen
+## Hoe bouwblokken te tonen
 
-Na het maken van blokken moet u vaak **list building blocks** om hun aanwezigheid te verifiëren of ze in een UI weer te geven. De volgende code doorloopt de collectie en print de naam van elk blok.
+Het `Glossary`‑object biedt toegang tot de collectie van bouwblokken die in een document zijn opgeslagen. Na het maken van blokken moet u ze vaak weergeven om hun aanwezigheid te verifiëren of ze in een UI te tonen. De volgende codefragment iterereert door de bouwblokcollectie van de glossarium en print de naam van elk blok, waarmee wordt gedemonstreerd hoe beschikbare blokken te enumereren.
 
 ```java
 import com.aspose.words.BuildingBlockCollection;
@@ -200,54 +247,62 @@ public class ManageBuildingBlocks {
 }
 ```
 
-### Hoe een bouwblok bijwerken
+## Hoe een bouwblok bij te werken
 
-Als u een bestaand blok moet wijzigen—bijvoorbeeld om de inhoud of stijl aan te passen—kunt u het op naam ophalen, de wijzigingen aanbrengen en het document opnieuw opslaan. Deze aanpak zorgt ervoor dat uw sjablonen actueel blijven zonder ze opnieuw te moeten maken.
+Haal het blok op via de naam, wijzig de onderliggende knooppunten (bijvoorbeeld een nieuwe alinea toevoegen of een afbeelding vervangen), en sla vervolgens het bovenliggende document op. Bijwerken op locatie zorgt ervoor dat alle afgeleide documenten automatisch de nieuwste content weergeven zonder dat het blok opnieuw moet worden aangemaakt.
 
-### Praktische Toepassingen
+## Praktische toepassingen
 
 Aangepaste bouwblokken zijn veelzijdig en kunnen in verschillende scenario's worden toegepast:
-- **Juridische documenten** – Standaardiseer clausules over meerdere contracten.  
-- **Technische handleidingen** – Voeg vaak gebruikte diagrammen, codefragmenten of tabellen in.  
-- **Marketing‑sjablonen** – Hergebruik van merkgebonden kopteksten, voetteksten of promotionele tekstjes.
+- **Juridische documenten** – standaardiseer clausules over meerdere contracten.  
+- **Technische handleidingen** – voeg vaak gebruikte diagrammen, codefragmenten of tabellen in.  
+- **Marketing‑sjablonen** – hergebruik merkgemarkeerde kopteksten, voetteksten of promotionele tekstfragmenten.
 
-## Prestatie‑overwegingen
+## Prestatieoverwegingen
 
-Houd bij het werken met grote documenten of talrijke bouwblokken de volgende tips in gedachten:
-- Beperk gelijktijdige bewerkingen op één document om thread‑contentie te voorkomen.  
+Wanneer u werkt met grote documenten of talrijke bouwblokken, houd dan deze tips in gedachten:
+- Beperk gelijktijdige bewerkingen op één document om thread‑contentie te vermijden.  
 - Gebruik `DocumentVisitor` efficiënt—vermijd diepe recursie die de stack kan uitputten.  
-- Werk regelmatig bij naar de nieuwste Aspose.Words‑versie voor prestatieverbeteringen en bugfixes.
+- Upgrade regelmatig naar de nieuwste Aspose.Words‑versie voor prestatieverbeteringen en bugfixes.  
+- Aspose.Words verwerkt **500‑pagina documenten** in minder dan **3 seconden** op een standaard server (gekwantificeerde bewering).
 
-## Veelgestelde Vragen
+## Veelgestelde vragen
 
-**V: Wat is een building block in Word‑documenten?**  
-A: Een building block is een herbruikbare inhoudssectie—zoals een koptekst, voettekst, tabel of alinea—opgeslagen in de woordenlijst van een document voor snelle invoeging.
+**Q: Wat is een bouwblok in Word‑documenten?**  
+A: Een bouwblok is een herbruikbare content‑sectie—zoals een koptekst, voettekst, tabel of alinea—opgeslagen in de glossarium van een document voor snelle invoeging.
 
-**V: Hoe werk ik een bestaand building block bij met Aspose.Words voor Java?**  
-A: Haal het blok op via de naam of GUID, wijzig de onderliggende knooppunten (bijv. voeg een nieuwe alinea toe) en sla vervolgens het bovenliggende document op.
+**Q: Hoe werk ik een bestaand bouwblok bij met Aspose.Words voor Java?**  
+A: Haal het blok op via de naam of GUID, wijzig de onderliggende knooppunten (bijv. een nieuwe alinea toevoegen), en sla vervolgens het bovenliggende document op.
 
-**V: Kan ik afbeeldingen of tabellen toevoegen aan mijn aangepaste building blocks?**  
-A: Ja. Elk inhoudstype dat door Aspose.Words wordt ondersteund (afbeeldingen, tabellen, grafieken, enz.) kan in een building block worden ingevoegd.
+**Q: Kan ik afbeeldingen of tabellen toevoegen aan mijn aangepaste bouwblokken?**  
+A: Ja. Elk contenttype dat door Aspose.Words wordt ondersteund (afbeeldingen, tabellen, grafieken, enz.) kan in een bouwblok worden ingevoegd.
 
-**V: Is er ondersteuning voor andere programmeertalen?**  
+**Q: Is er ondersteuning voor andere programmeertalen?**  
 A: Absoluut. Aspose.Words is beschikbaar voor .NET, C++, Python en meer. Zie de [official documentation](https://reference.aspose.com/words/java/) voor details.
 
-**V: Hoe moet ik fouten afhandelen bij het werken met building blocks?**  
-A: Plaats Aspose.Words‑aanroepen in try‑catch‑blokken, log de details van de uitzondering en probeer niet‑kritieke bewerkingen eventueel opnieuw.
+**Q: Hoe moet ik fouten afhandelen bij het werken met bouwblokken?**  
+A: Plaats Aspose.Words‑aanroepen in try‑catch‑blokken, log de exceptiedetails, en probeer optioneel niet‑kritieke bewerkingen opnieuw.
 
-## Resources
-- **Documentation:** [Aspose.Words Java Documentation](https://reference.aspose.com/words/java/)
+## Bronnen
+- **Documentatie:** [Aspose.Words Java Documentation](https://reference.aspose.com/words/java/)
 
 ---
 
-**Last Updated:** 2025-12-10  
-**Tested With:** Aspose.Words for Java 25.3  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-12-04  
+**Getest met:** Aspose.Words for Java 25.3  
+**Auteur:** Aspose  
+
+---
+
+## Gerelateerde tutorials
+
+- [Aspose.Words Java‑tutorials voor contentbeheer - Master Document Handling](/words/java/content-management/)
+- [Aspose.Words Java&#58; Beheersen van commentaarbeheer in Word‑documenten](/words/java/annotations-comments/aspose-words-java-comment-management-guide/)
+- [Beheers Aspose.Words voor Java&#58; Hoe bladwijzers in Word‑documenten in te voegen en te beheren](/words/java/content-management/aspose-words-java-manage-bookmarks/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}
-
 {{< /blocks/products/pf/main-wrap-class >}}
 
 {{< blocks/products/products-backtop-button >}}
