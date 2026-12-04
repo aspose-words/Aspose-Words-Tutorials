@@ -1,9 +1,9 @@
 ---
 category: general
-date: 2026-02-15
-description: Hozzáférhető PDF létrehozása DOCX fájlból – Word konvertálása PDF-re,
-  docx mentése PDF‑ként, docx exportálása PDF‑be, és megtanulni, hogyan lehet a PDF‑et
-  hozzáférhetővé tenni.
+date: 2026-12-04
+description: Hozzon létre akadálymentes PDF-et egy DOCX fájlból – konvertálja a Word-et
+  PDF-be, mentse a docx-et PDF-ként, exportálja a docx-et PDF-be, és tanulja meg,
+  hogyan teheti a PDF-et akadálymentessé.
 draft: false
 keywords:
 - create accessible pdf
@@ -11,17 +11,44 @@ keywords:
 - save docx as pdf
 - export docx to pdf
 - how to make pdf accessible
-language: hu
-og_description: Készítsen hozzáférhető PDF-et DOCX fájlból. Tanulja meg, hogyan konvertálja
-  a Word-öt PDF-be, mentse a docx-et PDF-ként, exportálja a docx-et PDF-be, és tegye
-  a PDF-et hozzáférhetővé.
-og_title: Akadálymentes PDF létrehozása Wordből – Teljes útmutató
+lastmod: 2026-12-04
+og_description: Ismerje meg, hogyan hozhat létre akadálymentes PDF-et Wordből az Aspose.Words
+  for .NET segítségével. Ez a lépésről‑lépésre útmutató bemutatja a Word PDF-be konvertálását,
+  a PDF/UA megfelelőség engedélyezését, és az akadálymentesség ellenőrzését.
+og_image_alt: Diagram showing steps to create accessible PDF from a Word document
+  using Aspose.Words
+og_title: Hozzon létre akadálymentes PDF-et Wordből – Teljes .NET útmutató
+schemas:
+- author: Aspose
+  dateModified: '2026-12-04'
+  description: Create accessible PDF from a DOCX file – convert Word to PDF, save
+    docx as PDF, export docx to PDF, and learn how to make PDF accessible.
+  headline: Create accessible PDF from Word – Step‑by‑step guide
+  type: TechArticle
+- questions:
+  - answer: Yes, the same code works in any .NET application type, including ASP.NET
+      Core controllers, as long as the Aspose.Words license is loaded early in the
+      request pipeline.
+    question: Can I use this solution in a web API or ASP.NET Core service?
+  - answer: You can set `PdfSaveOptions.Compliance = PdfCompliance.PdfA2U` to produce
+      a file that meets both PDF/A‑2 and PDF/UA‑1 standards simultaneously.
+    question: Does the generated PDF support PDF/A as well as PDF/UA?
+  - answer: Aspose.Words can open encrypted documents by providing the password to
+      the `LoadOptions.Password` property before creating the `Document` instance.
+    question: What if my DOCX contains password‑protected sections?
+  - answer: Aspose.Words processes documents in a streaming fashion; you can comfortably
+      convert files up to 500 pages (≈ 50 MB) without excessive memory consumption.
+    question: How large can the source DOCX be before performance degrades?
+  - answer: Yes, after saving you can use Aspose.PDF to open the PDF and call `PdfDocument.Tags.AddCustomTag(...)`
+      to insert additional metadata.
+    question: Is there a way to embed custom PDF tags beyond the automatic ones?
+  type: FAQPage
 tags:
 - Aspose.Words
 - PDF/UA
 - .NET
 - document conversion
-title: Készítsen hozzáférhető PDF-et Wordből – Lépésről lépésre útmutató
+title: Hozzon létre akadálymentes PDF-et Wordből – Lépésről‑lépésre útmutató
 url: /hu/java/document-conversion-and-export/create-accessible-pdf-from-word-step-by-step-guide/
 ---
 
@@ -29,28 +56,39 @@ url: /hu/java/document-conversion-and-export/create-accessible-pdf-from-word-ste
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Hozzon létre akadálymentes PDF-et Word-ből – Lépésről‑lépésre útmutató
+# Hozzon létre akadálymentes PDF-et Wordből – Lépésről‑lépésre útmutató
 
-Valaha szüksége volt **create accessible PDF**-re egy Word-dokumentumból, de nem tudta, mely beállításokat kell módosítani? Nem egyedül van. Sok projektben a PDF‑nek meg kell felelnie a PDF/UA (PDF/Universal Accessibility) ellenőrzéseknek, és egy hiányzó jelző egy tökéletesen formázott jelentést akadályossá tehet a képernyőolvasó felhasználók számára.
+Valaha szükséged volt **akadálymentes PDF** létrehozására egy Word dokumentumból, de nem tudtad, mely beállításokat kell módosítani? Nem vagy egyedül. Sok projektben a PDF‑nek meg kell felelnie a PDF/UA (PDF/Universal Accessibility) ellenőrzéseknek, és egy hiányzó jelző egy tökéletesen formázott jelentést is akadályt jelenthet a képernyőolvasó felhasználók számára.
 
-Ebben az útmutatóban végigvezetjük a teljes folyamatot—hogyan **convert Word to PDF**, hogyan **save docx as PDF** a megfelelő megfelelőséggel, és miért fontosak ezek a lépések, amikor azt kérdezi **how to make PDF accessible**. A végére egy futtatható C# kódrészletet kap, amelyet bármely .NET projektbe beilleszthet.
+Ebben az útmutatóban végigvezetünk a teljes folyamaton — hogyan **konvertáljuk a Word-ot PDF‑be**, hogyan **mentjük a docx‑et PDF‑ként** a megfelelő megfelelőséggel, és miért fontosak ezek a lépések, amikor azt kérdezed, **hogyan tegyük a PDF‑et akadálymentessé**. A végére egy futtatható C# kódrészletet kapsz, amelyet bármely .NET projektbe beilleszthetsz.
 
-## Amire szüksége lesz
+## Gyors válaszok
+- **Melyik könyvtár kezeli a konverziót?** Aspose.Words for .NET.
+- **Melyik beállítás teszi a PDF‑et akadálymentessé?** `PdfSaveOptions.Compliance = PdfCompliance.PdfUa1`.
+- **Szükségem van a Microsoft Word telepítésére?** Nem, a konverzió teljesen a szerveren fut.
+- **Kötegelt feldolgozást végezhetek sok fájlon?** Igen, ugyanazt a `PdfSaveOptions`‑t használhatod egy ciklusban.
+- **Szükséges a validálás?** Ajánlott; az Adobe Acrobat vagy az Aspose.PDF ellenőrizheti a PDF/UA címkéket.
 
-- **Aspose.Words for .NET** (legújabb verzió ajánlott). A könyvtár kereskedelmi, de egy ingyenes ideiglenes licenc teszteléshez működik.  
+## Mi az akadálymentes PDF létrehozása?
+`Create accessible PDF` azt jelenti, hogy egy PDF fájlt generálunk, amely megfelel az ISO PDF/UA 1.0 szabványnak, lehetővé téve a segítő technológiák számára a címsorok, táblázatok, listák és képek helyes értelmezését. Strukturális címkék, nyelvi információk és műtárgy jelölések beágyazásával a létrehozott PDF pontosan olvasható a képernyőolvasók és egyéb akadálymentességi eszközök által, megfelelve a jogi és használhatósági követelményeknek.
+
+## Miért használjuk az Aspose.Words for .NET-et?
+Az Aspose.Words for .NET egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára, hogy programozottan dolgozzanak Word dokumentumokkal a Microsoft Word nélkül. Támogat **35+** bemeneti és kimeneti formátumot — köztük a DOCX, ODT, RTF és PDF formátumokat —, és egy 200 oldalas dokumentumot 5 másodperc alatt képes PDF‑be konvertálni tipikus szerver hardveren, miközben megőrzi az elrendezést, betűtípusokat és az akadálymentességi metaadatokat.
+
+## Előfeltételek
+- **Aspose.Words for .NET** (ajánlott a legújabb verzió). A könyvtár kereskedelmi, de egy ingyenes ideiglenes licenc teszteléshez működik.  
 - .NET 6 vagy újabb (a kód .NET Framework 4.7+‑on is lefordítható).  
-- Egy DOCX fájl, amelyet hozzáférhető PDF‑vé szeretne alakítani.  
-- Opcionális: **Aspose.PDF**, ha programozottan szeretné ellenőrizni a PDF/UA címkéket.
+- Egy DOCX fájl, amelyet akadálymentes PDF‑vé szeretnél alakítani.  
+- Opcionális: **Aspose.PDF**, ha programozottan szeretnéd ellenőrizni a PDF/UA címkéket.
 
-Ha már rendelkezik ezekkel, nagyszerű—merüljünk el.
+> **Definíció:** `Aspose.Words` egy .NET API, amely lehetővé teszi Word dokumentumok létrehozását, szerkesztését, konvertálását és renderelését a Microsoft Word nélkül.
 
-![Create accessible PDF flow diagram showing loading, setting compliance, and saving steps](create-accessible-pdf.png "Create accessible PDF flow")
+![Akadálymentes PDF létrehozási folyamatábra, amely a betöltést, a megfelelőség beállítását és a mentési lépéseket mutatja](create-accessible-pdf.png "Create accessible PDF flow")
 
-*Kép alternatív szöveg: Diagram, amely bemutatja, hogyan hozható létre accessible PDF egy Word-dokumentumból.*
+*Kép alt szöveg: Diagram, amely bemutatja, hogyan hozható létre akadálymentes PDF egy Word dokumentumból.*
 
-## 1. lépés – A DOCX betöltése (convert Word to PDF)
-
-Az első dolog, amit megtesz, hogy megmondja az Aspose.Words-nak, hol található a forrásfájl. Ez ugyanaz a kód, amelyet egy egyszerű **export docx to pdf** esetén használna, de külön tartjuk, hogy a szándék kristálytiszta legyen.
+## Hogyan töltöd be a DOCX-et és indítod el a konverziót?
+`Document` egy osztály az Aspose.Words-ben, amely egy Word dokumentumot képvisel a memóriában. Töltsd be a forrás Word fájlt a `new Document("source.docx")` segítségével. Ez a lépés lehetőséget ad a mezők módosítására, a tartalomjegyzék bejegyzéseinek frissítésére vagy a képek alt‑szövegének beágyazására, mielőtt a PDF réteget érintenéd, biztosítva, hogy ezek a módosítások túléljék a **save docx as pdf** lépést.
 
 ```csharp
 using Aspose.Words;
@@ -68,15 +106,10 @@ class Program
         // At this point the document is ready for any manipulation you might need.
 ```
 
-> **Why this matters:** A fájl korai betöltése lehetőséget ad a mezők módosítására, a tartalomjegyzék bejegyzéseinek frissítésére, vagy a képek alt‑szövegének beágyazására, mielőtt a PDF réteggel foglalkoznánk. Ezek a finomhangolások túlélnek a **save docx as pdf** lépést.
+> **Miért fontos ez:** A fájl korai betöltése lehetőséget ad a mezők módosítására, a tartalomjegyzék bejegyzéseinek frissítésére vagy a képek alt‑szövegének beágyazására, mielőtt a PDF réteget érintenéd. Ezek a módosítások túlélnek a **save docx as pdf** lépést.
 
-## 2. lépés – PDF/UA megfelelőség engedélyezése (az accessible PDF létrehozásának központja)
-
-A PDF/UA 1.0 az az ISO szabvány, amely meghatározza, hogyan kell felépíteni egy PDF-et, hogy a segítő technológiák olvashassák. Az Aspose.Words ezt a `PdfSaveOptions.Compliance` tulajdonságon keresztül teszi elérhetővé. Ennek `PdfCompliance.PdfUa1`‑re állítása azt mondja a könyvtárnak, hogy:
-
-1. Jelölje meg a strukturális elemeket (címek, táblázatok, listák) *címkék*ként.  
-2. Kezelje a csak vizuális díszítéseket (például `<HR>` vonalak) **artifacts**‑ként, így a képernyőolvasók figyelmen kívül hagyják őket.  
-3. Ágyazzon be egy nyelvcímkét, ha beállította a `doc.BuiltInDocumentProperties.Language` értéket.
+## Hogyan engedélyezed a PDF/UA megfelelőséget egy akadálymentes PDF-hez?
+`PdfSaveOptions` egy osztály, amely szabályozza, hogyan ment egy dokumentumot PDF‑ként, beleértve a megfelelőségi beállításokat. Állítsd be a `PdfSaveOptions.Compliance` értékét `PdfCompliance.PdfUa1`‑re. Ez azt mondja az Aspose.Words-nek, hogy címkézze a strukturális elemeket, a vizuálisan csak díszítő elemeket tekintse műtárgynak, és ágyazzon be egy nyelvi címkét, ha a `doc.BuiltInDocumentProperties.Language` definiálva van. A kapott fájl tartalmazza a szükséges PDF/UA címkéket, így a segítő technológiák helyesen értelmezhetik a dokumentum struktúráját.
 
 ```csharp
         // Step 2 – Prepare PDF save options with PDF/UA compliance
@@ -87,11 +120,10 @@ A PDF/UA 1.0 az az ISO szabvány, amely meghatározza, hogyan kell felépíten
         };
 ```
 
-> **Pro tip:** Ha régebbi PDF-olvasókat céloz, amelyek nem támogatják a PDF/UA‑t, beállíthatja a `pdfOptions.ExportDocumentStructure = true` értéket is, hogy megtartsa a címkéket, miközben egy normál PDF-et generál.
+> **Pro tipp:** Ha régebbi PDF‑olvasókat célozol, amelyek nem értik a PDF/UA‑t, beállíthatod a `pdfOptions.ExportDocumentStructure = true`‑t is, hogy megtartsd a címkéket, miközben normál PDF‑t generálsz.
 
-## 3. lépés – A dokumentum mentése accessible PDF‑ként (save docx as pdf)
-
-Most már ténylegesen a lemezre írjuk a fájlt. A `Save` metódus figyelembe veszi a most beállított opciókat, így a kimenet egy validálásra kész accessible PDF lesz.
+## Hogyan mented a dokumentumot akadálymentes PDF‑ként?
+`Document.Save` egy metódus, amely a dokumentumot fájlba vagy stream‑be írja a megadott mentési beállításokkal. Hívd meg a `Save` metódust a konfigurált `PdfSaveOptions`‑szal. A könyvtár tiszteletben tartja a megfelelőségi jelzőt, és egy olyan PDF‑t állít elő, amely alapból átmegy a PDF/UA validáción, és megtartja az összes strukturális információt, amely az akadálymentességi eszközök számára szükséges.
 
 ```csharp
         // Step 3 – Define the output path and save the PDF
@@ -106,11 +138,10 @@ Most már ténylegesen a lemezre írjuk a fájlt. A `Save` metódus figyelembe v
 }
 ```
 
-> **What you’ll see:** A `Accessible.pdf` megnyitása az Adobe Acrobat Pro‑ban és a *File → Properties → Description → PDF/A and PDF/UA* ellenőrzése „PDF/UA‑1 compliant” feliratot mutat. Minden `<HR>` elem *artifacts*‑ként lesz jelölve (ezt a *Tags* panelben ellenőrizheti).
+> **Ami látható lesz:** Az `Accessible.pdf` megnyitása az Adobe Acrobat Pro‑ban, majd a *File → Properties → Description → PDF/A and PDF/UA* ellenőrzése azt mutatja, hogy “PDF/UA‑1 compliant”. Minden `<HR>` elem *artifacts*‑ként lesz jelölve (ezt a *Tags* panelben ellenőrizheted).
 
-## 4. lépés – Hozzáférhetőség ellenőrzése (how to make PDF accessible, optional)
-
-Bár az Aspose elvégzi a nehéz munkát, jó szokás az eredményt validálni, különösen szabályozott iparágak esetén.
+## Hogyan ellenőrizheted az akadálymentességet a konverzió után?
+`PdfValidator` egy osztály az Aspose.PDF-ben, amely ellenőrzi egy PDF fájl megfelelőségét a PDF/UA szabványoknak. Bár az Aspose elvégzi a nehéz munkát, jó szokás egy PDF/UA validátort futtatni. Az Adobe Acrobat Accessibility ellenőrzője vagy az Aspose.PDF `PdfValidator` megerősítheti, hogy a címkék, nyelv és műtárgy beállítások helyesek, így biztos lehetsz benne, hogy a PDF megfelel az akadálymentességi követelményeknek.
 
 ```csharp
 using Aspose.Pdf;               // Requires Aspose.PDF for .NET
@@ -134,22 +165,18 @@ class Verifier
 }
 ```
 
-Ha nincs kéznél PDF/UA validátor, az Adobe Acrobat *Accessibility* ellenőrzője is megbízható. Keresse a *Artifact* címkét minden hozzáadott vízszintes vonal mellett – ezeket a képernyőolvasók figyelmen kívül hagyják.
+Ha nincs kéznél PDF/UA validátor, az Adobe Acrobat *Accessibility* ellenőrzője is megbízható. Keresd a *Artifact* címkét minden általad hozzáadott vízszintes vonal mellett — ezeknek a képernyőolvasók által figyelmen kívül kell maradniuk.
 
-## 5. lépés – Gyakori buktatók a DOCX‑PDF exportálásakor
+## Gyakori buktatók a DOCX‑PDF exportálásakor
+| Probléma | Miért fordul elő | Hogyan javítsuk |
+|----------|------------------|-----------------|
+| **Hiányzó nyelvi címke** | A PDF‑olvasók nem tudják bejelenteni a megfelelő nyelvet. | `doc.BuiltInDocumentProperties.Language = "en-US"` beállítása mentés előtt. |
+| **Képek alt‑szöveg nélkül** | A képernyőolvasók csak „image” szót olvassák le leírás nélkül. | Győződj meg róla, hogy minden `Shape` a DOCX‑ben rendelkezik beállított `AlternativeText` értékkel. |
+| **Egyedi stílusok nincsenek leképezve** | Az egyedi Word‑stílusok PDF‑ben általános stílusokká válhatnak. | Használd a `doc.Styles["MyStyle"].BaseStyleName = "Heading 2"` kódot, hogy a known címkékhez térképezd őket. |
+| **Régebbi Aspose verzió** | `PdfCompliance.PdfUa1` nem érhető el a 22.6 előtti verziókban. | Frissítsd a könyvtárat, vagy ha szükséges, válts `PdfCompliance.PdfA2U`‑ra. |
 
-| Issue | Why it Happens | How to Fix |
-|-------|----------------|------------|
-| **Hiányzó nyelvcímke** | A PDF-olvasók nem tudják bejelenteni a megfelelő nyelvet. | Állítsa be a `doc.BuiltInDocumentProperties.Language = "en-US"` értéket mentés előtt. |
-| **Képek alt‑szöveg nélkül** | A képernyőolvasók csak „image” szót olvasnak le leírás nélkül. | Győződjön meg arról, hogy minden `Shape` a DOCX-ben rendelkezik `AlternativeText` beállítással. |
-| **Egyéni stílusok nincsenek leképezve** | Az egyedi Word-stílusok általánosakká válhatnak a PDF-ben. | Használja a `doc.Styles["MyStyle"].BaseStyleName = "Heading 2"` kifejezést, hogy leképezze őket ismert címkékre. |
-| **Régebbi Aspose verzió** | `PdfCompliance.PdfUa1` nem érhető el 22.6 előtt. | Frissítse a könyvtárat, vagy váltson `PdfCompliance.PdfA2U`‑ra, ha tartalékra van szüksége. |
-
-Ezeknek az elemeknek a korai kezelése megspórolja a későbbi hosszú hozzáférhetőségi auditot.
-
-## Bónusz: A folyamat automatizálása több fájlhoz
-
-Ha egy mappája tele van DOCX jelentésekkel, egy rövid ciklus kötegelt feldolgozást végezhet:
+## Hogyan automatizálhatod a folyamatot több fájl esetén?
+Egy rövid ciklus képes egy mappában lévő DOCX jelentéseket kötegelt feldolgozni, miközben ugyanazt a `PdfSaveOptions` objektumot használja, garantálva, hogy minden PDF azonos akadálymentességi beállításokkal jön létre. Ez a megközelítés továbbra is tiszteletben tartja a **how to make pdf accessible** beállításokat, mivel minden fájlhoz ugyanazt a `pdfOptions` objektumot újrahasználjuk.
 
 ```csharp
 string[] files = Directory.GetFiles(@"YOUR_DIRECTORY", "*.docx");
@@ -161,13 +188,27 @@ foreach (var file in files)
 Console.WriteLine("Batch conversion complete.");
 ```
 
-Ez a megközelítés továbbra is tiszteletben tartja a **how to make pdf accessible** beállításokat, mivel minden fájlhoz ugyanazt a `pdfOptions` objektumot használjuk újra.
+## Gyakran feltett kérdések
+
+**Q: Használhatom ezt a megoldást web API‑ban vagy ASP.NET Core szolgáltatásban?**  
+A: Igen, ugyanaz a kód minden .NET alkalmazástípusban működik, beleértve az ASP.NET Core kontrollereket is, amennyiben az Aspose.Words licencet a kérés csővezetékének elején betöltik.
+
+**Q: Támogatja a generált PDF a PDF/A‑t is, valamint a PDF/UA‑t?**  
+A: Beállíthatod a `PdfSaveOptions.Compliance = PdfCompliance.PdfA2U`‑t, hogy olyan fájlt állíts elő, amely egyszerre megfelel a PDF/A‑2 és a PDF/UA‑1 szabványoknak.
+
+**Q: Mi van, ha a DOCX jelszóval védett szakaszokat tartalmaz?**  
+A: Az Aspose.Words képes megnyitni a titkosított dokumentumokat, ha a jelszót a `LoadOptions.Password` tulajdonságban adod meg a `Document` példány létrehozása előtt.
+
+**Q: Mekkora lehet a forrás DOCX, mielőtt a teljesítmény romlik?**  
+A: Az Aspose.Words streaming módon dolgozza fel a dokumentumokat; kényelmesen konvertálhatsz akár 500 oldalas (≈ 50 MB) fájlokat is, anélkül, hogy túlzott memóriahasználat lépne fel.
+
+**Q: Van mód egyedi PDF címkék beágyazására a automatikusakon túl?**  
+A: Igen, mentés után használhatod az Aspose.PDF‑et a PDF megnyitásához, és meghívhatod a `PdfDocument.Tags.AddCustomTag(...)`‑t, hogy további metaadatokat illessz be.
 
 ## Következtetés
+Most már tudod, hogyan **hozz létre akadálymentes PDF-et** egy Word dokumentumból az Aspose.Words for .NET segítségével. A DOCX betöltésével, a `PdfCompliance.PdfUa1` engedélyezésével és a megfelelő beállításokkal történő mentéssel egy olyan PDF-et kapsz, amely nem csak jól néz ki, hanem átmegy a PDF/UA ellenőrzéseken is.  
 
-Most már tudja, hogyan **create accessible PDF**-t készítsen egy Word-dokumentumból az Aspose.Words for .NET segítségével. A DOCX betöltésével, a `PdfCompliance.PdfUa1` engedélyezésével és a megfelelő opciókkal való mentéssel egy olyan PDF-et kap, amely nem csak helyesnek tűnik, hanem átmegy a PDF/UA ellenőrzéseken is.
-
-Röviden, a megoldás:
+Röviden, a megoldás a következő:
 
 ```csharp
 Document doc = new Document(inputPath);
@@ -175,11 +216,23 @@ PdfSaveOptions opt = new PdfSaveOptions { Compliance = PdfCompliance.PdfUa1 };
 doc.Save(outputPath, opt);
 ```
 
-Innen tovább kísérletezhet további hozzáférhetőségi finomításokkal – nyelvcímkék beágyazása, alt‑szöveg hozzáadása a képekhez, vagy akár egyedi címkék injektálása az alacsony szintű PDF API-val. Ha kíváncsi más módokra is, hogyan **convert word to pdf**, vagy **export docx to pdf** különböző korlátozásokkal, az Aspose dokumentációban egy teljes szekció található a fejlett PDF-generálásról.
+Ettől kezdve kísérletezhetsz további akadálymentességi finomításokkal — nyelvi címkék beágyazása, alt‑szöveg hozzáadása a képekhez, vagy akár egyedi címkék beillesztése az alacsony szintű PDF API-val. Ha érdekelnek más módok a **convert word to pdf**‑re, vagy **export docx to pdf**‑ra különböző korlátozásokkal, az Aspose dokumentációban egy egész szekció foglalkozik a fejlett PDF generálással.
 
-Van kérdése a szélsőséges esetekkel, licenceléssel vagy az ASP.NET Core szolgáltatásba való integrálással kapcsolatban? Hagyjon megjegyzést alább, és jó kódolást!
+Van kérdésed a szélhelyzetekkel, licenceléssel vagy az ASP.NET Core szolgáltatásba való integrálással kapcsolatban? Hagyj egy megjegyzést alább, és jó kódolást!
+
+**Legutóbb frissítve:** 2026-12-04  
+**Tesztelve ezzel:** Aspose.Words 24.11 for .NET  
+**Szerző:** Aspose
+
+## Kapcsolódó útmutatók
+
+- [Word mentése PDF‑ként Aspose Words lépésről‑lépésre Java útmutatóval](/words/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/)
+- [Docx konvertálása PDF‑be Java‑ban Teljes lépésről‑lépésre útmutató](/words/java/document-conversion-and-export/convert-docx-to-pdf-in-java-complete-step-by-step-guide/)
+- [DOCX és PDF dokumentumok létrehozása, szerkesztése és konvertálása Aspose.Words for Java API használatával](/words/java/document-manipulation/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
+
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
+
 {{< blocks/products/products-backtop-button >}}

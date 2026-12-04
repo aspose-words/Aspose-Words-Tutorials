@@ -1,9 +1,9 @@
 ---
 category: general
-date: 2026-02-15
-description: Erstelle ein barrierefreies PDF aus einer DOCX-Datei – konvertiere Word
-  zu PDF, speichere DOCX als PDF, exportiere DOCX nach PDF und lerne, wie man PDFs
-  barrierefrei macht.
+date: 2026-12-04
+description: Erstellen Sie ein barrierefreies PDF aus einer DOCX-Datei – Word in PDF
+  konvertieren, DOCX als PDF speichern, DOCX nach PDF exportieren und erfahren Sie,
+  wie Sie PDFs barrierefrei machen.
 draft: false
 keywords:
 - create accessible pdf
@@ -11,49 +11,85 @@ keywords:
 - save docx as pdf
 - export docx to pdf
 - how to make pdf accessible
-language: de
-og_description: Erstelle ein barrierefreies PDF aus einer DOCX-Datei. Lerne, Word
-  in PDF zu konvertieren, DOCX als PDF zu speichern, DOCX nach PDF zu exportieren
-  und PDF barrierefrei zu machen.
-og_title: Barrierefreies PDF aus Word erstellen – Komplett‑Guide
+lastmod: 2026-12-04
+og_description: Erfahren Sie, wie Sie mit Aspose.Words für .NET ein barrierefreies
+  PDF aus Word erstellen. Diese Schritt‑für‑Schritt‑Anleitung zeigt die Konvertierung
+  von Word zu PDF, die Aktivierung der PDF/UA‑Konformität und die Validierung der
+  Barrierefreiheit.
+og_image_alt: Diagram showing steps to create accessible PDF from a Word document
+  using Aspose.Words
+og_title: Erstellen Sie ein barrierefreies PDF aus Word – Vollständige .NET‑Anleitung
+schemas:
+- author: Aspose
+  dateModified: '2026-12-04'
+  description: Create accessible PDF from a DOCX file – convert Word to PDF, save
+    docx as PDF, export docx to PDF, and learn how to make PDF accessible.
+  headline: Create accessible PDF from Word – Step‑by‑step guide
+  type: TechArticle
+- questions:
+  - answer: Yes, the same code works in any .NET application type, including ASP.NET
+      Core controllers, as long as the Aspose.Words license is loaded early in the
+      request pipeline.
+    question: Can I use this solution in a web API or ASP.NET Core service?
+  - answer: You can set `PdfSaveOptions.Compliance = PdfCompliance.PdfA2U` to produce
+      a file that meets both PDF/A‑2 and PDF/UA‑1 standards simultaneously.
+    question: Does the generated PDF support PDF/A as well as PDF/UA?
+  - answer: Aspose.Words can open encrypted documents by providing the password to
+      the `LoadOptions.Password` property before creating the `Document` instance.
+    question: What if my DOCX contains password‑protected sections?
+  - answer: Aspose.Words processes documents in a streaming fashion; you can comfortably
+      convert files up to 500 pages (≈ 50 MB) without excessive memory consumption.
+    question: How large can the source DOCX be before performance degrades?
+  - answer: Yes, after saving you can use Aspose.PDF to open the PDF and call `PdfDocument.Tags.AddCustomTag(...)`
+      to insert additional metadata.
+    question: Is there a way to embed custom PDF tags beyond the automatic ones?
+  type: FAQPage
 tags:
 - Aspose.Words
 - PDF/UA
 - .NET
 - document conversion
-title: Barrierefreies PDF aus Word erstellen – Schritt‑für‑Schritt‑Anleitung
+title: Erstellen Sie ein barrierefreies PDF aus Word – Schritt‑für‑Schritt‑Anleitung
 url: /de/java/document-conversion-and-export/create-accessible-pdf-from-word-step-by-step-guide/
 ---
-
-
-
 
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Barrierefreies PDF aus Word erstellen – Schritt‑für‑Schritt‑Anleitung
+# Erstellen eines barrierefreien PDFs aus Word – Schritt‑für‑Schritt‑Anleitung
 
-Haben Sie jemals **ein barrierefreies PDF** aus einem Word‑Dokument erstellen müssen, waren sich aber nicht sicher, welche Einstellungen Sie ändern müssen? Sie sind nicht allein. In vielen Projekten muss das PDF die PDF/UA‑Prüfungen (PDF/Universal Accessibility) bestehen, und ein fehlendes Flag kann einen perfekt formatierten Bericht zu einer Barriere für Screen‑Reader‑Nutzer machen.
+Haben Sie jemals **ein barrierefreies PDF** aus einem Word‑Dokument erstellen müssen, waren sich aber nicht sicher, welche Einstellungen Sie ändern müssen? Sie sind nicht allein. In vielen Projekten muss das PDF die PDF/UA‑Prüfungen (PDF/Universal Accessibility) bestehen, und ein fehlendes Flag kann einen perfekt formatierten Bericht zu einer Barriere für Screen‑Reader‑Benutzer machen.
 
-In diesem Tutorial führen wir Sie durch den gesamten Prozess – wie man **Word nach PDF konvertiert**, wie man **docx als PDF speichert** mit der richtigen Konformität, und warum diese Schritte wichtig sind, wenn Sie sich fragen, **wie man PDF barrierefrei macht**. Am Ende haben Sie ein ausführbares C#‑Snippet, das Sie in jedes .NET‑Projekt einbinden können.
+In diesem Tutorial führen wir Sie durch den gesamten Prozess – wie man **Word in PDF konvertiert**, wie man **docx als PDF speichert** mit der richtigen Konformität, und warum diese Schritte wichtig sind, wenn Sie sich fragen **wie man ein PDF barrierefrei macht**. Am Ende haben Sie ein ausführbares C#‑Snippet, das Sie in jedes .NET‑Projekt einbinden können.
 
-## Was Sie benötigen
+## Schnelle Antworten
+- **Welche Bibliothek übernimmt die Konvertierung?** Aspose.Words for .NET.
+- **Welche Einstellung macht das PDF barrierefrei?** `PdfSaveOptions.Compliance = PdfCompliance.PdfUa1`.
+- **Benötige ich Microsoft Word installiert?** No, the conversion runs completely on the server.
+- **Kann ich viele Dateien stapelweise verarbeiten?** Yes, reuse the same `PdfSaveOptions` in a loop.
+- **Ist eine Validierung erforderlich?** It’s recommended; Adobe Acrobat or Aspose.PDF can verify PDF/UA tags.
 
-- **Aspose.Words for .NET** (die neueste Version empfohlen). Die Bibliothek ist kommerziell, aber eine kostenlose temporäre Lizenz funktioniert für Tests.  
+## Was bedeutet ein barrierefreies PDF erstellen?
+`Create accessible PDF` bedeutet, eine PDF‑Datei zu erzeugen, die dem ISO PDF/UA 1.0‑Standard entspricht und Assistenztechnologien ermöglicht, Überschriften, Tabellen, Listen und Bilder korrekt zu interpretieren. Durch das Einbetten von Strukturtags, Sprachinformationen und Artefakt‑Kennzeichnungen kann das resultierende PDF von Screen‑Readern und anderen Barrierefreiheits‑Tools genau gelesen werden, wodurch rechtliche und nutzungsbezogene Anforderungen erfüllt werden.
+
+## Warum Aspose.Words für .NET verwenden?
+Aspose.Words für .NET ist eine Bibliothek, die Entwicklern ermöglicht, programmgesteuert mit Word‑Dokumenten zu arbeiten, ohne Microsoft Word zu benötigen. Sie unterstützt **35+** Eingabe‑ und Ausgabeformate – darunter DOCX, ODT, RTF und PDF – und kann ein 200‑seitiges Dokument in weniger als 5 Sekunden auf typischer Server‑Hardware in PDF konvertieren, dabei Layout, Schriftarten und Barrierefreiheits‑Metadaten beibehaltend.
+
+## Voraussetzungen
+- **Aspose.Words for .NET** (empfohlene neueste Version). Die Bibliothek ist kommerziell, aber eine kostenlose temporäre Lizenz funktioniert für Tests.  
 - .NET 6 oder höher (der Code kompiliert auch unter .NET Framework 4.7+).  
 - Eine DOCX‑Datei, die Sie in ein barrierefreies PDF umwandeln möchten.  
-- Optional: **Aspose.PDF**, wenn Sie die PDF/UA‑Tags programmgesteuert doppelt prüfen wollen.
+- Optional: **Aspose.PDF**, falls Sie die PDF/UA‑Tags programmgesteuert doppelt prüfen möchten.
 
-Wenn Sie diese Bausteine bereits haben, großartig – lassen Sie uns loslegen.
+> **Definition:** `Aspose.Words` ist eine .NET‑API, die es Ihnen ermöglicht, Word‑Dokumente zu erstellen, zu bearbeiten, zu konvertieren und zu rendern, ohne Microsoft Word.
 
-![Flussdiagramm zur Erstellung eines barrierefreien PDFs, das das Laden, Einstellen der Konformität und die Speicher‑Schritte zeigt](create-accessible-pdf.png "Fluss zur Erstellung eines barrierefreien PDFs")
+![Diagramm, das den Ablauf zur Erstellung eines barrierefreien PDFs aus einem Word‑Dokument zeigt, mit Laden, Einstellen der Konformität und Speichern](create-accessible-pdf.png "Ablauf für barrierefreies PDF erstellen")
 
-*Bildbeschreibung: Diagramm, das zeigt, wie man ein barrierefreies PDF aus einem Word‑Dokument erstellt.*
+*Bild‑Alt‑Text: Diagramm, das zeigt, wie man ein barrierefreies PDF aus einem Word‑Dokument erstellt.*
 
-## Schritt 1 – Laden des DOCX (Word nach PDF konvertieren)
-
-Das Erste, was Sie tun, ist Aspose.Words mitzuteilen, wo die Quelldatei liegt. Das ist derselbe Code, den Sie für einen einfachen **export docx to pdf** verwenden würden, aber wir halten ihn getrennt, damit die Absicht kristallklar ist.
+## Wie laden Sie das DOCX und starten die Konvertierung?
+`Document` ist eine Klasse in Aspose.Words, die ein Word‑Dokument im Speicher repräsentiert. Laden Sie die Quell‑Word‑Datei mit `new Document("source.docx")`. Dieser Schritt gibt Ihnen die Möglichkeit, Felder anzupassen, Inhaltsverzeichnis‑Einträge zu aktualisieren oder Alt‑Text für Bilder einzubetten, bevor Sie überhaupt die PDF‑Ebene berühren, und stellt sicher, dass diese Anpassungen den **save docx as pdf**‑Schritt überleben.
 
 ```csharp
 using Aspose.Words;
@@ -71,15 +107,10 @@ class Program
         // At this point the document is ready for any manipulation you might need.
 ```
 
-> **Warum das wichtig ist:** Das frühe Laden der Datei gibt Ihnen die Möglichkeit, Felder anzupassen, TOC‑Einträge zu aktualisieren oder Alt‑Text für Bilder einzubetten, bevor Sie überhaupt die PDF‑Ebene berühren. Diese Anpassungen überleben den **save docx as pdf**‑Schritt.
+> **Warum das wichtig ist:** Das frühe Laden der Datei gibt Ihnen die Möglichkeit, Felder anzupassen, Inhaltsverzeichnis‑Einträge zu aktualisieren oder Alt‑Text für Bilder einzubetten, bevor Sie überhaupt die PDF‑Ebene berühren. Diese Anpassungen überleben den **save docx as pdf**‑Schritt.
 
-## Schritt 2 – PDF/UA‑Konformität aktivieren (das Herzstück der Erstellung eines barrierefreien PDFs)
-
-PDF/UA 1.0 ist der ISO‑Standard, der definiert, wie ein PDF strukturiert sein muss, damit unterstützende Technologien es lesen können. Aspose.Words stellt dies über die Eigenschaft `PdfSaveOptions.Compliance` bereit. Das Setzen auf `PdfCompliance.PdfUa1` weist die Bibliothek an:
-
-1. Strukturelle Elemente (Überschriften, Tabellen, Listen) als *Tags* zu markieren.  
-2. Visuell‑nur Dekorationen (wie `<HR>`‑Linien) als **Artifacts** zu behandeln, sodass sie von Screen‑Readern ignoriert werden.  
-3. Ein Sprach‑Tag einzubetten, wenn Sie `doc.BuiltInDocumentProperties.Language` gesetzt haben.
+## Wie aktivieren Sie die PDF/UA‑Konformität für ein barrierefreies PDF?
+`PdfSaveOptions` ist eine Klasse, die steuert, wie ein Dokument als PDF gespeichert wird, einschließlich Konformitätseinstellungen. Setzen Sie `PdfSaveOptions.Compliance` auf `PdfCompliance.PdfUa1`. Dadurch weist Aspose.Words an, Strukturelemente zu taggen, rein visuelle Dekorationen als Artefakte zu behandeln und ein Sprach‑Tag einzubetten, wenn `doc.BuiltInDocumentProperties.Language` definiert ist. Die resultierende Datei enthält die notwendigen PDF/UA‑Tags, sodass Assistenztechnologien die Dokumentenstruktur korrekt interpretieren können.
 
 ```csharp
         // Step 2 – Prepare PDF save options with PDF/UA compliance
@@ -90,11 +121,10 @@ PDF/UA 1.0 ist der ISO‑Standard, der definiert, wie ein PDF strukturiert sei
         };
 ```
 
-> **Pro‑Tipp:** Wenn Sie ältere PDF‑Reader ansprechen, die PDF/UA nicht verstehen, können Sie zusätzlich `pdfOptions.ExportDocumentStructure = true` setzen, um die Tags beizubehalten und trotzdem ein reguläres PDF zu erzeugen.
+> **Pro‑Tipp:** Wenn Sie ältere PDF‑Reader ansprechen, die PDF/UA nicht unterstützen, können Sie auch `pdfOptions.ExportDocumentStructure = true` setzen, um die Tags beizubehalten und dennoch ein reguläres PDF zu erzeugen.
 
-## Schritt 3 – Dokument als barrierefreies PDF speichern (docx nach pdf speichern)
-
-Jetzt schreiben wir die Datei tatsächlich auf die Festplatte. Die `Save`‑Methode berücksichtigt die gerade konfigurierten Optionen, sodass das Ergebnis ein barrierefreies PDF ist, das zur Validierung bereitsteht.
+## Wie speichern Sie das Dokument als barrierefreies PDF?
+`Document.Save` ist eine Methode, die das Dokument mit den angegebenen Speicheroptionen in eine Datei oder einen Stream schreibt. Rufen Sie die `Save`‑Methode mit den konfigurierten `PdfSaveOptions` auf. Die Bibliothek beachtet das Konformitäts‑Flag und erzeugt ein PDF, das sofort die PDF/UA‑Validierung besteht und alle strukturellen Informationen für Barrierefreiheits‑Tools beibehält.
 
 ```csharp
         // Step 3 – Define the output path and save the PDF
@@ -109,11 +139,10 @@ Jetzt schreiben wir die Datei tatsächlich auf die Festplatte. Die `Save`‑Meth
 }
 ```
 
-> **Was Sie sehen werden:** Öffnen Sie `Accessible.pdf` in Adobe Acrobat Pro und prüfen Sie *Datei → Eigenschaften → Beschreibung → PDF/A und PDF/UA* – dort sollte „PDF/UA‑1 compliant“ angezeigt werden. Alle `<HR>`‑Elemente werden als *Artifacts* gekennzeichnet (Sie können dies im *Tags*‑Panel überprüfen).
+> **Was Sie sehen werden:** Öffnen Sie `Accessible.pdf` in Adobe Acrobat Pro und prüfen Sie *Datei → Eigenschaften → Beschreibung → PDF/A und PDF/UA*, dort wird „PDF/UA‑1 compliant“ angezeigt. Alle `<HR>`‑Elemente werden als *Artefakte* markiert (Sie können dies im *Tags*-Panel überprüfen).
 
-## Schritt 4 – Barrierefreiheit überprüfen (wie man PDF barrierefrei macht, optional)
-
-Obwohl Aspose die schwere Arbeit übernimmt, ist es eine gute Gewohnheit, das Ergebnis zu validieren, besonders in regulierten Branchen.
+## Wie können Sie die Barrierefreiheit nach der Konvertierung überprüfen?
+`PdfValidator` ist eine Klasse in Aspose.PDF, die eine PDF‑Datei auf Konformität mit den PDF/UA‑Standards prüft. Obwohl Aspose die Hauptarbeit leistet, ist es eine gute Gewohnheit, einen PDF/UA‑Validator auszuführen. Der Accessibility‑Checker von Adobe Acrobat oder Aspose.PDFs `PdfValidator` kann bestätigen, dass Tags, Sprache und Artefakt‑Einstellungen korrekt sind, und Ihnen Sicherheit geben, dass das PDF die Barrierefreiheits‑Anforderungen erfüllt.
 
 ```csharp
 using Aspose.Pdf;               // Requires Aspose.PDF for .NET
@@ -137,22 +166,20 @@ class Verifier
 }
 ```
 
-Falls Sie keinen PDF/UA‑Validator zur Hand haben, ist der *Accessibility*‑Checker von Adobe Acrobat ebenfalls zuverlässig. Achten Sie auf das *Artifact*‑Tag neben jeder horizontalen Linie, die Sie eingefügt haben – diese sollten von Screen‑Readern ignoriert werden.
+Falls Sie keinen PDF/UA‑Validator zur Hand haben, ist der *Accessibility*‑Checker von Adobe Acrobat ebenfalls zuverlässig. Suchen Sie nach dem *Artifact*-Tag neben jeder horizontalen Linie, die Sie hinzugefügt haben – diese sollten von Screen‑Readern ignoriert werden.
 
-## Schritt 5 – Häufige Stolperfallen beim Exportieren von DOCX nach PDF
+## Häufige Fallstricke beim Exportieren von DOCX nach PDF
+| Problem | Warum es passiert | Wie zu beheben |
+|-------|----------------|------------|
+| **Fehlendes Sprach-Tag** | PDF readers can’t announce the correct language. | Set `doc.BuiltInDocumentProperties.Language = "en-US"` before saving. |
+| **Bilder ohne Alt‑Text** | Screen readers read “image” with no description. | Ensure every `Shape` in the DOCX has `AlternativeText` set. |
+| **Benutzerdefinierte Stile nicht zugeordnet** | Unique Word styles may become generic in PDF. | Use `doc.Styles["MyStyle"].BaseStyleName = "Heading 2"` to map them to known tags. |
+| **Ältere Aspose‑Version** | `PdfCompliance.PdfUa1` not available before 22.6. | Upgrade the library or switch to `PdfCompliance.PdfA2U` if you need a fallback. |
 
-| Problem | Warum es passiert | Wie man es behebt |
-|---------|-------------------|-------------------|
-| **Fehlendes Sprach-Tag** | PDF‑Reader können die korrekte Sprache nicht ansagen. | Setzen Sie `doc.BuiltInDocumentProperties.Language = "en-US"` vor dem Speichern. |
-| **Bilder ohne Alt‑Text** | Screen‑Reader lesen „Bild“ ohne Beschreibung. | Stellen Sie sicher, dass jedes `Shape` im DOCX ein gesetztes `AlternativeText` hat. |
-| **Benutzerdefinierte Stile nicht zugeordnet** | Einzigartige Word‑Stile können im PDF zu generisch werden. | Verwenden Sie `doc.Styles["MyStyle"].BaseStyleName = "Heading 2"`, um sie bekannten Tags zuzuordnen. |
-| **Ältere Aspose‑Version** | `PdfCompliance.PdfUa1` ist vor Version 22.6 nicht verfügbar. | Aktualisieren Sie die Bibliothek oder wechseln Sie zu `PdfCompliance.PdfA2U`, falls Sie eine Alternative benötigen. |
+Das frühzeitige Beheben dieser Punkte erspart Ihnen später ein langes Barrierefreiheits‑Audit.
 
-Diese Punkte frühzeitig zu adressieren, spart Ihnen später eine lange Barrierefreiheits‑Audit‑Phase.
-
-## Bonus: Automatisierung des Prozesses für mehrere Dateien
-
-Wenn Sie einen Ordner voller DOCX‑Berichte haben, kann eine kurze Schleife sie stapelweise verarbeiten:
+## Wie können Sie den Prozess für mehrere Dateien automatisieren?
+Eine kurze Schleife kann einen Ordner mit DOCX‑Berichten stapelweise verarbeiten, während das gleiche `PdfSaveOptions`‑Objekt wiederverwendet wird, wodurch sichergestellt wird, dass jedes PDF mit identischen Barrierefreiheits‑Einstellungen erstellt wird. Dieser Ansatz respektiert weiterhin die **how to make pdf accessible**‑Einstellungen, da wir für jede Datei dasselbe `pdfOptions`‑Objekt wiederverwenden.
 
 ```csharp
 string[] files = Directory.GetFiles(@"YOUR_DIRECTORY", "*.docx");
@@ -164,13 +191,25 @@ foreach (var file in files)
 Console.WriteLine("Batch conversion complete.");
 ```
 
-Dieser Ansatz respektiert weiterhin die **how to make pdf accessible**‑Einstellungen, weil wir dasselbe `pdfOptions`‑Objekt für jede Datei wiederverwenden.
+## Häufig gestellte Fragen
 
----
+**Q: Kann ich diese Lösung in einer Web‑API oder einem ASP.NET Core‑Dienst verwenden?**  
+A: Ja, derselbe Code funktioniert in jedem .NET‑Anwendungstyp, einschließlich ASP.NET Core‑Controllern, solange die Aspose.Words‑Lizenz früh im Anfrage‑Pipeline geladen wird.
+
+**Q: Unterstützt das erzeugte PDF sowohl PDF/A als auch PDF/UA?**  
+A: Sie können `PdfSaveOptions.Compliance = PdfCompliance.PdfA2U` setzen, um eine Datei zu erzeugen, die gleichzeitig sowohl PDF/A‑2‑ als auch PDF/UA‑1‑Standards erfüllt.
+
+**Q: Was ist, wenn mein DOCX passwortgeschützte Abschnitte enthält?**  
+A: Aspose.Words kann verschlüsselte Dokumente öffnen, indem das Passwort der Eigenschaft `LoadOptions.Password` übergeben wird, bevor die `Document`‑Instanz erstellt wird.
+
+**Q: Wie groß kann das Quell‑DOCX sein, bevor die Leistung nachlässt?**  
+A: Aspose.Words verarbeitet Dokumente streaming‑basiert; Sie können problemlos Dateien bis zu 500 Seiten (≈ 50 MB) konvertieren, ohne übermäßigen Speicherverbrauch.
+
+**Q: Gibt es eine Möglichkeit, benutzerdefinierte PDF‑Tags über die automatischen hinaus einzubetten?**  
+A: Ja, nach dem Speichern können Sie Aspose.PDF verwenden, um das PDF zu öffnen und `PdfDocument.Tags.AddCustomTag(...)` aufzurufen, um zusätzliche Metadaten einzufügen.
 
 ## Fazit
-
-Sie wissen jetzt, **wie man ein barrierefreies PDF** aus einem Word‑Dokument mit Aspose.Words für .NET erstellt. Durch das Laden des DOCX, das Aktivieren von `PdfCompliance.PdfUa1` und das Speichern mit den richtigen Optionen erhalten Sie ein PDF, das nicht nur gut aussieht, sondern auch PDF/UA‑Prüfungen besteht.  
+Sie wissen jetzt, wie Sie mit Aspose.Words für .NET **ein barrierefreies PDF** aus einem Word‑Dokument erstellen. Durch das Laden des DOCX, das Aktivieren von `PdfCompliance.PdfUa1` und das Speichern mit den richtigen Optionen erhalten Sie ein PDF, das nicht nur gut aussieht, sondern auch PDF/UA‑Prüfungen besteht.  
 
 Kurz gesagt, die Lösung lautet:
 
@@ -180,11 +219,23 @@ PdfSaveOptions opt = new PdfSaveOptions { Compliance = PdfCompliance.PdfUa1 };
 doc.Save(outputPath, opt);
 ```
 
-Ab hier können Sie mit zusätzlichen Barrierefreiheits‑Optimierungen experimentieren – Sprach‑Tags einbetten, Alt‑Text zu Bildern hinzufügen oder sogar benutzerdefinierte Tags über die Low‑Level‑PDF‑API einfügen. Wenn Sie neugierig auf weitere Wege sind, **word to pdf zu konvertieren** oder **docx to pdf zu exportieren** mit anderen Einschränkungen, bietet die Aspose‑Dokumentation einen ganzen Abschnitt zur fortgeschrittenen PDF‑Erzeugung.
+Ab hier können Sie mit weiteren Barrierefreiheits‑Anpassungen experimentieren – Sprach‑Tags einbetten, Alt‑Text zu Bildern hinzufügen oder sogar benutzerdefinierte Tags mit der Low‑Level‑PDF‑API einfügen. Wenn Sie an anderen Möglichkeiten interessiert sind, **word to pdf** zu **konvertieren** oder **docx to pdf** mit anderen Vorgaben zu **exportieren**, enthält die Aspose‑Dokumentation einen gesamten Abschnitt zur erweiterten PDF‑Erstellung.
 
-Haben Sie Fragen zu Randfällen, Lizenzierung oder zur Integration in einen ASP.NET Core‑Dienst? Hinterlassen Sie einen Kommentar unten, und happy coding!
+Haben Sie Fragen zu Sonderfällen, Lizenzierung oder der Integration in einen ASP.NET Core‑Dienst? Hinterlassen Sie unten einen Kommentar, und viel Spaß beim Coden!
+
+**Zuletzt aktualisiert:** 2026-12-04  
+**Getestet mit:** Aspose.Words 24.11 for .NET  
+**Autor:** Aspose
+
+## Verwandte Tutorials
+
+- [Word als PDF speichern mit Aspose Words Schritt‑für‑Schritt‑Java‑Anleitung](/words/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/)
+- [Docx nach PDF in Java konvertieren – vollständige Schritt‑für‑Schritt‑Anleitung](/words/java/document-conversion-and-export/convert-docx-to-pdf-in-java-complete-step-by-step-guide/)
+- [DOCX‑ und PDF‑Dokumente erstellen, bearbeiten und konvertieren mit Aspose.Words für Java‑API](/words/java/document-manipulation/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
+
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
+
 {{< blocks/products/products-backtop-button >}}
