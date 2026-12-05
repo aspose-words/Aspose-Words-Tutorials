@@ -1,24 +1,58 @@
 ---
 category: general
-date: 2026-02-15
-description: تعلم كيفية تحويل ملفات docx إلى txt وحفظ المستند كنص عادي مع استخراج LaTeX من
-  معادلات Word. دليل سريع بلغة C#.
+date: 2026-12-05
+description: تعلم كيفية استخدام Aspose لتحويل docx إلى txt واستخراج LaTeX من معادلات
+  Word باستخدام C#. يغطي هذا الدليل step‑by‑step المتطلبات، الكود، والنصائح.
 draft: false
 keywords:
+- how to use aspose
+- how to convert docx
 - convert docx to txt
-- save document as plain text
-- convert word equations latex
+- convert word to markdown
 - save word as txt
-- extract latex from word
-language: ar
-og_description: تحويل docx إلى txt واستخراج LaTeX من معادلات Word. دليل C# كامل لحفظ
-  المستند كنص عادي.
-og_title: تحويل docx إلى txt – تصدير معادلات Word كـ LaTeX
+- convert word equations latex
+lastmod: 2026-12-05
+og_description: تعلم كيفية استخدام Aspose لتحويل docx إلى txt وتصدير معادلات Word
+  كـ LaTeX. يوضح هذا الدليل خطوات C# الدقيقة، الإعدادات المطلوبة، والمشكلات الشائعة.
+og_image_alt: 'Developer guide: Convert docx to txt with LaTeX equations using Aspose.Words'
+og_title: كيفية استخدام Aspose لتحويل docx إلى txt مع معادلات LaTeX
+schemas:
+- author: Aspose
+  dateModified: '2026-12-05'
+  description: Learn how to use Aspose to convert docx to txt and extract LaTeX from
+    Word equations in C#. This step‑by‑step guide covers prerequisites, code, and
+    tips.
+  headline: How to use Aspose to convert docx to txt with LaTeX equations
+  type: TechArticle
+- description: Learn how to use Aspose to convert docx to txt and extract LaTeX from
+    Word equations in C#. This step‑by‑step guide covers prerequisites, code, and
+    tips.
+  name: How to use Aspose to convert docx to txt with LaTeX equations
+  steps:
+  - name: Load the `.docx` with `Document`.
+    text: Load the `.docx` with `Document`.
+  - name: Configure `TxtSaveOptions` to use `OfficeMathExportMode.Latex`.
+    text: Configure `TxtSaveOptions` to use `OfficeMathExportMode.Latex`.
+  - name: Save the result with `doc.Save`.
+    text: Save the result with `doc.Save`.
+  type: HowTo
+- questions:
+  - answer: Aspose.Words for .NET.
+    question: What library does the conversion?
+  - answer: .NET 6.0 or later (works on .NET Framework 4.7+ as well).
+    question: Which .NET version is required?
+  - answer: By setting `OfficeMathExportMode` to `Latex`.
+    question: How are equations exported?
+  - answer: Yes – Aspose streams the file, keeping memory low.
+    question: Can I process large documents?
+  - answer: A commercial license is required; a free trial is available.
+    question: Do I need a license for production?
+  type: FAQPage
 tags:
 - Aspose.Words
 - C#
-- Document Conversion
-title: تحويل docx إلى txt – تصدير معادلات Word كـ LaTeX
+- Document conversion
+title: كيفية استخدام Aspose لتحويل docx إلى txt مع معادلات LaTeX
 url: /ar/java/document-conversion-and-export/convert-docx-to-txt-export-word-equations-as-latex/
 ---
 
@@ -26,34 +60,39 @@ url: /ar/java/document-conversion-and-export/convert-docx-to-txt-export-word-equ
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# تحويل docx إلى txt – تصدير معادلات Word كـ LaTeX
+# كيفية استخدام Aspose لتحويل docx إلى txt مع معادلات LaTeX
 
-هل احتجت يومًا إلى **convert docx to txt** لكن علقك ذلك بسبب معادلات Office Math المزعجة؟ لست وحدك. في العديد من المشاريع—فكر في خطوط تحليل البيانات أو مولدات المواقع الثابتة—ستحتاج إلى نسخة نصية بسيطة من ملف Word، وستحتاج أيضًا إلى تحويل المعادلات إلى LaTeX حتى يمكن إعادة استخدامها في Markdown أو الأوراق العلمية.
+إذا كنت تبحث عن **كيفية استخدام Aspose** لتحويل ملف Word .docx إلى نص عادي مع الحفاظ على كل معادلة كـ LaTeX نظيف، فأنت في المكان الصحيح. يشرح هذا الدرس الخطوات الدقيقة بلغة C#، ويوضح لماذا كل إعداد مهم، ويقدم نصائح عملية لمشاريع العالم الحقيقي مثل خطوط أنابيب تحليل البيانات أو مولدات المواقع الثابتة.
 
-الأخبار السارة؟ ببضع أسطر من C# يمكنك **save document as plain text** *و* تحويل كل معادلة مدمجة إلى تنسيق LaTeX نظيف. لا نسخ‑لصق يدوي، لا تعقيدات مع محولات الطرف الثالث، فقط استدعاء API موثوق.
-
-في هذا الدرس سنستعرض كل ما تحتاجه: المتطلبات المسبقة، تنفيذ خطوة بخطوة، لماذا كل إعداد مهم، وبعض النصائح للحالات الخاصة التي قد تواجهها. في النهاية ستتمكن من **convert word equations latex**، **save word as txt**، وحتى **extract latex from word** دون عناء.
-
----
+## إجابات سريعة
+- **ما المكتبة التي تقوم بالتحويل؟** Aspose.Words for .NET.
+- **ما نسخة .NET المطلوبة؟** .NET 6.0 أو أحدث (يعمل أيضًا على .NET Framework 4.7+).
+- **كيف يتم تصدير المعادلات؟** عن طريق ضبط `OfficeMathExportMode` إلى `Latex`.
+- **هل يمكنني معالجة مستندات كبيرة؟** نعم – Aspose يبث الملف، مما يحافظ على استهلاك الذاكرة منخفضًا.
+- **هل أحتاج إلى ترخيص للإنتاج؟** الترخيص التجاري مطلوب؛ نسخة تجريبية مجانية متاحة.
 
 ## ما ستحتاجه
 
-- **.NET 6.0** (أو أي نسخة حديثة من .NET). يعمل الكود على .NET Framework 4.7+ أيضًا، لكن .NET 6 هو الخيار المثالي.
-- حزمة NuGet **Aspose.Words for .NET** (أحدث نسخة مستقرة وقت كتابة هذا الدرس، 24.9). هذه المكتبة تدعم عملية التحويل.
-- **مستند Word** (`.docx`) يحتوي على نص عادي *و* بعض معادلات Office Math.  
-- بيئة تطوير متكاملة (IDE) من اختيارك—Visual Studio، Rider، أو حتى VS Code مع إضافة C#.
+- **.NET 6.0** (أو أي بيئة تشغيل .NET حديثة).  
+- **Aspose.Words for .NET** حزمة NuGet — الإصدار 24.9 (أحدث نسخة مستقرة وقت الكتابة).  
+- مستند **Word** (`.docx`) يحتوي على نص عادي ومعادلات Office Math.  
+- بيئة التطوير المتكاملة المفضلة لديك (Visual Studio، Rider، أو VS Code مع امتداد C#).
 
-إذا كنت تفتقد حزمة NuGet، نفّذ:
+إذا كانت حزمة NuGet مفقودة، شغّل:
 
 ```bash
 dotnet add package Aspose.Words
 ```
 
-هذا كل شيء—لا ملفات DLL إضافية، لا تفاعل COM، فقط مكتبة مُدارة نظيفة.
+هذا كل ما تحتاجه—لا توجد DLLs إضافية أو COM interop.
+
+## كيف يعمل فئة Document؟
+
+فئة `Document` هي الكائن الأعلى مستوى في Aspose.Words الذي يمثل ملف Word واحد في الذاكرة. توفر الوصول إلى شجرة المحتوى بالكامل، بما في ذلك الفقرات والجداول وكائنات Office Math التي سنقوم لاحقًا بتصديرها كـ LaTeX.
 
 ## الخطوة 1: تحميل المستند المصدر
 
-أول شيء علينا القيام به هو قراءة ملف `.docx` إلى الذاكرة. تمثل Aspose.Words ملف Word باستخدام الفئة `Document`.
+حمّل ملف `.docx` في كائن `Document` حتى تتمكن من العمل مع هيكله الداخلي.
 
 ```csharp
 using Aspose.Words;
@@ -62,11 +101,12 @@ using Aspose.Words;
 Document doc = new Document(@"C:\MyFiles\input.docx");
 ```
 
-> **لماذا هذا مهم:** تحميل الملف يمنحك وصولًا كاملًا إلى شجرة المحتوى—الفقرات، الجداول، وبشكل حاسم، كائنات Office Math التي سنصدرها لاحقًا كـ LaTeX. إذا لم يُعثر على الملف، تُطلق Aspose استثناء `FileNotFoundException`، لذا تحقق من المسار مرة أخرى.
+> **لماذا هذا مهم:** تحميل الملف يمنحك وصولًا كاملاً إلى شجرة المحتوى—الفقرات والجداول، والأهم من ذلك كائنات Office Math التي سنقوم لاحقًا بتصديرها كـ LaTeX. إذا لم يُعثر على الملف، فإن Aspose يطرح استثناء `FileNotFoundException`، لذا تحقق من المسار مرة أخرى.
 
-## الخطوة 2: تكوين خيارات حفظ TXT
+## كيف تقوم بتكوين خيارات حفظ TXT للـ LaTeX؟
 
-بشكل افتراضي، حفظ المستند كنص عادي يزيل كل ما ليس أحرفًا بسيطة. نريد الاحتفاظ بالمعادلات، لذا نحتاج إلى تعديل `TxtSaveOptions`.
+`TxtSaveOptions` يحدد الإعدادات لحفظ المستند كنص عادي.  
+فئة `TxtSaveOptions` تتحكم في كيفية توليد مخرجات النص العادي. من خلال ضبط خاصية `OfficeMathExportMode` إلى `Latex`، يتم تحويل كل كائن Office Math إلى تنسيق LaTeX، مما يحافظ على المحتوى الرياضي في ملف .txt الناتج. هذا يضمن ظهور المعادلات كأوامر LaTeX قياسية مثل `\frac{a}{b}` بدلاً من حذفها.
 
 ```csharp
 // Step 2: Create TXT save options
@@ -76,11 +116,11 @@ TxtSaveOptions txtOptions = new TxtSaveOptions();
 txtOptions.OfficeMathExportMode = TxtSaveOptions.OfficeMathExportMode.Latex;
 ```
 
-> **لماذا هذا مهم:** `OfficeMathExportMode` يحدد لـ Aspose كيفية تصيير كائنات الرياضيات. خيار `Latex` يحول كل معادلة إلى تمثيل LaTeX الخاص بها (مثال، `\frac{a}{b}`)، وهو ما تحتاجه تمامًا إذا كنت تخطط لـ **extract latex from word** لاحقًا.
+> **لماذا هذا مهم:** بدون هذا الخيار سيقوم المحول بحذف كل معادلة. وضع `Latex` يحافظ على النية الرياضية، مما يتيح لك إعادة استخدام المعادلات في Markdown أو دفاتر Jupyter أو الأوراق الأكاديمية.
 
-## الخطوة 3: حفظ المستند كنص عادي
+## الخطوة 2: حفظ المستند كنص عادي
 
-الآن نجمع المستند مع الخيارات، ونكتب النتيجة إلى ملف `.txt`.
+اجمع كائن `Document` المحمّل مع الخيارات المكوّنة واكتب ملف الإخراج.
 
 ```csharp
 // Step 3: Save the document as plain‑text
@@ -96,7 +136,7 @@ Here is an equation in LaTeX:
 \int_{0}^{\infty} e^{-x^2} dx = \frac{\sqrt{\pi}}{2}
 ```
 
-لاحظ أن المعادلة لم تعد كائنًا خاصًا بـ Word بل أصبحت LaTeX نظيفة يمكنك لصقها في ملف Markdown، أو دفتر Jupyter، أو مقالة LaTeX.
+لاحظ أن المعادلة تظهر كـ LaTeX نظيف بدلاً من كائن خاص بـ Word.
 
 ## مثال كامل يعمل
 
@@ -135,77 +175,93 @@ namespace DocxToTxtExample
 }
 ```
 
-**الناتج المتوقع (في وحدة التحكم):**
+**المخرجات المتوقعة في وحدة التحكم:**
 
 ```
 Successfully converted 'C:\MyFiles\input.docx' to plain text with LaTeX equations.
 Output file: C:\MyFiles\Math.txt
 ```
 
-افتح `Math.txt` وسترى النص الأصلي بالإضافة إلى معادلات بتنسيق LaTeX. هذه هي عملية **convert docx to txt** بالكامل في أقل من 30 سطرًا من الشيفرة.
+افتح `Math.txt` وسترى النص الأصلي بالإضافة إلى المعادلات بتنسيق LaTeX. هذه هي عملية **convert docx to txt** بالكامل في أقل من 30 سطرًا من الشيفرة.
 
-## التعامل مع الحالات الشائعة
+## معالجة الحالات الطرفية الشائعة
 
 ### 1. المستندات بدون معادلات
+إذا كان الملف المصدر لا يحتوي على Office Math، فإن إعداد `OfficeMathExportMode` لا يفعل شيئًا. ستحصل على نص عادي نظيف، لذا لا يلزم أي معالجة إضافية.
 
-إذا كان الملف المصدر لا يحتوي على Office Math، فإن إعداد `OfficeMathExportMode` يصبح بلا تأثير عمليًا. لا يزال المحول يعمل، وستحصل فقط على نص عادي—لن تظهر أي مقاطع LaTeX إضافية. لا حاجة لمعالجة خاصة.
-
-### 2. الملفات الكبيرة (مئات الـ MB)
-
-تقوم Aspose.Words ببث المستند، لذا يبقى استهلاك الذاكرة معقولًا. ومع ذلك، إذا كنت تعالج العديد من الملفات الكبيرة دفعة واحدة، فكر في إعادة استخدام نفس كائن `TxtSaveOptions` لتجنب التخصيص المتكرر.
+### 2. الملفات الكبيرة (مئات الميغابايت)
+Aspose.Words يبث المستند، مما يحافظ على استهلاك الذاكرة منخفضًا. للمعالجة الدفعية، أعد استخدام نفس كائن `TxtSaveOptions` لتجنب تخصيصات متكررة.
 
 ### 3. مشكلات الترميز
-
-بشكل افتراضي، يكون الإخراج UTF‑8. إذا كنت تحتاج إلى صفحة ترميز مختلفة (مثال، Windows‑1252)، اضبط:
+الإخراج الافتراضي هو UTF‑8. إذا كنت بحاجة إلى صفحة ترميز أخرى (مثل Windows‑1252)، اضبط:
 
 ```csharp
 txtOptions.Encoding = Encoding.GetEncoding("windows-1252");
 ```
 
 ### 4. الحفاظ على فواصل الأسطر
-
-أحيانًا يضيف Word فواصل أسطر ناعمة (`Shift+Enter`). للحفاظ عليها، فعّل:
+للحفاظ على فواصل الأسطر الناعمة (`Shift+Enter`) يمكنك تمكين:
 
 ```csharp
 txtOptions.SaveFormat = SaveFormat.Txt;
 txtOptions.PreserveTableLayout = true; // Keeps table structures in plain text
 ```
 
-هذه التعديلات تساعدك على **save document as plain text** بالضبط كما تتوقع.
+هذه التعديلات تتيح لك **save word as txt** بالضبط كما تتوقع.
 
 ## نصائح احترافية وملاحظات
 
-- **نصيحة احترافية:** إذا كنت تحتاج فقط جزء LaTeX، يمكنك معالجة ملف `.txt` لاحقًا باستخدام تعبير regex بسيط لاستخراج الأسطر التي تبدأ بشرطة مائلة عكسية (`\`).  
-- **احذر من:** ترقيم المعادلات المخصص. تقوم Aspose بتصيير المعادلة نفسها لكن ليس الأرقام التي تُولد تلقائيًا. إذا كنت تعتمد على تلك الأرقام، سيتعين عليك إضافتها يدويًا بعد الاستخراج.  
-- **نصيحة أداء:** أعد استخدام كائن `Document` إذا كنت تحول نفس الملف إلى صيغ متعددة (PDF، HTML، TXT). المكتبة تخزن التخطيط الداخلي مؤقتًا، مما يوفر الوقت.  
-- **تحقق من الإصدار:** تم تقديم ميزة `OfficeMathExportMode.Latex` في Aspose.Words 22.5. إذا كنت تستخدم نسخة أقدم، قم بالترقية لتجنب `NotSupportedException`.
+تحدد تعداد `OfficeMathExportMode` كيفية تصدير كائنات Office Math.  
+- **نصيحة احترافية:** لاستخراج أجزاء LaTeX فقط، شغّل تعبيرًا نمطيًا بسيطًا على ملف `.txt` للعثور على الأسطر التي تبدأ بشرطة مائلة عكسية (`\`).  
+- **احذر من:** ترقيم المعادلات المخصص. Aspose يعرض المعادلة نفسها لكن ليس الأرقام المولدة تلقائيًا؛ ستحتاج لإضافتها يدويًا إذا لزم الأمر.  
+- **نصيحة أداء:** أعد استخدام كائن `Document` عند تحويل نفس الملف إلى صيغ متعددة (PDF، HTML، TXT). المكتبة تخزن التخطيط مؤقتًا، مما يوفر الوقت.  
+- **تحقق من الإصدار:** تم تقديم `OfficeMathExportMode.Latex` في Aspose.Words 22.5. قم بالترقية إذا صادفت استثناء `NotSupportedException`.
 
 ## نظرة بصرية
 
-![مثال على تحويل docx إلى txt](https://example.com/images/convert-docx-to-txt.png "مثال على تحويل docx إلى txt")
+![مثال تحويل docx إلى txt](https://example.com/images/convert-docx-to-txt.png "مثال تحويل docx إلى txt")
 
-*نص بديل:* “مثال على تحويل docx إلى txt يظهر ملف Word يتم حفظه كنص عادي مع معادلات LaTeX”
+[مثال تحويل docx إلى txt](https://example.com/images/convert-docx-to-txt.png "مثال تحويل docx إلى txt")
+
+*نص بديل:* “مثال تحويل docx إلى txt يُظهر ملف Word يتم حفظه كنص عادي مع معادلات LaTeX”
 
 ## ملخص
 
-لقد أظهرنا لك كيفية **convert docx to txt**، **save document as plain text**، وفي الوقت نفسه **convert word equations latex** حتى تتمكن من **extract latex from word** بسهولة. الخطوات الرئيسية هي:
+لقد أوضحنا كيفية **convert docx to txt**، **save document as plain text**، وفي الوقت نفسه **convert word equations latex** حتى تتمكن من **extract latex from word** بسهولة. الخطوات الأساسية هي:
 
-1. تحميل ملف `.docx` باستخدام `Document`.
-2. تكوين `TxtSaveOptions` لاستخدام `OfficeMathExportMode.Latex`.
-3. حفظ النتيجة باستخدام `doc.Save`.
+1. حمّل ملف `.docx` باستخدام `Document`.  
+2. اضبط `TxtSaveOptions` لاستخدام `OfficeMathExportMode.Latex`.  
+3. احفظ النتيجة باستخدام `doc.Save`.
 
 هذه هي سير العمل بالكامل—لا أكثر ولا أقل.
 
 ## ماذا تجرب بعد ذلك؟
 
-- **تحويل دفعي:** تكرار عبر مجلد من ملفات `.docx` وإنشاء مجموعة مطابقة من ملفات `.txt`.  
-- **دمج مع Markdown:** أضف كتلة front‑matter (`---\ntitle: …\n---`) إلى كل ملف مُولد لتتمكن من إدخاله مباشرةً في مولد مواقع ثابتة مثل Hugo.  
-- **تصدير إلى صيغ أخرى:** يمكن حفظ نفس كائن `Document` كـ HTML، PDF، أو حتى EPUB—مفيد إذا كنت تحتاج إلى خط أنابيب نشر متعدد الصيغ.  
-- **معالجة LaTeX متقدمة:** استخدم مكتبة مثل `TexSoup` (Python) أو `latex2mathml` (Node) لمعالجة LaTeX المستخرج بشكل إضافي للعرض على الويب.
+إليك بعض الأفكار لتوسيع خط أنابيب التحويل. يمكنك أتمتة معالجة ملفات متعددة، دمج الناتج مع مولدات المواقع الثابتة، أو تحويل LaTeX المستخرج لمزيد من العرض على الويب. على سبيل المثال، يمكنك إضافة كتلة مقدمة YAML في بداية الملف حتى يتمكن Hugo من استيعاب الملفات مباشرة، أو تمرير LaTeX إلى عارض MathJax لصفحات HTML.
 
-لا تتردد في التجربة وإخبارنا بما تبنيه. إذا واجهت مشكلة، اترك تعليقًا أدناه—برمجة سعيدة!
+- **Batch conversion:** تكرار عبر مجلد من ملفات `.docx` وإنشاء ملفات `.txt` مطابقة تلقائيًا.  
+- **Combine with Markdown:** إضافة كتلة مقدمة YAML (`---\ntitle: …\n---`) إلى كل ملف مُولَّد حتى يتمكن مولدات المواقع الثابتة مثل Hugo من استيعابها مباشرة.  
+- **Export to other formats:** يمكن حفظ نفس كائن `Document` كـ HTML أو PDF أو EPUB—مثالي لخطوط النشر متعددة الصيغ.  
+- **Advanced LaTeX handling:** استخدم مكتبة مثل `TexSoup` (Python) أو `latex2mathml` (Node) لمعالجة LaTeX المستخرج بشكل إضافي للعرض على الويب.
+
+لا تتردد في التجربة ومشاركة نتائجك. إذا واجهت أي مشكلة، اترك تعليقًا أدناه—برمجة سعيدة!
+
+---
+
+**آخر تحديث:** 2026-12-05  
+**تم الاختبار مع:** Aspose.Words 24.9 for .NET  
+**المؤلف:** Aspose
+
+## دروس ذات صلة
+
+- [تحويل Docx إلى Markdown باستخدام دليل Aspose Words الكامل](/words/java/document-conversion-and-export/convert-docx-to-markdown-with-aspose-words-complete-guide/)
+- [حفظ المستند كـ Docx وتحويل Markdown إلى Word باستخدام Java](/words/java/document-conversion-and-export/save-document-as-docx-convert-markdown-to-word-with-java/)
+- [تصدير Word إلى Markdown دليل Java باستخدام Aspose Words](/words/java/document-conversion-and-export/export-word-to-markdown-java-guide-using-aspose-words/)
+
 
 {{< /blocks/products/pf/tutorial-page-section >}}
+
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
+
 {{< blocks/products/products-backtop-button >}}
