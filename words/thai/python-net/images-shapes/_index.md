@@ -37,7 +37,6 @@
 ### [วิธีเพิ่มเงาใน C# – คู่มือการเขียนโปรแกรมฉบับสมบูรณ์](./how-to-add-shadow-in-c-complete-programming-guide/)
 เรียนรู้วิธีการเพิ่มเงาให้กับวัตถุใน C# อย่างละเอียดด้วย Aspose.Words และเทคนิคขั้นสูง
 
-### [เพิ่มสี่เหลี่ยมผืนผ้าใน PDF ด้วย Aspose.Words – คู่มือขั้นตอนโดยละเอียด](./add-rectangle-to-pdf-with-aspose-words-step-by-step-guide/)
 เรียนรู้วิธีเพิ่มสี่เหลี่ยมผืนผ้าในไฟล์ PDF โดยใช้ Aspose.Words ผ่านขั้นตอนที่ละเอียดและตัวอย่างโค้ดที่พร้อมใช้งาน
 ### [สร้างรูปสี่เหลี่ยมใน Python – คู่มือเต็มการเพิ่มเงาและบันทึกเป็น PDF](./create-rectangle-shape-in-python-full-guide-to-adding-shadow/)
 เรียนรู้วิธีสร้างรูปสี่เหลี่ยม เพิ่มเงา และบันทึกเป็น PDF ด้วย Aspose.Words สำหรับ Python
@@ -86,6 +85,9 @@
 
 ### [วิธีสร้างเอกสารพร้อมสี่เหลี่ยมผืนผ้าและเงาใน Python](./how-to-create-document-with-a-rectangle-shape-and-shadow-in/)
 เรียนรู้วิธีสร้างเอกสาร Word ที่มีสี่เหลี่ยมผืนผ้าและเงาโดยใช้ Aspose.Words สำหรับ Python
+
+### [ตัวอย่างเงารูปร่าง Aspose.Words ใน Python](./aspose-words-shape-shadow-example-in-python/)
+เรียนรู้วิธีเพิ่มเงาให้กับรูปร่างในเอกสาร Word ด้วย Aspose.Words สำหรับ Python
 
 ## แหล่งข้อมูลเพิ่มเติม
 

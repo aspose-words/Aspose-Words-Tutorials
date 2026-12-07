@@ -40,7 +40,6 @@
 ### [Как добавить тень в C# – Полное руководство по программированию](./how-to-add-shadow-in-c-complete-programming-guide/)
 Узнайте, как добавить тень в C# с помощью полного руководства по программированию.
 
-### [Добавление прямоугольника в PDF с помощью Aspose.Words – пошаговое руководство](./add-rectangle-to-pdf-with-aspose-words-step-by-step-guide/)
 Узнайте, как добавить прямоугольник в PDF с помощью Aspose.Words, следуя пошаговым инструкциям.
 ### [Создание прямоугольной фигуры в Python – Полное руководство по добавлению теней и сохранению в PDF](./create-rectangle-shape-in-python-full-guide-to-adding-shadow/)
 Узнайте, как создать прямоугольную форму, добавить тень и сохранить документ в PDF с помощью Aspose.Words для Python-net.
@@ -87,6 +86,9 @@
 
 ### [Как создать документ с прямоугольной фигурой и тенью в Python](./how-to-create-document-with-a-rectangle-shape-and-shadow-in/)
 Узнайте, как создать документ с прямоугольником и тенью, используя Aspose.Words для Python.
+
+### [Пример тени фигуры Aspose.Words в Python](./aspose-words-shape-shadow-example-in-python/)
+Узнайте, как добавить тень к фигурам в документе Word с помощью Aspose.Words для Python.
 
 ## Дополнительные ресурсы
 

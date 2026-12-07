@@ -50,7 +50,6 @@
 | [Как проверять грамматику и резюмировать документ Word с помощью Aspose.Words AI](./how-to-check-grammar-and-summarize-word-document-with-aspose/) | Узнайте, как с помощью Aspose.Words AI проверять грамматику и создавать резюме документов Word. |
 | [Как проверить грамматику в C# с помощью Aspose.Words AI](./how-to-check-grammar-in-c-with-aspose-words-ai/) | Узнайте, как использовать AI Aspose.Words в C# для проверки грамматики в документах Word. |
 | [Как использовать LLM с Aspose.Words – Переписать абзацы на C#](./how-to-use-llm-with-aspose-words-rewrite-paragraphs-in-c/) | Узнайте, как применять LLM в Aspose.Words для автоматической перезаписи абзацев в C#. |
-| [Переписать абзац с ИИ в C# – Как настроить локальную LLM](./rewrite-paragraph-with-ai-in-c-how-to-configure-local-llm/) | Узнайте, как использовать локальную LLM для переписывания абзацев в C# с помощью Aspose.Words. |
 | [Как проверить грамматику с помощью Aspose.Words AI – Полное руководство](./how-to-check-grammar-with-aspose-words-ai-complete-guide/) | Узнайте, как использовать AI Aspose.Words для автоматической проверки грамматики в документах Word. |
 | [Резюмирование документа Word с локальной LLM – пошаговое руководство C#](./summarize-word-document-with-a-local-llm-step-by-step-c-guid/) | Узнайте, как использовать локальную LLM для резюмирования Word‑документов в C# с пошаговыми инструкциями. |
 | [Резюмирование текста с ИИ на C# – Полное руководство по программированию](./summarize-text-with-ai-in-c-complete-programming-guide/) | Полное руководство по использованию Aspose.Words и ИИ для создания резюме текста в C#. |
@@ -74,6 +73,8 @@
 | [Как сохранить переведённый документ Word в C# с помощью Google AI](./how-to-save-translated-word-document-in-c-with-google-ai/) | Узнайте, как с помощью Aspose.Words и Google AI сохранять переведённые документы Word в C#. |
 | [Как резюмировать документ Word с OpenAI в C#](./how-to-summarize-word-document-with-openai-in-c/) | Пошаговое руководство по использованию OpenAI для создания резюме Word‑документов в C# с Aspose.Words. |
 | [Резюмирование документа Word с OpenAI API на C#](./summarize-word-document-with-openai-api-using-c/) |  |
+| [Как резюмировать файл Word с помощью Aspose.Words.AI в C#](./how-to-summarize-a-word-file-with-aspose-words-ai-in-c/) | Узнайте, как использовать Aspose.Words.AI в C# для создания резюме Word‑файлов. |
+| [Как загрузить docx и перевести его на французский в C#](./how-to-load-docx-and-translate-it-to-french-in-c/) | Узнайте, как загрузить файл docx и автоматически перевести его на французский язык с помощью C# и Aspose.Words. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

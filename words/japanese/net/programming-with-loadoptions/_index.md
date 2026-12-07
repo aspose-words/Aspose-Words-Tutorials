@@ -36,29 +36,18 @@ Aspose.Words for .NET チュートリアルは、LoadOptions を用いた Words 
 | [Aspose Load Options – カスタムフォント設定でDOCXを読み込む](./aspose-load-options-load-docx-with-custom-font-settings/) Aspose.Words for .NET の LoadOptions を使用し、カスタムフォント設定で DOCX を読み込む方法をステップバイステップで解説します。 |
 | [破損した Word 文書を復元する – 完全 C# ガイド](./recover-damaged-word-document-complete-c-guide/) Aspose.Words for .NET を使用して、破損した Word 文書を C# で復元する手順をステップバイステップで解説します。 |
 | [Aspose.Words で破損した docx を復元 – リカバリモードとロードオプションを設定](./recover-damaged-docx-with-aspose-words-set-recovery-mode-and/) Aspose.Words の LoadOptions とリカバリモードを使用して、破損した docx ファイルを復元する手順を解説します。 |
-| [破損したWordファイルの復元 – 壊れたDOCXを開きページ数を取得する完全ガイド](./recover-damaged-word-file-complete-guide-to-open-corrupted-d/) 破損したDOCXファイルを復元し、ページ数を取得する手順をステップバイステップで解説します。 |
 | [docx を復元する方法 – 破損した Word ファイルの C# ガイド](./how-to-recover-docx-c-guide-for-corrupted-word-files/) 破損した docx ファイルを C# で復元する手順とコード例をステップバイステップで解説します。 |
-| [C# で Aspose.Words を使用して Word 文書を復元する](./recover-word-document-with-aspose-words-in-c/) Aspose.Words for .NET を使用し、C# で破損した Word 文書を復元する手順をステップバイステップで解説します。 |
 | [破損したWord文書を復元する – 完全C#ガイド](./recover-corrupted-word-document-complete-c-guide/) Aspose.Words for .NET を使用して、破損した Word 文書を C# で完全に復元する手順をステップバイステップで解説します。 |
-| [破損した DOCX ファイルを Aspose.Words で復元する](./recover-damaged-docx-file-using-aspose-words/) Aspose.Words for .NET を使用して、破損した DOCX ファイルを復元する手順をステップバイステップで解説します。 |
-| [破損したWordファイルの復元 – C#開発者向けステップバイステップガイド](./recover-corrupted-word-files-step-by-step-guide-for-c-develo/) Aspose.Words for .NET を使用して、破損した Word ファイルを C# で復元する方法をステップバイステップで解説します。 |
-| [Aspose.Wordsで破損したDOCXを復元する – 完全C#ガイド](./recover-corrupted-docx-with-aspose-words-complete-c-guide/) Aspose.Words for .NET を使用して、破損した DOCX ファイルを C# で完全に復元する手順をステップバイステップで解説します。 |
 | [破損したWord文書の読み込み – 問題検出とC#での破損docxの復元](./load-corrupted-word-document-detect-issues-recover-damaged-d/) Aspose.Words for .NET を使用して、破損した Word 文書を検出し、C# で損傷した docx を復元する手順を解説します。 |
 | [DOCX を復元する手順 – 破損ファイル向けステップバイステップガイド](./how-to-recover-docx-step-by-step-guide-for-corrupt-files/) Aspose.Words for .NET を使用して、破損した DOCX ファイルを復元する手順をステップバイステップで解説します。 |
 | [C# で破損した DOCX を読み込む – 完全 Aspose.Words ガイド](./load-corrupted-docx-in-c-complete-aspose-words-guide/) Aspose.Words for .NET を使用して、破損した DOCX ファイルを C# で読み込む方法をステップバイステップで解説します。 |
-| [破損したWordファイルを復元 – Asposeで壊れたdocxを開く](./recover-damaged-word-file-open-corrupted-docx-using-aspose/) Aspose.Words for .NET を使用して、破損した Word 文書（docx）を開き、復元する手順をステップバイステップで解説します。 |
 | [破損したWordファイルの復元 – 復元モード設定の完全ガイド](./recover-damaged-word-file-complete-guide-to-setting-recovery/) Aspose.Words for .NET の LoadOptions を使用し、破損した Word ファイルを復元モードで開き、完全に修復する手順をステップバイステップで解説します。 |
 | [C# でドキュメントのロードオプションを構成する – 完全ガイド](./configure-document-load-options-in-c-complete-guide/) Aspose.Words for .NET の LoadOptions を活用し、C# でドキュメントの読み込み設定を詳細に構成する方法をステップバイステップで解説します。 |
 | [C# で破損した Word ファイルを開く – 完全ガイド](./open-corrupted-word-file-in-c-complete-guide/) Aspose.Words for .NET を使用して、C# で破損した Word ファイルを開く方法をステップバイステップで解説します。完全なガイドです。 |
 | [LoadOptions を使用して欠損フォントを検出する方法](./how-to-use-loadoptions-to-detect-missing-fonts/) Aspose.Words for .NET の LoadOptions を活用し、文書内の欠損フォントを検出する手順をステップバイステップで解説します。 |
-| [Aspose.Words で破損した docx を修復する – 完全 C# ガイド](./repair-damaged-docx-with-aspose-words-complete-c-guide/) Aspose.Words for .NET を使用し、C# で破損した docx ファイルを完全に修復する手順をステップバイステップで解説します。 |
-| [Aspose.Words で破損した docx を復元する – 完全ステップバイステップガイド](./recover-corrupted-docx-with-aspose-words-complete-step-by-st/) Aspose.Words for .NET を使用して、破損した docx ファイルを完全に復元する手順をステップバイステップで解説します。 |
-| [Aspose.Words で警告コールバックを登録する – 完全プログラミングガイド](./register-warning-callback-in-aspose-words-complete-programmi/) Aspose.Words for .NET を使用して、警告コールバックを登録し、文書処理中の警告をキャッチして処理する方法をステップバイステップで解説します。 |
 | [警告をキャプチャする方法 – 欠落フォント用に LoadOptions を設定する](./how-to-capture-warnings-configure-load-options-for-missing-f/) Aspose.Words for .NET を使用して、欠落フォントに対する警告をキャプチャし、LoadOptions を設定する手順をステップバイステップで解説します。 |
-| [破損したWordファイルを復元し、C#でリカバリモードを表示する](./recover-corrupted-word-file-and-display-recovery-mode-in-c/) Aspose.Words for .NET を使用して、破損した Word ファイルを復元し、C# でリカバリモードを表示する方法をステップバイステップで解説します。 |
 | [破損したDOCXを復元する – 完全C#ガイド：修復と保存](./recover-corrupted-docx-complete-c-guide-to-fix-and-save-file/) Aspose.Words for .NET を使用して、破損した DOCX ファイルを修復し、正常に保存する手順をステップバイステップで解説します。 |
 | [Asposeで警告コールバックを設定する – Word文書読み込みの完全ガイド](./set-warning-callback-aspose-complete-guide-for-word-document/) Aspose.Words の LoadOptions で警告コールバックを設定し、Word 文書の読み込み時に発生する警告を捕捉・処理する完全ガイドです。 |
-| [Aspose.Words C# を使用して破損した Word 文書を復元する](./recover-corrupted-word-document-using-aspose-words-c/) Aspose.Words for .NET の LoadOptions を活用し、破損した Word 文書を復元する手順をステップバイステップで解説します。 |
 | [復元モードを有効にする – 破損した Word 文書を復元](./enable-recovery-mode-recover-corrupted-word-document/) Aspose.Words for .NET の LoadOptions を使用して、復元モードを有効にし、破損した Word 文書を安全に復元する手順を解説します。 |
 
 {{< /blocks/products/pf/tutorial-page-section >}}

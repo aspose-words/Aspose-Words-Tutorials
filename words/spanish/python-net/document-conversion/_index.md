@@ -37,6 +37,8 @@ Aprenda a convertir documentos en Python con Aspose.Words para Python. Convierta
 ### [Cómo guardar Markdown desde Word – Guía completa de Python](./how-to-save-markdown-from-word-complete-python-guide/)
 Aprenda a guardar documentos de Word como archivos Markdown usando Aspose.Words para Python. Guía paso a paso y ejemplos de código.
 
+### [Cómo guardar Markdown desde un archivo DOCX usando Aspose.Words para Python](./how-to-save-markdown-from-a-docx-file-using-aspose-words-for/)
+
 ### [Guardar Word como Markdown, exportar ecuaciones a LaTeX (Python)](./save-word-as-markdown-export-equations-to-latex-python/)
 Aprende a guardar documentos de Word como Markdown y exportar ecuaciones a LaTeX usando Aspose.Words para Python.
 
@@ -329,6 +331,8 @@ Aprenda a convertir archivos DOCX a Markdown usando Aspose.Words para Python de 
 
 ### [Cómo convertir docx a txt y exportar ecuaciones como LaTeX](./how-to-convert-docx-to-txt-and-export-equations-as-latex/)
 
+### [Cómo convertir docx a txt usando Aspose.Words para Python](./how-to-convert-docx-to-txt-using-aspose-words-for-python/)
+Aprenda a convertir archivos DOCX a texto plano (TXT) con Aspose.Words para Python. Guía paso a paso y ejemplos de código.
 ### [Cómo exportar markdown y recuperar un DOCX dañado con Aspose.Words](./how-to-export-markdown-and-recover-a-corrupted-docx-with-asp/)
 Aprenda a exportar contenido Markdown y a reparar archivos DOCX corruptos usando Aspose.Words para Python.
 

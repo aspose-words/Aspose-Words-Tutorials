@@ -50,7 +50,6 @@
 | [使用 Aspose.Words AI 檢查文法並匯總 Word 文件](./how-to-check-grammar-and-summarize-word-document-with-aspose/) |使用 Aspose.Words AI 檢查文法並自動匯總 Word 文件，提升寫作與審閱效率。 |
 | [使用 Aspose.Words AI 在 C# 中檢查文法](./how-to-check-grammar-in-c-with-aspose-words-ai/) |了解如何使用 Aspose.Words AI 在 C# 中檢查文法，提升文件品質與準確性。 |
 | [如何使用 LLM 與 Aspose.Words – 在 C# 中改寫段落](./how-to-use-llm-with-aspose-words-rewrite-paragraphs-in-c/) |使用 Aspose.Words for .NET 結合大型語言模型，在 C# 中自動改寫段落以提升文件品質。 |
-| [使用 AI 重寫段落（C#）– 如何配置本地 LLM](./rewrite-paragraph-with-ai-in-c-how-to-configure-local-llm/) |了解如何在 C# 中使用 Aspose.Words 結合本地大型語言模型重寫段落，提高文件編輯效率。 |
 | [使用 Aspose.Words AI 檢查文法 – 完整指南](./how-to-check-grammar-with-aspose-words-ai-complete-guide/) |了解如何使用 Aspose.Words AI 檢查 Word 文件的文法錯誤，提升寫作品質。 |
 | [使用本地大型語言模型匯總 Word 文件 – 步驟式 C# 指南](./summarize-word-document-with-a-local-llm-step-by-step-c-guid/) |使用本地 LLM 於 C# 中自動匯總 Word 文件，提供完整步驟與範例程式碼。 |
 | [使用 C# AI 文字摘要 – 完整程式設計指南](./summarize-text-with-ai-in-c-complete-programming-guide/) |使用 Aspose.Words for .NET 結合 C# AI 模型，快速生成文件摘要的完整步驟指南。 |
@@ -74,6 +73,8 @@
 | [建立空白 Word 文件並翻譯成法文](./create-a-blank-word-document-and-translate-it-to-french/) |使用 Aspose.Words for .NET 建立空白 Word 檔案，並透過 AI 翻譯成法語。 |
 | [如何在 C# 中將 docx 翻譯成法文 – 步驟說明指南](./how-to-translate-docx-to-french-in-c-step-by-step-guide/) |使用 Aspose.Words for .NET 在 C# 中逐步將 DOCX 文件翻譯成法文的完整指南。 |
 | [如何在 C# 中使用 Google 翻譯 API 進行文字翻譯 – 步驟指南](./how-to-translate-text-with-google-translate-api-in-c-step-by/) |使用 Aspose.Words for .NET 結合 Google 翻譯 API，在 C# 中逐步實作文字翻譯。 |
+| [使用 Aspose.Words AI 在 C# 中匯總 Word 檔案](./how-to-summarize-a-word-file-with-aspose-words-ai-in-c/) |使用 Aspose.Words.AI 在 C# 中快速匯總 Word 檔案的完整指南。 |
+| [如何在 C# 中載入 docx 並翻譯成法文](./how-to-load-docx-and-translate-it-to-french-in-c/) |使用 Aspose.Words for .NET 在 C# 中載入 docx 並翻譯成法文的完整指南。 |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

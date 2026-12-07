@@ -91,7 +91,6 @@ Erfahren Sie, wie Sie mit Aspose.Words für Python Word-Dokumente als PDF speich
 Erfahren Sie, wie Sie mit Aspose.Words für Python mathematische Gleichungen aus Word‑Dokumenten extrahieren und als LaTeX‑Code in Markdown speichern.
 ### [DOCX in TXT konvertieren und Gleichungen aus Word als LaTeX exportieren](./convert-docx-to-txt-and-export-equations-from-word-as-latex/)
 Erfahren Sie, wie Sie DOCX-Dateien in reine Textdateien (TXT) konvertieren und Gleichungen aus Word nach LaTeX exportieren.
-
 ### [Wie man DOCX in TXT konvertiert und Gleichungen als LaTeX exportiert](./how-to-convert-docx-to-txt-and-export-equations-as-latex/)
 Erfahren Sie, wie Sie mit Aspose.Words für Python DOCX-Dateien in TXT umwandeln und Gleichungen nach LaTeX exportieren.
 
@@ -149,11 +148,18 @@ Erfahren Sie, wie Sie mit Aspose.Words für Python DOCX-Dateien in TXT umwandeln
 ### [Barrierefreies PDF aus Word mit Aspose.Words für Python](./create-accessible-pdf-from-word-with-aspose-words-for-python/)
 Erfahren Sie, wie Sie mit Aspose.Words für Python ein barrierefreies PDF aus einem Word-Dokument erstellen.
 
+### [Wie man Markdown aus einer DOCX-Datei mit Aspose.Words für Python speichert](./how-to-save-markdown-from-a-docx-file-using-aspose-words-for/)
+
+Erfahren Sie, wie Sie mit Aspose.Words für Python Markdown aus einer DOCX-Datei speichern.
+
+### [Wie man docx in txt mit Aspose.Words für Python konvertiert](./how-to-convert-docx-to-txt-using-aspose-words-for-python/)
+
+Erfahren Sie, wie Sie mit Aspose.Words für Python DOCX-Dateien in reine Textdateien (TXT) konvertieren.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}
 
 {{< /blocks/products/pf/main-wrap-class >}}
-
 
 {{< blocks/products/products-backtop-button >}}

@@ -42,7 +42,6 @@ Python के लिए Aspose.Words का उपयोग करके आक�
 ### [Aspose का उपयोग करके Word में आयत सम्मिलित करना और शैडो जोड़ना](./how-to-insert-rectangle-and-add-shadow-in-word-using-aspose/)
 Aspose.Words के साथ Word दस्तावेज़ में आयत जोड़ें और शैडो प्रभाव लागू करने की चरण-दर-चरण गाइड।
 
-### [Aspose.Words के साथ PDF में आयत जोड़ें – चरण‑दर‑चरण गाइड](./add-rectangle-to-pdf-with-aspose-words-step-by-step-guide/)
 Aspose.Words का उपयोग करके PDF में आयत कैसे जोड़ें, कोड उदाहरण और विस्तृत चरणों के साथ सीखें।
 ### [Python में आयताकार आकृति बनाना – शैडो जोड़ना और PDF के रूप में सहेजना पूर्ण गाइड](./create-rectangle-shape-in-python-full-guide-to-adding-shadow/)
 Python में आयताकार शैडो वाली आकृति बनाना, उसे PDF में सहेजना सीखें।
@@ -93,6 +92,8 @@ Python में Aspose.Words का उपयोग करके खाली W
 
 ### [Python में आयत आकार और शैडो के साथ दस्तावेज़ कैसे बनाएं](./how-to-create-document-with-a-rectangle-shape-and-shadow-in/)
 Python के लिए Aspose.Words का उपयोग करके आयत आकार और शैडो के साथ दस्तावेज़ बनाने की चरण‑दर‑चरण प्रक्रिया सीखें।
+
+### [Python में Aspose.Words shape shadow example in Python](./aspose-words-shape-shadow-example-in-python/)
 
 ## अतिरिक्त संसाधन
 

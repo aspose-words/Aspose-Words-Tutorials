@@ -51,7 +51,6 @@
 | [Aspose.Words AI के साथ व्याकरण जांचें और Word दस्तावेज़ का सारांश बनाएं](./how-to-check-grammar-and-summarize-word-document-with-aspose/) | Aspose.Words AI का उपयोग करके व्याकरण सुधारें और दस्तावेज़ का सारांश बनाना सीखें। |
 | [Aspose.Words AI के साथ C# में व्याकरण जांच कैसे करें](./how-to-check-grammar-in-c-with-aspose-words-ai/) | Aspose.Words AI का उपयोग करके C# में दस्तावेज़ों का व्याकरण कैसे जांचें, सीखें। |
 | [LLM के साथ Aspose.Words का उपयोग कैसे करें – C# में पैराग्राफ पुनर्लेखन](./how-to-use-llm-with-aspose-words-rewrite-paragraphs-in-c/) | C# में Aspose.Words के साथ LLM का उपयोग करके पैराग्राफ को पुनर्लेखित करने की प्रक्रिया सीखें। |
-| [AI के साथ पैराग्राफ पुनर्लेखन C# में – लोकल LLM कैसे कॉन्फ़िगर करें](./rewrite-paragraph-with-ai-in-c-how-to-configure-local-llm/) | C# में स्थानीय LLM सेटअप करके AI के साथ पैराग्राफ को पुनः लिखना सीखें। |
 | [Aspose.Words AI के साथ व्याकरण जांच कैसे करें – पूर्ण गाइड](./how-to-check-grammar-with-aspose-words-ai-complete-guide/) | Aspose.Words AI का उपयोग करके .NET में दस्तावेज़ों की व्याकरण जांच करने के चरण-दर-चरण मार्गदर्शन। |
 | [स्थानीय LLM के साथ Word दस्तावेज़ का सारांश – चरण‑दर‑चरण C# गाइड](./summarize-word-document-with-a-local-llm-step-by-step-c-guid/) | स्थानीय LLM का उपयोग करके .NET के लिए Aspose.Words के साथ Word दस्तावेज़ को सारांशित करने की चरण‑दर‑चरण गाइड। |
 | [C# में AI के साथ टेक्स्ट का सारांश – पूर्ण प्रोग्रामिंग गाइड](./summarize-text-with-ai-in-c-complete-programming-guide/) | C# में AI का उपयोग करके टेक्स्ट को प्रभावी रूप से सारांशित करने के लिए पूर्ण चरण-दर-चरण मार्गदर्शिका। |
@@ -73,6 +72,8 @@
 | [Google AI के साथ C# में अनुवादित Word दस्तावेज़ को सहेजना कैसे करें](./how-to-save-translated-word-document-in-c-with-google-ai/) | Google AI का उपयोग करके C# में अनुवादित Word फ़ाइल को सहेजने की प्रक्रिया सीखें। |
 | [OpenAI API का उपयोग करके C# में Word दस्तावेज़ का सारांश बनाएं](./summarize-word-document-with-openai-api-using-c/) | C# में OpenAI API का उपयोग करके Word दस्तावेज़ को प्रभावी रूप से सारांशित करने की गाइड। |
 | [Google Translate API के साथ टेक्स्ट का अनुवाद कैसे करें – चरण‑दर‑चरण गाइड](./how-to-translate-text-with-google-translate-api-in-c-step-by/) | C# में Google Translate API का उपयोग करके टेक्स्ट को आसानी से अनुवाद करने की चरण‑दर‑चरण गाइड। |
+| [Aspose.Words.AI के साथ C# में Word फ़ाइल का सारांश कैसे बनाएं](./how-to-summarize-a-word-file-with-aspose-words-ai-in-c/) | Aspose.Words.AI का उपयोग करके C# में Word फ़ाइल को प्रभावी रूप से सारांशित करने की गाइड। |
+| [C# में docx लोड करके फ्रेंच में अनुवाद कैसे करें](./how-to-load-docx-and-translate-it-to-french-in-c/) | C# और Aspose.Words का उपयोग करके docx फ़ाइल को फ्रेंच में अनुवाद करने की प्रक्रिया सीखें। |
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

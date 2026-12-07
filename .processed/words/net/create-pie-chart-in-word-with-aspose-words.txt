@@ -1,0 +1,7 @@
+Title: Create pie chart in Word with Aspose.Words
+Slug: create-pie-chart-in-word-with-aspose-words
+Category: programming-with-charts
+ProcessedDate: 2026-11-28T20:54:04.272601
+SourceRepo: AI Search API
+Keywords: create pie chart in word, create chart in word document, add leader lines to chart
+PRNumber: 1217

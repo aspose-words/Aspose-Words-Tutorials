@@ -41,6 +41,7 @@ Terakhir, jangan lupa untuk memeriksa [Bekerja Dengan Opsi Ringkasan](./working-
 | [Bekerja Dengan Model AI Google](./working-with-google-ai-model/) | Tingkatkan pemrosesan dokumen Anda dengan Aspose.Words untuk .NET dan Google AI untuk membuat ringkasan ringkas dengan mudah. Bahasa Indonesia: |
 | [Bekerja Dengan Model AI Terbuka](./working-with-open-ai-model/) | Dapatkan ringkasan dokumen yang efisien menggunakan Aspose.Words untuk .NET dengan model-model canggih OpenAI. Pelajari panduan lengkap ini sekarang. Bahasa Indonesia: |
 | [Bekerja Dengan Opsi Ringkasan](./working-with-summarize-options/) | Pelajari cara meringkas dokumen Word secara efektif menggunakan Aspose.Words untuk .NET dengan panduan langkah demi langkah kami tentang mengintegrasikan model AI untuk wawasan cepat. |
+| [Cara meringkas file Word dengan Aspose.Words.AI di C#](./how-to-summarize-a-word-file-with-aspose-words-ai-in-c/) | Pelajari cara menggunakan Aspose.Words.AI untuk meringkas file Word secara otomatis dengan C#. |
 | [Cara Memeriksa Tata Bahasa di C# Menggunakan LLM Lokal](./how-to-check-grammar-in-c-using-a-local-llm/) | Pelajari cara memeriksa tata bahasa kode C# dengan model bahasa lokal untuk meningkatkan kualitas kode secara otomatis. |
 | [Cara Meringkas Dokumen Word – Panduan Lengkap C#](./how-to-summarize-word-documents-complete-c-guide/) | Pelajari cara meringkas dokumen Word secara otomatis dengan Aspose.Words untuk .NET menggunakan panduan lengkap C#. |
 | [Cara Memperbaiki Tata Bahasa pada File DOCX dengan C# – Panduan Langkah demi Langkah Lengkap](./how-to-fix-grammar-in-docx-files-with-c-full-step-by-step-gu/) | Pelajari cara memperbaiki kesalahan tata bahasa dalam dokumen DOCX menggunakan C# dengan panduan lengkap langkah demi langkah. |
@@ -49,7 +50,6 @@ Terakhir, jangan lupa untuk memeriksa [Bekerja Dengan Opsi Ringkasan](./working-
 | [Cara memeriksa tata bahasa dan meringkas dokumen Word dengan Aspose.Words AI](./how-to-check-grammar-and-summarize-word-document-with-aspose/) | Pelajari cara menggunakan Aspose.Words AI untuk memeriksa tata bahasa dan meringkas dokumen Word secara otomatis. |
 | [Cara Memeriksa Tata Bahasa di C# dengan Aspose.Words AI](./how-to-check-grammar-in-c-with-aspose-words-ai/) | Pelajari cara menggunakan Aspose.Words AI untuk memeriksa tata bahasa kode C# secara otomatis. |
 | [Cara Menggunakan LLM dengan Aspose.Words – Menulis Ulang Paragraf dalam C#](./how-to-use-llm-with-aspose-words-rewrite-paragraphs-in-c/) | Pelajari cara menggunakan model bahasa besar (LLM) dengan Aspose.Words untuk menulis ulang paragraf secara otomatis dalam C#. |
-| [Menulis Ulang Paragraf dengan AI di C# – Cara Mengonfigurasi LLM Lokal](./rewrite-paragraph-with-ai-in-c-how-to-configure-local-llm/) | Pelajari cara menulis ulang paragraf menggunakan AI di C# dengan mengonfigurasi model bahasa lokal secara mudah. |
 | [Cara Memeriksa Tata Bahasa dengan Aspose.Words AI – Panduan Lengkap](./how-to-check-grammar-with-aspose-words-ai-complete-guide/) | Panduan lengkap untuk memeriksa tata bahasa dokumen menggunakan Aspose.Words AI pada .NET. |
 | [Ringkas Dokumen Word dengan LLM Lokal – Panduan Langkah‑per‑Langkah C#](./summarize-word-document-with-a-local-llm-step-by-step-c-guid/) | Pelajari cara menggunakan LLM lokal untuk meringkas dokumen Word dengan C# secara mudah dan efisien. |
 | [Ringkas Teks dengan AI di C# – Panduan Pemrograman Lengkap](./summarize-text-with-ai-in-c-complete-programming-guide/) | Pelajari cara meringkas teks menggunakan AI di C# dengan Aspose.Words, panduan lengkap langkah demi langkah. |
@@ -73,6 +73,7 @@ Terakhir, jangan lupa untuk memeriksa [Bekerja Dengan Opsi Ringkasan](./working-
 | [Cara Meringkas Dokumen Word dengan OpenAI di C#](./how-to-summarize-word-document-with-openai-in-c/) | Pelajari cara meringkas dokumen Word secara otomatis menggunakan OpenAI dengan C#. |
 | [Ringkas dokumen Word dengan API OpenAI menggunakan C#](./summarize-word-document-with-openai-api-using-c/) | Pelajari cara merangkum dokumen Word secara otomatis menggunakan API OpenAI dengan C#. |
 | [Cara menerjemahkan teks dengan Google Translate API di C# – panduan langkah demi langkah](./how-to-translate-text-with-google-translate-api-in-c-step-by/) | Pelajari cara menggunakan Google Translate API di C# untuk menerjemahkan teks secara otomatis dengan panduan langkah demi langkah. |
+| [Cara memuat docx dan menerjemahkannya ke bahasa Prancis dalam C#](./how-to-load-docx-and-translate-it-to-french-in-c/) | Pelajari cara memuat file DOCX dan menerjemahkannya ke bahasa Prancis menggunakan C# dengan Aspose.Words. |
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

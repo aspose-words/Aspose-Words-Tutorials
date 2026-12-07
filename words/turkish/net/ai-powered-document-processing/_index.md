@@ -52,7 +52,6 @@ Son olarak, şuraya göz atmayı unutmayın: [Özetleme Seçenekleriyle Çalış
 | [Aspose.Words AI ile Dilbilgisi Kontrolü ve Word Belgesini Özetleme](./how-to-check-grammar-and-summarize-word-document-with-aspose/) | Aspose.Words AI kullanarak Word belgelerinizde dilbilgisi hatalarını kontrol edin ve otomatik özet oluşturun. |
 | [C#'ta Aspose.Words AI ile Dilbilgisi Kontrolü Nasıl Yapılır](./how-to-check-grammar-in-c-with-aspose-words-ai/) | Aspose.Words AI kullanarak C# içinde metinlerin dilbilgisini otomatik olarak kontrol etmeyi öğrenin. |
 | [LLM ile Aspose.Words Kullanımı – Paragrafları C#'ta Yeniden Yazma](./how-to-use-llm-with-aspose-words-rewrite-paragraphs-in-c/) | LLM'leri Aspose.Words ile entegre ederek C#'ta paragrafları otomatik olarak yeniden yazmayı öğrenin. |
-| [AI ile Paragrafı Yeniden Yazma (C#) – Yerel LLM Nasıl Yapılandırılır](./rewrite-paragraph-with-ai-in-c-how-to-configure-local-llm/) | C# ile AI kullanarak bir paragrafı yeniden yazmayı ve yerel LLM'yi yapılandırmayı öğrenin. |
 | [Aspose.Words AI ile Dilbilgisi Kontrolü – Tam Kılavuz](./how-to-check-grammar-with-aspose-words-ai-complete-guide/) | Aspose.Words AI kullanarak belgelerinizde dilbilgisi hatalarını otomatik olarak tespit edip düzeltmeyi öğrenin. |
 | [Yerel LLM ile Word Belgesini Özetleme – Adım Adım C# Rehberi](./summarize-word-document-with-a-local-llm-step-by-step-c-guid/) | Yerel bir LLM kullanarak C# ile Word belgelerini nasıl özetleyeceğinizi adım adım öğrenin. |
 | [C# ile AI Kullanarak Metin Özetleme – Tam Programlama Kılavuzu](./summarize-text-with-ai-in-c-complete-programming-guide/) | C# ve Aspose.Words kullanarak AI destekli metin özetleme adımlarını öğrenin ve verimli sonuçlar elde edin. |
@@ -61,6 +60,7 @@ Son olarak, şuraya göz atmayı unutmayın: [Özetleme Seçenekleriyle Çalış
 | [C#'ta Belge Özeti Oluşturma – Tam OpenAI Kılavuzu](./create-document-summary-in-c-complete-openai-guide/) | OpenAI modelleriyle C# kullanarak belge özetleme sürecini adım adım öğrenin. |
 | [Aspose.Words AI ile Word Belgesini Özetleme – Tam Kılavuz](./summarize-word-document-with-aspose-words-ai-full-guide/) | Aspose.Words AI kullanarak Word belgelerini etkili bir şekilde özetlemenin adım adım rehberi. |
 | [C#'ta AI belge özetleme – tam rehber](./ai-document-summarization-in-c-complete-guide/) | Aspose.Words for .NET ve AI modelleriyle C# kullanarak belge özetlemenin tüm adımlarını öğrenin. |
+| [C#'ta Aspose.Words.AI ile Word dosyasını özetleme](./how-to-summarize-a-word-file-with-aspose-words-ai-in-c/) | Aspose.Words.AI kullanarak C# ile Word dosyalarını etkili bir şekilde özetleyin. |
 | [C# ile AI özeti oluşturma – adım adım kılavuz](./create-ai-summary-in-c-step-by-step-guide/) | C# kullanarak AI destekli belge özetleri oluşturmayı adım adım öğrenin. |
 | [C# ile AI kullanarak docx'i Fransızcaya çevir](./translate-docx-to-french-with-ai-in-c/) | C# ve AI ile docx belgelerini Fransızcaya otomatik çevirin. |
 | [C# ile Word Belgesini Özetleme – AI Kullanarak Adım Adım Rehber](./summarize-word-document-in-c-step-by-step-guide-using-ai/) | AI kullanarak C# ile Word belgesini adım adım özetlemeyi öğrenin. |
@@ -75,6 +75,7 @@ Son olarak, şuraya göz atmayı unutmayın: [Özetleme Seçenekleriyle Çalış
 | [Google AI ile C#'ta Çevrilen Word Belgesini Kaydetme](./how-to-save-translated-word-document-in-c-with-google-ai/) | Google AI kullanarak C# ile çevrilen Word belgesini nasıl kaydedeceğinizi adım adım öğrenin. |
 | [OpenAI API Kullanarak C# ile Word Belgesini Özetleme](./summarize-word-document-with-openai-api-using-c/) | C# ve OpenAI API'si ile Word belgelerini etkili bir şekilde özetlemeyi adım adım öğrenin. |
 | [C# ile Google Translate API Kullanarak Metin Çevirme – Adım Adım Kılavuz](./how-to-translate-text-with-google-translate-api-in-c-step-by/) | Google Translate API'sini C# içinde kullanarak metin çevirmenin adım adım rehberi. |
+| [C# ile docx'i yükleyip Fransızcaya çevirme](./how-to-load-docx-and-translate-it-to-french-in-c/) | C# kullanarak docx dosyasını yükleyip Fransızcaya çevirin. |
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

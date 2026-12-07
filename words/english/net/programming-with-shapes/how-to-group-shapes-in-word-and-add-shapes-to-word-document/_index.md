@@ -226,7 +226,7 @@ Open `GroupShape.docx`. You will see a single visual object that contains a blue
   Yes. Call `groupShape.AppendChild` for each additional `Shape` before inserting the group.
 
 * **What if I need to rotate the group?**  
-  Set `groupShape.RotationAngle = 45;` (angle in degrees) after the group is built.
+  Set `groupShape.Rotation = 45;` (angle in degrees) after the group is built.
 
 * **Do I need to call `doc.UpdatePageLayout()`?**  
   Not for this scenario. The layout updates automatically when the document is saved.
@@ -254,7 +254,6 @@ The following tutorials cover closely related topics that build on the technique
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
-- [Create Word Document with Aspose.Words – Step‑by‑Step Guide](/words/english/net/enable-opentype-features/create-word-document-with-aspose-words-step-by-step-guide/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

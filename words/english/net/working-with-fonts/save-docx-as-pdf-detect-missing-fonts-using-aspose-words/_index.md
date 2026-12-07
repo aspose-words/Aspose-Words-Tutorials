@@ -89,7 +89,7 @@ class FontSubstitutionWarningHandler : IWarningCallback
     public void Warning(WarningInfo info)
     {
         // We only care about font‑substitution warnings.
-        if (info.Type == WarningType.FontSubstitution)
+        if (info.WarningType == WarningType.FontSubstitution)
         {
             // This line prints the missing‑font details to the console.
             Console.WriteLine($"Font substitution: {info.Description}");
@@ -155,7 +155,7 @@ namespace WordToPdfWithFontTracking
     {
         public void Warning(WarningInfo info)
         {
-            if (info.Type == WarningType.FontSubstitution)
+            if (info.WarningType == WarningType.FontSubstitution)
             {
                 Console.WriteLine($"Font substitution: {info.Description}");
             }
@@ -187,7 +187,6 @@ namespace WordToPdfWithFontTracking
 
 - **Pro tip:** Register a `FontSettings` object with a fallback font (e.g., `Arial`) to guarantee a deterministic substitution result.  
 - **Watch out for:** If you forget to set `doc.WarningCallback` *before* `Save`, the substitution events are lost—no tracking, no logs.  
-- **Performance note:** The callback adds negligible overhead; the bottleneck remains the PDF rasterizer, not the warning system.  
 - **License reminder:** The free evaluation version stamps a watermark on each PDF. Make sure your license is applied, or you’ll see “Aspose.Words Evaluation” on the first page.
 
 ---
@@ -206,7 +205,6 @@ Happy coding, and may your PDFs always render with the fonts you intended!
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to Load DOCX and Detect Missing Fonts – Complete C# Guide](/words/english/net/working-with-fonts/how-to-load-docx-and-detect-missing-fonts-complete-c-guide/)
 - [Save PDF To Word Format (Docx)](/words/english/net/basic-conversions/pdf-to-docx/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
