@@ -1,7 +1,7 @@
 ---
 category: general
 date: 2026-11-25
-description: Learn how to create a Word document, add a rectangle shape, summarize the document with AI, translate text using AI, and save the document as DOCX using Aspose.Words for .NET.
+description: Learn how to create a Word document with Aspose.Words for .NET, add a rectangle shape, summarize the document with AI, translate text using AI, and save the document as DOCX.
 draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
@@ -128,11 +128,11 @@ The method analyses the current node tree, extracts the most relevant sentences,
 
 ## Step 6: **Translate text using AI**
 
-Next we demonstrate how to translate a sample string from English to French. The `Translator.Translate` method internally calls a Google AI model.
+Next we demonstrate how to translate a sample string from English to French. The `DocumentTranslator.Translate` method internally calls a Google AI model.
 
 ```csharp
         // Translate a sample paragraph to French using Google AI
-        string translatedParagraph = Translator.Translate("Hello world", Language.French);
+        string translatedParagraph = DocumentTranslator.Translate("Hello world", Language.French);
         Console.WriteLine("\nTranslated paragraph (English → French):");
         Console.WriteLine(translatedParagraph);
 ```
@@ -195,7 +195,7 @@ class Program
         Console.WriteLine(summary);
 
         // 5. Translate a paragraph to French using AI
-        string translatedParagraph = Translator.Translate("Hello world", Language.French);
+        string translatedParagraph = DocumentTranslator.Translate("Hello world", Language.French);
         Console.WriteLine("\nTranslated paragraph (English → French):");
         Console.WriteLine(translatedParagraph);
 
@@ -222,7 +222,7 @@ When you open `Result.docx`, you’ll see the rectangle shape near the top, the 
 
 ## Conclusion
 
-You now know how to **create a Word document** from scratch, **add rectangle shape**, **summarize document with AI**, **translate text using AI**, and **save document as DOCX**—all with a few concise lines of C#. This pattern scales: you can replace the hard‑coded strings with dynamic data, add more shapes or charts, and switch the AI provider by adjusting the `SummarizerOptions` or `Translator` parameters.
+You now know how to **create a Word document** from scratch, **add rectangle shape**, **summarize document with AI**, **translate text using AI**, and **save document as DOCX**—all with a few concise lines of C#. This pattern scales: you can replace the hard‑coded strings with dynamic data, add more shapes or charts, and switch the AI provider by adjusting the `SummarizerOptions` or `DocumentTranslator` parameters.
 
 ### What’s next?
 
