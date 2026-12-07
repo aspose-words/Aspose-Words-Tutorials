@@ -47,6 +47,8 @@ Erfahren Sie, wie Sie mit Aspose.Words für Python Markdown aus einem DOCX-Dokum
 Lernen Sie, beschädigte DOCX-Dateien zu reparieren und anschließend in Markdown zu konvertieren.
 ### [Wie man beschädigte DOCX wiederherstellt und in Markdown, Klartext und PDF mit Aspose.Words konvertiert](./how-to-recover-corrupted-docx-and-convert-it-to-markdown-pla/)
 Erfahren Sie, wie Sie beschädigte DOCX-Dateien reparieren und in Markdown, Nur‑Text und PDF konvertieren.
+### [Wie man Markdown exportiert und ein beschädigtes DOCX mit Aspose.Words wiederherstellt](./how-to-export-markdown-and-recover-a-corrupted-docx-with-asp/)
+Erfahren Sie, wie Sie mit Aspose.Words Markdown exportieren und beschädigte DOCX-Dateien wiederherstellen.
 ### [Wie man LaTeX aus Word exportiert – DOCX in Markdown konvertieren](./how-to-export-latex-from-word-convert-docx-to-markdown/)
 ### [DOCX als Markdown speichern und Gleichungen nach LaTeX exportieren](./save-docx-as-markdown-and-export-equations-to-latex/)
 Erfahren Sie, wie Sie DOCX-Dateien in Markdown konvertieren und dabei Gleichungen nach LaTeX exportieren.

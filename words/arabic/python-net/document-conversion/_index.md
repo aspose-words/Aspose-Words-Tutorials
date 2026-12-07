@@ -114,7 +114,6 @@
 ### [حفظ Word كـ PDF مع وضع علامات الأشكال – دليل بايثون كامل](./save-word-as-pdf-with-shape-tagging-full-python-guide/)
 تعلم كيفية حفظ مستندات Word كملفات PDF مع إضافة علامات للأشكال باستخدام Aspose.Words لبايثون.
 ### [حفظ Word كـ PDF مع وضع علامات الأشكال – دليل بايثون كامل](./save-word-as-pdf-with-shape-tagging-full-python-guide/)
-تعلم كيفية حفظ مستندات Word كملفات PDF مع إضافة علامات للأشكال باستخدام Aspose.Words لبايثون.
 ### [حفظ Word كـ PDF مع وضع علامات الأشكال – دليل بايثون كامل](./save-word-as-pdf-with-shape-tagging-full-python-guide/)
 تعلم كيفية حفظ مستندات Word كملفات PDF مع إضافة علامات للأشكال باستخدام Aspose.Words لبايثون.
 ### [حفظ Word كـ PDF مع وضع علامات الأشكال – دليل بايثون كامل](./save-word-as-pdf-with-shape-tagging-full-python-guide/)
@@ -155,6 +154,7 @@
 تعلم كيفية حفظ مستندات Word كملفات PDF مع إضافة علامات للأشكال باستخدام Aspose.Words لبايثون.
 ### [كيفية تحويل docx إلى txt باستخدام Aspose.Words لبايثون](./how-to-convert-docx-to-txt-using-aspose-words-for-python/)
 تعلم كيفية تحويل ملفات docx إلى صيغة txt باستخدام Aspose.Words لبايثون.
+### [كيفية تصدير markdown واستعادة ملف DOCX تالف باستخدام Aspose.Words](./how-to-export-markdown-and-recover-a-corrupted-docx-with-asp/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

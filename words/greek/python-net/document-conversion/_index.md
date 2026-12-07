@@ -171,6 +171,8 @@
 
 ### [Πώς να μετατρέψετε docx σε txt χρησιμοποιώντας Aspose.Words για Python](./how-to-convert-docx-to-txt-using-aspose-words-for-python/)
 Μάθετε πώς να μετατρέψετε αρχεία docx σε txt χρησιμοποιώντας Aspose.Words για Python.
+### [Πώς να εξάγετε markdown και να επαναφέρετε ένα κατεστραμμένο DOCX με το Aspose.Words](./how-to-export-markdown-and-recover-a-corrupted-docx-with-asp/)
+Μάθετε πώς να εξάγετε markdown και να επαναφέρετε κατεστραμμένα αρχεία DOCX χρησιμοποιώντας Aspose.Words για Python.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

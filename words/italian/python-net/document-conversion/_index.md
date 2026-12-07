@@ -40,8 +40,9 @@ Impara a convertire i documenti in Python con Aspose.Words per Python. Converti,
 ### [Come salvare Markdown da Word – Guida completa Python](./how-to-save-markdown-from-word-complete-python-guide/)
 Scopri come esportare documenti Word in Markdown usando Aspose.Words per Python. Guida passo passo per una conversione senza sforzi.
 
-### [Salva Word come Markdown con Aspose.Words per Python – guida passo‑a‑step](./save-word-as-markdown-with-aspose-words-for-python-step-by-s/)
+### [Salva Word come Markdown con Aspose.Words per Python – guida passo‑a‑passo](./save-word-as-markdown-with-aspose-words-for-python-step-by-s/)
 Scopri come convertire documenti Word in Markdown usando Aspose.Words per Python con una guida dettagliata passo‑a‑step.
+
 ### [Recupera DOCX corrotti e converti in markdown, testo semplice e PDF con Aspose.Words](./how-to-recover-corrupted-docx-and-convert-it-to-markdown-pla/)
 Impara a recuperare file DOCX danneggiati e convertirli in markdown, testo semplice e PDF usando Aspose.Words per Python.
 
@@ -383,6 +384,7 @@ Impara a convertire file DOCX in TXT ed esportare le equazioni in LaTeX con Aspo
 
 ### [Come convertire docx in txt usando Aspose.Words per Python](./how-to-convert-docx-to-txt-using-aspose-words-for-python/)
 ### [Come convertire docx in txt usando Aspose.Words per Python](./how-to-convert-docx-to-txt-using-aspose-words-for-python/)
+### [Come esportare markdown e recuperare un DOCX corrotto con Aspose.Words](./how-to-export-markdown-and-recover-a-corrupted-docx-with-asp/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

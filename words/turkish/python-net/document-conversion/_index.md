@@ -52,10 +52,10 @@ Python için Aspose.Words ile Python belge dönüşümünü öğrenin. Belgeleri
 ### [Word'ü Markdown Olarak Kaydet – Aspose.Words for Python ile adım adım kılavuz](./save-word-as-markdown-with-aspose-words-for-python-step-by-s/)
 
 ### [Bozuk DOCX Dosyasını Kurtarın ve Word'ü Markdown'a Dönüştür](./recover-corrupted-docx-convert-word-to-markdown/)
-Aspose.Words for Python kullanarak bozuk DOCX dosyalarını onarın ve Word belgelerini Markdown formatına dönüştürün.
 
 ### [Bozuk DOCX Dosyasını Kurtarın ve Aspose.Words ile markdown, düz metin ve PDF'ye Dönüştür](./how-to-recover-corrupted-docx-and-convert-it-to-markdown-pla/)
-Aspose.Words for Python ile bozuk DOCX dosyalarını onarın ve markdown, düz metin ve PDF formatlarına dönüştürün.
+
+### [Aspose.Words ile markdown dışa aktarımı ve bozuk DOCX kurtarma](./how-to-export-markdown-and-recover-a-corrupted-docx-with-asp/)
 
 ### [Word'den LaTeX Dışa Aktarma – DOCX'i Markdown'a Dönüştürme](./how-to-export-latex-from-word-convert-docx-to-markdown/)
 Aspose.Words for Python kullanarak Word belgelerinden LaTeX dışa aktarımı ve DOCX'i Markdown'a dönüştürmeyi öğrenin.

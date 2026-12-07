@@ -50,6 +50,10 @@ Apprenez à exporter du LaTeX depuis des documents Word en utilisant Aspose.Word
 Apprenez à exporter du contenu Markdown depuis un fichier DOCX avec Aspose.Words pour Python.
 ### [Comment enregistrer du Markdown depuis un fichier DOCX avec Aspose.Words pour Python](./how-to-save-markdown-from-a-docx-file-using-aspose-words-for/)
 Apprenez à extraire et enregistrer du contenu Markdown à partir d'un fichier DOCX avec Aspose.Words pour Python.
+### [Comment exporter du markdown et récupérer un DOCX corrompu avec Aspose.Words](./how-to-export-markdown-and-recover-a-corrupted-docx-with-asp/)
+Apprenez à exporter du Markdown depuis Word et à récupérer un fichier DOCX corrompu avec Aspose.Words pour Python.
+### [Comment exporter du markdown depuis un DOCX avec Aspose.Words pour Python](./how-to-export-markdown-from-a-docx-and-convert-docx-to-markdown/)
+Apprenez à exporter du markdown depuis un DOCX avec Aspose.Words pour Python.
 ### [Créer un PDF à partir de Word – Guide complet Python avec Aspose.Words](./create-pdf-from-word-complete-python-guide-with-aspose-words/)
 Découvrez comment convertir vos documents Word en PDF de manière fiable avec Aspose.Words pour Python.
 ### [Créer un PDF accessible à partir de Word avec Python – Guide étape par étape](./create-accessible-pdf-from-word-with-python-step-by-step-gui/)
