@@ -1,8 +1,7 @@
 ---
 category: general
 date: 2026-11-25
-description: Learn how to create a Word document, add rectangle shape, summarize document
-  with AI, translate text using AI, and save document as DOCX using Aspose.Words.
+description: Learn how to create a Word document, add a rectangle shape, summarize the document with AI, translate text using AI, and save the document as DOCX using Aspose.Words for .NET.
 draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
@@ -14,26 +13,21 @@ keywords:
 - translate text using ai
 language: en
 lastmod: 2026-11-25
-og_description: Create a Word document, add rectangle shape, summarize document with
-  AI, translate text using AI, and save document as DOCX—all in a single C# tutorial.
-og_image_alt: Screenshot showing a generated Word document with a rectangle shape
-  and AI‑generated summary
-og_title: Create a Word document with shapes, AI summary, and translation in C#
+og_description: Create a Word document, add a rectangle shape, summarize the document with AI, translate text using AI, and save the document as DOCX—all in a single C# tutorial using Aspose.Words for .NET.
+og_image_alt: Screenshot showing a generated Word document with a rectangle shape and AI‑generated summary
+og_title: Create a Word document with shapes, AI summary, and translation using Aspose.Words in C#
 schemas:
 - author: Aspose
   dateModified: '2026-11-25'
-  description: Learn how to create a Word document, add rectangle shape, summarize
-    document with AI, translate text using AI, and save document as DOCX using Aspose.Words.
-  headline: How to create a Word document with shapes, AI summarization, and translation
-    in C#
+  description: Learn how to create a Word document, add rectangle shape, summarize document with AI, translate text using AI, and save document as DOCX using Aspose.Words.
+  headline: How to create a Word document with shapes, AI summarization, and translation in C#
   type: TechArticle
 tags:
 - Aspose.Words
 - C#
 - Word automation
 - AI integration
-title: How to create a Word document with shapes, AI summarization, and translation
-  in C#
+title: How to create a Word document with shapes, AI summarization, and translation using Aspose.Words in C#
 url: /net/ai-powered-document-processing/how-to-create-a-word-document-with-shapes-ai-summarization-a/
 ---
 
@@ -41,7 +35,7 @@ url: /net/ai-powered-document-processing/how-to-create-a-word-document-with-shap
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# How to create a Word document with shapes, AI summarization, and translation in C#
+# How to create a Word document with shapes, AI summarization, and translation using Aspose.Words in C#
 
 If you need to **create a Word document** programmatically, this guide shows you exactly how. Using Aspose.Words for .NET you’ll learn to **add rectangle shape**, invoke an AI service to **summarize document with AI**, translate a paragraph with **translate text using AI**, and finally **save document as DOCX**.
 
@@ -98,7 +92,7 @@ The `DocumentBuilder` simplifies inserting text, shapes, and controls without ma
 A rectangle shape can be used as a visual placeholder, a label background, or a simple graphic. We first create a `GroupShape`, then insert a `Rectangle` inside it.
 
 ```csharp
-        // Step 3: Insert a group shape and add a rectangle inside it
+        // Insert a group shape and add a rectangle inside it
         GroupShape groupShape = new GroupShape(document);
         builder.InsertNode(groupShape);
         builder.MoveTo(groupShape);
@@ -112,30 +106,19 @@ The rectangle is 100 points wide and 50 points tall. Because it lives inside a `
 StructuredDocumentTag objects are useful for content controls that can be bound to data sources later.
 
 ```csharp
-        // Step 4: Add a plain‑text StructuredDocumentTag (SDT) to the document
+        // Add a plain‑text StructuredDocumentTag (SDT) to the document
         StructuredDocumentTag plainTextTag = new StructuredDocumentTag(document, SdtType.PlainText, true);
         builder.InsertNode(plainTextTag);
 ```
 
 The `true` flag marks the tag as a **repeating** control, which is handy for templates.
 
-## Step 5: Add an ActiveX CommandButton control (optional UI)
-
-If the generated document will be used in an environment that supports ActiveX, you can embed a button.
-
-```csharp
-        // Step 5: Insert an ActiveX CommandButton control (Forms2 OLE control)
-        builder.InsertForms2OleControl(OleControlType.CommandButton);
-```
-
-This step is optional; you can remove it if your target audience never interacts with the document in a Windows environment.
-
-## Step 6: **Summarize document with AI**
+## Step 5: **Summarize document with AI**
 
 Aspose.Words.AI provides a convenient wrapper around large‑language‑model services. Here we call `DocumentSummarizer.Summarize` with the OpenAI backend.
 
 ```csharp
-        // Step 6: Summarize the document content using an AI service
+        // Summarize the document content using an AI service
         string summary = DocumentSummarizer.Summarize(document, SummarizerOptions.OpenAI);
         Console.WriteLine("Document summary:");
         Console.WriteLine(summary);
@@ -143,12 +126,12 @@ Aspose.Words.AI provides a convenient wrapper around large‑language‑model se
 
 The method analyses the current node tree, extracts the most relevant sentences, and returns a concise paragraph. This is the core of **summarize document with AI** functionality.
 
-## Step 7: **Translate text using AI**
+## Step 6: **Translate text using AI**
 
 Next we demonstrate how to translate a sample string from English to French. The `Translator.Translate` method internally calls a Google AI model.
 
 ```csharp
-        // Step 7: Translate a sample paragraph to French using Google AI
+        // Translate a sample paragraph to French using Google AI
         string translatedParagraph = Translator.Translate("Hello world", Language.French);
         Console.WriteLine("\nTranslated paragraph (English → French):");
         Console.WriteLine(translatedParagraph);
@@ -156,12 +139,12 @@ Next we demonstrate how to translate a sample string from English to French. The
 
 You can replace `Language.French` with any supported language enum value, enabling multilingual document generation on the fly.
 
-## Step 8: **Save document as DOCX**
+## Step 7: **Save document as DOCX**
 
 Finally, persist the edited document to disk. The `Save` method automatically writes a *.docx* file when you specify the `.docx` extension.
 
 ```csharp
-        // Step 8: Save the modified document
+        // Save the modified document
         document.Save("Result.docx"); // **save document as docx**
         Console.WriteLine("\nDocument saved as Result.docx");
     }
@@ -172,7 +155,6 @@ The file `Result.docx` now contains:
 
 - A rectangle shape inside a group shape  
 - A plain‑text content control (SDT)  
-- An ActiveX CommandButton (if you kept Step 5)  
 - An AI‑generated summary paragraph  
 - A French translation of “Hello world”
 
@@ -207,20 +189,17 @@ class Program
         StructuredDocumentTag plainTextTag = new StructuredDocumentTag(document, SdtType.PlainText, true);
         builder.InsertNode(plainTextTag);
 
-        // 4. Insert an ActiveX CommandButton (optional)
-        builder.InsertForms2OleControl(OleControlType.CommandButton);
-
-        // 5. Summarize the document using AI
+        // 4. Summarize the document using AI
         string summary = DocumentSummarizer.Summarize(document, SummarizerOptions.OpenAI);
         Console.WriteLine("Document summary:");
         Console.WriteLine(summary);
 
-        // 6. Translate a paragraph to French using AI
+        // 5. Translate a paragraph to French using AI
         string translatedParagraph = Translator.Translate("Hello world", Language.French);
         Console.WriteLine("\nTranslated paragraph (English → French):");
         Console.WriteLine(translatedParagraph);
 
-        // 7. Save the document as DOCX
+        // 6. Save the document as DOCX
         document.Save("Result.docx");
         Console.WriteLine("\nDocument saved as Result.docx");
     }
@@ -239,7 +218,7 @@ Bonjour le monde
 Document saved as Result.docx
 ```
 
-When you open `Result.docx`, you’ll see the rectangle shape near the top, the SDT placeholder, the button, the summary paragraph, and the French translation inserted as plain text.
+When you open `Result.docx`, you’ll see the rectangle shape near the top, the SDT placeholder, the summary paragraph, and the French translation inserted as plain text.
 
 ## Conclusion
 
@@ -255,7 +234,7 @@ You now know how to **create a Word document** from scratch, **add rectangle sha
 Feel free to experiment, and share your results in the comments or on GitHub. Happy coding!
 
 
-## What Should You Learn Next?
+## What should you learn next?
 
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
