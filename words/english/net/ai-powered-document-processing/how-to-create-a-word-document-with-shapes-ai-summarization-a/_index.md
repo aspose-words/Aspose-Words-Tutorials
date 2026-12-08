@@ -72,7 +72,8 @@ The first actionable line of code creates a fresh **Word document** object. This
 ```csharp
 using Aspose.Words;
 using Aspose.Words.Drawing;
-using Aspose.Words.AI;          // AI‑powered features
+using Aspose.Words.Summarizer; // AI‑powered summarization
+using Aspose.Words.Translator; // AI‑powered translation
 using Aspose.Words.Charts;     // chart‑related properties
 using System;
 
@@ -115,7 +116,7 @@ The `true` flag marks the tag as a **repeating** control, which is handy for tem
 
 ## Step 5: **Summarize document with AI**
 
-Aspose.Words.AI provides a convenient wrapper around large‑language‑model services. Here we call `DocumentSummarizer.Summarize` with the OpenAI backend.
+Aspose.Words.Summarizer provides a convenient wrapper around large‑language‑model services. Here we call `DocumentSummarizer.Summarize` with the OpenAI backend.
 
 ```csharp
         // Summarize the document content using an AI service
@@ -167,7 +168,8 @@ Below is the full, ready‑to‑run program. Copy it into `Program.cs` and execu
 ```csharp
 using Aspose.Words;
 using Aspose.Words.Drawing;
-using Aspose.Words.AI;          // AI‑powered features
+using Aspose.Words.Summarizer; // AI‑powered summarization
+using Aspose.Words.Translator; // AI‑powered translation
 using Aspose.Words.Charts;     // chart‑related properties
 using System;
 
