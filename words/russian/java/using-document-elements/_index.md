@@ -47,6 +47,8 @@
 
 ### [Как создать кнопку команды ActiveX в Java](./how-to-create-activex-command-button-in-java/)
 
+### [Как создать кнопку макроса в документе Word с Aspose.Words для Java](./how-to-create-macro-button-in-a-word-document-with-aspose-wo/)
+
 ### [Использование комментариев в Aspose.Words для Java](./using-comments/)
 Узнайте, как использовать комментарии в Aspose.Words для Java. Пошаговое руководство по добавлению и настройке комментариев в ваших документах.
 ### [Использование полей в Aspose.Words для Java](./using-fields/)
@@ -134,13 +136,13 @@
 Подробное руководство по вставке круговой диаграммы в документ Word с использованием Aspose.Words для Java.
 ### [Как добавить круговую диаграмму в документ Word с помощью Java](./how-to-add-a-pie-chart-to-a-word-document-using-java/)
 
+### [Установить текст‑заполнитель в элемент управления содержимым Word с C#](./set-placeholder-text-in-a-word-content-control-with-c/)
+
 ### [Как создать структурированный тег документа в Java с использованием Aspose.Words](./how-to-create-structured-document-tag-in-java-using-aspose-w/)
 Научитесь создавать структурированные теги документа в Java с помощью Aspose.Words.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
-
 {{< /blocks/products/pf/main-container >}}
-
 {{< /blocks/products/pf/main-wrap-class >}}
 
 {{< blocks/products/products-backtop-button >}}

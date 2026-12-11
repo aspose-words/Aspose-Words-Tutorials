@@ -44,7 +44,7 @@ Nakonec nezapomeňte se podívat na naše [Práce s možnostmi shrnutí](./worki
 | [Práce s možnostmi shrnutí](./working-with-summarize-options/) | Naučte se efektivně shrnovat dokumenty Wordu pomocí Aspose.Words pro .NET s naším podrobným návodem k integraci modelů umělé inteligence pro rychlý přehled. |
 | [Jak zkontrolovat gramatiku v C# pomocí lokálního LLM](./how-to-check-grammar-in-c-using-a-local-llm/) | Rychle a přesně kontrolujte gramatiku v C# pomocí lokálního modelu LLM. |
 | [Jak sumarizovat dokumenty Word – Kompletní průvodce C#](./how-to-summarize-word-documents-complete-c-guide/) | Kompletní návod, jak pomocí Aspose.Words pro .NET a C# vytvořit shrnutí dokumentů Word s využitím AI. |
-| [Jak opravit gramatiku v souborech DOCX pomocí C# – Kompletní průvodce krok za krokem](./how-to-fix-grammar-in-docx-files-with-c-full-step-by-step-gu/) | Naučte se pomocí Aspose.Words pro .NET opravit gramatičké chyby v DOCX souborech pomocí C# v podrobném průvodci. |
+| [Jak opravit gramatičké chyby v DOCX souborech pomocí C# – Kompletní průvodce krok za krokem](./how-to-fix-grammar-in-docx-files-with-c-full-step-by-step-gu/) | Naučte se pomocí Aspose.Words pro .NET opravit gramatičké chyby v DOCX souborech pomocí C# v podrobném průvodci. |
 | [Jak zkontrolovat gramatiku v dokumentech Word – Kompletní průvodce v C#](./how-to-check-grammar-in-word-documents-complete-c-guide/) | Naučte se pomocí Aspose.Words pro .NET kontrolovat gramatiku v dokumentech Word pomocí C#. |
 | [Jak zkontrolovat gramatiku pomocí lokálního LLM v C#](./how-to-check-grammar-with-a-local-llm-in-c/) | Naučte se, jak pomocí lokálního LLM v C# kontrolovat gramatiku v dokumentech Word s Aspose.Words. |
 | [Jak zkontrolovat gramatiku a shrnout Word dokument pomocí Aspose.Words AI](./how-to-check-grammar-and-summarize-word-document-with-aspose/) | Naučte se kontrolovat gramatiku a automaticky shrnovat Word dokumenty pomocí AI v Aspose.Words. |
@@ -72,6 +72,8 @@ Nakonec nezapomeňte se podívat na naše [Práce s možnostmi shrnutí](./worki
 | [Jak shrnout Word dokument pomocí OpenAI v C#](./how-to-summarize-word-document-with-openai-in-c/) | Kompletní návod, jak pomocí OpenAI v C# automaticky shrnout Word dokument s Aspose.Words. |
 | [Shrňte Word dokument pomocí OpenAI API v C#](./summarize-word-document-with-openai-api-using-c/) | Kompletní návod, jak pomocí OpenAI API v C# automaticky shrnout Word dokument s Aspose.Words. |
 | [Jak přeložit text pomocí Google Translate API v C# – krok za krokem](./how-to-translate-text-with-google-translate-api-in-c-step-by/) | Kompletní průvodce, jak v C# použít Google Translate API k překladu textu. |
+| [Jak shrnout soubor Word pomocí Aspose.Words.AI v C#](./how-to-summarize-a-word-file-with-aspose-words-ai-in-c/) | Naučte se pomocí Aspose.Words.AI v C# automaticky shrnout soubor Word. |
+| [Jak načíst docx a přeložit jej do francouzštiny v C#](./how-to-load-docx-and-translate-it-to-french-in-c/) | Naučte se načíst soubor DOCX a pomocí Aspose.Words a AI jej přeložit do francouzštiny v C#. |
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

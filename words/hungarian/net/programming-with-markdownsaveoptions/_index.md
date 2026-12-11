@@ -23,7 +23,6 @@ Szövegszerkesztés MarkdownSaveOptions segítségével egy részletes útmutat�
 | --- | --- |
 | [Exportálás Markdownba táblázattartalom-igazítással](./export-into-markdown-with-table-content-alignment/) | Ismerje meg, hogyan exportálhat Word-dokumentumokat Markdownba igazított táblázatokkal az Aspose.Words for .NET segítségével. Kövesse lépésről lépésre szóló útmutatónkat a tökéletes Markdown-táblázatok elkészítéséhez. |
 | [Képek mappa beállítása](./set-images-folder/) Konvertálja a Word dokumentumokat Markdown formátumba megfelelő táblázatigazítással az Aspose.Words for .NET segítségével. Kövesse részletes útmutatónkat a tökéletes eredmény érdekében. |
-| [Word mentése Markdownba egyéni képmappával – Teljes útmutató](./save-word-as-markdown-with-custom-image-folder-full-guide/) | Ismerje meg, hogyan menthet Word dokumentumokat Markdownba egyéni képmappával a teljes útmutatóban. |
 ### [Markdown kép relatív útvonal – Word konvertálása Markdownba](./markdown-image-relative-path-convert-word-to-markdown/)
 Ismerje meg, hogyan használhatja a relatív képutakat a Word dokumentumok Markdownba konvertálásakor az Aspose.Words for .NET segítségével.
 Ismerje meg, hogyan hozhat létre akadálymentes PDF-et, és konvertálhat Word dokumentumokat Markdown formátumba C#-ban az Aspose.Words for .NET segítségével.
@@ -46,7 +45,6 @@ Ismerje meg, hogyan ágyazhat be képeket a DOCX dokumentumból a Markdown form�
 ### [Word konvertálása Markdownba – Teljes útmutató képek kinyerésével](./convert-word-to-markdown-complete-guide-with-image-extractio/)
 ### [DOCX konvertálása Markdownba C#‑vel – Teljes útmutató](./convert-docx-to-markdown-with-c-complete-guide/)
 ### [Word képek mentése – Word konvertálása Markdownba Aspose-szal](./save-word-images-convert-word-to-markdown-with-aspose/)
-### [Képek mentése – DOCX konvertálása Markdownba Aspose-szal](./how-to-save-images-convert-docx-to-markdown-with-aspose-word/)
 ### [DOCX mentése Markdownba – Teljes Aspose.Words lépésről‑lépésre útmutató](./save-docx-as-markdown-with-aspose-words-full-step-by-step-gu/)
 ### [DOCX mentése Markdownba – Teljes C# útmutató képek kinyerésével](./save-docx-as-markdown-full-c-guide-with-image-extraction/)
 
@@ -55,7 +53,6 @@ Ismerje meg, hogyan ágyazhat be képeket a DOCX dokumentumból a Markdown form�
 ### [Word konvertálása Markdownba C#‑ban – Teljes útmutató képek kinyerésével](./convert-word-to-markdown-in-c-full-guide-with-image-extracti/)
 ### [DOCX mentése Markdownba – Képek kinyerése – C# útmutató](./save-docx-as-markdown-extract-images-c-guide/)
 Ismerje meg, hogyan exportálhatja a Word egyenleteket LaTeX-be C#-ban a DOCX fájlok Markdownba mentése közben.
-### [Word képek mentése a Word Markdownba konvertálása közben – Teljes C# útmutató](./save-word-images-while-converting-word-to-markdown-complete/)
 Ismerje meg, hogyan menthet képeket a Word dokumentumból a Markdownba konvertálás során C#‑ban az Aspose.Words for .NET segítségével.
 ### [DOCX mentése Markdownba – Teljes C# útmutató képek kinyerésével](./save-docx-as-markdown-complete-c-guide-with-image-extraction/)
 
@@ -77,13 +74,10 @@ Ismerje meg, hogyan exportálhat LaTeX-et a Word dokumentumokból Markdown form�
 Ismerje meg, hogyan ágyazhat be képeket Base64 formátumban a Word dokumentumok Markdownba konvertálásakor az Aspose.Words for .NET segítségével.
 Ismerje meg, hogyan menthet Word dokumentumokat Markdown formátumba C#-ban az Aspose.Words for .NET segítségével.
 Ismerje meg, hogyan menthet Word dokumentumokat Markdown formátumba az Aspose.Words for .NET segítségével.
-### [Hogyan mentse a Markdownot a Wordből – Teljes útmutató képek kinyerésével és DOCX konvertálásával](./how-to-save-markdown-from-word-complete-guide-to-extract-ima/)
 Ismerje meg, hogyan menthet Word dokumentumokat Markdownba, miközben képeket nyer ki és DOCX fájlokat konvertál.
-### [Hogyan nevezze át a képeket a DOCX‑ből Markdownba konvertáláskor](./how-to-rename-images-when-converting-docx-to-markdown/)
 Ismerje meg, hogyan mentheti el a Markdownot C#‑ban egy teljes útmutatóval.
 ### [DOCX konvertálása Markdownba – Teljes útmutató az Aspose.Words használatával](./convert-docx-to-markdown-complete-guide-using-aspose-words/)
 Ismerje meg, hogyan konvertálhatja a DOCX fájlokat Markdown formátumba az Aspose.Words segítségével egy teljes útmutatóban.
-### [Hogyan használjunk visszahívást C#‑ban – DOCX konvertálása Markdownba](./how-to-use-callback-in-c-convert-docx-to-markdown/)
 Ismerje meg, hogyan használhat visszahívásokat C#‑ban a DOCX fájlok Markdownba konvertálásához az Aspose.Words for .NET segítségével.
 ### [Word mentése Markdownba képekkel – C# lépésről‑lépésre útmutató](./save-word-as-markdown-with-images-c-step-by-step-guide/)
 Ismerje meg, hogyan menthet Word dokumentumokat Markdown formátumba képekkel, részletes C# lépésről‑lépésre útmutatóval.
@@ -92,17 +86,14 @@ Ismerje meg, hogyan őrizheti meg a sortöréseket a DOCX fájlok Markdownba kon
 ### [Fájl kiterjesztés meghatározása DOCX Markdownba konvertálás közben – Teljes útmutató](./determine-file-extension-while-converting-docx-to-markdown-c/)
 Ismerje meg, hogyan határozhatja meg a kimeneti fájl kiterjesztését a DOCX Markdownba konvertálásakor az Aspose.Words for .NET használatával.
 Ismerje meg, hogyan exportálhatja a DOCX fájlokat Markdown formátumba részletes, lépésről‑lépésre útmutatóval.
-### [Hogyan exportáljunk Markdownot DOCX‑ből képekkel – Teljes útmutató](./how-to-export-markdown-from-docx-with-images-complete-guide/)
 Ismerje meg, hogyan exportálhat DOCX fájlokat Markdown formátumba képek beágyazásával egy teljes C# útmutatóban.
 Ismerje meg, hogyan menthet Word dokumentumokat Markdown formátumba, és exportálhatja a matematikai képleteket az Aspose.Words segítségével.
 ### [Mappa létrehozása C# – Word konvertálása Markdownba és képek kinyerése](./create-folder-c-convert-word-to-markdown-extract-images/)
 Ismerje meg, hogyan hozhat létre mappát C#-ban, konvertálhat Word dokumentumokat Markdownba, és nyerheti ki a képeket.
-### [Hogyan mentse el a Markdownot a Wordből képekkel – Teljes C# útmutató](./how-to-save-markdown-from-word-with-images-complete-c-guide/)
 Ismerje meg, hogyan mentheti el a Word dokumentumokat Markdown formátumba képekkel egy teljes C# útmutatóval.
 Ismerje meg, hogyan menthet Word dokumentumokat Markdown formátumba egy teljes C# útmutatóval az Aspose.Words segítségével.
 ### [Egyéni képmappa – Word konvertálása Markdownba az Aspose.Words segítségével](./custom-image-folder-convert-word-to-markdown-with-aspose-wor/)
 Ismerje meg, hogyan állíthat be egyéni képmappát a Word dokumentumok Markdownba konvertálásához az Aspose.Words használatával.
-### [Word mentése Markdownba – Teljes útmutató a DOCX konvertálásához és képek kinyerésével](./save-word-as-markdown-complete-guide-to-convert-docx-and-ext/)
 Ismerje meg, hogyan mentheti a Word dokumentumokat Markdown formátumba, miközben a DOCX fájlból képeket is kinyer.
 Ismerje meg, hogyan konvertálhat egyenleteket Word dokumentumokból Markdown formátumba C#-ban az Aspose.Words for .NET segítségével.
 Ismerje meg, hogyan konvertálhat DOCX fájlokat Markdownba úgy, hogy a sortöréseket megőrizze, lépésről‑lépéses útmutatóval.
@@ -152,7 +143,6 @@ Ismerje meg, hogyan exportálhatja a Word táblázatokat HTML-be a Markdown ment
 ### [Markdown mentése DOCX-be C#‑ban – lépésről‑lépésre útmutató](./save-markdown-as-docx-in-c-step-by-step-guide/)
 Ismerje meg, hogyan konvertálhat Markdown fájlokat DOCX formátumba C#‑ban az Aspose.Words for .NET segítségével.
 Ismerje meg, hogyan menthet Markdown fájlokat Word formátumba C# fejlesztőknek szóló részletes útmutatóval.
-### [Képek feltöltése CDN-re a DOCX‑ről Markdown konverzió során – Teljes útmutató](./upload-images-to-cdn-in-docx-to-markdown-conversion-complete/)
 Ismerje meg, hogyan tölthet fel képeket CDN-re a DOCX‑ről Markdown‑ba konvertálás során az Aspose.Words for .NET használatával.
 Ismerje meg, hogyan konvertáljon DOCX fájlokat Markdownba, beleértve az alakzatok árnyékát és a helyreállítást.
 ### [Aspose docx to markdown – Teljes útmutató a konvertáláshoz és a képek kinyeréséhez](./aspose-docx-to-markdown-complete-guide-to-convert-and-extrac/)

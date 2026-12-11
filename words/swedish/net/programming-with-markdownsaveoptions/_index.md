@@ -80,7 +80,6 @@ Lär dig exportera Markdown från DOCX-filer med en komplett guide i C#.
 ### [Skapa Markdown från Word med Aspose — Steg‑för‑steg‑guide](./create-markdown-from-word-with-aspose-step-by-step-guide/)
 Lär dig skapa Markdown från Word med Aspose i en detaljerad steg‑för‑steg‑guide i C#.
 
-### [Hur man exporterar Markdown från DOCX med bilder – Fullständig guide](./how-to-export-markdown-from-docx-with-images-complete-guide/)
 
 
 Lär dig exportera LaTeX från Word och konvertera DOCX till Markdown med Aspose.Words för .NET.
@@ -93,7 +92,6 @@ Lär dig steg‑för‑steg hur du sparar Word‑dokument som Markdown med en ko
 
 Lär dig exportera LaTeX från DOCX och spara som både Markdown och TXT med Aspose.Words för .NET.
 
-### [Hur man byter namn på bilder när man konverterar DOCX till Markdown](./how-to-rename-images-when-converting-docx-to-markdown/)
 Lär dig hur du automatiskt byter namn på bilder under konvertering av DOCX-filer till Markdown med Aspose.Words för .NET.
 
 Lär dig konvertera DOCX-filer till Markdown och exportera ekvationer med en komplett guide i C#.
@@ -122,7 +120,6 @@ Lär dig spara Markdown med en komplett C#‑guide som täcker alla steg.
 ### [Konvertera DOCX till Markdown – Fullständig guide med Aspose.Words](./convert-docx-to-markdown-complete-guide-using-aspose-words/)
 Lär dig konvertera DOCX-filer till Markdown med en komplett guide som använder Aspose.Words.
 
-### [Hur man använder Callback i C# – Konvertera DOCX till Markdown](./how-to-use-callback-in-c-convert-docx-to-markdown/)
 Lär dig hur du använder callback-funktioner i C# för att konvertera DOCX-filer till Markdown med Aspose.Words.
 
 Lär dig spara DOCX-filer som TXT och konvertera dem till Markdown med en enkel C#‑guide.
@@ -148,7 +145,6 @@ Lär dig hur du identifierar rätt filändelse när du konverterar DOCX till Mar
 ### [Konvertera Word till Markdown – Extrahera bilder i C#](./convert-word-to-markdown-extract-images-in-c/)
 Lär dig extrahera bilder när du konverterar Word-dokument till Markdown med C# och Aspose.Words.
 
-### [Spara Word-bilder vid konvertering till Markdown – Fullständig C#-guide](./save-word-images-while-converting-word-to-markdown-complete/)
 Lär dig spara bilder från Word när du konverterar till Markdown med en komplett C#‑guide.
 
 Lär dig konvertera DOCX-filer till Markdown i C# med en detaljerad steg‑för‑steg‑guide.
@@ -161,12 +157,10 @@ Lär dig spara Word som Markdown och exportera matematiska ekvationer med Aspose
 ### [Skapa mapp C# – Konvertera Word till Markdown och extrahera bilder](./create-folder-c-convert-word-to-markdown-extract-images/)
 Lär dig skapa en mapp i C#, konvertera Word-dokument till Markdown och extrahera bilder med Aspose.Words för .NET.
 
-### [Hur man sparar Markdown från Word med bilder – Fullständig C#-guide](./how-to-save-markdown-from-word-with-images-complete-c-guide/)
 Lär dig spara Markdown från Word med bilder, inklusive bildhantering, i en komplett C#-guide.
 
 Lär dig spara Word-dokument som Markdown med en komplett C#-guide som använder Aspose.Words.
 
-### [Spara Word som Markdown – Fullständig guide för att konvertera DOCX och extrahera bilder](./save-word-as-markdown-complete-guide-to-convert-docx-and-ext/)
 Lär dig spara DOCX som Markdown och extrahera bilder med en komplett C#‑guide.
 
 Lär dig konvertera ekvationer från Word-dokument till Markdown med en komplett C#‑guide.
@@ -201,13 +195,11 @@ Lär dig konvertera Word-dokument till Markdown med en komplett C#‑guide.
 
 ### [Konvertera DOCX till Markdown i C# – Fullständig guide](./convert-docx-to-markdown-in-c-complete-guide/)
 Lär dig konvertera DOCX-filer till Markdown med en komplett C#‑guide.
-### [Hur man sparar Markdown från Word – Komplett guide för att extrahera bilder och konvertera DOCX](./how-to-save-markdown-from-word-complete-guide-to-extract-ima/)
 Lär dig steg‑för‑steg hur du sparar Word‑dokument som Markdown och extraherar bilder med en komplett guide.
 
 Lär dig konvertera DOCX-filer till Markdown med en komplett guide för export av Word-dokument.
 ### [Markdown‑bild relativ sökväg – Konvertera Word till Markdown](./markdown-image-relative-path-convert-word-to-markdown/)
 Lär dig hur du använder relativa bildsökvägar när du konverterar Word-dokument till Markdown med Aspose.Words för .NET.
-### [Spara bilder – Konvertera DOCX till Markdown med Aspose.Words](./how-to-save-images-convert-docx-to-markdown-with-aspose-word/)
 Lär dig spara bilder när du konverterar DOCX till Markdown med Aspose.Words för .NET.
 Lär dig exportera LaTeX från Word och konvertera DOCX-filer till Markdown med en komplett guide i C#.
 
@@ -240,7 +232,6 @@ Lär dig spara bilder från Word när du konverterar till Markdown med en komple
 Lär dig hur du extraherar bilder från DOCX när du konverterar till Markdown med Aspose.Words för .NET.
 
 
-### [Spara Word som Markdown med anpassad bildmapp – Fullständig guide](./save-word-as-markdown-with-custom-image-folder-full-guide/)
 Lär dig spara Word som Markdown med en anpassad bildmapp i en komplett guide.
 ### [Spara dokument som Markdown med C# – Fullständig guide](./save-document-as-markdown-with-c-full-guide/)
 Lär dig spara dokument som Markdown med en komplett C#‑guide.
@@ -254,7 +245,6 @@ Lär dig hur du automatiskt laddar upp bilder till molnlagring under konverterin
 Lär dig exportera tabeller till HTML när du sparar Word-dokument som Markdown med Aspose.Words för .NET.
 ### [Spara markdown som docx i C# – steg‑för‑steg‑guide](./save-markdown-as-docx-in-c-step-by-step-guide/)
 
-### [Ladda upp bilder till CDN i DOCX till Markdown‑konvertering – Komplett guide](./upload-images-to-cdn-in-docx-to-markdown-conversion-complete/)
 Lär dig hur du laddar upp bilder till ett CDN under konvertering av DOCX till Markdown med Aspose.Words för .NET.
 
 ### [Aspose docx till markdown – Fullständig guide för konvertering och bildextraktion](./aspose-docx-to-markdown-complete-guide-to-convert-and-extrac/)

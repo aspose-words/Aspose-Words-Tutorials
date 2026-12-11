@@ -28,6 +28,9 @@ Aspose.Words for Java を使用した画像と図形の操作方法を、ステ�
 
 ## 利用可能なチュートリアル
 
+### [Add rectangle shape and group shapes in Java](./add-rectangle-shape-and-group-shapes-in-java/)
+
+
 ### [How to create blank Word document and group multiple shapes](./how-to-create-blank-word-document-and-group-multiple-shapes/)
 
 
@@ -146,6 +149,23 @@ Aspose.Words for Java を使用して、円グラフを文書に挿入し、ス�
 
 ### [JavaでWord文書を作成 – シェイプを非表示にして塗りつぶし色を設定](./create-word-document-java-hide-shape-and-set-fill-color/)
 JavaでWord文書にシェイプを非表示にし、塗りつぶし色を設定する方法を学びます。
+
+### [JavaでWord文書を作成 – シェイプを非表示にして塗りつぶし色を設定](./create-word-document-java-hide-shape-and-set-fill-color/)
+JavaでWord文書にシェイプを非表示にし、塗りつぶし色を設定する方法を学びます。
+
+### [Javaでグループ化シェイプを使用して空白のWord文書を作成](./create-blank-word-document-with-grouped-shapes-in-java/)
+Javaで複数のシェイプをグループ化し、空白のWord文書に挿入する方法を学びます。
+
+### [Aspose.Words ActiveX チュートリアル – JavaでCommandButtonを挿入する](./aspose-words-activex-tutorial-insert-a-commandbutton-with-ja/)
+JavaでActiveXのCommandButtonを文書に挿入する方法を学びます。
+### [グループ化された図形を使用して空白の Word 文書を作成する方法](./how-to-create-blank-word-document-with-grouped-shapes/)
+グループ化された図形を含む空の Word 文書を作成し、レイアウトを簡単に管理する手順を解説します。
+
+### [空白のWord文書を作成し、矩形シェイプを追加する](./create-a-blank-word-document-and-add-a-rectangle-shape/)
+
+### [Javaでプログラム的にWord文書を作成し、シェイプを追加する](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Aspose.Words for Java を使用して Word 文書にシェイプを追加する方法](./how-to-add-shape-to-word-documents-with-aspose-words-for-jav/)
 
 ### [Word でシェイプをグループ化し、プログラムでサイズを設定する方法](./how-to-group-shapes-in-word-and-set-their-dimensions-program/)
 プログラムでシェイプをグループ化し、幅と高さを設定する手順を解説します。

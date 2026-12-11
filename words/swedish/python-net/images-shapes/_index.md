@@ -40,7 +40,6 @@ Lär dig hur du lägger till skugga på former i Word-dokument med Aspose.Words 
 ### [Hur man lägger till skugga i C# – Komplett programmeringsguide](./how-to-add-shadow-in-c-complete-programming-guide/)
 Lär dig steg för steg hur du applicerar skuggor på objekt i C# med Aspose.Words.
 
-### [Lägg till rektangel i PDF med Aspose.Words – Steg‑för‑steg‑guide](./add-rectangle-to-pdf-with-aspose-words-step-by-step-guide/)
 Lär dig hur du lägger till en rektangel i PDF-dokument med Aspose.Words i en detaljerad steg‑för‑steg‑guide.
 ### [Skapa rektangelform i Python – Fullständig guide för att lägga till skuggor och spara som PDF](./create-rectangle-shape-in-python-full-guide-to-adding-shadow/)
 Lär dig hur du skapar en rektangel, applicerar skugga och sparar dokumentet som PDF med Aspose.Words för Python.
@@ -86,8 +85,11 @@ Lär dig hur du skapar ett tomt Word-dokument och lägger till skugga på en for
 ### [Skapa tomt Word-dokument och lägg till skugga på form – Fullständig handledning](./create-blank-word-document-and-add-shadow-to-shape-full-tuto/)
 Lär dig hur du skapar ett tomt Word-dokument och lägger till skugga på en form med Aspose.Words.
 
-### [Hur man skapar dokument med en rektangelform och skugga i Python](./how-to-create-document-with-a-rectangle-shape-and-shadow-in/)
+### [Hur du skapar dokument med en rektangelform och skugga i Python](./how-to-create-document-with-a-rectangle-shape-and-shadow-in/)
 Lär dig att skapa ett Word-dokument med en rektangel och skuggeffekt med Aspose.Words för Python.
+
+### [Aspose.Words-exempel på skuggeffekt för form i Python](./aspose-words-shape-shadow-example-in-python/)
+Lär dig hur du applicerar skuggeffekt på en form i ett Word-dokument med Python och Aspose.Words.
 
 ## Ytterligare resurser
 

@@ -1,0 +1,7 @@
+Title: How to work with custom shapes word in C#
+Slug: how-to-work-with-custom-shapes-word-in-c
+Category: images-shapes
+ProcessedDate: 2026-12-02T03:15:48.378031
+SourceRepo: AI Search API
+Keywords: custom shapes word, how to group shapes, insert rectangle shape, group multiple shapes, hide word shape
+PRNumber: 1257

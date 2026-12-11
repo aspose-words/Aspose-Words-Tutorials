@@ -42,7 +42,6 @@ Si desea convertir documentos de Word a PDF para distribuirlos en línea, archiv
 | [Compresión de imágenes en un documento PDF](./image-compression/) Aprenda a comprimir imágenes en documentos PDF con Aspose.Words para .NET. Siga esta guía para optimizar el tamaño y la calidad de los archivos. |
 | [Interpolar imágenes en un documento PDF](./interpolate-images/) Aprenda a interpolar imágenes en un documento PDF con Aspose.Words para .NET con nuestra guía paso a paso. Mejore fácilmente la calidad de imagen de su PDF. |
 | [Guardar docx como pdf con Aspose.Words – Guía completa en C#](./save-docx-as-pdf-with-aspose-words-complete-c-guide/) | Guía paso a paso para guardar documentos DOCX como PDF usando Aspose.Words en C#. |
-| [Crear PDF accesible desde Word con C# – Guía paso a paso](./create-accessible-pdf-from-word-with-c-step-by-step-guide/) | Aprenda a crear PDFs accesibles desde documentos Word usando Aspose.Words para .NET y C# con esta guía paso a paso. |
 | [Exportar la estructura de un documento de Word a un documento PDF](./export-document-structure/) Exporte la estructura de un documento de Word a PDF con Aspose.Words para .NET. Siga la guía paso a paso para conservar el diseño del documento y mejorar la navegación en PDF.
 | [Compresión de imágenes en un documento PDF](./image-compression/) Aprenda a comprimir imágenes en documentos PDF con Aspose.Words para .NET. Siga esta guía para optimizar el tamaño y la calidad de los archivos.
 | [Interpolar imágenes en un documento PDF](./interpolate-images/) Aprenda a interpolar imágenes en un documento PDF con Aspose.Words para .NET con nuestra guía paso a paso. Mejore fácilmente la calidad de imagen de su PDF.
@@ -67,7 +66,6 @@ Si desea convertir documentos de Word a PDF para distribuirlos en línea, archiv
 | [Interpolar imágenes en un documento PDF](./interpolate-images/) | Aprenda a interpolar imágenes en un documento PDF con Aspose.Words para .NET con nuestra guía paso a paso. Mejore fácilmente la calidad de imagen de su PDF. |
 | [Crear PDF accesible desde Word – Guía completa](./create-accessible-pdf-from-word-complete-guide/) | Aprenda a crear PDFs accesibles desde documentos Word usando Aspose.Words para .NET siguiendo esta guía completa paso a paso. |
 | [Crear PDF accesible – Guía paso a paso para cumplimiento PDF/UA](./create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/) | Guía paso a paso para crear PDFs accesibles cumpliendo con PDF/UA usando Aspose.Words para .NET. |
-| [Crear PDF accesible desde Word en C# – Guía completa](./create-accessible-pdf-from-word-in-c-complete-guide/) | Aprenda a generar PDFs accesibles desde documentos Word en C# con Aspose.Words para .NET siguiendo esta guía paso a paso. |
 | [Guardar docx como pdf con exportación de formas – Guía completa](./save-docx-as-pdf-with-shape-export-complete-guide/) | Aprenda a guardar documentos DOCX como PDF exportando formas con Aspose.Words para .NET en esta guía paso a paso. |
 | [Guardar documento como PDF con Aspose.Words – Guía completa en C#](./save-document-as-pdf-with-aspose-words-complete-c-guide/) | Aprenda a guardar documentos como PDF usando Aspose.Words en C# con esta guía completa paso a paso. |
 | [Crear PDF accesible – Guía paso a paso para desarrolladores](./create-accessible-pdf-step-by-step-guide-for-developers/) | Aprenda a crear PDFs accesibles con Aspose.Words para .NET siguiendo esta guía paso a paso. |
@@ -91,7 +89,6 @@ Si desea convertir documentos de Word a PDF para distribuirlos en línea, archiv
 | [Crear PDF accesible desde Word – Guía completa de programación](./create-accessible-pdf-from-word-complete-programming-guide/) | Aprenda a crear PDFs accesibles desde Word con Aspose.Words para .NET siguiendo una guía completa de programación paso a paso. |
 | [Crear archivo PDF/UA compatible desde Word – Guía completa de exportación](./create-pdf-ua-compliant-file-from-word-full-export-guide/) | Aprenda a generar archivos PDF/UA totalmente compatibles desde documentos Word con Aspose.Words para .NET en esta guía completa. |
 | [Guardar documento como PDF en C# – Exportar formas incrustadas](./save-document-as-pdf-in-c-export-inline-shapes/) | Aprenda a exportar formas incrustadas al guardar un documento Word como PDF usando Aspose.Words para .NET en C#. |
-| [Cómo establecer RenderChoiceFormFieldBorder en false al convertir Word a PDF](./how-to-set-renderchoiceformfieldborder-false-when-converting/) | Aprenda a desactivar RenderChoiceFormFieldBorder al convertir documentos Word a PDF con Aspose.Words para .NET. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

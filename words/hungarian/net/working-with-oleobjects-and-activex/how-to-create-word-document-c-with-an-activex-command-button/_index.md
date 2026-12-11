@@ -197,7 +197,6 @@ Kezdj el kísérletezni: cseréld le a feliratot, állítsd be a pozíciót, vag
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan adjunk hozzá egy parancsgombot programozottan egy Word dokumentumban](/words/english/net/working-with-oleobjects-and-activex/how-to-add-a-command-button-programmatically-in-a-word-docum/)
 - [Hogyan adjunk hozzá ActiveX gombot egy Word dokumentumban az Aspose.Words segítségével](/words/english/net/working-with-oleobjects-and-activex/how-to-add-activex-button-in-a-word-document-with-aspose-wor/)
 - [Word dokumentum létrehozása ActiveX gombbal – C# útmutató](/words/english/net/working-with-oleobjects-and-activex/create-word-document-with-activex-button-c-guide/)
 

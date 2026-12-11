@@ -174,6 +174,9 @@ Aprenda a insertar una imagen oculta en un documento Word mediante Aspose.Words 
 
 ### [How to create rectangle shape and group shapes in Word using C#](./how-to-create-rectangle-shape-and-group-shapes-in-word-using/)
 
+### [Agregar forma rectangular y agrupar formas en Java](./add-rectangle-shape-and-group-shapes-in-java/)
+
+### [Cómo agregar una forma a documentos Word con Aspose.Words para Java](./how-to-add-shape-to-word-documents-with-aspose-words-for-jav/)
 ### [Cómo agrupar formas en Word y establecer sus dimensiones programáticamente](./how-to-group-shapes-in-word-and-set-their-dimensions-program/)
 
 ## Recursos adicionales

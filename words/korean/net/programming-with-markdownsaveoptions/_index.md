@@ -24,8 +24,6 @@
 | [표 내용 정렬을 사용하여 마크다운으로 내보내기](./export-into-markdown-with-table-content-alignment/) | Aspose.Words for .NET을 사용하여 정렬된 표가 있는 Word 문서를 Markdown으로 내보내는 방법을 알아보세요. 완벽한 Markdown 표를 만드는 단계별 가이드를 따라해 보세요. |
 | [이미지 폴더 설정](./set-images-folder/) | Aspose.Words for .NET을 사용하여 Word 문서를 적절한 표 정렬을 통해 Markdown으로 변환하세요. 완벽한 결과를 얻으려면 자세한 가이드를 따르세요. |
 | [Word를 Markdown으로 변환하기 위한 Assets 폴더 만들기](./create-assets-folder-for-convert-word-to-markdown/) | Aspose.Words for .NET을 사용하여 Word 문서를 Markdown으로 변환할 때 필요한 assets 폴더를 생성하고 구성하는 방법을 단계별로 안내합니다. |
-| [사용자 지정 이미지 폴더로 Word를 Markdown으로 저장 – 전체 가이드](./save-word-as-markdown-with-custom-image-folder-full-guide/) | Aspose.Words for .NET을 사용하여 사용자 지정 이미지 폴더를 설정하고 Word 문서를 Markdown으로 저장하는 전체 가이드 |
-| [Word를 Markdown으로 저장 – DOCX 변환 및 이미지 추출 전체 가이드](./save-word-as-markdown-complete-guide-to-convert-docx-and-ext/) | Aspose.Words for .NET을 사용하여 Word 문서를 Markdown으로 변환하고 이미지 추출까지 포함하는 전체 가이드 |
 | [docx를 markdown으로 변환 – 단계별 C# 가이드](./convert-docx-to-markdown-step-by-step-c-guide/) | Aspose.Words for .NET을 사용하여 docx 파일을 markdown으로 변환하는 단계별 C# 가이드 |
 | [C#로 docx를 markdown으로 변환 – 전체 가이드](./convert-docx-to-markdown-with-c-complete-guide/) | Aspose.Words for .NET을 사용하여 C#로 docx 파일을 markdown으로 변환하는 전체 단계별 가이드 |
 | [C#에서 Word를 Markdown으로 변환 – 수식을 LaTeX로 내보내기](./convert-word-to-markdown-in-c-export-equations-as-latex/) | Aspose.Words for .NET을 사용하여 C#에서 Word 문서의 수식을 LaTeX 형식으로 내보내며 Markdown으로 변환하는 방법을 단계별로 안내합니다. |
@@ -42,19 +40,13 @@
 | [Word에서 Markdown 내보내기 – 전체 C# 가이드](./how-to-export-markdown-from-word-complete-c-guide/) | Aspose.Words for .NET을 사용하여 Word 문서를 Markdown으로 내보내는 전체 C# 가이드 |
 | [docx를 markdown으로 내보내기 – 전체 C# 가이드](./export-docx-to-markdown-in-c-complete-guide/) | Aspose.Words for .NET을 사용하여 docx 파일을 markdown으로 변환하는 전체 C# 단계별 가이드 |
 | [Word를 Markdown으로 변환 – 이미지 추출 포함 전체 C# 가이드](./convert-word-to-markdown-in-c-full-guide-with-image-extracti/) | Aspose.Words for .NET을 사용하여 이미지 추출과 함께 Word 문서를 Markdown으로 변환하는 전체 C# 가이드 |
-| [DOCX를 Markdown으로 변환할 때 이미지 이름 바꾸기](./how-to-rename-images-when-converting-docx-to-markdown/) | Aspose.Words for .NET을 사용하여 DOCX를 Markdown으로 변환하면서 이미지 파일 이름을 원하는 대로 바꾸는 방법을 단계별로 안내합니다. |
-| [DOCX를 Markdown으로 변환 시 이미지 CDN에 업로드 – 전체 가이드](./upload-images-to-cdn-in-docx-to-markdown-conversion-complete/) | Aspose.Words for .NET을 사용하여 DOCX를 Markdown으로 변환하면서 이미지를 CDN에 업로드하는 전체 단계별 가이드 |
 | [Word 이미지 저장 – Aspose로 Word를 Markdown으로 변환](./save-word-images-convert-word-to-markdown-with-aspose/) | Aspose.Words for .NET을 사용하여 Word 문서의 이미지를 추출하고 Markdown으로 변환하는 방법을 단계별로 안내합니다. |
 | [docx를 markdown으로 저장 및 이미지 추출 – C# 가이드](./save-docx-as-markdown-extract-images-c-guide/) | Aspose.Words for .NET을 사용해 docx 파일을 markdown으로 변환하고 이미지 추출까지 수행하는 단계별 C# 가이드 |
 | [DOCX를 Markdown으로 변환 – Aspose.Words를 사용한 전체 가이드](./convert-docx-to-markdown-complete-guide-using-aspose-words/) | Aspose.Words for .NET을 활용하여 DOCX 파일을 Markdown으로 변환하는 전체 단계별 가이드 |
-| [C#에서 콜백 사용 방법 – DOCX를 Markdown으로 변환](./how-to-use-callback-in-c-convert-docx-to-markdown/) | Aspose.Words for .NET을 사용하여 콜백을 활용해 DOCX 파일을 Markdown으로 변환하는 방법을 단계별로 안내합니다. |
 | [이미지를 포함한 Word를 Markdown으로 저장 – C# 단계별 가이드](./save-word-as-markdown-with-images-c-step-by-step-guide/) | Aspose.Words for .NET을 사용하여 이미지를 포함한 Word 문서를 Markdown으로 변환하는 단계별 가이드 |
 | [줄 바꿈 보존: DOCX를 Markdown으로 변환](./preserve-line-breaks-convert-docx-to-markdown/) | Aspose.Words for .NET을 사용하여 DOCX 파일의 줄 바꿈을 유지하면서 Markdown으로 변환하는 방법을 단계별로 안내합니다. |
 | [docx를 markdown으로 변환하는 동안 파일 확장자 결정 – 전체 C# 가이드](./determine-file-extension-while-converting-docx-to-markdown-c/) | Aspose.Words for .NET을 사용하여 DOCX를 Markdown으로 변환할 때 파일 확장자를 자동으로 결정하는 방법을 단계별로 안내합니다. |
-| [Word를 Markdown으로 변환하면서 이미지 저장 – 전체 C# 가이드](./save-word-images-while-converting-word-to-markdown-complete/) | Aspose.Words for .NET을 사용하여 Word 문서를 Markdown으로 변환하면서 이미지 파일을 추출하고 저장하는 전체 C# 가이드 |
-| [이미지가 포함된 DOCX에서 Markdown 내보내기 – 전체 가이드](./how-to-export-markdown-from-docx-with-images-complete-guide/) | Aspose.Words for .NET을 사용하여 이미지가 포함된 DOCX 파일을 Markdown으로 내보내는 전체 가이드 |
 | [폴더 생성 C# – Word를 Markdown으로 변환 및 이미지 추출](./create-folder-c-convert-word-to-markdown-extract-images/) | Aspose.Words for .NET을 사용하여 C#에서 폴더를 생성하고 Word 문서를 Markdown으로 변환하며 이미지를 추출하는 방법을 단계별로 안내합니다. |
-| [Word에서 이미지와 함께 Markdown 저장 – 전체 C# 가이드](./how-to-save-markdown-from-word-with-images-complete-c-guide/) | Aspose.Words for .NET을 사용하여 이미지와 함께 Word 문서를 Markdown으로 저장하는 전체 C# 가이드 |
 | [Aspose를 사용하여 Word에서 Markdown 만들기 — 단계별 가이드](./create-markdown-from-word-with-aspose-step-by-step-guide/) | Aspose.Words for .NET을 활용해 Word 문서를 Markdown으로 변환하는 단계별 C# 가이드 |
 | [사용자 정의 이미지 폴더 – Aspose.Words를 사용하여 Word를 Markdown으로 변환](./custom-image-folder-convert-word-to-markdown-with-aspose-wor/) | Aspose.Words를 사용해 사용자 정의 이미지 폴더를 설정하고 Word를 Markdown으로 변환하는 방법을 안내합니다. |
 | [Aspose.Words를 사용하여 Word를 Markdown으로 저장 – 전체 C# 가이드](./save-word-as-markdown-with-aspose-words-full-c-guide/) | Aspose.Words for .NET을 활용해 Word 문서를 Markdown으로 저장하는 전체 C# 가이드 |
@@ -62,9 +54,7 @@
 | [Word를 Markdown으로 저장 – 전체 C# 가이드](./save-word-as-markdown-complete-c-guide/) | Aspose.Words for .NET을 사용하여 Word 문서를 Markdown 형식으로 저장하는 전체 C# 가이드를 제공합니다. |
 | [Aspose.Words로 자산 폴더를 만들고 DOCX를 Markdown으로 변환하기](./create-assets-folder-and-convert-docx-to-markdown-with-aspos/) | Aspose.Words를 사용하여 자산 폴더를 생성하고 DOCX 파일을 Markdown 형식으로 변환하는 방법을 단계별로 안내합니다. |
 | [C#에서 DOCX를 Markdown으로 변환 – 전체 가이드](./convert-docx-to-markdown-in-c-complete-guide/) | Aspose.Words for .NET을 사용하여 DOCX 파일을 C#에서 Markdown으로 변환하는 전체 단계별 가이드 |
-| [Word에서 Markdown 저장하기 – 이미지 추출 및 DOCX 변환 전체 가이드](./how-to-save-markdown-from-word-complete-guide-to-extract-ima/) | Aspose.Words for .NET을 사용하여 Word 문서를 Markdown으로 저장하면서 이미지 추출 및 DOCX 변환 과정을 단계별로 안내합니다. |
 | [마크다운 이미지 상대 경로 – Word를 Markdown으로 변환](./markdown-image-relative-path-convert-word-to-markdown/) | Aspose.Words for .NET을 사용하여 Word 문서의 이미지를 상대 경로로 지정해 Markdown으로 변환하는 방법을 단계별로 안내합니다. |
-| [이미지 저장 – Aspose.Words로 DOCX를 Markdown으로 변환](./how-to-save-images-convert-docx-to-markdown-with-aspose-word/) | Aspose.Words for .NET을 사용하여 DOCX 문서의 이미지를 추출하고 Markdown으로 변환하는 방법을 단계별로 안내합니다. |
 | [Aspose.Words를 사용한 Word를 Markdown으로 저장 – 전체 가이드](./save-word-as-markdown-complete-guide-with-aspose-words/) | Aspose.Words for .NET을 활용하여 Word 문서를 Markdown 형식으로 저장하는 전체 단계별 가이드. |
 | [Aspose.Words를 사용하여 DOCX를 Markdown으로 저장 – 전체 단계별 가이드](./save-docx-as-markdown-with-aspose-words-full-step-by-step-gu/) | Aspose.Words for .NET을 사용해 DOCX 파일을 Markdown 형식으로 저장하는 전체 단계별 C# 가이드 |
 | [docx를 markdown으로 변환하고 이미지 저장하기](./convert-docx-to-markdown-save-images-from-docx/) | Aspose.Words for .NET을 사용하여 docx 파일을 markdown으로 변환하고 포함된 이미지를 추출하여 저장하는 방법을 단계별로 안내합니다. |

@@ -40,7 +40,6 @@ Apprenez à ajouter des ombres aux formes dans vos documents Python avec Aspose.
 ### [Comment ajouter une ombre en C# – Guide complet de programmation](./how-to-add-shadow-in-c-complete-programming-guide/)
 Apprenez à ajouter des ombres aux objets dans vos documents C# avec Aspose.Words.
 
-### [Ajouter un rectangle à un PDF avec Aspose.Words – Guide étape par étape](./add-rectangle-to-pdf-with-aspose-words-step-by-step-guide/)
 Apprenez à insérer et configurer un rectangle dans un PDF à l'aide d'Aspose.Words avec un guide détaillé pas à pas.
 ### [Créer une forme rectangulaire en Python – Guide complet pour ajouter des ombres et enregistrer en PDF](./create-rectangle-shape-in-python-full-guide-to-adding-shadow/)
 Apprenez à créer une forme rectangulaire, ajouter des ombres et enregistrer le document au format PDF avec Aspose.Words pour Python.
@@ -89,6 +88,9 @@ Apprenez à créer un document Word vierge et à appliquer une ombre à une form
 
 ### [Comment créer un document avec une forme rectangulaire et une ombre en Python](./how-to-create-document-with-a-rectangle-shape-and-shadow-in/)
 Apprenez à créer un document Word contenant une forme rectangulaire avec ombre en utilisant Aspose.Words pour Python.
+
+### [Exemple d'ombre de forme Aspose.Words en Python](./aspose-words-shape-shadow-example-in-python/)
+Apprenez à appliquer une ombre à une forme avec Aspose.Words pour Python.
 
 ## Ressources supplémentaires
 

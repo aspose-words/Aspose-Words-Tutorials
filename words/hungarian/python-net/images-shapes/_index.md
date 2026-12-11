@@ -40,7 +40,6 @@ Ismerd meg, hogyan alkalmazhatsz árnyékhatást C#-ban az Aspose.Words segíts�
 ### [Hogyan hozzunk létre dokumentumot téglalap alakzattal és árnyékkal Pythonban](./how-to-create-document-with-a-rectangle-shape-and-shadow-in/)
 Tanuld meg, hogyan hozhatsz létre Word dokumentumot téglalap alakzattal és árnyékkal Python és Aspose.Words segítségével.
 
-### [Téglalap hozzáadása PDF-hez az Aspose.Words segítségével – Lépésről lépésre útmutató](./add-rectangle-to-pdf-with-aspose-words-step-by-step-guide/)
 Tanuld meg, hogyan adhatsz hozzá téglalapot PDF dokumentumokhoz az Aspose.Words használatával, részletes lépésről lépésre útmutatóval.
 ### [Téglalap alakzat létrehozása Pythonban – Teljes útmutató az árnyékok hozzáadásához és PDF-be mentéshez](./create-rectangle-shape-in-python-full-guide-to-adding-shadow/)
 Tanuld meg, hogyan hozhatsz létre téglalap alakzatot, adj hozzá árnyékot, és mentsd PDF formátumban az Aspose.Words for Python segítségével.
@@ -87,6 +86,8 @@ Tanuld meg, hogyan hozz létre üres Word dokumentumot, és adj árnyékot az al
 
 ### [Üres Word dokumentum létrehozása és árnyék hozzáadása alakzathoz – Teljes útmutató](./create-blank-word-document-and-add-shadow-to-shape-full-tuto/)
 Tanuld meg, hogyan hozz létre üres Word dokumentumot, és adj árnyékot az alakzatokhoz a Python‑net és az Aspose.Words segítségével.
+
+### [Aspose.Words alakzat árnyék példája Pythonban](./aspose-words-shape-shadow-example-in-python/)
 
 ## További források
 

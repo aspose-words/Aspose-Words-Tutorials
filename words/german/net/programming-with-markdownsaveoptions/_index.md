@@ -69,7 +69,6 @@ Erfahren Sie, wie Sie DOCX‑Dateien in Markdown speichern – vollständige Sch
 Erfahren Sie, wie Sie DOCX‑Dateien vollständig in Markdown exportieren – Schritt‑für‑Schritt‑Anleitung in C#.
 Erfahren Sie, wie Sie LaTeX aus Word exportieren und DOCX‑Dateien mit Aspose in Markdown konvertieren.
 
-### [Word als Markdown speichern – Vollständige Anleitung zum Konvertieren von DOCX und Extrahieren von Bildern](./save-word-as-markdown-complete-guide-to-convert-docx-and-ext/)
 Erfahren Sie, wie Sie Word‑Dokumente als Markdown speichern und dabei Bilder extrahieren – komplette Schritt‑für‑Schritt‑Anleitung.
 
 Erfahren Sie, wie Sie Word-Dokumente in Markdown konvertieren und Bilder als Base64 einbetten.
@@ -82,13 +81,11 @@ Erfahren Sie, wie Sie Word‑Dokumente vollständig als Markdown speichern – S
 
 Erfahren Sie, wie Sie DOCX‑Dateien mit LaTeX‑Inhalten in Markdown und TXT exportieren.
 
-### [Wie man Bilder beim Konvertieren von DOCX zu Markdown umbenennt](./how-to-rename-images-when-converting-docx-to-markdown/)
 Erfahren Sie, wie Sie Bilder beim Export von DOCX nach Markdown umbenennen, um klare Dateinamen zu erhalten.
 
 ### [Word‑Bilder speichern – Word in Markdown konvertieren mit Aspose](./save-word-images-convert-word-to-markdown-with-aspose/)
 Erfahren Sie, wie Sie Bilder aus Word‑Dokumenten extrahieren und beim Konvertieren nach Markdown mit Aspose beibehalten.
 
-### [Wie man Bilder speichert – DOCX zu Markdown mit Aspose.Words konvertieren](./how-to-save-images-convert-docx-to-markdown-with-aspose-word/)
 Erfahren Sie, wie Sie Bilder aus DOCX extrahieren und beim Konvertieren nach Markdown mit Aspose.Words speichern.
 
 ### [Word in Markdown konvertieren – Vollständige C#‑Anleitung mit Bildextraktion](./convert-word-to-markdown-in-c-full-guide-with-image-extracti/)
@@ -100,7 +97,6 @@ Erfahren Sie, wie Sie Word‑Dateien in Markdown konvertieren und dabei Bilder e
 Erfahren Sie, wie Sie einen benutzerdefinierten Bildordner festlegen, um Bilder beim Export nach Markdown zu verwalten.
 ### [DOCX zu Markdown konvertieren und Bilder aus DOCX speichern](./convert-docx-to-markdown-save-images-from-docx/)
 Erfahren Sie, wie Sie DOCX‑Dateien in Markdown konvertieren und dabei Bilder extrahieren und speichern.
-### [Bilder in CDN hochladen bei DOCX‑zu‑Markdown‑Konvertierung – Vollständige Anleitung](./upload-images-to-cdn-in-docx-to-markdown-conversion-complete/)
 Erfahren Sie, wie Sie Bilder während der DOCX‑zu‑Markdown‑Konvertierung automatisch in ein CDN hochladen.
 Erfahren Sie, wie Sie DOCX‑Dateien in Markdown konvertieren und dabei Gleichungen exportieren – komplette Schritt‑für‑Schritt‑Anleitung in C#.
 
@@ -122,7 +118,6 @@ Erfahren Sie, wie Sie Markdown-Dateien in DOCX konvertieren – vollständige Sc
 ### [DOCX in Markdown konvertieren – Vollständige Anleitung mit Aspose.Words](./convert-docx-to-markdown-complete-guide-using-aspose-words/)
 Erfahren Sie, wie Sie DOCX‑Dateien vollständig in Markdown konvertieren – Schritt‑für‑Schritt‑Anleitung mit Aspose.Words.
 
-### [Wie man Callback in C# verwendet – DOCX in Markdown konvertieren](./how-to-use-callback-in-c-convert-docx-to-markdown/)
 Erfahren Sie, wie Sie Callback‑Funktionen in C# nutzen, um DOCX‑Dateien in Markdown zu konvertieren.
 
 Speichern Sie DOCX-Dateien als TXT und konvertieren Sie sie anschließend in Markdown – Schritt‑für‑Schritt‑Anleitung in C#.
@@ -154,12 +149,10 @@ Erfahren Sie, wie Sie mit Aspose DOCX‑Dateien in Markdown konvertieren und dab
 ### [Word in Markdown konvertieren – Bilder extrahieren in C#](./convert-word-to-markdown-extract-images-in-c/)
 Erfahren Sie, wie Sie Bilder aus Word‑Dokumenten extrahieren und beim Konvertieren nach Markdown in C# beibehalten.
 
-### [Word-Bilder beim Konvertieren von Word zu Markdown speichern – Vollständige C#‑Anleitung](./save-word-images-while-converting-word-to-markdown-complete/)
 Erfahren Sie, wie Sie Bilder aus Word‑Dokumenten extrahieren und beim Konvertieren in Markdown beibehalten – komplette C#‑Anleitung.
 
 Erfahren Sie, wie Sie DOCX‑Dateien in Markdown konvertieren – detaillierte Schritt‑für‑Schritt‑Anleitung in C#.
 
-### [Wie man Markdown aus DOCX mit Bildern exportiert – Vollständige Anleitung](./how-to-export-markdown-from-docx-with-images-complete-guide/)
 Erfahren Sie, wie Sie DOCX‑Dateien mit Bildern in Markdown exportieren – komplette Schritt‑für‑Schritt‑Anleitung in C#.
 
 Erfahren Sie, wie Sie DOCX‑Dateien in Markdown exportieren – komplette Schritt‑für‑Schritt‑Anleitung in C#.
@@ -172,7 +165,6 @@ Erfahren Sie, wie Sie Word-Dokumente als Markdown speichern und mathematische Fo
 ### [Ordner erstellen in C# – Word in Markdown konvertieren und Bilder extrahieren](./create-folder-c-convert-word-to-markdown-extract-images/)
 Erfahren Sie, wie Sie mit C# einen Ordner erstellen, ein Word‑Dokument nach Markdown konvertieren und dabei Bilder extrahieren.
 
-### [Wie man Markdown aus Word mit Bildern speichert – Vollständige C#‑Anleitung](./how-to-save-markdown-from-word-with-images-complete-c-guide/)
 Erfahren Sie, wie Sie Markdown aus Word‑Dokumenten mit Bildextraktion speichern – komplette C#‑Anleitung.
 
 Erfahren Sie, wie Sie Word‑Dokumente mit Aspose.Words für .NET vollständig in Markdown speichern – komplette C#‑Anleitung.
@@ -231,7 +223,6 @@ Erfahren Sie, wie Sie Word‑Dokumente in Markdown konvertieren – komplette Sc
 
 ### [DOCX in Markdown konvertieren – Vollständige C#‑Anleitung](./convert-docx-to-markdown-in-c-complete-guide/)
 Erfahren Sie, wie Sie DOCX‑Dateien in Markdown konvertieren – komplette Schritt‑für‑Schritt‑Anleitung in C#.
-### [Wie man Markdown aus Word speichert – Vollständige Anleitung zum Extrahieren von Bildern und Konvertieren von DOCX](./how-to-save-markdown-from-word-complete-guide-to-extract-ima/)
 Erfahren Sie, wie Sie Markdown aus Word speichern, Bilder extrahieren und DOCX konvertieren – komplette Schritt‑für‑Schritt‑Anleitung.
 
 Erfahren Sie, wie Sie DOCX‑Dateien vollständig nach Markdown exportieren – umfassende Schritt‑für‑Schritt‑Anleitung in C#.
@@ -254,7 +245,6 @@ Erfahren Sie, wie Sie Bilder aus DOCX‑Dateien extrahieren und das Dokument in 
 
 Erfahren Sie, wie Sie Word‑Dokumente in Markdown konvertieren und gleichzeitig einen PDF/UA‑Export für barrierefreie PDFs erstellen.
 
-### [Word als Markdown speichern mit benutzerdefiniertem Bildordner – Vollständige Anleitung](./save-word-as-markdown-with-custom-image-folder-full-guide/)
 Erfahren Sie, wie Sie Word-Dokumente mit einem benutzerdefinierten Bildordner in Markdown speichern – vollständige Schritt‑für‑Schritt‑Anleitung.
 ### [Dokument als Markdown speichern mit C# – Vollständige Anleitung](./save-document-as-markdown-with-c-full-guide/)
 Erfahren Sie, wie Sie ein Dokument mit Aspose.Words für .NET vollständig in Markdown konvertieren – komplette C#‑Anleitung.

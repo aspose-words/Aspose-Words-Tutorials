@@ -158,18 +158,18 @@
 Узнайте, как экспортировать содержимое Word в формат markdown с помощью Aspose.Words для Python.
 ### [Как экспортировать markdown из DOCX с помощью Aspose.Words для Python](./how-to-export-markdown-from-a-docx-using-aspose-words-for-py/)
 Узнайте, как экспортировать markdown из DOCX с помощью Aspose.Words для Python.
-### [Сохранить документ как изображение: конвертировать DOCX в PNG в Python](./save-document-as-image-convert-docx-to-png-in-python/)
-Узнайте, как преобразовать файлы DOCX в изображения PNG с помощью Aspose.Words для Python.
+### [Как экспортировать markdown и восстановить повреждённый DOCX с помощью Aspose.Words](./how-to-export-markdown-and-recover-a-corrupted-docx-with-asp/)
+Узнайте, как экспортировать markdown и восстановить повреждённый DOCX с помощью Aspose.Words.
 ### [Как сохранить Word как markdown с поддержкой таблиц, используя Aspose.Words](./how-to-save-word-as-markdown-with-table-support-using-aspose/)
 Узнайте, как сохранять документы Word в формате markdown с поддержкой таблиц, используя Aspose.Words для Python.
 ### [Как конвертировать markdown в docx с помощью Aspose.Words в Python](./how-to-convert-markdown-to-docx-with-aspose-words-in-python/)
 Узнайте, как преобразовать файлы markdown в документы Word (docx) с помощью Aspose.Words для Python.
-### [Как сохранить Word как PDF с Aspose Words – пошаговое руководство](./how-to-save-word-as-pdf-with-aspose-words-step-by-step-guide/)
+### [Как сохранить Word как PDF – пошаговое руководство](./how-to-save-word-as-pdf-with-aspose-words-step-by-step-guide/)
 Узнайте, как с помощью Aspose.Words для Python сохранять документы Word в формате PDF шаг за шагом.
 ### [Конвертировать docx в txt и экспорт уравнений Word в LaTeX](./convert-docx-to-txt-and-export-word-equations-to-latex/)
 Узнайте, как преобразовать файлы docx в txt и экспортировать уравнения Word в формат LaTeX с помощью Aspose.Words для Python.
 ### [Как сохранить Word в markdown и сохранить уравнения с Aspose.Words для Python](./how-to-save-word-as-markdown-and-preserve-equations-with-asp/)
-Узнайте, как сохранять документы Word в markdown, сохраняя при этом уравнения, используя Aspose.Words для Python.
+Узнайте, как сохранять документы Word в markdown, сохраняя уравнения, используя Aspose.Words для Python.
 ### [Как восстановить файлы docx и конвертировать их в markdown, PDF или txt с помощью Aspose.Words для Python](./how-to-recover-docx-files-and-convert-them-to-markdown-pdf-o/)
 Узнайте, как восстановить поврежённые файлы DOCX и преобразовать их в форматы Markdown, PDF или TXT с помощью Aspose.Words для Python.
 ### [Как сохранить docx как markdown с LaTeX с помощью Aspose.Words](./how-to-save-docx-as-markdown-with-latex-using-aspose-words/)
@@ -186,14 +186,14 @@
 Узнайте, как быстро преобразовать файлы DOCX в PDF в Python, используя библиотеку Aspose.Words.
 ### [Сохранить docx в markdown и экспортировать уравнения в LaTeX](./save-docx-as-markdown-and-export-equations-to-latex/)
 Узнайте, как сохранить документ DOCX в формате Markdown и экспортировать формулы в LaTeX с помощью Aspose.Words для Python.
-### [Как экспортировать математические формулы Office в LaTeX с помощью Python](./how-to-export-office-math-to-latex-in-python/)
+### [Как экспортировать математические формулы Office в LaTeX с Python](./how-to-export-office-math-to-latex-in-python/)
 Узнайте, как с помощью Aspose.Words для Python экспортировать математические формулы из Office в формат LaTeX.
 ### [Как сохранить Word в PDF с помощью Aspose.Words для Python](./how-to-save-word-as-pdf-with-aspose-words-for-python/)
 Узнайте, как быстро и без усилий преобразовать документы Word в PDF с помощью Aspose.Words для Python.
 ### [Как сохранить документ как PDF с пользовательской прямоугольной фигурой в Python](./how-to-save-document-as-pdf-with-a-custom-rectangle-shape-in/)
 Узнайте, как с помощью Aspose.Words для Python сохранить документ PDF, добавив пользовательскую прямоугольную форму.
 ### [Как восстановить повреждённый DOCX и конвертировать его в Markdown, обычный текст и PDF с помощью Aspose.Words](./how-to-recover-corrupted-docx-and-convert-it-to-markdown-pla/)
-Узнайте, как восстановить поврежённый DOCX и преобразовать его в Markdown, обычный текст и PDF с помощью Aspose.Words.
+Узнайте, как восстановить повреждённый DOCX и преобразовать его в Markdown, обычный текст и PDF с помощью Aspose.Words.
 ### [Сохранить docx как markdown — Полное руководство по конвертации Word в Markdown](./save-docx-as-markdown-complete-guide-to-convert-word-to-mark/)
 Узнайте, как с помощью Aspose.Words для Python сохранять файлы DOCX в формате Markdown, включая настройку и обработку контента.
 ### [Сохранить DOCX как PDF с Aspose.Words – Полное пошаговое руководство](./save-docx-as-pdf-with-aspose-words-complete-step-by-step-gui/)
@@ -233,12 +233,14 @@
 
 ### [Создать доступный PDF из Word с помощью Aspose.Words для Python](./create-accessible-pdf-from-word-with-aspose-words-for-python/)
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+### [Как сохранить Markdown из файла DOCX с помощью Aspose.Words для Python](./how-to-save-markdown-from-a-docx-file-using-aspose-words-for/)
 
+### [Как конвертировать docx в txt с помощью Aspose.Words для Python](./how-to-convert-docx-to-txt-using-aspose-words-for-python/)
+
+{{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}
 
 {{< /blocks/products/pf/main-wrap-class >}}
-
 
 {{< blocks/products/products-backtop-button >}}

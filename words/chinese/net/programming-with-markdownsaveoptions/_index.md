@@ -27,13 +27,10 @@
 | [将 docx 转换为 markdown – 步骤详解 C# 指南](./convert-docx-to-markdown-step-by-step-c-guide/) 使用 Aspose.Words for .NET 将 docx 文档转换为 Markdown，提供完整示例和分步指南。|
 | [将 Word 转换为 Markdown – 提取图像（C#）](./convert-word-to-markdown-extract-images-in-c/) 使用 Aspose.Words for .NET 将 Word 文档转换为 Markdown 并提取图像，提供完整示例和步骤指南。|
 | [如何在 Markdown 中嵌入来自 DOCX 的图像](./how-to-embed-images-in-markdown-from-docx/) 使用 Aspose.Words for .NET 将 DOCX 文档中的图像嵌入到生成的 Markdown 中，提供完整示例和步骤指南。|
-### [将 Word 保存为 Markdown – 完整 C# 指南（转换 DOCX 并提取图像）](./save-word-as-markdown-complete-guide-to-convert-docx-and-ext/)
 
 ### [使用 Aspose 从 Word 创建 Markdown – 步骤指南](./create-markdown-from-word-with-aspose-step-by-step-guide/)
 
-### [如何从 DOCX 导出带图像的 Markdown – 完整 C# 指南](./how-to-export-markdown-from-docx-with-images-complete-guide/)
 
-| [重命名图像：将 DOCX 转换为 Markdown 时的图像重命名](./how-to-rename-images-when-converting-docx-to-markdown/) 使用 Aspose.Words for .NET 将 DOCX 转换为 Markdown 时，演示如何重命名导出的图像文件，以便更好地组织和引用。|
 | [将 Word 保存为 Markdown（含图像） – C# 步骤指南](./save-word-as-markdown-with-images-c-step-by-step-guide/) 使用 Aspose.Words for .NET 将 Word 文档转换为 Markdown，并提取图像，提供完整的 C# 示例和步骤指南。|
 
 
@@ -52,7 +49,6 @@
 ### [将 docx 保存为 markdown 并提取图像 – C# 指南](./save-docx-as-markdown-extract-images-c-guide/)
 
 使用 Aspose.Words for .NET 将 docx 文档转换为 Markdown，并提取嵌入的图像，提供完整的 C# 示例和步骤指南。
-### [如何将 Word 保存为 markdown – 完整 C# 指南（含图像）](./how-to-save-markdown-from-word-with-images-complete-c-guide/)
 
 使用 Aspose.Words for .NET 将 Word 文档保存为 Markdown，并提取并嵌入图像，提供完整的 C# 示例和详细步骤。
 ### [将 docx 保存为 markdown – 完整 C# 指南（含图像提取）](./save-docx-as-markdown-complete-c-guide-with-image-extraction/)
@@ -125,7 +121,6 @@
 使用 Aspose.Words for .NET 将 Word 文档转换为 Markdown，并提取嵌入的图像，提供完整的 C# 示例和详细步骤指南。
 
 使用 Aspose.Words for .NET 将文档保存为 Markdown，提供完整的 C# 示例和分步指南。
-### [如何在 C# 中使用回调 – 将 DOCX 转换为 Markdown](./how-to-use-callback-in-c-convert-docx-to-markdown/)
 
 使用 Aspose.Words for .NET 在 C# 中通过回调将 DOCX 文档转换为 Markdown，提供完整示例和步骤。
 
@@ -188,7 +183,6 @@
 
 使用 Aspose.Words for .NET 将 Word 文档保存为 Markdown，提供完整的示例和步骤指南。
 
-### [如何从 Word 保存 Markdown – 完整指南（提取图像并转换 DOCX）](./how-to-save-markdown-from-word-complete-guide-to-extract-ima/)
 
 使用 Aspose.Words for .NET 将 Word 文档保存为 Markdown，详细演示提取图像并将 DOCX 转换为 Markdown 的完整步骤。
 
@@ -199,7 +193,6 @@
 
 使用 Aspose.Words for .NET 将 Word 文档转换为 Markdown，并使用相对路径保存图像。
 
-### [如何保存图像 – 使用 Aspose.Words 将 DOCX 转换为 Markdown](./how-to-save-images-convert-docx-to-markdown-with-aspose-word/)
 
 使用 Aspose.Words for .NET 将 DOCX 文档中的图像保存并转换为 Markdown，提供完整的 C# 示例和步骤指南。
 
@@ -256,7 +249,6 @@
 使用 Aspose.Words for .NET 将 Word 文档转换为 Markdown，同时提取并保存嵌入的图像，提供完整的 C# 示例和步骤指南。
 
 使用 Aspose.Words for .NET 将 Word 文档转换为 Markdown，并导出符合 PDF/UA 标准的 PDF，提供完整示例和分步指南。
-### [将 Word 保存为 Markdown 并使用自定义图像文件夹 – 完整指南](./save-word-as-markdown-with-custom-image-folder-full-guide/)
 
 使用 Aspose.Words for .NET 将 Word 文档保存为 Markdown，并自定义图像文件夹，提供完整示例和步骤指南。
 
@@ -279,7 +271,6 @@
 ### [在 C# 中将 Markdown 保存为 docx – 步骤指南](./save-markdown-as-docx-in-c-step-by-step-guide/)
 
 使用 Aspose.Words for .NET 将 Markdown 文档转换并保存为 docx，提供完整的 C# 示例和分步指南。
-### [在 DOCX 转 Markdown 转换中将图像上传到 CDN – 完整指南](./upload-images-to-cdn-in-docx-to-markdown-conversion-complete/)
 
 使用 Aspose.Words for .NET 将 docx 文档转换为 Markdown，并导出其中的方程，提供完整示例和分步指南。
 

@@ -45,7 +45,6 @@ Aprenda a criar um documento Word vazio e aplicar sombra a formas usando Aspose.
 ### [Como adicionar sombra em C# – Guia completo de programação](./how-to-add-shadow-in-c-complete-programming-guide/)
 Aprenda a aplicar sombras a objetos em documentos Word usando Aspose.Words para C# com este guia completo.
 
-### [Adicionar retângulo a PDF com Aspose.Words – Guia passo a passo](./add-rectangle-to-pdf-with-aspose-words-step-by-step-guide/)
 Aprenda a inserir um retângulo em documentos PDF usando Aspose.Words com instruções detalhadas passo a passo.
 ### [Criar forma retangular em Python – Guia completo para adicionar sombras e salvar como PDF](./create-rectangle-shape-in-python-full-guide-to-adding-shadow/)
 Aprenda a criar formas retangulares, aplicar sombras e salvar documentos como PDF usando Aspose.Words para Python.
@@ -86,6 +85,9 @@ Aprenda a aplicar sombras a formas em documentos Word usando Aspose.Words para P
 
 ### [Como criar documento com forma de retângulo e sombra em Python](./how-to-create-document-with-a-rectangle-shape-and-shadow-in/)
 Aprenda a gerar documentos Word contendo um retângulo com sombra usando Aspose.Words para Python.
+
+### [Exemplo de sombra de forma Aspose.Words em Python](./aspose-words-shape-shadow-example-in-python/)
+Aprenda a aplicar sombra a formas em documentos Word usando Aspose.Words para Python.
 
 ## Recursos adicionais
 

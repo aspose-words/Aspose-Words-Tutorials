@@ -45,7 +45,6 @@ Pelajari cara menambahkan efek bayangan pada bentuk di Python menggunakan Aspose
 ### [Cara Menambahkan Bayangan di C# – Panduan Pemrograman Lengkap](./how-to-add-shadow-in-c-complete-programming-guide/)
 Pelajari cara menambahkan efek bayangan pada elemen di C# dengan pandilan lengkap ini.
 
-### [Menambahkan persegi panjang ke PDF dengan Aspose.Words – Panduan Langkah demi Langkah](./add-rectangle-to-pdf-with-aspose-words-step-by-step-guide/)
 Pelajari cara menambahkan bentuk persegi panjang ke file PDF menggunakan Aspose.Words dengan contoh kode Python-net yang mudah diikuti.
 ### [Cara Menyisipkan Persegi Panjang dan Menambahkan Bayangan di Word menggunakan Aspose](./how-to-insert-rectangle-and-add-shadow-in-word-using-aspose/)
 Pelajari cara menyisipkan bentuk persegi panjang dan menambahkan efek bayangan pada dokumen Word menggunakan Aspose.Words untuk Python-net.
@@ -90,7 +89,8 @@ Pelajari cara membuat dokumen Word kosong dan menambahkan efek bayangan pada ben
 Panduan lengkap untuk membuat dokumen Word kosong dan menambahkan bayangan pada bentuk menggunakan Aspose.Words untuk Python-net.
 
 ### [Cara Membuat Dokumen dengan Bentuk Persegi Panjang dan Bayangan di Python](./how-to-create-document-with-a-rectangle-shape-and-shadow-in/)
-Pelajari cara menambahkan bentuk persegi panjang dengan bayangan ke dokumen Word menggunakan Aspose.Words untuk Python.
+
+### [Contoh Bayangan Bentuk Aspose.Words di Python](./aspose-words-shape-shadow-example-in-python/)
 
 ## Sumber Daya Tambahan
 

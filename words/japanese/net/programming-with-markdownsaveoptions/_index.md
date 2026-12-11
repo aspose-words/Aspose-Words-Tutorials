@@ -31,11 +31,8 @@ MarkdownSaveOptions を使用した Words Processing は、Aspose.Words for .NET
 | [docx を Markdown に保存 – 画像抽出付き完全 C# ガイド](./save-docx-as-markdown-full-c-guide-with-image-extraction/) Aspose.Words for .NET を使用して、画像抽出機能付きで docx を Markdown に変換する完全な C# ガイドです。 |
 | [docx を Markdown に変換し、画像を保存する](./convert-docx-to-markdown-save-images-from-docx/) Aspose.Words for .NET を使用して、docx を Markdown に変換し、埋め込まれた画像を抽出して保存する手順を解説します。 |
 | [C#でWordをMarkdownに変換 – 画像抽出付き完全ガイド](./convert-word-to-markdown-in-c-full-guide-with-image-extracti/) Aspose.Words for .NET を使用して、画像抽出機能付きで Word 文書を Markdown に変換する完全な C# ガイドです。 |
-| [Word を Markdown に変換しながら画像を保存 – 完全 C# ガイド](./save-word-images-while-converting-word-to-markdown-complete/) Aspose.Words for .NET を使用して、Word 文書を Markdown に変換する際に画像を抽出・保存する方法をステップバイステップで解説します。 |
 | [Word から Markdown をエクスポートする方法 – 完全 C# ガイド](./how-to-export-markdown-from-word-complete-c-guide/) Aspose.Words for .NET を使用して、Word 文書を Markdown にエクスポートする完全な C# ガイドです。ステップバイステップで解説します。 |
 | [Word を Markdown に保存 – 完全 C# ガイド](./save-word-as-markdown-complete-c-guide/) Aspose.Words for .NET を使用して、Word 文書を Markdown に保存する完全な C# ガイドです。ステップバイステップで解説します。 |
-| [画像付きDOCXからMarkdownにエクスポートする方法 – 完全 C# ガイド](./how-to-export-markdown-from-docx-with-images-complete-guide/) Aspose.Words for .NET を使用して、画像を含む DOCX を Markdown にエクスポートする手順をステップバイステップで解説します。 |
-| [Word を Markdown として保存 – DOCX を変換し画像を抽出する完全ガイド](./save-word-as-markdown-complete-guide-to-convert-docx-and-ext/) Aspose.Words for .NET を使い、Word 文書を Markdown に保存し、DOCX から画像を抽出する手順を詳しく解説します。 |
 | [Aspose を使用して Word から Markdown を作成する — ステップバイステップガイド](./create-markdown-from-word-with-aspose-step-by-step-guide/) Aspose.Words for .NET を使って、Word 文書を Markdown に変換する手順を詳しく解説します。 |
 | [Aspose の使用方法 – LaTeX 数式付き DOCX を Markdown に変換](./how-to-use-aspose-convert-docx-to-markdown-with-latex-equati/) Aspose.Words for .NET を使用して、LaTeX 数式を含む DOCX を Markdown に変換する手順を解説します。 |
 | [Word を Markdown に変換 – C# で画像抽出](./convert-word-to-markdown-extract-images-in-c/) Aspose.Words for .NET を使用して、Word 文書を Markdown に変換しながら画像を抽出する方法をステップバイステップで解説します。 |
@@ -47,19 +44,15 @@ MarkdownSaveOptions を使用した Words Processing は、Aspose.Words for .NET
 | [改行を保持: DOCX を Markdown に変換](./preserve-line-breaks-convert-docx-to-markdown/) Aspose.Words for .NET を使用して、DOCX の改行を保持しながら Markdown に変換する方法を解説します。 |
 | [DOCX を Markdown に変換する際にファイル拡張子を決定する – 完全ガイド](./determine-file-extension-while-converting-docx-to-markdown-c/) Aspose.Words for .NET を使用して、DOCX から Markdown へ変換する際に適切なファイル拡張子を判別する方法をステップバイステップで解説します。 |
 | [フォルダー作成 C# – Word を Markdown に変換し画像を抽出](./create-folder-c-convert-word-to-markdown-extract-images/) Aspose.Words for .NET を使用して、Word 文書を Markdown に変換し、画像を抽出してフォルダーに保存する方法をステップバイステップで解説します。 |
-| [画像付きでWordからMarkdownを保存する方法 – 完全C#ガイド](./how-to-save-markdown-from-word-with-images-complete-c-guide/) Aspose.Words for .NET を使用して、画像を保持したまま Word 文書を Markdown にエクスポートする完全な C# ガイドです。 |
 | [Word を Markdown に変換 – 画像抽出付き完全ガイド](./convert-word-to-markdown-full-guide-with-image-extraction/) Aspose.Words for .NET を使用して、画像抽出機能付きで Word を Markdown に変換する完全な C# ガイドです。 |
 | [Aspose.Words で Word を Markdown に保存 – 完全 C# ガイド](./save-word-as-markdown-with-aspose-words-full-c-guide/) Aspose.Words for .NET を使用して、Word 文書を Markdown に変換する完全な C# ガイドです。ステップバイステップで解説します。 |
 | [Word を Markdown に変換し、DOCX から画像を抽出する (C#)](./convert-word-to-markdown-extract-images-from-docx-c/) Aspose.Words for .NET を使用して、Word 文書を Markdown に変換し、DOCX から画像を抽出する方法をステップバイステップで解説します。 |
 | [Aspose.Words を使用した Word を Markdown に変換 – 完全 C# ガイド](./convert-word-to-markdown-with-aspose-words-full-c-guide/) Aspose.Words for .NET を使用して、Word 文書を Markdown に変換する完全な C# ガイドです。 |
 | [Assets フォルダーを作成し、Aspose.Words で DOCX を Markdown に変換する](./create-assets-folder-and-convert-docx-to-markdown-with-aspos/) Aspose.Words for .NET を使用して、Assets フォルダーを作成し、DOCX ファイルを Markdown に変換する手順を解説します。 |
 | [C# で DOCX を Markdown に変換 – 完全ガイド](./convert-docx-to-markdown-in-c-complete-guide/) Aspose.Words for .NET を使用して、DOCX ファイルを Markdown に変換する完全な C# ガイドです。 |
-| [Word から Markdown を保存する方法 – 画像抽出と DOCX 変換の完全ガイド](./how-to-save-markdown-from-word-complete-guide-to-extract-ima/) Aspose.Words for .NET を使用して、Word 文書から画像を抽出し、DOCX を Markdown に変換して保存する完全な手順を解説します。 |
 | [Markdown 画像の相対パス – Word を Markdown に変換](./markdown-image-relative-path-convert-word-to-markdown/) Aspose.Words for .NET を使用して、画像の相対パスを保持しながら Word 文書を Markdown に変換する方法を解説します。 |
-| [画像を保存する方法 – Aspose.WordsでDOCXをMarkdownに変換](./how-to-save-images-convert-docx-to-markdown-with-aspose-word/) Aspose.Words for .NET を使用して、DOCX ファイルの画像を抽出し、Markdown 形式に変換して保存する手順を解説します。 |
 | [Word を Markdown に変換するためのアセットフォルダーの作成](./create-assets-folder-for-convert-word-to-markdown/) Aspose.Words for .NET を使用して、Word から Markdown への変換時に必要なアセットフォルダーを作成する手順を解説します。 |
 | [Word を Markdown に保存 – Aspose.Words 完全ガイド](./save-word-as-markdown-complete-guide-with-aspose-words/) Aspose.Words for .NET を使用して、Word 文書を Markdown 形式で保存する手順をステップバイステップで解説します。 |
-| [DOCX を Markdown に変換する際の画像リネーム方法](./how-to-rename-images-when-converting-docx-to-markdown/) Aspose.Words for .NET を使用して、DOCX から Markdown へ変換する際に画像ファイル名を自動的に変更する手順を解説します。 |
 | [Aspose.Words を使用して DOCX を Markdown に保存 – 完全ステップバイステップガイド](./save-docx-as-markdown-with-aspose-words-full-step-by-step-gu/) Aspose.Words for .NET を使い、DOCX ファイルを Markdown 形式に変換して保存する完全な手順を解説します。 |
 | [Word 画像を保存 – Aspose を使用して Word を Markdown に変換](./save-word-images-convert-word-to-markdown-with-aspose/) Aspose.Words for .NET を使用して、Word 文書の画像を抽出し、Markdown 形式に変換する方法をステップバイステップで解説します。 |
 | [docx を Markdown に保存 – LaTeX 数式付き完全ガイド](./save-docx-as-markdown-complete-guide-with-latex-equations/) Aspose.Words for .NET を使用して、LaTeX 数式を含む docx を Markdown に変換する完全なガイドです。 |
@@ -71,12 +64,10 @@ MarkdownSaveOptions を使用した Words Processing は、Aspose.Words for .NET
 | [Aspose を使用して DOCX を数式エクスポート付きで Markdown に変換する方法](./how-to-use-aspose-to-convert-docx-to-markdown-with-math-expo/) Aspose.Words for .NET を使い、数式を保持したまま DOCX を Markdown に変換する手順をステップバイステップで解説します。 |
 | [Word を Markdown に保存 – 画像エクスポート完全 C# ガイド](./save-word-as-markdown-complete-c-guide-to-export-word-images/) Aspose.Words for .NET を使用して、Word 文書の画像をエクスポートしながら Markdown に保存する完全な C# ガイドです。ステップバイステップで解説します。 |
 | [docx を Markdown に変換 – 画像抽出付き完全 C# ガイド](./convert-docx-to-markdown-extract-images-from-docx-with-aspos/) Aspose.Words for .NET を使用して、DOCX ファイルから画像を抽出しながら Markdown に変換する手順をステップバイステップで解説します。 |
-| [カスタム画像フォルダーで Word を Markdown に保存 – 完全ガイド](./save-word-as-markdown-with-custom-image-folder-full-guide/) Aspose.Words for .NET を使用して、カスタム画像フォルダーを設定しながら Word 文書を Markdown にエクスポートする完全ガイドです。 |
 | [C#でドキュメントをMarkdownに保存 – 完全ガイド](./save-document-as-markdown-with-c-full-guide/) Aspose.Words for .NET を使用して、C# で Word 文書を Markdown 形式にエクスポートする完全な手順を解説します。 |
 | [docx を Markdown に保存 – Aspose.Words で Word の数式を LaTeX にエクスポート](./save-docx-as-markdown-export-word-math-to-latex-with-aspose/) Aspose.Words for .NET を使用して、docx 内の数式を LaTeX にエクスポートし、Markdown に保存する手順を解説します。 |
 | [Word を Markdown に保存 – Aspose.Words でテーブルを HTML にエクスポート](./save-word-as-markdown-export-tables-to-html-with-aspose-word/) Aspose.Words for .NET を使用して、Word 文書を Markdown に保存し、テーブルを HTML にエクスポートする方法を解説します。 |
 | [docx を Markdown に保存 – 画像抽出付き完全ガイド](./save-docx-as-markdown-complete-guide-with-image-extraction/) Aspose.Words for .NET を使用して、docx ファイルを 画像抽出機能付きで Markdown に変換し保存する完全なガイドです。 |
-| [DOCX から Markdown 変換時に画像を CDN にアップロード – 完全ガイド](./upload-images-to-cdn-in-docx-to-markdown-conversion-complete/) Aspose.Words for .NET を使用して、DOCX から Markdown へ変換する際に画像を CDN にアップロードする方法をステップバイステップで解説します。 |
 | [Aspose docx を Markdown に変換 – 画像抽出付き完全ガイド](./aspose-docx-to-markdown-complete-guide-to-convert-and-extrac/) Aspose.Words for .NET を使用して、docx ファイルを Markdown に変換し、画像を抽出して保存する完全な手順を解説します。 |
 
 {{< /blocks/products/pf/tutorial-page-section >}}

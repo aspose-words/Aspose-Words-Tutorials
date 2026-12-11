@@ -62,7 +62,6 @@ Pelajari cara mengonversi dokumen Word ke Markdown dengan menyematkan gambar seb
 Pelajari cara menyimpan dokumen Word ke format Markdown dengan panduan lengkap C#.
 Pelajari cara menyimpan dokumen Word ke format Markdown dengan panduan lengkap.
 Pelajari cara mengekspor konten LaTeX dengan mengonversi file DOCX menjadi format Markdown dan TXT menggunakan Aspose.Words untuk .NET.
-### [Cara Mengganti Nama Gambar Saat Mengonversi DOCX ke Markdown](./how-to-rename-images-when-converting-docx-to-markdown/)
 Pelajari cara mengganti nama gambar secara otomatis saat mengonversi file DOCX ke format Markdown menggunakan Aspose.Words untuk .NET.
 Pelajari cara mengonversi file DOCX menjadi Markdown menggunakan Aspose.Words dengan panduan lengkap C#.
 ### [Simpan docx sebagai markdown – Panduan Lengkap dengan Ekstraksi Gambar](./save-docx-as-markdown-complete-guide-with-image-extraction/)
@@ -77,7 +76,6 @@ Pelajari cara menyimpan file DOCX sebagai Markdown dan mengekstrak gambar menggu
 Pelajari cara menyimpan dokumen sebagai Markdown dengan panduan lengkap C#.
 ### [Konversi DOCX ke Markdown – Panduan Lengkap Menggunakan Aspose.Words](./convert-docx-to-markdown-complete-guide-using-aspose-words/)
 Panduan lengkap untuk mengonversi file DOCX ke format Markdown dengan Aspose.Words untuk .NET.
-### [Cara Menggunakan Callback di C# – Konversi DOCX ke Markdown](./how-to-use-callback-in-c-convert-docx-to-markdown/)
 ### [Simpan Word sebagai markdown dengan gambar – Panduan Langkah‑demi‑Langkah C#](./save-word-as-markdown-with-images-c-step-by-step-guide/)
 Pelajari cara mengonversi dokumen Word menjadi Markdown dengan menyertakan gambar menggunakan C#.
 Pelajari cara mengekspor persamaan Word ke LaTeX saat menyimpan file docx sebagai markdown menggunakan C#.
@@ -87,10 +85,8 @@ Pelajari cara mempertahankan pemutusan baris saat mengonversi file DOCX ke Markd
 Pelajari cara mengekspor persamaan LaTeX dari dokumen Word dan mengonversinya menjadi file Markdown serta TXT menggunakan Aspose.Words untuk .NET.
 ### [Menentukan ekstensi file saat mengonversi DOCX ke Markdown – Panduan Lengkap](./determine-file-extension-while-converting-docx-to-markdown-c/)
 Pelajari cara menentukan ekstensi file yang tepat saat mengonversi DOCX ke Markdown menggunakan Aspose.Words untuk .NET.
-### [Simpan gambar Word saat mengonversi Word ke Markdown – Panduan Lengkap C#](./save-word-images-while-converting-word-to-markdown-complete/)
 Pelajari cara menyimpan gambar dari dokumen Word saat mengonversinya ke format Markdown dengan panduan lengkap C#.
 Pelajari cara mengekspor file DOCX ke format Markdown dengan panduan langkah demi langkah yang lengkap.
-### [Cara Mengekspor Markdown dari DOCX dengan Gambar – Panduan Lengkap](./how-to-export-markdown-from-docx-with-images-complete-guide/)
 Pelajari cara mengekspor file DOCX ke format Markdown lengkap dengan gambar menggunakan panduan langkah demi langkah.
 Pelajari cara mengekspor dokumen DOCX ke format Markdown dengan panduan lengkap.
 ### [Konversi Word ke Markdown dalam C# – Ekspor Persamaan sebagai LaTeX](./convert-word-to-markdown-in-c-export-equations-as-latex/)
@@ -98,7 +94,6 @@ Pelajari cara mengonversi dokumen Word ke Markdown dengan mengekspor persamaan s
 Pelajari cara menyimpan dokumen sebagai Markdown, mengonversi Word ke Markdown, dan mengekspor persamaan matematika menggunakan Aspose.Words.
 ### [Buat folder C# – Konversi Word ke Markdown & Ekstrak Gambar](./create-folder-c-convert-word-to-markdown-extract-images/)
 Pelajari cara membuat folder, mengonversi dokumen Word ke Markdown, dan mengekstrak gambar menggunakan Aspose.Words untuk .NET dengan C#.
-### [Cara Menyimpan Markdown dari Word dengan Gambar – Panduan Lengkap C#](./how-to-save-markdown-from-word-with-images-complete-c-guide/)
 Pelajari cara menyimpan dokumen Word sebagai Markdown dengan gambar secara lengkap menggunakan C#.
 ### [Buat Markdown dari Word dengan Aspose — Panduan Langkah‑per‑Langkah](./create-markdown-from-word-with-aspose-step-by-step-guide/)
 Pelajari cara membuat file Markdown dari dokumen Word menggunakan Aspose.Words dengan panduan langkah demi langkah.
@@ -108,7 +103,6 @@ Pelajari cara menyimpan dokumen Word sebagai Markdown dengan panduan lengkap C# 
 ### [Folder gambar khusus – Konversi Word ke Markdown dengan Aspose.Words](./custom-image-folder-convert-word-to-markdown-with-aspose-wor/)
 Pelajari cara mengatur folder gambar khusus saat mengonversi dokumen Word ke Markdown menggunakan Aspose.Words untuk .NET.
 Pelajari cara mengonversi file DOCX ke format Markdown menggunakan Aspose.Words dengan panduan lengkap.
-### [Simpan Word sebagai Markdown – Panduan Lengkap untuk Mengonversi DOCX dan Mengekstrak Gambar](./save-word-as-markdown-complete-guide-to-convert-docx-and-ext/)
 Pelajari cara mengonversi DOCX ke Markdown lengkap dengan ekstraksi gambar menggunakan C#.
 Pelajari cara mengonversi persamaan dari dokumen Word ke format Markdown dengan panduan lengkap C#.
 Pelajari cara mengonversi file DOCX ke format Markdown sambil mempertahankan pemutusan baris menggunakan C#.
@@ -127,12 +121,10 @@ Pelajari cara mengonversi dokumen Word ke Markdown lengkap dengan ekstraksi gamb
 Pelajari cara mengonversi file DOCX menjadi Markdown dengan panduan lengkap menggunakan Aspose.Words dan C#.
 Pelajari cara mengonversi file DOCX ke Markdown dengan panduan lengkap termasuk penanganan paragraf kosong.
 Pelajari cara mengekspor tautan dari dokumen DOCX ke format Markdown menggunakan C# dan Aspose.Words.
-### [Cara Menyimpan Markdown dari Word – Panduan Lengkap untuk Mengekstrak Gambar dan Mengonversi DOCX](./how-to-save-markdown-from-word-complete-guide-to-extract-ima/)
 Pelajari cara menyimpan dokumen Word sebagai Markdown dengan mengekstrak gambar dan mengonversi DOCX secara lengkap menggunakan C#.
 Panduan lengkap mengonversi file DOCX menjadi Markdown menggunakan Aspose.Words untuk .NET, termasuk contoh kode dan langkah‑langkah detail.
 ### [Jalur Relatif Gambar Markdown – Konversi Word ke Markdown](./markdown-image-relative-path-convert-word-to-markdown/)
 Pelajari cara mengatur jalur relatif gambar saat mengonversi dokumen Word ke format Markdown menggunakan Aspose.Words untuk .NET.
-### [Cara Menyimpan Gambar – Mengonversi DOCX ke Markdown dengan Aspose.Words](./how-to-save-images-convert-docx-to-markdown-with-aspose-word/)
 Pelajari cara menyimpan gambar saat mengonversi file DOCX ke format Markdown menggunakan Aspose.Words.
 ### [Buat Folder Aset untuk Mengonversi Word ke Markdown](./create-assets-folder-for-convert-word-to-markdown/)
 Pelajari cara membuat folder aset untuk menyimpan gambar dan sumber daya saat mengonversi dokumen Word ke Markdown dengan Aspose.Words.
@@ -165,7 +157,6 @@ Pelajari cara menyimpan semua gambar dari dokumen Word saat mengonversinya ke fo
 ### [Konversi DOCX ke Markdown – Ekstrak Gambar dari DOCX dengan Aspose.Words](./convert-docx-to-markdown-extract-images-from-docx-with-aspos/)
 Pelajari cara mengonversi file DOCX ke Markdown sambil mengekstrak semua gambar menggunakan Aspose.Words.
 Pelajari cara mengonversi dokumen Word ke Markdown lengkap dengan mengekspor PDF/UA menggunakan Aspose.Words untuk .NET.
-### [Simpan Word sebagai Markdown dengan Folder Gambar Kustom – Panduan Lengkap](./save-word-as-markdown-with-custom-image-folder-full-guide/)
 Pelajari cara menyimpan dokumen Word sebagai Markdown dengan mengatur folder gambar khusus menggunakan Aspose.Words untuk .NET.
 ### [Simpan Dokumen sebagai Markdown dengan C# – Panduan Lengkap](./save-document-as-markdown-with-c-full-guide/)
 Pelajari cara menyimpan dokumen sebagai Markdown menggunakan C# dengan panduan lengkap.
@@ -177,7 +168,6 @@ Pelajari cara mengekspor tabel dari dokumen Word ke HTML saat menyimpan sebagai 
 ### [Simpan markdown sebagai docx di C# – panduan langkah demi langkah](./save-markdown-as-docx-in-c-step-by-step-guide/)
 Pelajari cara mengonversi file markdown menjadi docx menggunakan C# dengan panduan langkah demi langkah.
 Pelajari cara mengonversi file markdown menjadi dokumen Word menggunakan Aspose.Words untuk .NET dalam panduan langkah demi langkah untuk pengembang C#.
-### [Unggah Gambar ke CDN dalam Konversi DOCX ke Markdown – Panduan Lengkap](./upload-images-to-cdn-in-docx-to-markdown-conversion-complete/)
 Pelajari cara mengunggah gambar ke CDN saat mengonversi DOCX ke Markdown dengan panduan lengkap.
 ### [Aspose docx ke markdown – Panduan Lengkap untuk Mengonversi dan Mengekstrak Gambar](./aspose-docx-to-markdown-complete-guide-to-convert-and-extrac/)
 Pelajari cara mengonversi file DOCX menjadi Markdown dan mengekstrak gambar secara otomatis menggunakan Aspose.Words untuk .NET.
