@@ -268,7 +268,6 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 
 - [C#'ta AI ile docx'i Fransızcaya nasıl çevirirsiniz](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)
 - [C#'ta DOCX Nasıl Yüklenir – Tam Kılavuz](/words/english/net/working-with-fonts/how-to-load-docx-in-c-complete-guide/)
-- [C#'ta Belgeyi Nasıl Yeniden Yazarsınız – DOCX'i Yükle, Çıkar ve Düzenle](/words/english/net/add-content-using-document-builder/how-to-rewrite-document-in-c-load-extract-and-edit-docx/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

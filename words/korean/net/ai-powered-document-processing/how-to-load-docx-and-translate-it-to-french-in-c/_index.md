@@ -266,7 +266,6 @@ Document successfully translated and saved to: C:\Docs\translated.docx
 
 - [C#에서 AI를 사용해 docx를 프랑스어로 번역하는 방법](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)
 - [C#에서 DOCX 로드하기 – 완전 가이드](/words/english/net/working-with-fonts/how-to-load-docx-in-c-complete-guide/)
-- [C#에서 문서 재작성 – 로드, 추출 및 DOCX 편집](/words/english/net/add-content-using-document-builder/how-to-rewrite-document-in-c-load-extract-and-edit-docx/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

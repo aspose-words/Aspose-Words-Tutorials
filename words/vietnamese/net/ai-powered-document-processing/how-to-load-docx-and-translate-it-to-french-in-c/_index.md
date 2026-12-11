@@ -267,7 +267,6 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 
 - [Cách dịch docx sang tiếng Pháp bằng AI trong C#](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)
 - [Cách tải DOCX trong C# – Hướng dẫn đầy đủ](/words/english/net/working-with-fonts/how-to-load-docx-in-c-complete-guide/)
-- [Cách viết lại tài liệu trong C# – Tải, Trích xuất và Chỉnh sửa DOCX](/words/english/net/add-content-using-document-builder/how-to-rewrite-document-in-c-load-extract-and-edit-docx/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

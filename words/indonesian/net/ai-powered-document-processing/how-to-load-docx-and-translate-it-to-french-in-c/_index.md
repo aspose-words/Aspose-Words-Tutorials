@@ -268,7 +268,6 @@ Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang dit
 
 - [Cara menerjemahkan docx ke French dengan AI di C#](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)
 - [Cara Memuat DOCX di C# – Panduan Lengkap](/words/english/net/working-with-fonts/how-to-load-docx-in-c-complete-guide/)
-- [Cara Menulis Ulang Dokumen di C# – Muat, Ekstrak, dan Edit DOCX](/words/english/net/add-content-using-document-builder/how-to-rewrite-document-in-c-load-extract-and-edit-docx/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

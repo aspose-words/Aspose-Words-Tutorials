@@ -265,7 +265,6 @@ Document successfully translated and saved to: C:\Docs\translated.docx
 
 - [如何使用 AI 在 C# 中將 docx 翻譯成法文](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)
 - [如何在 C# 中載入 DOCX – 完整指南](/words/english/net/working-with-fonts/how-to-load-docx-in-c-complete-guide/)
-- [如何在 C# 中重寫文件 – 載入、擷取與編輯 DOCX](/words/english/net/add-content-using-document-builder/how-to-rewrite-document-in-c-load-extract-and-edit-docx/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

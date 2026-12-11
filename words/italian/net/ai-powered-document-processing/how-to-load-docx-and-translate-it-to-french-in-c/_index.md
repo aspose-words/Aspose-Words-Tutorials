@@ -266,7 +266,6 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 
 - [Come tradurre docx in francese con AI in C#](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)
 - [Come caricare DOCX in C# – Guida completa](/words/english/net/working-with-fonts/how-to-load-docx-in-c-complete-guide/)
-- [Come riscrivere un documento in C# – Caricare, estrarre e modificare DOCX](/words/english/net/add-content-using-document-builder/how-to-rewrite-document-in-c-load-extract-and-edit-docx/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

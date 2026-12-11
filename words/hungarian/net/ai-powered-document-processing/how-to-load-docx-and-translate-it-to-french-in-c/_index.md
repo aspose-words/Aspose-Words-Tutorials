@@ -269,7 +269,6 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 
 - [Hogyan fordítsuk le a docx-et franciára AI‑val C#‑ban](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)
 - [Hogyan töltsük be a DOCX-et C#‑ban – Teljes útmutató](/words/english/net/working-with-fonts/how-to-load-docx-in-c-complete-guide/)
-- [Hogyan írjuk át a dokumentumot C#‑ban – Betöltés, kinyerés és DOCX szerkesztése](/words/english/net/add-content-using-document-builder/how-to-rewrite-document-in-c-load-extract-and-edit-docx/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

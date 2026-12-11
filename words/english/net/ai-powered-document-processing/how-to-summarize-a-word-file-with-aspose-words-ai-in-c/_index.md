@@ -321,9 +321,9 @@ Happy coding, and enjoy the power of AI‑driven document summarization!
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Full guide to summarize Word documents with Aspose.Words AI]({{< relref "summarize-word-document-with-aspose-words-ai-full-guide/_index.md" >}})
-- [How to check grammar and summarize Word document with Aspose.Words AI]({{< relref "how-to-check-grammar-and-summarize-word-document-with-aspose/_index.md" >}})
-- [How to summarize Word document with OpenAI in C#]({{< relref "how-to-summarize-word-document-with-openai-in-c/_index.md" >}})
+- [Full guide to summarize Word documents with Aspose.Words AI]({{< relref "../summarize-word-document-with-aspose-words-ai-full-guide/_index.md" >}})
+- [How to check grammar and summarize Word document with Aspose.Words AI]({{< relref "../how-to-check-grammar-and-summarize-word-document-with-aspose/_index.md" >}})
+- [How to summarize Word document with OpenAI in C#]({{< relref "../how-to-summarize-word-document-with-openai-in-c/_index.md" >}})
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
