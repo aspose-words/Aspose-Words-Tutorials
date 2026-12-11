@@ -106,6 +106,8 @@ Dowiedz się, jak w prosty sposób wstawić wykres kołowy do dokumentu Word prz
 
 ### [Jak utworzyć przycisk makra w dokumencie Word przy użyciu Aspose.Words dla Java](./how-to-create-macro-button-in-a-word-document-with-aspose-wo/)
 Dowiedz się, jak dodać przycisk makra do dokumentu Word przy pomocy Aspose.Words for Java.
+### [Jak utworzyć znacznik strukturalny dokumentu w Javie przy użyciu Aspose.Words](./how-to-create-structured-document-tag-in-java-using-aspose-w/)
+Dowiedz się, jak w Aspose.Words for Java utworzyć znacznik strukturalny dokumentu, aby organizować zawartość i ułatwić przetwarzanie.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

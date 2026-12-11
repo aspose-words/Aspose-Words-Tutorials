@@ -114,7 +114,7 @@
 ### [كيفية إنشاء ملف docx يحتوي على ActiveX باستخدام Java و Aspose.Words](./how-to-create-docx-containing-activex-with-java-and-aspose-w/)
 ### [كيفية إدراج مخطط دائري في مستند Word باستخدام Java](./how-to-insert-pie-chart-into-a-word-document-using-java/)
 تعلم خطوة بخطوة كيفية إضافة مخطط دائري إلى مستند Word باستخدام Aspose.Words for Java.
-### [كيفية إضافة مخطط دائري إلى مستند Word باستخدام Java](./how-to-add-a-pie-chart-to-a-word-document-using-java/)
+### [كيفية إضافة مخطط دائري إلى مستند Word باستخدام Java](./how-to-add-pie-chart-to-a-word-document-using-java/)
 تعلم خطوة بخطوة كيفية إضافة مخطط دائري إلى مستند Word باستخدام Aspose.Words for Java.
 ### [كيفية إضافة زر إلى مستند Word – دليل خطوة بخطوة](./how-to-add-button-to-word-document-step-by-step-guide/)
 ### [كيفية إنشاء زر ماكرو في مستند Word باستخدام Aspose.Words للغة Java](./how-to-create-macro-button-in-a-word-document-with-aspose-wo/)
@@ -128,6 +128,7 @@
 تعلم كيفية إدراج مخطط دائري في مستند Word باستخدام Aspose.Words لجافا خطوة بخطوة.
 ### [تعيين نص العنصر النائب في عنصر تحكم محتوى Word باستخدام C#](./set-placeholder-text-in-a-word-content-control-with-c/)
 
+### [كيفية إنشاء Structured Document Tag في Java باستخدام Aspose.Words](./how-to-create-structured-document-tag-in-java-using-aspose-w/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

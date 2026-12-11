@@ -137,6 +137,8 @@ Pelajari cara menambahkan diagram pai ke dokumen Word menggunakan Aspose.Words u
 
 ### [Cara membuat tombol makro dalam dokumen Word dengan Aspose.Words untuk Java](./how-to-create-macro-button-in-a-word-document-with-aspose-wo/)
 Pelajari cara menambahkan tombol makro ke dokumen Word menggunakan Aspose.Words untuk Java.
+### [Cara membuat tag dokumen terstruktur di Java menggunakan Aspose.Words](./how-to-create-structured-document-tag-in-java-using-aspose-w/)
+Pelajari cara membuat tag dokumen terstruktur di Java dengan Aspose.Words.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

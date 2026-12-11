@@ -141,6 +141,9 @@ Scopri come inserire un grafico a torta in Word e aggiungere le percentuali alle
 
 ### [Impostare il testo segnaposto in un controllo contenuto Word con C#](./set-placeholder-text-in-a-word-content-control-with-c/)
 
+### [Come creare un tag di documento strutturato in Java usando Aspose.Words](./how-to-create-structured-document-tag-in-java-using-aspose-w/)
+Impara a creare un tag di documento strutturato in Java con Aspose.Words.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 

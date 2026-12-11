@@ -34,6 +34,9 @@ Trong lĩnh vực xử lý tài liệu, việc tích hợp hình ảnh và hình
 ### [How to hide shape in a Word document using Java](./how-to-hide-shape-in-a-word-document-using-java/)
 
 
+### [Cách ẩn hình dạng trong Word bằng Aspose.Words](./how-to-hide-shape-in-word-using-aspose-words/)
+
+
 ### [How to group shapes in Word with C# and DocumentBuilder](./how-to-group-shapes-in-word-with-c-and-documentbuilder/)
 
 ### [Cách tạo hình chữ nhật và nhóm các hình dạng trong Word bằng C#](./how-to-create-rectangle-shape-and-group-shapes-in-word-using/)
@@ -173,6 +176,10 @@ Hướng dẫn tạo biểu đồ donut trong tài liệu Word bằng Aspose.Wor
 Hướng dẫn tạo biểu đồ donut và chèn biểu đồ tròn trong tài liệu Word bằng Aspose.Words cho Java.
 
 ### [Cách tạo tài liệu Word trống có hình ellipse ẩn](./create-a-blank-word-document-with-a-hidden-ellipse-shape/)
+### [Cách nhóm các hình dạng trong Word và đặt kích thước của chúng bằng lập trình](./how-to-group-shapes-in-word-and-set-their-dimensions-program/)
+
+## Tài nguyên bổ sung
+
 Hướng dẫn tạo tài liệu Word trống và chèn hình ellipse ẩn.
 
 ### [Cách tạo tài liệu Word với biểu đồ tròn trong Java](./how-to-create-a-word-document-with-a-pie-chart-in-java/)

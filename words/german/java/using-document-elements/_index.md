@@ -144,6 +144,9 @@ Erfahren Sie, wie Sie mit Aspose.Words für Java eine Makro‑Schaltfläche in e
 
 ### [Platzhaltertext in einem Word-Inhaltssteuerelement mit C# festlegen](./set-placeholder-text-in-a-word-content-control-with-c/)
 
+### [Wie man ein strukturiertes Dokument-Tag in Java mit Aspose.Words erstellt](./how-to-create-structured-document-tag-in-java-using-aspose-w/)
+Erfahren Sie, wie Sie in Aspose.Words für Java strukturierte Dokument-Tags erstellen und verwenden.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 

@@ -36,6 +36,8 @@ dokumentumfeldolgozás területén a képek és alakzatok integrálása kulcsfon
 
 ### [How to hide shape in a Word document using Java](./how-to-hide-shape-in-a-word-document-using-java/)
 
+### [Hogyan rejtsünk el alakzatot a Wordben az Aspose.Words használatával](./how-to-hide-shape-in-word-using-aspose-words/)
+
 
 ### [How to group shapes in Word with C# and DocumentBuilder](./how-to-group-shapes-in-word-with-c-and-documentbuilder/)
 
@@ -1792,6 +1794,8 @@ Ismerje meg, hogyan adhat hozzá árnyékot bármely alakzathoz a Word dokumentu
 
 ### [Alakzatok csoportosítása Word-ben Java-val – Teljes lépésről lépés
 
+### [Alakzatok csoportosítása Word-ben és méreteik programozott beállítása](./how-to-group-shapes-in-word-and-set-their-dimensions-program/)
+
 ## További források
 
 ### [Üres Word dokumentum létrehozása rejtett ellipszis alakzattal](./create-a-blank-word-document-with-a-hidden-ellipse-shape/)
@@ -1824,16 +1828,17 @@ Ismerje meg, hogyan hozhat létre üres Word dokumentumot és csoportosíthatja 
 - [Ingyenes támogatás](https://forum.aspose.com/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 
-{{< /blocks/products/pf/tutorial-page-section >}}
 
 
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
 
 
-{{< blocks/products/products-backtop-button >}}
 
 ### [Téglalap alakzat hozzáadása és alakzatok csoportosítása Java-ban](./add-rectangle-shape-and-group-shapes-in-java/)
 
 ### [Hogyan adjunk hozzá alakzatot Word dokumentumokhoz az Aspose.Words for Java-val](./how-to-add-shape-to-word-documents-with-aspose-words-for-jav/)
+
+{{< /blocks/products/pf/tutorial-page-section >}}
+{{< /blocks/products/pf/main-container >}}
+{{< /blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/products-backtop-button >}}

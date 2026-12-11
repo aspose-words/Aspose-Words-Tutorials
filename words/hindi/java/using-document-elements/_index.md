@@ -140,6 +140,8 @@ Java में Aspose.Words चार्ट का उपयोग करके 
 ### [Aspose.Words for Java के साथ Word दस्तावेज़ में मैक्रो बटन बनाना](./how-to-create-macro-button-in-a-word-document-with-aspose-wo/)
 Aspose.Words for Java का उपयोग करके Word दस्तावेज़ में मैक्रो बटन कैसे जोड़ें।
 
+### [Java में Aspose.Words का उपयोग करके संरचित दस्तावेज़ टैग बनाना](./how-to-create-structured-document-tag-in-java-using-aspose-w/)
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

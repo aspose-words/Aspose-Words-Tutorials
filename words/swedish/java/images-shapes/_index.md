@@ -36,6 +36,8 @@ Inom dokumentbehandling är integrering av bilder och former avgörande för att
 
 ### [How to hide shape in a Word document using Java](./how-to-hide-shape-in-a-word-document-using-java/)
 
+### [Hur du döljer en form i Word med Aspose.Words](./how-to-hide-shape-in-word-using-aspose-words/)
+
 
 ### [How to group shapes in Word with C# and DocumentBuilder](./how-to-group-shapes-in-word-with-c-and-documentbuilder/)
 
@@ -173,6 +175,7 @@ Lär dig hur du skapar ett tomt Word-dokument och infogar en dold ellipsform med
 ### [Hur man skapar ett tomt Word-dokument och grupperar former i Java](./how-to-create-a-blank-word-document-and-group-shapes-in-java/)
 
 ### [Hur du lägger till en form i Word-dokument med Aspose.Words för Java](./how-to-add-shape-to-word-documents-with-aspose-words-for-jav/)
+### [Hur du grupperar former i Word och ställer in deras dimensioner programmässigt](./how-to-group-shapes-in-word-and-set-their-dimensions-program/)
 
 ## Ytterligare resurser
 

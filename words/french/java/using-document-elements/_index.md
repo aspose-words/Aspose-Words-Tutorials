@@ -141,6 +141,7 @@ Apprenez à intégrer des contrôles ActiveX et à insérer un graphique en sect
 Apprenez à insérer un diagramme circulaire dans un document Word avec Aspose.Words pour Java.
 
 ### [Définir le texte de l'espace réservé dans un contrôle de contenu Word avec C#](./set-placeholder-text-in-a-word-content-control-with-c/)
+### [Comment créer une balise de document structuré en Java avec Aspose.Words](./how-to-create-structured-document-tag-in-java-using-aspose-w/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

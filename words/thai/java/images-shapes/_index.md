@@ -30,6 +30,9 @@
 
 ### [How to create blank Word document and group multiple shapes](./how-to-create-blank-word-document-and-group-multiple-shapes/)
 
+### [วิธีจัดกลุ่มรูปร่างใน Word และตั้งค่าขนาดโดยใช้โปรแกรม](./how-to-group-shapes-in-word-and-set-their-dimensions-program/)
+
+เรียนรู้การจัดกลุ่มรูปร่างและกำหนดขนาดโดยอัตโนมัติใน Word
 
 ### [How to group shapes in Word with C# and DocumentBuilder](./how-to-group-shapes-in-word-with-c-and-documentbuilder/)
 
@@ -171,6 +174,8 @@
 
 ### [วิธีเพิ่มรูปทรงลงในเอกสาร Word ด้วย Aspose.Words สำหรับ Java](./how-to-add-shape-to-word-documents-with-aspose-words-for-jav/)
 เรียนรู้วิธีแทรกรูปทรงในเอกสาร Word ด้วย Aspose.Words สำหรับ Java อย่างละเอียด
+
+### [ซ่อนรูปร่างใน Word ด้วย Aspose.Words](./how-to-hide-shape-in-word-using-aspose-words/)
 
 ## แหล่งข้อมูลเพิ่มเติม
 

@@ -141,6 +141,8 @@ Hướng dẫn chi tiết cách thêm biểu đồ tròn vào tài liệu Word b
 Hướng dẫn cách đặt văn bản placeholder trong điều khiển nội dung Word bằng C#.
 ### [Cách tạo nút macro trong tài liệu Word bằng Aspose.Words cho Java](./how-to-create-macro-button-in-a-word-document-with-aspose-wo/)
 Hướng dẫn chi tiết cách tạo nút macro trong tài liệu Word bằng Aspose.Words for Java.
+### [Cách tạo thẻ tài liệu có cấu trúc trong Java bằng Aspose.Words](./how-to-create-structured-document-tag-in-java-using-aspose-w/)
+Hướng dẫn chi tiết cách tạo Structured Document Tag trong tài liệu Word bằng Java.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

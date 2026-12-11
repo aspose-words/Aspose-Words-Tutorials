@@ -140,6 +140,8 @@ Aprenda a insertar un gráfico circular en un documento Word con Aspose.Words pa
 Aprenda a establecer texto de marcador de posición en un control de contenido de Word usando C# con Aspose.Words.
 ### [Cómo crear un botón macro en un documento Word con Aspose.Words para Java](./how-to-create-macro-button-in-a-word-document-with-aspose-wo/)
 Aprenda a crear un botón macro en un documento Word usando Aspose.Words para Java paso a paso.
+### [Cómo crear una etiqueta de documento estructurado en Java usando Aspose.Words](./how-to-create-structured-document-tag-in-java-using-aspose-w/)
+Aprenda a crear etiquetas de documento estructurado (SDT) en Java con Aspose.Words paso a paso.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
