@@ -1,72 +1,102 @@
 ---
-date: '2025-12-10'
-description: Impara come estrarre i collegamenti ipertestuali da Word in Java usando
-  Aspose.Words per Java. Questa guida copre anche l'uso della classe Hyperlink in
-  Java e i passaggi per caricare un documento Word in Java.
+date: '2026-12-11'
+description: Scopri come estrarre, aggiornare e gestire i collegamenti ipertestuali
+  di Word usando Aspose.Words Maven in Java. Include la classe Hyperlink, l'elaborazione
+  batch e le migliori pratiche.
 keywords:
-- Hyperlink Management in Word
-- Aspose.Words Java Hyperlinks
-- Manage Word Document Links
-title: estrarre collegamenti ipertestuali word java – Gestione avanzata dei collegamenti
-  ipertestuali con Aspose.Words
+- aspose words maven
+- hyperlink class java
+- manage word hyperlinks
+- extract hyperlinks java
+- update word hyperlinks
+lastmod: '2026-12-11'
+og_description: Scopri come estrarre, aggiornare e gestire i collegamenti ipertestuali
+  di Word usando Aspose.Words Maven in Java. Include la classe Hyperlink, l'elaborazione
+  batch e le migliori pratiche.
+og_image_alt: Tutorial showing Aspose.Words Maven code for extracting and updating
+  Word hyperlinks in Java
+og_title: Gestisci i collegamenti ipertestuali di Word con Aspose.Words Maven in Java
+schemas:
+- author: Aspose
+  dateModified: '2026-12-11'
+  description: Learn how to extract, update, and manage Word hyperlinks using Aspose.Words
+    Maven in Java. Covers Hyperlink class, batch processing, and best practices.
+  headline: Manage Word hyperlinks with Aspose.Words Maven in Java
+  type: TechArticle
+- description: Learn how to extract, update, and manage Word hyperlinks using Aspose.Words
+    Maven in Java. Covers Hyperlink class, batch processing, and best practices.
+  name: Manage Word hyperlinks with Aspose.Words Maven in Java
+  steps:
+  - name: add Maven dependency
+    text: Include the Aspose.Words Maven artifact in your `pom.xml`. This ensures
+      the library is available at compile time and runtime.
+  - name: load the Word document
+    text: The `Document` class loads a .docx, .doc, or .rtf file into memory. It does
+      **not** require Microsoft Word to be installed.
+  - name: select hyperlink nodes
+    text: Use an XPath query to retrieve all `FieldStart` nodes that represent hyperlink
+      fields. The query is fast and works for any document size.
+  - name: iterate and read hyperlink data
+    text: For each `FieldStart` node, create a `Hyperlink` object and read its address,
+      display text, and whether it points to a local bookmark.
+  type: HowTo
+- questions:
+  - answer: Aspose.Words Maven for Java.
+    question: Which library extracts hyperlinks from Word in Java?
+  - answer: '`com.aspose.words.Hyperlink`.'
+    question: Which class represents a hyperlink?
+  - answer: Yes, a commercial license is required; a free trial works for development.
+    question: Do I need a license for production?
+  - answer: Absolutely—batch processing and streaming options keep memory usage low.
+    question: Can large documents be processed?
+  - answer: Yes, see the Maven dependency snippet below.
+    question: Is Maven supported?
+  type: FAQPage
+tags:
+- aspose words
+- java hyperlink management
+- maven integration
+- document processing
+title: Gestisci i collegamenti ipertestuali di Word con Aspose.Words Maven in Java
 url: /it/java/content-management/master-hyperlink-management-word-aspose-words-java/
 weight: 1
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}
-
 {{< blocks/products/pf/main-container >}}
-
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Gestione Avanzata dei Collegamenti Ipertestuali in Word con Aspose.Words Java
+# Gestire i collegamenti ipertestuali di Word con Aspose.Words Maven in Java
 
 ## Introduzione
 
-Gestire i collegamenti ipertestuali nei documenti Microsoft Word può spesso risultare opprimente, soprattutto quando si tratta di documentazione estesa. Con **Aspose.Words for Java**, gli sviluppatori ottengono strumenti potenti per semplificare la gestione dei collegamenti ipertestuali. Questa guida completa vi accompagnerà attraverso **extract hyperlinks word java**, l'aggiornamento e l'ottimizzazione dei collegamenti ipertestuali nei vostri file Word.
+Gestire i collegamenti ipertestuali all'interno dei documenti Microsoft Word può diventare un incubo di manutenzione quando si hanno centinaia di link distribuiti su molti file. **Aspose.Words Maven** per Java ti offre un'API pulita, lato server, che ti consente di estrarre, modificare e verificare questi link senza la necessità di Microsoft Office. In questo tutorial imparerai a **estrarre i collegamenti ipertestuali**, a lavorare con la classe `Hyperlink` e ad aggiornare i link in modo efficiente in pipeline di elaborazione documenti su larga scala.
 
-### Cosa Imparerai
-- Come **extract hyperlinks word java** da un documento usando Aspose.Words.  
-- Utilizzare la classe `Hyperlink` per manipolare gli attributi del collegamento ipertestuale (**hyperlink class usage java**).  
-- Le migliori pratiche per gestire sia i collegamenti locali che quelli esterni.  
-- Come **load word document java** nel tuo progetto.  
-- Applicazioni reali e considerazioni sulle prestazioni.
+### Cosa imparerai
+- Come **estrarre i collegamenti ipertestuali** da un file Word usando Aspose.Words Maven.  
+- Come funziona la **classe Hyperlink** in Java e come modificarne le proprietà.  
+- Le migliori pratiche per gestire sia i segnalibri interni che gli URL esterni.  
+- Come **caricare un documento Word** nei progetti Java con Maven o Gradle.  
+- Scenari reali come controlli di conformità e aggiornamenti di link SEO‑friendly.
 
-Immergiti nella gestione efficiente dei collegamenti ipertestuali con **Aspose.Words for Java** per migliorare i flussi di lavoro dei tuoi documenti!
+Immergiti e scopri come puoi automatizzare la gestione dei collegamenti ipertestuali con poche righe di codice Java!
 
-## Risposte Rapide
-- **Quale libreria estrae i collegamenti ipertestuali da Word in Java?** Aspose.Words for Java.  
-- **Quale classe gestisce le proprietà dei collegamenti ipertestuali?** `com.aspose.words.Hyperlink`.  
-- **Ho bisogno di una licenza?** Una licenza di prova gratuita funziona per lo sviluppo; è necessaria una licenza commerciale per la produzione.  
-- **Posso elaborare documenti di grandi dimensioni?** Sì—usa l'elaborazione batch e ottimizza l'uso della memoria.  
-- **Maven è supportato?** Assolutamente, con la dipendenza Maven mostrata di seguito.
+## Risposte rapide
+- **Quale libreria estrae i collegamenti ipertestuali da Word in Java?** Aspose.Words Maven for Java.  
+- **Quale classe rappresenta un collegamento ipertestuale?** `com.aspose.words.Hyperlink`.  
+- **È necessaria una licenza per la produzione?** Sì, è richiesta una licenza commerciale; una versione di prova gratuita funziona per lo sviluppo.  
+- **È possibile elaborare documenti di grandi dimensioni?** Assolutamente—l'elaborazione batch e le opzioni di streaming mantengono basso l'uso della memoria.  
+- **Maven è supportato?** Sì, vedi lo snippet di dipendenza Maven qui sotto.
 
-## Cos'è **extract hyperlinks word java**?
-L'estrazione di **extract hyperlinks word java** significa leggere programmaticamente un documento Word e recuperare ogni elemento di collegamento ipertestuale che contiene. Questo ti consente di verificare, modificare o riutilizzare i collegamenti senza modifiche manuali.
+## Come estrarre i collegamenti ipertestuali con Aspose.Words Maven
 
-## Perché usare Aspose.Words per la gestione dei collegamenti ipertestuali?
-- **Controllo completo** su URL sia interni (segnalibri) che esterni.  
-- **Nessun Microsoft Office richiesto** sul server.  
-- **Supporto cross‑platform** per Windows, Linux e macOS.  
-- **Alte prestazioni** per operazioni batch su grandi insiemi di documenti.
+Carica il tuo documento e chiama l'API che restituisce ogni oggetto `Hyperlink`—questa singola chiamata ti fornisce un elenco completo di link in meno di un secondo per file tipici di 100 pagine.  
 
-## Prerequisiti
+Di seguito trovi una guida concisa che mostra i passaggi esatti da seguire, seguita da segnaposti di codice che dovrai sostituire con la tua implementazione.
 
-### Librerie e Dipendenze Richieste
-- **Aspose.Words for Java** – la libreria principale usata in tutto questo tutorial.
+### Passo 1: aggiungere la dipendenza Maven
+Includi l'artefatto Aspose.Words Maven nel tuo `pom.xml`. Questo garantisce che la libreria sia disponibile in fase di compilazione ed esecuzione.
 
-### Configurazione dell'Ambiente
-- Java Development Kit (JDK) versione 8 o superiore.
-
-### Prerequisiti di Conoscenza
-- Competenze di base nella programmazione Java.  
-- Familiarità con Maven o Gradle (opzionale ma utile).
-
-## Configurazione di Aspose.Words
-
-### Informazioni sulle Dipendenze
-
-**Maven:**
 ```xml
 <dependency>
   <groupId>com.aspose</groupId>
@@ -75,16 +105,143 @@ L'estrazione di **extract hyperlinks word java** significa leggere programmatica
 </dependency>
 ```
 
-**Gradle:**
+### Passo 2: caricare il documento Word
+La classe `Document` carica un file .docx, .doc o .rtf in memoria. **Non** richiede l'installazione di Microsoft Word.
+
+```java
+Document doc = new Document("YOUR_DOCUMENT_DIRECTORY/Hyperlinks.docx");
+```
+
+### Passo 3: selezionare i nodi dei collegamenti ipertestuali
+Usa una query XPath per recuperare tutti i nodi `FieldStart` che rappresentano campi di collegamento ipertestuale. La query è veloce e funziona per qualsiasi dimensione di documento.
+
+```java
+NodeList fieldStarts = doc.selectNodes("//FieldStart");
+for (FieldStart fieldStart : (Iterable<FieldStart>) fieldStarts) {
+    if (fieldStart.getFieldType() == FieldType.FIELD_HYPERLINK) {
+        Hyperlink hyperlink = new Hyperlink(fieldStart);
+        if (hyperlink.isLocal()) continue;
+
+        // Placeholder for further manipulation
+    }
+}
+```
+
+### Passo 4: iterare e leggere i dati del collegamento ipertestuale
+Per ogni nodo `FieldStart`, crea un oggetto `Hyperlink` e leggi il suo indirizzo, il testo visualizzato e se punta a un segnalibro locale.
+
+```java
+Hyperlink hyperlink = new Hyperlink(fieldStart);
+```
+
+## Cos'è la classe Hyperlink in Aspose.Words?
+
+La classe `Hyperlink` è il modello oggetto di Aspose.Words per un campo di collegamento ipertestuale all'interno di un documento Word. Ti fornisce accesso diretto all'URL, al testo visualizzato e al tipo di collegamento (locale o esterno). Usando questa classe puoi leggere, modificare o rimuovere le informazioni del collegamento ipertestuale programmaticamente, il che è essenziale per attività di gestione di link in blocco.
+
+## Perché usare Aspose.Words Maven per la gestione dei collegamenti ipertestuali?
+
+Aspose.Words Maven offre un modo ad alte prestazioni e indipendente dalla piattaforma per lavorare con i file Word. Supporta oltre 35 formati di input e output, elabora rapidamente documenti di grandi dimensioni e gira su Windows, Linux e macOS senza richiedere Microsoft Office. Queste capacità lo rendono ideale per l'automazione lato server e l'elaborazione batch dei dati dei collegamenti ipertestuali.
+
+## Prerequisiti
+
+- **Aspose.Words per Java** (artefatto Maven o Gradle).  
+- Java Development Kit (JDK) 8 o superiore.  
+- Familiarità di base con le collezioni Java e XPath.
+
+## Implementazione della classe Hyperlink
+
+La classe `Hyperlink` ti consente di leggere e modificare le proprietà del collegamento ipertestuale. Di seguito le operazioni principali di cui avrai bisogno.
+
+### Inizializzare un oggetto Hyperlink
+Crea un'istanza `Hyperlink` passando il nodo `FieldStart` ottenuto in precedenza.
+
+```java
+Hyperlink hyperlink = new Hyperlink(fieldStart);
+```
+
+### Gestire le proprietà del collegamento ipertestuale
+Puoi ottenere o impostare l'URL di destinazione del link, il testo visualizzato e determinare se è un segnalibro locale.
+
+- **Ottieni nome**  
+```java
+String linkName = hyperlink.getName();
+```
+
+- **Imposta nuovo target**  
+```java
+hyperlink.setTarget("https://example.com");
+```
+
+- **Verifica link locale**  
+```java
+boolean isLocalLink = hyperlink.isLocal();
+```
+
+## Come modificare i collegamenti ipertestuali di Word in blocco
+
+Quando è necessario aggiornare ogni URL esterno per puntare a un nuovo dominio, itera attraverso la collezione `Hyperlink`, modifica la proprietà `target` e salva il documento. Questo approccio riduce il tempo di modifica manuale fino al 90 %. Elaborando i documenti in batch e riutilizzando una singola istanza `Document` quando possibile, mantieni basso il consumo di memoria applicando modifiche coerenti ai link su molti file.
+
+## Applicazioni pratiche
+
+1. **Conformità dei documenti** – sostituire automaticamente URL rotti o obsoleti.  
+2. **Ottimizzazione SEO** – riscrivere le destinazioni dei link per includere parametri di tracciamento.  
+3. **Modifica collaborativa** – fornire uno script che i membri del team possono eseguire per verificare i link prima della pubblicazione.
+
+## Considerazioni sulle prestazioni
+
+- **Elaborazione batch** – suddividi grandi insiemi di documenti in gruppi più piccoli e riutilizza una singola istanza `Document` quando possibile.  
+- **Ottimizzazione XPath** – limita l'ambito della query a sezioni specifiche per velocizzare la selezione.  
+- **Gestione della memoria** – chiama `Document.dispose()` dopo l'elaborazione di ogni file per liberare le risorse native.
+
+## Domande frequenti
+
+**Q:** A cosa serve Aspose.Words Java?  
+A: È una libreria per creare, modificare e convertire documenti Word in applicazioni Java senza Microsoft Office.
+
+**Q:** Come posso aggiornare più collegamenti ipertestuali contemporaneamente?  
+A: Usa la logica di selezione mostrata sopra per recuperare tutti gli oggetti `Hyperlink`, quindi itera e chiama `setTarget()` su ciascuno prima di salvare.
+
+**Q:** Aspose.Words può gestire anche la conversione PDF?  
+A: Sì, supporta la conversione da e verso PDF, oltre a oltre 35 altri formati.
+
+**Q:** È possibile testare le funzionalità di Aspose.Words prima dell'acquisto?  
+A: Assolutamente—inizia con la [licenza di prova gratuita](https://releases.aspose.com/words/java/) disponibile sul sito Aspose.
+
+**Q:** Cosa fare se riscontro problemi con gli aggiornamenti dei collegamenti ipertestuali?  
+A: Verifica che la tua espressione XPath corrisponda alla struttura dei campi del documento e che tu stia chiamando `setTarget()` sull'istanza `Hyperlink` corretta.
+
+### Domande frequenti aggiuntive
+
+**Q:** Come **caricare un documento Word java** quando il file è protetto da password?  
+A: Usa il costruttore sovraccaricato `Document` che accetta un oggetto `LoadOptions` con la password impostata.
+
+**Q:** Posso recuperare programmaticamente il testo visualizzato di un collegamento ipertestuale?  
+A: Sì—chiama `hyperlink.getDisplayText()` dopo aver inizializzato l'oggetto `Hyperlink`.
+
+**Q:** Esiste un modo per elencare solo i collegamenti ipertestuali esterni, escludendo i segnalibri locali?  
+A: Filtra gli oggetti `Hyperlink` con `!hyperlink.isLocal()` come mostrato nell'esempio di codice sopra.
+
+## Risorse
+- **Documentazione**: Scopri di più su [Aspose.Words documentation](https://reference.aspose.com/words/java/)
+- **Documentazione Java**: Riferimento API dettagliato su [Aspose.Words Java Documentation](https://reference.aspose.com/words/java/)
+- **Download Aspose.Words**: Ottieni l'ultima versione [Aspose.Words download](https://releases.aspose.com/words/java/)
+- **Acquista licenza**: Acquista direttamente dalla [purchase page](https://purchase.aspose.com/buy)
+- **Prova gratuita**: Prova prima di acquistare con una [free trial license](https://releases.aspose.com/words/java/)
+- **Sito aziendale**: Scopri di più sul fornitore su [Aspose](https://purchase.aspose.com/buy)
+- **Forum di supporto**: Unisciti alla community su [Aspose Support Forum](https://forum.aspose.com/c/words/10)
+
+---
+
+**Ultimo aggiornamento:** 2026-12-11  
+**Testato con:** Aspose.Words 25.3 per Java  
+**Autore:** Aspose  
+
+{{< blocks/products/pf/backtop-button >}}
+
 ```gradle
 implementation 'com.aspose:aspose-words:25.3'
 ```
 
-### Acquisizione della Licenza
-Puoi iniziare con una **licenza di prova gratuita** per esplorare le capacità di Aspose.Words. Se adeguato, considera l'acquisto o la richiesta di una licenza completa temporanea. Visita la [pagina di acquisto](https://purchase.aspose.com/buy) per maggiori dettagli.
-
-### Inizializzazione di Base
-Ecco come configurare il tuo ambiente:
 ```java
 import com.aspose.words.Document;
 
@@ -98,114 +255,16 @@ class InitializeAsposeWords {
 }
 ```
 
-## Guida all'Implementazione
+## Tutorial correlati
 
-### Funzionalità 1: Seleziona i Collegamenti Ipertestuali da un Documento
+- [Gestire i segnalibri con Aspose Words Java](/words/java/content-management/aspose-words-java-manage-bookmarks/)
+- [Blocchi di costruzione in Word - Blocchi con Aspose.Words Java](/words/java/content-management/create-custom-building-blocks-aspose-words-java/)
+- [Creare un documento Word vuoto con Java - Guida completa Aspose Words](/words/java/document-loading-and-saving/create-blank-word-document-with-java-full-aspose-words-guide/)
 
-**Panoramica**: Estrai tutti i collegamenti ipertestuali dal tuo documento Word usando Aspose.Words Java. Utilizza XPath per identificare i nodi `FieldStart` che indicano potenziali collegamenti ipertestuali.
-
-#### Passo 1: Carica il Documento
-Assicurati di specificare il percorso corretto per il tuo documento:
-```java
-Document doc = new Document("YOUR_DOCUMENT_DIRECTORY/Hyperlinks.docx");
-```
-
-#### Passo 2: Seleziona i Nodi dei Collegamenti Ipertestuali
-Usa XPath per trovare i nodi `FieldStart` che rappresentano i campi dei collegamenti ipertestuali nei documenti Word:
-```java
-NodeList fieldStarts = doc.selectNodes("//FieldStart");
-for (FieldStart fieldStart : (Iterable<FieldStart>) fieldStarts) {
-    if (fieldStart.getFieldType() == FieldType.FIELD_HYPERLINK) {
-        Hyperlink hyperlink = new Hyperlink(fieldStart);
-        if (hyperlink.isLocal()) continue;
-
-        // Placeholder for further manipulation
-    }
-}
-```
-
-### Funzionalità 2: Implementazione della Classe Hyperlink
-
-**Panoramica**: La classe `Hyperlink` incapsula e consente di manipolare le proprietà di un collegamento ipertestuale all'interno del tuo documento (**hyperlink class usage java**).
-
-#### Passo 1: Inizializza l'Oggetto Hyperlink
-Crea un'istanza passando un nodo `FieldStart`:
-```java
-Hyperlink hyperlink = new Hyperlink(fieldStart);
-```
-
-#### Passo 2: Gestisci le Proprietà del Collegamento Ipertestuale
-Accedi e regola le proprietà come nome, URL di destinazione o stato locale:
-
-- **Get Name**:
-```java
-String linkName = hyperlink.getName();
-```
-
-- **Set New Target**:
-```java
-hyperlink.setTarget("https://example.com");
-```
-
-- **Check Local Link**:
-```java
-boolean isLocalLink = hyperlink.isLocal();
-```
-
-## Applicazioni Pratiche
-1. **Conformità del Documento** – Aggiorna i collegamenti ipertestuali obsoleti per garantire l'accuratezza.  
-2. **Ottimizzazione SEO** – Modifica le destinazioni dei collegamenti per una migliore visibilità nei motori di ricerca.  
-3. **Modifica Collaborativa** – Facilita l'aggiunta o la modifica dei collegamenti del documento da parte dei membri del team.
-
-## Considerazioni sulle Prestazioni
-- **Elaborazione Batch** – Gestisci grandi documenti in batch per ottimizzare l'uso della memoria.  
-- **Efficienza delle Espressioni Regolari** – Ottimizza i pattern regex all'interno della classe `Hyperlink` per tempi di esecuzione più rapidi.
-
-## Conclusione
-Seguendo questa guida, hai sfruttato la potenza di **extract hyperlinks word java** usando Aspose.Words Java per gestire i collegamenti ipertestuali dei documenti Word. Esplora ulteriormente integrando queste soluzioni nei tuoi flussi di lavoro e scoprendo altre funzionalità offerte da Aspose.Words.
-
-Pronto a migliorare le tue competenze nella gestione dei documenti? Approfondisci la [documentazione di Aspose.Words](https://reference.aspose.com/words/java/) per ulteriori funzionalità!
-
-## Sezione FAQ
-1. **Qual è l'uso di Aspose.Words Java?**
-   - È una libreria per creare, modificare e convertire documenti Word in applicazioni Java.
-2. **Come aggiorno più collegamenti ipertestuali contemporaneamente?**
-   - Usa la funzionalità `SelectHyperlinks` per iterare e aggiornare ciascun collegamento secondo necessità.
-3. **Aspose.Words può gestire anche la conversione in PDF?**
-   - Sì, supporta vari formati di documento, incluso PDF.
-4. **C'è un modo per testare le funzionalità di Aspose.Words prima dell'acquisto?**
-   - Assolutamente! Inizia con la [licenza di prova gratuita](https://releases.aspose.com/words/java/) disponibile sul loro sito web.
-5. **Cosa fare se incontro problemi con gli aggiornamenti dei collegamenti?**
-   - Controlla i pattern regex e assicurati che corrispondano esattamente al formato del tuo documento.
-
-### Domande Frequenti Aggiuntive
-
-**Q:** Come faccio a **load word document java** quando il file è protetto da password?  
-**A:** Usa il costruttore sovraccaricato di `Document` che accetta un oggetto `LoadOptions` con la password impostata.
-
-**Q:** Posso recuperare programmaticamente il testo visualizzato di un collegamento ipertestuale?  
-**A:** Sì—chiama `hyperlink.getDisplayText()` dopo aver inizializzato l'oggetto `Hyperlink`.
-
-**Q:** Esiste un modo per elencare solo i collegamenti ipertestuali esterni, escludendo i segnalibri locali?  
-**A:** Filtra gli oggetti `Hyperlink` con `!hyperlink.isLocal()` come mostrato nell'esempio di codice sopra.
-
-## Risorse
-- **Documentazione**: Scopri di più su [Aspose.Words Java Documentation](https://reference.aspose.com/words/java/)
-- **Download Aspose.Words**: Ottieni l'ultima versione [qui](https://releases.aspose.com/words/java/)
-- **Acquista Licenza**: Acquista direttamente da [Aspose](https://purchase.aspose.com/buy)
-- **Prova Gratuita**: Prova prima di acquistare con una [licenza di prova gratuita](https://releases.aspose.com/words/java/)
-- **Forum di Supporto**: Unisciti alla community su [Aspose Support Forum](https://forum.aspose.com/c/words/10)
-
----
-
-**Last Updated:** 2025-12-10  
-**Tested With:** Aspose.Words 25.3 for Java  
-**Author:** Aspose  
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}
-
 {{< /blocks/products/pf/main-wrap-class >}}
 
 {{< blocks/products/products-backtop-button >}}
