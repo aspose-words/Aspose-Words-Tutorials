@@ -5,6 +5,8 @@ second_title: Aspose.Words Python Document Management API
 description: Learn how to format paragraphs and text in Word documents using Aspose.Words for Python. Step-by-step guide with code examples for effective document formatting. 
 weight: 22
 url: /python-net/document-structure-and-content-manipulation/document-paragraphs/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

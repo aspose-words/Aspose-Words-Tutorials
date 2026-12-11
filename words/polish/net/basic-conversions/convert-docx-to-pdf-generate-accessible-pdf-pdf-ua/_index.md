@@ -213,9 +213,9 @@ Przeszliśmy cały proces **convert DOCX to PDF**, jednocześnie **generate acce
 
 Teraz możesz zintegrować ten fragment kodu z większymi przepływami pracy — przetwarzaniem wsadowym, API webowymi lub Azure Functions — wiedząc, że generowane PDFy są zarówno wizualnie wierne, jak i dostępne dla wszystkich użytkowników. Jeśli jesteś ciekawy kolejnych kroków, rozważ:
 
-- Dodanie podpisów cyfrowych przy użyciu `PdfSignatureOptions`.  
+- Dodanie podpisów cyfrowych przy użyciu `PdfSaveOptions.DigitalSignatureDetails`.  
 - Scalanie wielu plików DOCX w jeden dokument PDF/UA.  
-- Automatyzacja kroku walidacji przy użyciu `verap
+- Automatyzacja kroku walidacji przy użyciu `veraPDF` w potoku CI.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

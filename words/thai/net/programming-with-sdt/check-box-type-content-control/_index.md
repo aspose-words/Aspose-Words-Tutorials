@@ -5,6 +5,8 @@
 "title": "การควบคุมเนื้อหาประเภทกล่องกาเครื่องหมาย"
 "url": "/th/net/programming-with-sdt/check-box-type-content-control/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

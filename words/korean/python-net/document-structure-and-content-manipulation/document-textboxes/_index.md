@@ -5,6 +5,8 @@
 "title": "Word 문서의 텍스트 상자를 사용하여 시각적 콘텐츠 향상"
 "url": "/ko/python-net/document-structure-and-content-manipulation/document-textboxes/"
 "weight": 25
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -4,6 +4,8 @@
 "title": "Aspose.Words for Python を使用して Word 文書にコメントと返信を実装する方法"
 "url": "/ja/python-net/annotations-comments/aspose-words-python-comments-replies/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

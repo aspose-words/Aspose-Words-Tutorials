@@ -5,6 +5,8 @@
 "title": "自動調整表格以適應內容"
 "url": "/zh-hant/net/programming-with-tables/auto-fit-table-to-contents/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

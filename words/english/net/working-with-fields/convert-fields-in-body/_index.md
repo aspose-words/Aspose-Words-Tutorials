@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to convert document fields to static text using Aspose.Words for .NET to enhance document processing efficiency.
 weight: 10
 url: /net/working-with-fields/convert-fields-in-body/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

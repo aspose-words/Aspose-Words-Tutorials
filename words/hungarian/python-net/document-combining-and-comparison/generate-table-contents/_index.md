@@ -5,6 +5,8 @@
 "title": "Átfogó tartalomjegyzék készítése Word dokumentumokhoz"
 "url": "/hu/python-net/document-combining-and-comparison/generate-table-contents/"
 "weight": 15
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

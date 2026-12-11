@@ -5,6 +5,8 @@
 "title": "문서의 고급 저장 설정 마스터하기"
 "url": "/ko/java/word-processing/mastering-advanced-save-settings/"
 "weight": 13
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

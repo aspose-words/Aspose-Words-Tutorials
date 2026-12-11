@@ -3,6 +3,8 @@
 "title": "การแทรกแผนภูมิพื้นที่ในเอกสาร Word | Aspose.Words สำหรับ .NET"
 "url": "/th/net/working-with-charts/insert-area-chart/"
 "weight": 7700
+date: 2025-02-28
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@
 "title": "Usando campos em Aspose.Words para Java"
 "url": "/pt/java/using-document-elements/using-fields/"
 "weight": 11
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

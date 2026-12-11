@@ -4,6 +4,8 @@
 "title": "Aspose.Words Java&#58; वर्टिकल और हॉरिजॉन्टल तकनीकों के साथ टेबल्स में सेल मर्जिंग में महारत हासिल करना"
 "url": "/hi/java/tables-lists/aspose-words-java-cell-merging-tables/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

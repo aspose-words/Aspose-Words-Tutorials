@@ -4,6 +4,8 @@
 "title": "دمج المراسلات في جافا باستخدام بيانات مخصصة باستخدام Aspose.Words - دليل شامل"
 "url": "/ar/java/mail-merge-reporting/aspose-words-java-custom-mail-merge/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

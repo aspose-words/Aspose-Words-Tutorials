@@ -3,6 +3,8 @@
 "title": "Výukové programy Aspose.Words v Javě&#58; Zvládnutí záhlaví, zápatí a nastavení stránky"
 "url": "/cs/java/headers-footers-page-setup/"
 "weight": 8
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

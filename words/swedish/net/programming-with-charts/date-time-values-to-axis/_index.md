@@ -5,6 +5,8 @@
 "title": "Lägg till datum- och tidsvärden på axeln i ett diagram"
 "url": "/sv/net/programming-with-charts/date-time-values-to-axis/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@
 "title": "更新頁面佈局"
 "url": "/zh-hant/net/join-and-append-documents/update-page-layout/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -4,6 +4,8 @@
 "title": "Мастерское управление проектами VBA на Java с использованием API Aspose.Words"
 "url": "/ru/java/integration-interoperability/master-vba-project-manipulation-aspose-java/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

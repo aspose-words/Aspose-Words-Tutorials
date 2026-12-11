@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to protect Word documents with Aspose.Words for .NET. The tutorials will guide you through the various protection methods, such as locking changes, password protection, restricting access to document elements, and much more.
 weight: 1430
 url: /net/document-protection/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

@@ -5,6 +5,8 @@
 "title": "Word 문서에서 동일성 비교"
 "url": "/ko/net/compare-documents/compare-for-equal/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

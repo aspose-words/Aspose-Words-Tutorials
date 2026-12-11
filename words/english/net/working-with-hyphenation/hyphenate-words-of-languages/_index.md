@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to hyphenate words in different languages using Aspose.Words for .NET. Follow this detailed, step-by-step guide to enhance your document readability.
 weight: 10
 url: /net/working-with-hyphenation/hyphenate-words-of-languages/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

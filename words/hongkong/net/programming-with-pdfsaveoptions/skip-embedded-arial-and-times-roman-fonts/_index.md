@@ -5,6 +5,8 @@
 "title": "使用「跳過嵌入的 Arial 和 Times Roman 字體」優化 PDF 大小"
 "url": "/zh-hant/net/programming-with-pdfsaveoptions/skip-embedded-arial-and-times-roman-fonts/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

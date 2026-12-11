@@ -3,6 +3,8 @@
 "title": "Aspose.Words for .NET을 사용하여 단어 분산형 차트 만들기"
 "url": "/ko/net/working-with-charts/insert-scatter-chart/"
 "weight": 7700
+date: 2025-02-28
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

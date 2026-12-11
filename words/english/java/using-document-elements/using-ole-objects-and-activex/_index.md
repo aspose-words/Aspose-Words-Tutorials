@@ -5,6 +5,8 @@ second_title: Aspose.Words Java Document Processing API
 description: Learn to use OLE objects and ActiveX controls in Aspose.Words for Java. Create interactive documents with ease. Get started now!
 weight: 21
 url: /java/using-document-elements/using-ole-objects-and-activex/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

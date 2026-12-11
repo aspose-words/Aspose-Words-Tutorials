@@ -5,6 +5,8 @@
 "title": "타이핑된 액세스"
 "url": "/ko/net/working-with-node/typed-access/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

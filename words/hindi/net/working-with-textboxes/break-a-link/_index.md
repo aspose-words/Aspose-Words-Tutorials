@@ -5,6 +5,8 @@
 "title": "वर्ड डॉक्यूमेंट में लिंक को आगे की ओर तोड़ें"
 "url": "/hi/net/working-with-textboxes/break-a-link/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

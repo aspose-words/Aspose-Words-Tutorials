@@ -3,6 +3,8 @@
 "title": "นำการจัดรูปแบบแถวไปใช้ในเอกสาร Word ด้วย Aspose.Words สำหรับ .NET"
 "url": "/th/net/working-with-table-styles-and-formatting/apply-row-formatting/"
 "weight": 7700
+date: 2025-02-28
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

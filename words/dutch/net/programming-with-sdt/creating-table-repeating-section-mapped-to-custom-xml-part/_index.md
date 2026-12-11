@@ -5,6 +5,8 @@
 "title": "Een herhalende tabelsectie maken die is toegewezen aan een aangepast XML-onderdeel"
 "url": "/nl/net/programming-with-sdt/creating-table-repeating-section-mapped-to-custom-xml-part/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

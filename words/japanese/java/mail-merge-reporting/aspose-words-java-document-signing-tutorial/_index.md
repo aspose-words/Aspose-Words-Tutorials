@@ -4,6 +4,8 @@
 "title": "Aspose.Words を使用した Java でのドキュメント署名の自動化 - 総合ガイド"
 "url": "/ja/java/mail-merge-reporting/aspose-words-java-document-signing-tutorial/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

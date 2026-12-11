@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to use the Aspose.Words for .NET API to save documents as TXT files with TxtSaveOptions, specifying encoding and whitespace management through step‑by‑step tutorials and C# sample code. This tutorial demonstrates how to convert Word documents to plain‑text, control formatting options, and optimize output for your applications.
 weight: 1700
 url: /net/programming-with-txtsaveoptions/
+date: 2025-03-10
+lastmod: 2026-11-27
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@
 "title": "Manipulace s obsahem dokumentu pomocí čištění, polí a XML dat"
 "url": "/cs/java/word-processing/manipulating-document-content/"
 "weight": 14
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

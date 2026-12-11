@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Automate resolving and replying to comments in Word documents with Aspose.Words for .NET. Step-by-step guide included.
 weight: 10
 url: /net/working-with-comments/comment-resolved-and-replies/
+date: 2025-03-10
+lastmod: 2026-11-27
 ---
 
 

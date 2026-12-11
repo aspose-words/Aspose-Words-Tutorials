@@ -5,6 +5,8 @@
 "title": "フォントフォルダのデフォルトインスタンスを設定する"
 "url": "/ja/net/working-with-fonts/set-fonts-folders-default-instance/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

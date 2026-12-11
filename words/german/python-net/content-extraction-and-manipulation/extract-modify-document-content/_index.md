@@ -5,6 +5,8 @@
 "title": "Extrahieren und Ändern von Inhalten in Word-Dokumenten"
 "url": "/de/python-net/content-extraction-and-manipulation/extract-modify-document-content/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

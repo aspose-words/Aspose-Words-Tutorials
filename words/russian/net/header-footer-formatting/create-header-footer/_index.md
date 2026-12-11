@@ -3,6 +3,8 @@
 "title": "Создание документа Word с верхним и нижним колонтитулами с помощью Aspose.Words"
 "url": "/ru/net/header-footer-formatting/create-header-footer/"
 "weight": 7700
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

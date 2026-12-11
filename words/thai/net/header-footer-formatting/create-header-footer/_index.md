@@ -3,6 +3,8 @@
 "title": "สร้างเอกสาร Word ที่มีส่วนหัวและส่วนท้ายโดยใช้ Aspose.Words"
 "url": "/th/net/header-footer-formatting/create-header-footer/"
 "weight": 7700
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

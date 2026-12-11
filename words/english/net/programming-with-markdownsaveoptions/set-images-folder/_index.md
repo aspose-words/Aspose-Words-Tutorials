@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Convert Word documents to Markdown with proper table alignment using Aspose.Words for .NET. Follow our detailed guide for perfect results.
 weight: 10
 url: /net/programming-with-markdownsaveoptions/set-images-folder/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

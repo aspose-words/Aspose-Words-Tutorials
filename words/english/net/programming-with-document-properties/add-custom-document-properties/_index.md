@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to add custom document properties in Word files using Aspose.Words for .NET. Follow our step-by-step guide to enhance your documents with additional metadata.
 weight: 10
 url: /net/programming-with-document-properties/add-custom-document-properties/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

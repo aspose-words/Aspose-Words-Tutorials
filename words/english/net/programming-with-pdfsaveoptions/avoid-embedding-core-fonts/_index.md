@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to reduce PDF file size by not embedding core fonts using Aspose.Words for .NET. Follow our step-by-step guide to optimize your PDFs.
 weight: 10
 url: /net/programming-with-pdfsaveoptions/avoid-embedding-core-fonts/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

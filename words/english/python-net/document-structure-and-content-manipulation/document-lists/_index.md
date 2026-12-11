@@ -5,6 +5,8 @@ second_title: Aspose.Words Python Document Management API
 description: Learn how to create and manage lists in Word documents using Aspose.Words Python API. Step-by-step guide with source code for list formatting, customization, nesting, and more. 
 weight: 18
 url: /python-net/document-structure-and-content-manipulation/document-lists/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

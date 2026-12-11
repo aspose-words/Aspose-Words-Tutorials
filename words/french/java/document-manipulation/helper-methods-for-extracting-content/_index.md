@@ -5,6 +5,8 @@
 "title": "Méthodes d'aide à l'extraction de contenu dans Aspose.Words pour Java"
 "url": "/fr/java/document-manipulation/helper-methods-for-extracting-content/"
 "weight": 14
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

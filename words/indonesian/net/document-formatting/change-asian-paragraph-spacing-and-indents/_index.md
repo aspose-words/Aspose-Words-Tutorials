@@ -5,6 +5,8 @@
 "title": "Mengubah Spasi Paragraf Asia dan Indentasi dalam Dokumen Word"
 "url": "/id/net/document-formatting/change-asian-paragraph-spacing-and-indents/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

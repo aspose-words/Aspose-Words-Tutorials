@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to work with revisions in Word documents using Aspose.Words for .NET. Step-by-step tutorials with sample code for managing and viewing revisions.
 weight: 1130
 url: /net/working-with-revisions/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

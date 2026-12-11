@@ -5,6 +5,8 @@
 "title": "文件合併與比較"
 "url": "/zh-hant/python-net/document-combining-and-comparison/"
 "weight": 12
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

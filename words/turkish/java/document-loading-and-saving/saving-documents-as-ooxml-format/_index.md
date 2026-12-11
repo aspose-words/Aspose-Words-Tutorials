@@ -5,6 +5,8 @@
 "title": "Aspose.Words for Java'da Belgeleri OOXML Formatında Kaydetme"
 "url": "/tr/java/document-loading-and-saving/saving-documents-as-ooxml-format/"
 "weight": 20
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

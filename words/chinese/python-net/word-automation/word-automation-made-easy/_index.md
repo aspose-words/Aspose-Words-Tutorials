@@ -5,6 +5,8 @@
 "title": "轻松实现 Word 自动化"
 "url": "/zh/python-net/word-automation/word-automation-made-easy/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

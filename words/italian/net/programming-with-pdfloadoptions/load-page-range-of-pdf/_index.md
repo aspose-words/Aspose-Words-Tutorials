@@ -5,6 +5,8 @@
 "title": "Carica intervallo di pagine del PDF"
 "url": "/it/net/programming-with-pdfloadoptions/load-page-range-of-pdf/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

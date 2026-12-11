@@ -3,6 +3,8 @@
 "title": "使用 Aspose.Words for .NET 在 Word 文件中套用行格式"
 "url": "/zh-hant/net/working-with-table-styles-and-formatting/apply-row-formatting/"
 "weight": 7700
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

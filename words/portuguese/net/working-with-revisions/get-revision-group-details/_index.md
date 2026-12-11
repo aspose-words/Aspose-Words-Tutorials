@@ -5,6 +5,8 @@
 "title": "Obter detalhes do grupo de revisão"
 "url": "/pt/net/working-with-revisions/get-revision-group-details/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

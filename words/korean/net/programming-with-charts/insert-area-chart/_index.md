@@ -5,6 +5,8 @@
 "title": "Word 문서에 영역 차트 삽입"
 "url": "/ko/net/programming-with-charts/insert-area-chart/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

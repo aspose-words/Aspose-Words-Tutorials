@@ -5,6 +5,8 @@
 "title": "取得父節點"
 "url": "/zh-hant/net/working-with-node/get-parent-node/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

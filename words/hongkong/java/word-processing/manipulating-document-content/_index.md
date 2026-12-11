@@ -5,6 +5,8 @@
 "title": "使用清理、欄位和 XML 資料操作文件內容"
 "url": "/zh-hant/java/word-processing/manipulating-document-content/"
 "weight": 14
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

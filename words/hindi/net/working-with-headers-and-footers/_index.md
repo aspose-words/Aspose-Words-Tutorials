@@ -5,6 +5,8 @@
 "title": "हेडर और फूटर के साथ शब्द प्रसंस्करण"
 "url": "/hi/net/working-with-headers-and-footers/"
 "weight": 730
+date: 2025-03-10
+lastmod: 2026-09-22
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

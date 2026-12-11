@@ -5,6 +5,8 @@
 "title": "교체 패턴 내의 인식 및 대체"
 "url": "/ko/net/find-and-replace-text/recognize-and-substitutions-within-replacement-patterns/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -3,6 +3,8 @@
 "title": "Fejléccel és lábléccel ellátott Word dokumentum létrehozása az Aspose.Words használatával"
 "url": "/hu/net/header-footer-formatting/create-header-footer/"
 "weight": 7700
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

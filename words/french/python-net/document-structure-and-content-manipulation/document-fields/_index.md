@@ -5,6 +5,8 @@
 "title": "Gestion des champs et des données dans les documents Word"
 "url": "/fr/python-net/document-structure-and-content-manipulation/document-fields/"
 "weight": 12
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

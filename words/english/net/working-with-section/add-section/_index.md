@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to add sections in Word documents using Aspose.Words for .NET. This guide covers everything from creating a document to adding and managing sections.
 weight: 10
 url: /net/working-with-section/add-section/
+date: 2025-01-31
+lastmod: 2025-04-30
 ---
 
 

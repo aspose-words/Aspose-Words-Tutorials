@@ -5,6 +5,8 @@ second_title: Aspose.Words Java Document Processing API
 description: Learn to use lists in Aspose.Words for Java with this step-by-step tutorial. Organize and format your documents effectively.
 weight: 18
 url: /java/using-document-elements/using-lists/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

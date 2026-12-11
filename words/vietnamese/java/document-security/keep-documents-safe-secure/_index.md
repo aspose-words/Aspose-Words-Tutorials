@@ -5,6 +5,8 @@
 "title": "Làm thế nào để giữ tài liệu của bạn an toàn và bảo mật"
 "url": "/vi/java/document-security/keep-documents-safe-secure/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

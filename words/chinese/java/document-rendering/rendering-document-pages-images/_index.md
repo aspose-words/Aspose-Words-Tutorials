@@ -5,6 +5,8 @@
 "title": "将文档页面渲染为图像"
 "url": "/zh/java/document-rendering/rendering-document-pages-images/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

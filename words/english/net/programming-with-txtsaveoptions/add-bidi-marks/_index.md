@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to add bidirectional (Bidi) marks in Word documents using Aspose.Words for .NET with this guide. Ensure proper text direction for multi-language content.
 weight: 10
 url: /net/programming-with-txtsaveoptions/add-bidi-marks/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

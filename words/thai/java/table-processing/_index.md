@@ -5,6 +5,8 @@
 "title": "การประมวลผลตารางทำได้ง่าย"
 "url": "/th/java/table-processing/"
 "weight": 11
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

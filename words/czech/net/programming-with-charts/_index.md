@@ -5,6 +5,8 @@
 "title": "Používání API grafů slov"
 "url": "/cs/net/programming-with-charts/"
 "weight": 1540
+date: 2025-03-10
+lastmod: 2026-11-25
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

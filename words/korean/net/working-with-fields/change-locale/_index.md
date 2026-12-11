@@ -5,6 +5,8 @@
 "title": "로케일 변경"
 "url": "/ko/net/working-with-fields/change-locale/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

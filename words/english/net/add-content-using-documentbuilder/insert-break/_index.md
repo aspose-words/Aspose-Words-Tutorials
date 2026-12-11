@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to insert a break in a Word document using Aspose.Words for .NET with this detailed guide. Perfect for developers looking to master document manipulation.
 weight: 10
 url: /net/add-content-using-documentbuilder/insert-break/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

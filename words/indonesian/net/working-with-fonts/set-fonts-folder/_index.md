@@ -5,6 +5,8 @@
 "title": "Atur Folder Font"
 "url": "/id/net/working-with-fonts/set-fonts-folder/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

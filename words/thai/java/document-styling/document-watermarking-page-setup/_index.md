@@ -5,6 +5,8 @@
 "title": "การใส่ลายน้ำเอกสารและการตั้งค่าหน้า"
 "url": "/th/java/document-styling/document-watermarking-page-setup/"
 "weight": 13
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

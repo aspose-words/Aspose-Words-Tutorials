@@ -4,6 +4,8 @@
 "title": "Cómo optimizar archivos de Excel con Aspose.Words para Java&#58; comprimir y dividir libros de trabajo de forma eficiente"
 "url": "/es/java/performance-optimization/optimize-xlsx-aspose-words-java/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

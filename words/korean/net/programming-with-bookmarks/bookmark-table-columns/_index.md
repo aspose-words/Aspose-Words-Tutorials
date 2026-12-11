@@ -5,6 +5,8 @@
 "title": "Word 문서에서 테이블 열 북마크하기"
 "url": "/ko/net/programming-with-bookmarks/bookmark-table-columns/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

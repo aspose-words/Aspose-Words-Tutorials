@@ -5,6 +5,8 @@
 "title": "Word 문서의 비교 대상"
 "url": "/ko/net/compare-documents/comparison-target/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

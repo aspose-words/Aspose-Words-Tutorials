@@ -5,6 +5,8 @@
 "title": "Zobrazit gramatické a pravopisné chyby"
 "url": "/cs/net/programming-with-document-options-and-settings/show-grammatical-and-spelling-errors/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

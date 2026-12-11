@@ -5,6 +5,8 @@
 "title": "Convertir docx a rtf"
 "url": "/es/net/basic-conversions/docx-to-rtf/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

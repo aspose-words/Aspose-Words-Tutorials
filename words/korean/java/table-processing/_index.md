@@ -5,6 +5,8 @@
 "title": "테이블 처리가 더욱 간편해졌습니다"
 "url": "/ko/java/table-processing/"
 "weight": 11
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

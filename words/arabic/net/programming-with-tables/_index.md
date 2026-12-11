@@ -5,6 +5,8 @@
 "title": "معالجة الكلمات باستخدام الجداول"
 "url": "/ar/net/programming-with-tables/"
 "weight": 1590
+date: 2025-03-10
+lastmod: 2026-09-22
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

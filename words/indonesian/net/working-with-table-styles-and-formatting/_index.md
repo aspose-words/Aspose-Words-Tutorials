@@ -3,6 +3,8 @@
 "title": "Bekerja dengan Gaya dan Pemformatan Tabel di Aspose.Words untuk .NET"
 "url": "/id/net/working-with-table-styles-and-formatting/"
 "weight": 10
+date: 2025-02-26
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@
 "title": "Γράψτε όλους τους κανόνες Css σε ένα μόνο αρχείο"
 "url": "/el/net/programming-with-htmlfixedsaveoptions/write-all-css-rules-in-single-file/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

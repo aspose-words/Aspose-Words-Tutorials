@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to split tables in Word documents using Aspose.Words for .NET. Our step-by-step guide makes table management easy and efficient.
 weight: 10
 url: /net/programming-with-tables/split-table/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

@@ -5,6 +5,8 @@
 "title": "应用样式和主题来转换文档"
 "url": "/zh/python-net/document-combining-and-comparison/apply-styles-themes-documents/"
 "weight": 14
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

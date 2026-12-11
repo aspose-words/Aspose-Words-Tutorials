@@ -5,6 +5,8 @@
 "title": "Jednoduché hledání a nahrazování textu ve Wordu"
 "url": "/cs/net/find-and-replace-text/simple-find-replace/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

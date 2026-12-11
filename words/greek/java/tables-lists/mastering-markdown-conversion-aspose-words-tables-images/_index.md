@@ -4,6 +4,8 @@
 "title": "Μετατροπή Master Markdown με τον οδηγό Aspose.Words για πίνακες και εικόνες"
 "url": "/el/java/tables-lists/mastering-markdown-conversion-aspose-words-tables-images/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

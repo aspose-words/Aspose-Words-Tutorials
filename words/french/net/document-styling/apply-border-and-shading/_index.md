@@ -3,6 +3,8 @@
 "title": "Appliquer des bordures et des ombrages à un paragraphe dans Aspose.Words pour .NET"
 "url": "/fr/net/document-styling/apply-border-and-shading/"
 "weight": 7700
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

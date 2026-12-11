@@ -5,6 +5,8 @@
 "title": "使用 DOC、HTML 和映像選項高效保存文檔"
 "url": "/zh-hant/java/word-processing/efficient-document-saving-options/"
 "weight": 12
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

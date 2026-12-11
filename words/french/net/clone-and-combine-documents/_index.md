@@ -5,6 +5,8 @@
 "title": "Cloner et combiner des documents"
 "url": "/fr/net/clone-and-combine-documents/"
 "weight": 1470
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

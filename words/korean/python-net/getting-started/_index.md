@@ -3,6 +3,8 @@
 "title": "Python-net용 Aspose.Words 시작하기&#58; 필수 튜토리얼"
 "url": "/ko/python-net/getting-started/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2026-10-20
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

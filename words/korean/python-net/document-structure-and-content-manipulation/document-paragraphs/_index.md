@@ -5,6 +5,8 @@
 "title": "Word 문서에서 단락 및 텍스트 서식 지정"
 "url": "/ko/python-net/document-structure-and-content-manipulation/document-paragraphs/"
 "weight": 22
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

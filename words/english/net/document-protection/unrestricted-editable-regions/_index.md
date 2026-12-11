@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to create unrestricted editable regions in a Word document using Aspose.Words for .NET with this comprehensive step-by-step guide.
 weight: 10
 url: /net/document-protection/unrestricted-editable-regions/
+date: 2025-03-10
+lastmod: 2026-11-21
 ---
 
 

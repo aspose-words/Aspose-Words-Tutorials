@@ -5,6 +5,8 @@
 "title": "グラフの軸上のラベル間の間隔単位"
 "url": "/ja/net/programming-with-charts/interval-unit-between-labels-on-axis/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

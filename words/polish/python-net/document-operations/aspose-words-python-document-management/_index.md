@@ -4,6 +4,8 @@
 "title": "Opanuj zarządzanie dokumentami za pomocą Aspose.Words w Pythonie — ogranicz nagłówki i podpisuj dokumenty XPS"
 "url": "/pl/python-net/document-operations/aspose-words-python-document-management/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

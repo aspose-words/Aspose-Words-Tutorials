@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to manage font settings with load options in Aspose.Words for .NET. Step-by-step guide for developers to ensure consistent font appearance in Word documents.
 weight: 10
 url: /net/working-with-fonts/font-settings-with-load-options/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

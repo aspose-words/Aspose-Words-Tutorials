@@ -5,6 +5,8 @@
 "title": "Aspose.Words를 활용한 AI 기반 문서 처리"
 "url": "/ko/net/ai-powered-document-processing/"
 "weight": 1461
+date: 2025-03-10
+lastmod: 2026-12-03
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

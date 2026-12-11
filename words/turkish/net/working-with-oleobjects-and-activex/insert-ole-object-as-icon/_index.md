@@ -5,6 +5,8 @@
 "title": "Ole Nesnesini Word Belgesine Simge Olarak Ekle"
 "url": "/tr/net/working-with-oleobjects-and-activex/insert-ole-object-as-icon/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

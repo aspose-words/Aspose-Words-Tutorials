@@ -3,6 +3,8 @@
 "title": "Aspose.Words를 사용하여 여러 페이지로 구성된 Word 문서 만들기"
 "url": "/ko/net/add-content-using-document-builder/insert-break/"
 "weight": 7700
+date: 2025-02-28
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

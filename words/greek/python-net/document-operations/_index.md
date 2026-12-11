@@ -3,6 +3,8 @@
 "title": "Aspose.Words Python-net&#58; Κύριες Λειτουργίες Εγγράφων με 11 Εκπαιδευτικά Βίντεο"
 "url": "/el/python-net/document-operations/"
 "weight": 2
+date: 2025-04-30
+lastmod: 2026-10-22
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

@@ -5,6 +5,8 @@ second_title: Aspose.Words API do przetwarzania dokumentów
 description: Dowiedz się, jak dynamicznie wyświetlać lub ukrywać zakładki w dokumencie programu Word za pomocą Aspose.Words dla .NET, korzystając z naszego przewodnika krok po kroku. Idealny dla programistów.
 weight: 10
 url: /pl/net/programming-with-bookmarks/show-hide-bookmarks/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

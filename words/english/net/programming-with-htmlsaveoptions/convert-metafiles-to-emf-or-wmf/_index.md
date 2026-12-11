@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Step-by-step guide to converting metafiles to EMF or WMF formats when converting a document to HTML with Aspose.Words for .NET.
 weight: 10
 url: /net/programming-with-htmlsaveoptions/convert-metafiles-to-emf-or-wmf/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

@@ -5,6 +5,8 @@
 "title": "使用 Aspose.Words 連結 Word 中的文字框"
 "url": "/zh-hant/net/working-with-textboxes/create-a-link/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

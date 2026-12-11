@@ -4,6 +4,8 @@
 "title": "Desbloqueie o poder da automação de documentos&#58; crie arquivos DOCX seguros e compatíveis com Aspose.Words em Python"
 "url": "/pt/python-net/security-protection/aspose-words-python-docx-security/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

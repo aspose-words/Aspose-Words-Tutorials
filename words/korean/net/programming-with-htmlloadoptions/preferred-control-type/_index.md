@@ -5,6 +5,8 @@
 "title": "Word 문서에서 선호하는 컨트롤 유형"
 "url": "/ko/net/programming-with-htmlloadoptions/preferred-control-type/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

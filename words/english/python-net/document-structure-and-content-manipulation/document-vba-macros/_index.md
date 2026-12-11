@@ -5,6 +5,8 @@ second_title: Aspose.Words Python Document Management API
 description: Unlock advanced automation in Word documents using Aspose.Words Python API and VBA macros. Learn step by step with source code and FAQs. Enhance productivity now. Access at [Link].
 weight: 26
 url: /python-net/document-structure-and-content-manipulation/document-vba-macros/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

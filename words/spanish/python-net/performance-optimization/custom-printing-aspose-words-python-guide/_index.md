@@ -4,6 +4,8 @@
 "title": "Impresión personalizada con Aspose.Words en Python&#58; Guía para desarrolladores sobre gestión avanzada de documentos"
 "url": "/es/python-net/performance-optimization/custom-printing-aspose-words-python-guide/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

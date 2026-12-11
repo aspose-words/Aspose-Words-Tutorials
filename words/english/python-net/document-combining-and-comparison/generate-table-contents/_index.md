@@ -5,6 +5,8 @@ second_title: Aspose.Words Python Document Management API
 description: Craft a reader-friendly table of contents with Aspose.Words for Python. Learn to generate, customize, and update your document's structure seamlessly.
 weight: 15
 url: /python-net/document-combining-and-comparison/generate-table-contents/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

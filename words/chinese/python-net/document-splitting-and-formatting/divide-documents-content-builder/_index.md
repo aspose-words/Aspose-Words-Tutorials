@@ -5,6 +5,8 @@
 "title": "使用内容生成器精确划分文档"
 "url": "/zh/python-net/document-splitting-and-formatting/divide-documents-content-builder/"
 "weight": 11
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

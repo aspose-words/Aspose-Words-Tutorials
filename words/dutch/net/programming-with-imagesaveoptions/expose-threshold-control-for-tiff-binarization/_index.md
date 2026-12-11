@@ -5,6 +5,8 @@
 "title": "Drempelcontrole voor Tiff-binarisatie blootstellen"
 "url": "/nl/net/programming-with-imagesaveoptions/expose-threshold-control-for-tiff-binarization/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

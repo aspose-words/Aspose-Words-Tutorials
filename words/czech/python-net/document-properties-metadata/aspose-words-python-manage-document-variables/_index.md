@@ -4,6 +4,8 @@
 "title": "Jak spravovat proměnné dokumentu pomocí Aspose.Words v Pythonu – kompletní průvodce"
 "url": "/cs/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

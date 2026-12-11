@@ -5,6 +5,8 @@ second_title: API di gestione dei documenti Python Aspose.Words
 description: Sblocca la potenza degli Structured Document Tag (SDT) per organizzare i contenuti. Scopri come usare Aspose.Words per Python per implementare gli SDT.
 weight: 13
 url: /it/python-net/document-combining-and-comparison/document-sdts/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

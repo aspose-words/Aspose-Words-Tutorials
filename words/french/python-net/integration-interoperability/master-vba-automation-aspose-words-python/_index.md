@@ -4,6 +4,8 @@
 "title": "Maîtrisez l'automatisation VBA avec Aspose.Words for Python &#58; un guide complet pour la création, le clonage et la gestion de projets"
 "url": "/fr/python-net/integration-interoperability/master-vba-automation-aspose-words-python/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

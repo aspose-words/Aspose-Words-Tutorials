@@ -5,6 +5,8 @@ second_title: Aspose.Words Python Document Management API
 description: Learn advanced techniques for merging and appending documents using Aspose.Words in Python. Step-by-step guide with code examples.
 weight: 10
 url: /python-net/document-options-and-settings/join-append-documents/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

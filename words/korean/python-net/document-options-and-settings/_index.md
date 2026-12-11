@@ -5,6 +5,8 @@
 "title": "문서 옵션 및 설정"
 "url": "/ko/python-net/document-options-and-settings/"
 "weight": 14
+date: 2025-03-10
+lastmod: 2026-11-16
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

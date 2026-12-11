@@ -3,6 +3,8 @@
 "title": "Tạo và định dạng tài liệu Word trong Aspose.Words cho .NET"
 "url": "/vi/net/document-styling/apply-paragraph-style/"
 "weight": 7700
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

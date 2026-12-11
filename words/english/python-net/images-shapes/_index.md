@@ -3,6 +3,8 @@ title: "Aspose.Words Python-net: Mastering Images & Shapes Tutorials"
 description: "Explore top Aspose.Words tutorials on integrating images and shapes using Python-net. Enhance your document automation skills with practical guides."
 weight: 6
 url: "/python-net/images-shapes/"
+date: 2025-04-04
+lastmod: 2026-12-02
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

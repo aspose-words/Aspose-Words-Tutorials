@@ -5,6 +5,8 @@
 "title": "Xử lý từ với thuộc tính tài liệu"
 "url": "/vi/net/programming-with-document-properties/"
 "weight": 1520
+date: 2025-03-10
+lastmod: 2026-11-21
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

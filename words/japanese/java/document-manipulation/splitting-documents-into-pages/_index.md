@@ -5,6 +5,8 @@
 "title": "Aspose.Words for Java でドキュメントをページに分割する"
 "url": "/ja/java/document-manipulation/splitting-documents-into-pages/"
 "weight": 23
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

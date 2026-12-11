@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to manipulate text inside fields in Word documents using Aspose.Words for .NET. This tutorial provides step-by-step guidance with practical examples.
 weight: 10
 url: /net/find-and-replace-text/ignore-text-inside-fields/
+date: 2025-03-10
+lastmod: 2026-11-21
 ---
 
 

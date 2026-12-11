@@ -5,6 +5,8 @@ second_title: API quản lý tài liệu Python Aspose.Words
 description: Tìm hiểu cách khai thác sức mạnh của dấu trang tài liệu bằng Aspose.Words for Python. Tạo, quản lý và điều hướng qua các dấu trang với hướng dẫn từng bước và ví dụ về mã.
 weight: 11
 url: /vi/python-net/document-combining-and-comparison/document-bookmarks/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

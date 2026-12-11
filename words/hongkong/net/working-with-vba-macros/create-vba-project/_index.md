@@ -5,6 +5,8 @@
 "title": "在 Word 文件中建立 Vba 項目"
 "url": "/zh-hant/net/working-with-vba-macros/create-vba-project/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

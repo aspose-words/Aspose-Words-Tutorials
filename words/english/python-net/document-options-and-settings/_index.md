@@ -5,6 +5,8 @@ second_title: Aspose.Words Python Document Management API
 description: Explore Aspose.Words tutorials on document options and settings in Python and .NET. Learn to optimize document creation and formatting using step-by-step guidance and source code examples.
 weight: 14
 url: /python-net/document-options-and-settings/
+date: 2025-03-10
+lastmod: 2026-11-16
 ---
 
 

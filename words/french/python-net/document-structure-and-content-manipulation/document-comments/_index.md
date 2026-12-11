@@ -5,6 +5,8 @@
 "title": "Utilisation des fonctionnalités de commentaires dans les documents Word"
 "url": "/fr/python-net/document-structure-and-content-manipulation/document-comments/"
 "weight": 11
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

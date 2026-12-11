@@ -5,6 +5,8 @@
 "title": "Word 문서에서 VBA 프로젝트 만들기"
 "url": "/ko/net/working-with-vba-macros/create-vba-project/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@ second_title: Aspose.Words Java Document Processing API
 description: Learn to use Aspose.Words for Java's revision efficiently. Step-by-step guide for developers. Optimize your document management.
 weight: 22
 url: /java/using-document-elements/using-revisions/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

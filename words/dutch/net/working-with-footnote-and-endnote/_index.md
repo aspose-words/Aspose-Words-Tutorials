@@ -5,6 +5,8 @@
 "title": "Tekstverwerking met voet- en eindnoot"
 "url": "/nl/net/working-with-footnote-and-endnote/"
 "weight": 660
+date: 2025-03-10
+lastmod: 2026-11-27
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

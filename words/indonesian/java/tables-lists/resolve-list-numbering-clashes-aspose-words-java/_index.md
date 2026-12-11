@@ -4,6 +4,8 @@
 "title": "Menyelesaikan Bentrokan Penomoran Daftar di Java Menggunakan Aspose.Words"
 "url": "/id/java/tables-lists/resolve-list-numbering-clashes-aspose-words-java/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

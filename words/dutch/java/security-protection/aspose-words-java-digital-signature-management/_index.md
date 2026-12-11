@@ -4,6 +4,8 @@
 "title": "Aspose.Words voor Java&#58; digitale handtekeningen beheren - een uitgebreide handleiding"
 "url": "/nl/java/security-protection/aspose-words-java-digital-signature-management/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

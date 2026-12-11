@@ -5,6 +5,8 @@ second_title: API Manajemen Dokumen Python Aspose.Words
 description: Jelajahi cara menggunakan catatan kaki dan catatan akhir secara efektif dalam dokumen Word menggunakan Aspose.Words untuk Python. Pelajari cara menambahkan, menyesuaikan, dan mengelola elemen-elemen ini secara terprogram.
 weight: 14
 url: /id/python-net/document-structure-and-content-manipulation/document-footnotes-endnotes/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

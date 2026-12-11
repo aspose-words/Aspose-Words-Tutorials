@@ -3,6 +3,8 @@
 "title": "在 Aspose.Words for .NET 中建立並設定 Word 文件的樣式"
 "url": "/zh-hant/net/document-styling/apply-paragraph-style/"
 "weight": 7700
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

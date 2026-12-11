@@ -5,6 +5,8 @@
 "title": "एन्क्रिप्टेड वर्ड दस्तावेज़ लोड करें"
 "url": "/hi/net/programming-with-loadoptions/load-encrypted-document/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

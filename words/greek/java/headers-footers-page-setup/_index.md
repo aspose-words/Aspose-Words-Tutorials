@@ -3,6 +3,8 @@
 "title": "Aspose.Words Εκπαιδευτικά Βίντεο Java&#58; Κεφαλίδες, Υποσέλιδα & Εξειδίκευση στη Ρύθμιση Σελίδας"
 "url": "/el/java/headers-footers-page-setup/"
 "weight": 8
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

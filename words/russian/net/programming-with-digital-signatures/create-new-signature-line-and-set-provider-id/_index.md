@@ -5,6 +5,8 @@
 "title": "Создать новую строку подписи и задать идентификатор поставщика"
 "url": "/ru/net/programming-with-digital-signatures/create-new-signature-line-and-set-provider-id/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

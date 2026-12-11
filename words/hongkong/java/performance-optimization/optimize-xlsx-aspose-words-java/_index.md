@@ -4,6 +4,8 @@
 "title": "如何使用 Aspose.Words for Java 優化 Excel 檔案&#58;高效壓縮和分割工作簿"
 "url": "/zh-hant/java/performance-optimization/optimize-xlsx-aspose-words-java/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

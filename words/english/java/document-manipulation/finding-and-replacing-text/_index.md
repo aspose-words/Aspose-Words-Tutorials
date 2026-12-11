@@ -5,6 +5,8 @@ second_title: Aspose.Words Java Document Processing API
 description: Learn how to find and replace text in Word documents with Aspose.Words for Java. Step-by-step guide with code examples. Enhance your Java document manipulation skills.
 weight: 15
 url: /java/document-manipulation/finding-and-replacing-text/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

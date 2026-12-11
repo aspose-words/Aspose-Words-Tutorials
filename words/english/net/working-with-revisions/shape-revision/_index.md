@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to handle shape revisions in Word documents using Aspose.Words for .NET with this comprehensive guide. Master tracking changes, inserting shapes, and more.
 weight: 10
 url: /net/working-with-revisions/shape-revision/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

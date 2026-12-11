@@ -3,6 +3,8 @@ title: "Aspose.Words Java Formatting & Styles Tutorials - Enhance Your Documents
 description: "Master document formatting and styles with Aspose.Words for Java. Explore our 7 comprehensive tutorials to elevate your technical documentation skills."
 weight: 4
 url: "/java/formatting-styles/"
+date: 2025-03-29
+lastmod: 2026-11-16
 ---
 
 

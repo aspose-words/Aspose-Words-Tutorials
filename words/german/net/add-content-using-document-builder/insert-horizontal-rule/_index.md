@@ -3,6 +3,8 @@
 "title": "Erstellen Sie ein Word-Dokument mit horizontaler Linie in .NET"
 "url": "/de/net/add-content-using-document-builder/insert-horizontal-rule/"
 "weight": 7700
+date: 2025-02-26
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -4,6 +4,8 @@
 "title": "Guia para implementar detecção de lista em texto usando Aspose.Words para Python"
 "url": "/pt/python-net/tables-lists/aspose-words-python-list-detection-guide/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

@@ -5,6 +5,8 @@
 "title": "معالجة الكلمات باستخدام Odtsaveoptions"
 "url": "/ar/net/programming-with-odtsaveoptions/"
 "weight": 1650
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

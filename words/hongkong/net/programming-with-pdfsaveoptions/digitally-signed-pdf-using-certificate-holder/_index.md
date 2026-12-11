@@ -5,6 +5,8 @@
 "title": "使用憑證持有者將數位簽章新增至 PDF"
 "url": "/zh-hant/net/programming-with-pdfsaveoptions/digitally-signed-pdf-using-certificate-holder/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@
 "title": "Padroneggiare le tecniche di formattazione dei documenti per un impatto visivo"
 "url": "/it/python-net/document-splitting-and-formatting/document-formatting-techniques/"
 "weight": 14
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

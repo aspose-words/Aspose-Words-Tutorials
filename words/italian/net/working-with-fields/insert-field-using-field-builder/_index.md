@@ -5,6 +5,8 @@
 "title": "Inserisci campo utilizzando Field Builder"
 "url": "/it/net/working-with-fields/insert-field-using-field-builder/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

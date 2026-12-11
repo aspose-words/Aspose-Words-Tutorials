@@ -4,6 +4,8 @@
 "title": "如何在 Java 中顯示 Aspose.Words 版本資訊&#58;綜合指南"
 "url": "/zh-hant/java/getting-started/aspose-words-java-version-info/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

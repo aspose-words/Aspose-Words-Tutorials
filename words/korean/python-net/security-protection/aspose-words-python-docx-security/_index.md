@@ -4,6 +4,8 @@
 "title": "Aspose.Words를 사용하여 Python에서 안전하고 규정을 준수하는 DOCX 파일을 만드는 문서 자동화의 힘을 활용하세요"
 "url": "/ko/python-net/security-protection/aspose-words-python-docx-security/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

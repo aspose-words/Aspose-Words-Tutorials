@@ -5,6 +5,8 @@
 "title": "Xử lý từ ngữ với OleObjects và ActiveX"
 "url": "/vi/net/working-with-oleobjects-and-activex/"
 "weight": 1080
+date: 2025-03-10
+lastmod: 2026-12-03
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

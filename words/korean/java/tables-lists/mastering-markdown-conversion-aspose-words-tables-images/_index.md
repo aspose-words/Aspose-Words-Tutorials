@@ -4,6 +4,8 @@
 "title": "Aspose.Words의 표와 이미지 가이드를 활용한 마크다운 변환 마스터하기"
 "url": "/ko/java/tables-lists/mastering-markdown-conversion-aspose-words-tables-images/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

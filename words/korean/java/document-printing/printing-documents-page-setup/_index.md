@@ -5,6 +5,8 @@
 "title": "페이지 설정을 사용하여 문서 인쇄"
 "url": "/ko/java/document-printing/printing-documents-page-setup/"
 "weight": 11
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

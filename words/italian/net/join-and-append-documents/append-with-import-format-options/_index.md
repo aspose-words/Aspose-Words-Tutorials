@@ -5,6 +5,8 @@
 "title": "Aggiungi con opzioni di formato di importazione"
 "url": "/it/net/join-and-append-documents/append-with-import-format-options/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

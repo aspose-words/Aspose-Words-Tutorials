@@ -3,6 +3,8 @@
 "title": "Aspose.Words を使用して Word 文書にコンテンツを追加および追加する"
 "url": "/ja/net/document-sections/append-section-content/"
 "weight": 7700
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -3,6 +3,8 @@
 "title": "使用 Aspose.Words for .NET 在 Word 中插入气泡图"
 "url": "/zh/net/working-with-charts/insert-bubble-chart/"
 "weight": 7700
+date: 2025-02-25
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

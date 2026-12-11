@@ -4,6 +4,8 @@
 "title": "Làm chủ Aspose.Words trong Python&#58; Chèn, Xóa và Quản lý Dấu trang & Cột Bảng một cách Hiệu quả"
 "url": "/vi/python-net/tables-lists/master-aspose-words-python-bookmarks-table-columns/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

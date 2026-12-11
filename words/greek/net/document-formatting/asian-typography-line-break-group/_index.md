@@ -5,6 +5,8 @@
 "title": "Ομάδα αλλαγής γραμμής ασιατικής τυπογραφίας σε έγγραφο του Word"
 "url": "/el/net/document-formatting/asian-typography-line-break-group/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

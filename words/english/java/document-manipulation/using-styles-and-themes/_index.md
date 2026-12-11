@@ -5,6 +5,8 @@ second_title: Aspose.Words Java Document Processing API
 description: Learn how to enhance document formatting with Aspose.Words for Java. Explore styles, themes, and more in this comprehensive guide with source code examples.
 weight: 20
 url: /java/document-manipulation/using-styles-and-themes/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

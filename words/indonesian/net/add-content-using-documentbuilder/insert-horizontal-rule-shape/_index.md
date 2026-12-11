@@ -5,6 +5,8 @@ limit:
 description: Pelajari cara menambahkan bentuk garis horizontal ke dokumen Word dengan Aspose.Words for .NET menggunakan DocumentBuilder.
 keywords: [Aspose.Words for .NET, insert horizontal rule shape, documentbuilder horizontal line, create Word document .NET, horizontal rule shape tutorial]
 url: /net/add-content-using-documentbuilder/insert-horizontal-rule-shape/
+date: 2026-09-22
+lastmod: 2026-09-22
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

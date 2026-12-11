@@ -5,6 +5,8 @@
 "title": "डिजिटल हस्ताक्षर और प्रामाणिकता का प्रबंधन"
 "url": "/hi/python-net/document-combining-and-comparison/manage-digital-signatures/"
 "weight": 17
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

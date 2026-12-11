@@ -4,6 +4,8 @@
 "title": "Aspose.Words voor Python onder de knie krijgen&#58; Markdown-tabellen en -lijsten opmaken"
 "url": "/nl/python-net/tables-lists/aspose-words-python-markdown-table-list-guide/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

@@ -5,6 +5,8 @@ limit:
 description: Learn how to create a Word document in .NET using Aspose.Words and insert a horizontal rule with simple code examples.
 keywords: [Aspose.Words, .NET, Word document, horizontal rule, DocumentBuilder, example, code snippet]
 url: /net/add-content-using-document-builder/insert-horizontal-rule/
+date: 2025-01-31
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

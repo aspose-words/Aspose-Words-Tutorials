@@ -4,6 +4,8 @@
 "title": "Aspose.Words Java&#58; ODT 檔案的文件轉換與安全"
 "url": "/zh-hant/java/document-operations/aspose-words-java-document-conversion-security/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

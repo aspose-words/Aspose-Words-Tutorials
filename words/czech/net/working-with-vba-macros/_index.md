@@ -5,6 +5,8 @@
 "title": "Zpracování textu pomocí maker VBA ve Wordu"
 "url": "/cs/net/working-with-vba-macros/"
 "weight": 1350
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

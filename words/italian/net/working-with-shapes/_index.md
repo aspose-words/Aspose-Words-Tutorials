@@ -3,6 +3,8 @@
 "title": "Lavorare con le forme in Aspose.Words per .NET"
 "url": "/it/net/working-with-shapes/"
 "weight": 10
+date: 2025-02-26
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

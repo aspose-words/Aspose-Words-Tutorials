@@ -5,6 +5,8 @@ limit:
 description: Aprenda como adicionar programaticamente um campo de formulário de caixa de seleção a um novo documento Word usando Aspose.Words for .NET e salvar o arquivo.
 keywords: [Aspose.Words for .NET, insert check box, check box form field, .NET DocumentBuilder, Word document automation, add form field programmatically]
 url: /net/add-content-using-documentbuilder/insert-check-box/
+date: 2026-09-22
+lastmod: 2026-09-22
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

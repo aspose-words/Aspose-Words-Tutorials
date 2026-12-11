@@ -5,6 +5,8 @@
 "title": "Dokumentum nyomtatása a PrintDialog segítségével"
 "url": "/hu/java/document-printing/print-document-printdialog/"
 "weight": 14
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

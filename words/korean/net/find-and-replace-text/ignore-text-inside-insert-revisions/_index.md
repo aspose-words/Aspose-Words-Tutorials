@@ -5,6 +5,8 @@
 "title": "삽입 수정 사항 내부의 텍스트 무시"
 "url": "/ko/net/find-and-replace-text/ignore-text-inside-insert-revisions/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@
 "title": "使用流插入 Ole 对象作为图标"
 "url": "/zh/net/working-with-oleobjects-and-activex/insert-ole-object-as-icon-using-stream/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

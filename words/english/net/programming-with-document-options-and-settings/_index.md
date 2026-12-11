@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to use document options and settings to customize and control the behavior of Word documents with Aspose.Words for .NET. The tutorials guide you through the different features such as document properties.
 weight: 1510
 url: /net/programming-with-document-options-and-settings/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

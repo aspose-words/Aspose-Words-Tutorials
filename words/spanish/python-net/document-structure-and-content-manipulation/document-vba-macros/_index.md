@@ -5,6 +5,8 @@
 "title": "Cómo desbloquear la automatización avanzada con macros de VBA en documentos de Word"
 "url": "/es/python-net/document-structure-and-content-manipulation/document-vba-macros/"
 "weight": 26
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

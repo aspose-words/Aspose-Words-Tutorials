@@ -5,6 +5,8 @@
 "title": "जावा के लिए Aspose.Words में वेब एक्सटेंशन का उपयोग करना"
 "url": "/hi/java/document-manipulation/using-web-extensions/"
 "weight": 33
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

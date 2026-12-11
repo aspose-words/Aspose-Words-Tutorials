@@ -4,6 +4,8 @@
 "title": "Python용 Aspose.Words를 사용하여 다국어 문서에서 하이픈 넣기 마스터하기"
 "url": "/ko/python-net/formatting-styles/aspose-words-python-hyphenation-dictionary/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

@@ -5,6 +5,8 @@
 "title": "Mở rộng chức năng tài liệu bằng tiện ích mở rộng web"
 "url": "/vi/python-net/document-options-and-settings/document-functionality-web-extensions/"
 "weight": 13
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

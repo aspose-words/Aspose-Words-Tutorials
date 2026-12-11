@@ -3,6 +3,8 @@
 "title": "Een omtreklijn toepassen op een tabel in Word met Aspose.Words"
 "url": "/nl/net/working-with-table-styles-and-formatting/apply-outline-border/"
 "weight": 7700
+date: 2025-02-26
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

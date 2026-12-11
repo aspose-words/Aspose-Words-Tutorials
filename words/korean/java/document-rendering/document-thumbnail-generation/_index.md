@@ -5,6 +5,8 @@
 "title": "문서 썸네일 생성"
 "url": "/ko/java/document-rendering/document-thumbnail-generation/"
 "weight": 11
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

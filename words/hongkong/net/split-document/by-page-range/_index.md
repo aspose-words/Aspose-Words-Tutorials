@@ -5,6 +5,8 @@
 "title": "按頁面範圍拆分 Word 文件"
 "url": "/zh-hant/net/split-document/by-page-range/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

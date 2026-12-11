@@ -4,6 +4,8 @@
 "title": "ส่งออก RTF ขั้นพื้นฐานใน Java โดยใช้คู่มือการควบคุมรูปภาพและรูปแบบของ Aspose.Words"
 "url": "/th/java/document-operations/master-rtf-export-aspose-words-java-image-format-control/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

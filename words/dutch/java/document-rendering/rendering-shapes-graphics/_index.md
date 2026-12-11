@@ -5,6 +5,8 @@
 "title": "Vormen en afbeeldingen in documenten weergeven"
 "url": "/nl/java/document-rendering/rendering-shapes-graphics/"
 "weight": 12
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

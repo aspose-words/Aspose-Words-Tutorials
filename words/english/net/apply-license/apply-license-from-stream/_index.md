@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to apply a license from a stream in Aspose.Words for .NET with this step-by-step guide. Unlock the full potential of Aspose.Words.
 weight: 10
 url: /net/apply-license/apply-license-from-stream/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

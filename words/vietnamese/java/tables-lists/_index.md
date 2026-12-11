@@ -3,6 +3,8 @@
 "title": "Hướng dẫn Java Aspose.Words&#58; Làm chủ bảng và danh sách"
 "url": "/vi/java/tables-lists/"
 "weight": 5
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

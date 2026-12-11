@@ -3,6 +3,8 @@
 "title": "在 Word 文档页眉中插入图像 | Aspose.Words for .NET"
 "url": "/zh/net/header-footer-formatting/insert-image/"
 "weight": 7700
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -3,6 +3,8 @@
 "title": "使用 Python-net 教學掌握 Aspose.Words 格式和樣式"
 "url": "/zh-hant/python-net/formatting-styles/"
 "weight": 4
+date: 2025-04-30
+lastmod: 2026-10-20
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

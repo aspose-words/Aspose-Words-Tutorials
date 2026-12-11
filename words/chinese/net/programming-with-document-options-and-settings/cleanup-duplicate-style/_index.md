@@ -5,6 +5,8 @@
 "title": "清理重复样式"
 "url": "/zh/net/programming-with-document-options-and-settings/cleanup-duplicate-style/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

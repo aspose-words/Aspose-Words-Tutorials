@@ -5,6 +5,8 @@
 "title": "在 Aspose.Words for Java 中將文件分割為頁面"
 "url": "/zh-hant/java/document-manipulation/splitting-documents-into-pages/"
 "weight": 23
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

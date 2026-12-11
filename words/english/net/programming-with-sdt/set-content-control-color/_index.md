@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Easily set the color of Structured Document Tags in Word using Aspose.Words for .NET. Customize your SDTs to enhance document appearance with this simple guide.
 weight: 10
 url: /net/programming-with-sdt/set-content-control-color/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

@@ -5,6 +5,8 @@
 "title": "Formatowanie listy wielopoziomowej w dokumencie Word"
 "url": "/pl/net/document-formatting/multilevel-list-formatting/"
 "weight": 10
+date: 2025-02-28
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

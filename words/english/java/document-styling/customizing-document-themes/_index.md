@@ -5,6 +5,8 @@ second_title: Aspose.Words Java Document Processing API
 description: Learn how to customize document themes using Aspose.Words for Java. This comprehensive guide provides step-by-step instructions and source code examples.
 weight: 12
 url: /java/document-styling/customizing-document-themes/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

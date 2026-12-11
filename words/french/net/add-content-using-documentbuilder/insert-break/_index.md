@@ -5,6 +5,8 @@
 "title": "Insérer un saut dans un document Word"
 "url": "/fr/net/add-content-using-documentbuilder/insert-break/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@
 "title": "比較文件"
 "url": "/zh-hant/net/compare-documents/"
 "weight": 1480
+date: 2025-03-10
+lastmod: 2026-11-21
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

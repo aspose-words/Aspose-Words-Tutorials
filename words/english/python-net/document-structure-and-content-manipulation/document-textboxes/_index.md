@@ -5,6 +5,8 @@ second_title: Aspose.Words Python Document Management API
 description: Enhance document visuals using Aspose.Words Python! Learn step-by-step how to create and customize textboxes in Word documents. Elevate content layout, formatting, and styling for engaging documents.
 weight: 25
 url: /python-net/document-structure-and-content-manipulation/document-textboxes/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

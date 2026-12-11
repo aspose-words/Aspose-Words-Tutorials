@@ -5,6 +5,8 @@ second_title: Aspose.Words Java Document Processing API
 description: Learn how to extract document content by pages using Aspose.Words for Java. This step-by-step guide with source code will make you an expert in no time.
 weight: 13
 url: /java/document-splitting/extracting-document-content-pages/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

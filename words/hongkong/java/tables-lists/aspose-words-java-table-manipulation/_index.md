@@ -4,6 +4,8 @@
 "title": "使用 Aspose.Words for Java 掌握 Word 文件中的表格操作&#58;綜合指南"
 "url": "/zh-hant/java/tables-lists/aspose-words-java-table-manipulation/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

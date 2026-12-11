@@ -5,6 +5,8 @@
 "title": "वर्ड दस्तावेज़ में क्षेत्र चार्ट डालें"
 "url": "/hi/net/programming-with-charts/insert-area-chart/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

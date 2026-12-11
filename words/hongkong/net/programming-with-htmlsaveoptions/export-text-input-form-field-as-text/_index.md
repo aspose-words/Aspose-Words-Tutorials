@@ -5,6 +5,8 @@
 "title": "將文字輸入表單欄位匯出為文字"
 "url": "/zh-hant/net/programming-with-htmlsaveoptions/export-text-input-form-field-as-text/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@ second_title: Aspose.Words Python Document Management API
 description: Learn how to efficiently combine and clone documents using Aspose.Words for Python. Step-by-step guide with source code for document manipulation. Elevate your document workflows today!
 weight: 12
 url: /python-net/document-splitting-and-formatting/combine-clone-documents/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

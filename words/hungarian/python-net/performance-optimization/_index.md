@@ -3,6 +3,8 @@
 "title": "Növeld a Python-net teljesítményét az Aspose.Words oktatóanyagokkal"
 "url": "/hu/python-net/performance-optimization/"
 "weight": 14
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

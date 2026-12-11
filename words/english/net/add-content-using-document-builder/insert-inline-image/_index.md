@@ -5,6 +5,8 @@ limit:
 description: Learn how to insert an inline image into a Word document with Aspose.Words for .NET in this step-by-step example.
 keywords: [Aspose.Words, .NET, inline image, Word document, DocumentBuilder, image insertion, code example]
 url: /net/add-content-using-document-builder/insert-inline-image/
+date: 2025-01-31
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@ limit:
 description: Aspose.Words for .NET kullanarak yeni bir Word belgesine programlı olarak bir onay kutusu form alanı eklemeyi ve dosyayı kaydetmeyi öğrenin.
 keywords: [Aspose.Words for .NET, insert check box, check box form field, .NET DocumentBuilder, Word document automation, add form field programmatically]
 url: /net/add-content-using-documentbuilder/insert-check-box/
+date: 2026-09-22
+lastmod: 2026-09-22
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

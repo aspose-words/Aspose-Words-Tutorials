@@ -4,6 +4,8 @@
 "title": "Domine la creación de etiquetas inteligentes en Aspose.Words Java&#58; una guía completa"
 "url": "/es/java/formatting-styles/aspose-words-java-smart-tag-management/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -3,6 +3,8 @@
 "title": "Aspose.Words Java 統合と相互運用性チュートリアル"
 "url": "/ja/java/integration-interoperability/"
 "weight": 15
+date: 2025-04-30
+lastmod: 2026-10-20
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

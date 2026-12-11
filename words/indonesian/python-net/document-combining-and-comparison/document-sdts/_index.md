@@ -5,6 +5,8 @@ second_title: API Manajemen Dokumen Python Aspose.Words
 description: Manfaatkan Kekuatan Structured Document Tags (SDT) untuk Mengatur Konten. Pelajari Cara Menggunakan Aspose.Words untuk Python guna Menerapkan SDT.
 weight: 13
 url: /id/python-net/document-combining-and-comparison/document-sdts/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@
 "title": "Získání vzdálenosti mezi okolním textem v tabulce"
 "url": "/cs/net/programming-with-table-styles-and-formatting/get-distance-between-table-surrounding-text/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

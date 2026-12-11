@@ -5,6 +5,8 @@ second_title: API xử lý tài liệu Aspose.Words
 description: Tìm hiểu cách tự động hiển thị hoặc ẩn dấu trang trong tài liệu Word bằng Aspose.Words cho .NET với hướng dẫn từng bước của chúng tôi. Hoàn hảo cho các nhà phát triển.
 weight: 10
 url: /vi/net/programming-with-bookmarks/show-hide-bookmarks/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

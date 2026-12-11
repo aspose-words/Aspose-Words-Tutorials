@@ -3,6 +3,8 @@
 "title": "Aspose.Words Java-zelfstudies&#58; tabellen en lijsten onder de knie krijgen"
 "url": "/nl/java/tables-lists/"
 "weight": 5
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

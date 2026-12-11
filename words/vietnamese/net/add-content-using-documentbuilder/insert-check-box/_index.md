@@ -5,6 +5,8 @@ limit:
 description: Tìm hiểu cách thêm một trường biểu mẫu hộp kiểm vào tài liệu Word mới một cách lập trình bằng Aspose.Words for .NET và lưu tệp.
 keywords: [Aspose.Words for .NET, insert check box, check box form field, .NET DocumentBuilder, Word document automation, add form field programmatically]
 url: /net/add-content-using-documentbuilder/insert-check-box/
+date: 2026-09-22
+lastmod: 2026-09-22
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

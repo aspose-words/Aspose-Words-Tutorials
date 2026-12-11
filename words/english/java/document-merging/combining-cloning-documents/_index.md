@@ -5,6 +5,8 @@ second_title: Aspose.Words Java Document Processing API
 description: Learn how to combine and clone documents effortlessly in Java using Aspose.Words. This step-by-step guide covers everything you need to know.
 weight: 10
 url: /java/document-merging/combining-cloning-documents/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

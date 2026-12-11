@@ -3,6 +3,8 @@
 "title": "Aspose.Words를 사용하여 Word 문서에 인라인 이미지 삽입"
 "url": "/ko/net/add-content-using-document-builder/insert-inline-image/"
 "weight": 7700
+date: 2025-02-28
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

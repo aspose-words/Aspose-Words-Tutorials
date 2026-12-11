@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to format chart axis numbers using Aspose.Words for .NET with this step-by-step guide. Enhance your document's readability and professionalism effortlessly.
 weight: 10
 url: /net/programming-with-charts/number-format-for-axis/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

@@ -4,6 +4,8 @@
 "title": "Zvládnutí parsování mediálních typů v Aspose.Words pro Python&#58; Komplexní průvodce"
 "url": "/cs/python-net/images-shapes/mastering-aspose-words-python-media-type-parsing/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

@@ -5,6 +5,8 @@
 "title": "Ustaw wypełnienie komórki"
 "url": "/pl/net/programming-with-table-styles-and-formatting/set-cell-padding/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

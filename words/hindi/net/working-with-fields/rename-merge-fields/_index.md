@@ -5,6 +5,8 @@
 "title": "मर्ज फ़ील्ड का नाम बदलें"
 "url": "/hi/net/working-with-fields/rename-merge-fields/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

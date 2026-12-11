@@ -5,6 +5,8 @@ limit:
 description: Learn how to add a title and description to a table in a Word document with Aspose.Words for .NET in this easy-to-follow example.
 keywords: [Aspose.Words, Word document, table title, table description, .NET example, table formatting, Aspose, OoxmlSaveOptions, document processing]
 url: /net/working-with-table-styles-and-formatting/table-tittle-and-description/
+date: 2025-01-31
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

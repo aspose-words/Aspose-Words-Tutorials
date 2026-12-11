@@ -5,6 +5,8 @@ second_title: Aspose.Words Java Document Processing API
 description: Unlock Efficient Document Collaboration and Review with Aspose.Words for Java. Learn How to Track Changes, Share Documents, and Streamline Workflow.
 weight: 14
 url: /java/document-revision/document-collaboration-review/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

@@ -3,6 +3,8 @@
 "title": "Aspose.Words Java：面向开发人员的邮件合并和报告教程"
 "url": "/zh/java/mail-merge-reporting/"
 "weight": 7
+date: 2025-04-30
+lastmod: 2026-10-21
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

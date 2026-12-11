@@ -4,6 +4,8 @@
 "title": "Domine la gestión de documentos con Aspose.Words en Python&#58; limite encabezados y firme documentos XPS"
 "url": "/es/python-net/document-operations/aspose-words-python-document-management/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

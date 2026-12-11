@@ -5,6 +5,8 @@ second_title: Aspose.Words Java Document Processing API
 description: Learn how to enhance your documents with shapes and graphics using Aspose.Words for Java. Create visually stunning content effortlessly.
 weight: 12
 url: /java/document-rendering/rendering-shapes-graphics/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

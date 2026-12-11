@@ -5,6 +5,8 @@
 "title": "Word文書で段落スタイルの区切りを取得する"
 "url": "/ja/net/document-formatting/get-paragraph-style-separator/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

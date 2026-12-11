@@ -5,6 +5,8 @@ second_title: Aspose.Words Java Document Processing API
 description: Learn Powerful table processing API for Java developers using Aspose.Word for Java. Create, manipulate, and format tables in Word documents. Enhance your document processing applications today.
 weight: 11
 url: /java/table-processing/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

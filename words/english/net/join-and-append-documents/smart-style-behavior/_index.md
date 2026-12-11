@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to merge Word documents seamlessly with Aspose.Words for .NET, preserving styles and ensuring professional results.
 weight: 10
 url: /net/join-and-append-documents/smart-style-behavior/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

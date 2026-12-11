@@ -5,6 +5,8 @@
 "title": "Sử dụng Thẻ Tài liệu có Cấu trúc (SDT) trong Aspose.Words cho Java"
 "url": "/vi/java/document-manipulation/using-structured-document-tags/"
 "weight": 19
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

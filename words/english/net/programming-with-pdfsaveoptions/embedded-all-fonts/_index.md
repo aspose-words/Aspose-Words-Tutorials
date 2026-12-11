@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Embed fonts in PDF documents effortlessly using Aspose.Words for .NET with this detailed, step-by-step guide. Ensure consistent appearance across all devices.
 weight: 10
 url: /net/programming-with-pdfsaveoptions/embedded-all-fonts/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

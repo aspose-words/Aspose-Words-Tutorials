@@ -4,6 +4,8 @@
 "title": "Koppla dokument i Java med anpassade data med hjälp av Aspose.Words – en omfattande guide"
 "url": "/sv/java/mail-merge-reporting/aspose-words-java-custom-mail-merge/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

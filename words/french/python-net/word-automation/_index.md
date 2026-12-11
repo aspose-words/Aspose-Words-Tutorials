@@ -5,6 +5,8 @@
 "title": "Automatisation des mots"
 "url": "/fr/python-net/word-automation/"
 "weight": 11
+date: 2025-03-10
+lastmod: 2026-10-21
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@
 "title": "글꼴 폴더 시스템 및 사용자 정의 폴더 설정"
 "url": "/ko/net/working-with-fonts/set-fonts-folders-system-and-custom-folder/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

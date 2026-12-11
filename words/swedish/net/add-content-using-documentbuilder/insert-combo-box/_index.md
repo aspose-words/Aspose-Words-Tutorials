@@ -5,6 +5,8 @@ limit:
 description: Lär dig hur du lägger till ett kombinationsruta‑formulärfält med fördefinierade objekt i ett Word‑dokument med hjälp av Aspose.Words for .NET.
 keywords: [combo box form field, Aspose.Words for .NET, documentbuilder combo box, add combo box word, word document form field]
 url: /net/add-content-using-documentbuilder/insert-combo-box/
+date: 2026-09-22
+lastmod: 2026-09-22
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

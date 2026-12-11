@@ -5,6 +5,8 @@ limit:
 description: Aspose.Words for .NET का उपयोग करके Document और DocumentBuilder के साथ Word फ़ाइल में पेज ब्रेक जोड़ना सीखें।
 keywords: [Aspose.Words for .NET, insert page break, documentbuilder page break, c# add page break, word document pagination]
 url: /net/add-content-using-documentbuilder/insert-page-break/
+date: 2026-09-22
+lastmod: 2026-09-22
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

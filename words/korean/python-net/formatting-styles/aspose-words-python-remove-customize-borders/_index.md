@@ -4,6 +4,8 @@
 "title": "Aspose.Words를 활용한 Python 문단 테두리 마스터하기&#58; 완벽한 가이드"
 "url": "/ko/python-net/formatting-styles/aspose-words-python-remove-customize-borders/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

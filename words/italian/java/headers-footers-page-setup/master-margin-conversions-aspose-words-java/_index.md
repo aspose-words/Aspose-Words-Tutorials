@@ -4,6 +4,8 @@
 "title": "Padroneggiare le conversioni dei margini in Aspose.Words per Java&#58; una guida completa all'impostazione della pagina"
 "url": "/it/java/headers-footers-page-setup/master-margin-conversions-aspose-words-java/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

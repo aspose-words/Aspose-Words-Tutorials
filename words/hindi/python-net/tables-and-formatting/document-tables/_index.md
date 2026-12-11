@@ -5,6 +5,8 @@
 "title": "वर्ड दस्तावेज़ों में डेटा प्रस्तुति के लिए तालिकाओं का अनुकूलन"
 "url": "/hi/python-net/tables-and-formatting/document-tables/"
 "weight": 11
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

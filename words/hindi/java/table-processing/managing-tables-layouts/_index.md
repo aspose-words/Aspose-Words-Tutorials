@@ -5,6 +5,8 @@
 "title": "दस्तावेज़ों में तालिकाओं और लेआउट का प्रबंधन करना"
 "url": "/hi/java/table-processing/managing-tables-layouts/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

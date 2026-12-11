@@ -4,6 +4,8 @@
 "title": "Detección de listas maestras y manejo de texto en Java con Aspose.Words&#58; una guía completa"
 "url": "/es/java/tables-lists/java-aspose-words-list-detection-text-handling/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

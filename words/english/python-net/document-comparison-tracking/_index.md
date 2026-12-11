@@ -3,6 +3,8 @@ title: "Master Document Comparison & Tracking with Aspose.Words in Python-net"
 description: "Explore our comprehensive Aspose.Words tutorial for Python-net developers. Learn how to efficiently compare and track document changes using powerful tools."
 weight: 13
 url: "/python-net/document-comparison-tracking/"
+date: 2025-04-04
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

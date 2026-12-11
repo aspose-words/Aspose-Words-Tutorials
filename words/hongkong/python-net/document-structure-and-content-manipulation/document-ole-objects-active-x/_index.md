@@ -5,6 +5,8 @@
 "title": "在 Word 文件中嵌入 OLE 物件和 ActiveX 控制項"
 "url": "/zh-hant/python-net/document-structure-and-content-manipulation/document-ole-objects-active-x/"
 "weight": 21
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

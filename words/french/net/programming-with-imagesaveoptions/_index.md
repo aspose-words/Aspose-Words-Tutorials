@@ -5,6 +5,8 @@
 "title": "Traitement de texte avec Imagesaveoptions"
 "url": "/fr/net/programming-with-imagesaveoptions/"
 "weight": 1630
+date: 2025-03-10
+lastmod: 2026-11-22
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

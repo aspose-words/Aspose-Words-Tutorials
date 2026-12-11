@@ -5,6 +5,8 @@
 "title": "Word 문서의 읽기 전용 보호"
 "url": "/ko/net/document-protection/read-only-protection/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

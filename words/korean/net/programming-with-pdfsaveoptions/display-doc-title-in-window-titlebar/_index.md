@@ -5,6 +5,8 @@
 "title": "창 제목 표시줄에 문서 제목 표시"
 "url": "/ko/net/programming-with-pdfsaveoptions/display-doc-title-in-window-titlebar/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

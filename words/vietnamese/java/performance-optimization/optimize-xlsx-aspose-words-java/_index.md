@@ -4,6 +4,8 @@
 "title": "Cách tối ưu hóa tệp Excel bằng Aspose.Words cho Java&#58; Nén và chia nhỏ sổ làm việc hiệu quả"
 "url": "/vi/java/performance-optimization/optimize-xlsx-aspose-words-java/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

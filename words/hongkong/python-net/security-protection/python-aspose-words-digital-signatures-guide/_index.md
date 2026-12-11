@@ -4,6 +4,8 @@
 "title": "使用 Aspose.Words 在 Python 中載入和驗證數位簽章的指南"
 "url": "/zh-hant/python-net/security-protection/python-aspose-words-digital-signatures-guide/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

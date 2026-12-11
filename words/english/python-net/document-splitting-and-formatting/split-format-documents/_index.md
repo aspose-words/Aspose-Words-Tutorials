@@ -5,6 +5,8 @@ second_title: Aspose.Words Python Document Management API
 description: Learn how to efficiently split and format documents using Aspose.Words for Python. This tutorial provides step-by-step guidance and source code examples.
 weight: 10
 url: /python-net/document-splitting-and-formatting/split-format-documents/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

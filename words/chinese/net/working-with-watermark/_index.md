@@ -3,6 +3,8 @@
 "title": "在 Aspose.Words for .NET 中使用水印"
 "url": "/zh/net/working-with-watermark/"
 "weight": 10
+date: 2025-02-25
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

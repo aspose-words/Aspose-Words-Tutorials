@@ -3,6 +3,8 @@
 "title": "Aspose.Words जावा फ़ॉर्मेटिंग और शैलियाँ ट्यूटोरियल - अपने दस्तावेज़ों को बेहतर बनाएँ"
 "url": "/hi/java/formatting-styles/"
 "weight": 4
+date: 2025-04-30
+lastmod: 2026-11-16
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

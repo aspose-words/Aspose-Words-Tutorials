@@ -5,6 +5,8 @@
 "title": "将 Docx 转换为 Mhtml 并发送电子邮件"
 "url": "/zh/net/basic-conversions/docx-to-mhtml-and-sending-email/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

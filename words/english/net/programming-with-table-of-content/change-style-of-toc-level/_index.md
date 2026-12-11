@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to change the TOC style in Word documents using Aspose.Words for .NET with this step-by-step guide. Customize your TOC effortlessly.
 weight: 10
 url: /net/programming-with-table-of-content/change-style-of-toc-level/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to split a Word document by sections using Aspose.Words for .NET. Follow this detailed, step-by-step guide for efficient document management.
 weight: 10
 url: /net/split-document/by-sections/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

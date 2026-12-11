@@ -197,9 +197,9 @@ Vi har gått igenom hela processen för hur man **convert DOCX to PDF** samtidig
 
 Nu kan du integrera detta kodsnutt i större arbetsflöden—batch‑behandling, webb‑API:er eller Azure‑funktioner—med vetskapen om att de PDF‑filer du producerar är både visuellt trogna och tillgängliga för alla användare. Om du är nyfiken på nästa steg, överväg:
 
-- Att lägga till digitala signaturer med `PdfSignatureOptions`.  
+- Att lägga till digitala signaturer med `PdfSaveOptions.DigitalSignatureDetails`.  
 - Att slå samman flera DOCX‑filer till ett enda PDF/UA‑dokument.  
-- Automating the validation step using `verap
+- Att automatisera valideringssteget med `veraPDF` i din CI‑pipeline.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

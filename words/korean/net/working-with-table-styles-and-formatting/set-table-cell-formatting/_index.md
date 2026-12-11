@@ -3,6 +3,8 @@
 "title": "Aspose.Words를 사용하여 Word 문서에서 표 만들기 및 서식 지정"
 "url": "/ko/net/working-with-table-styles-and-formatting/set-table-cell-formatting/"
 "weight": 7700
+date: 2025-02-28
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

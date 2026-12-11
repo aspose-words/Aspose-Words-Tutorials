@@ -5,6 +5,8 @@
 "title": "문서를 쉽고 효율적으로 분할하세요"
 "url": "/ko/java/document-splitting/split-documents-easily-efficiently/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

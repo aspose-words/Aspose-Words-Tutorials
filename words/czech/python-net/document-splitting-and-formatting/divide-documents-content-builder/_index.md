@@ -5,6 +5,8 @@
 "title": "Dělení dokumentů pomocí nástroje Content Builder pro přesné rozdělení"
 "url": "/cs/python-net/document-splitting-and-formatting/divide-documents-content-builder/"
 "weight": 11
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

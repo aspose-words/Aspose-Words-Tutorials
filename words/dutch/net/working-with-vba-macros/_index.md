@@ -5,6 +5,8 @@
 "title": "Tekstverwerking met Word VBA-macro's"
 "url": "/nl/net/working-with-vba-macros/"
 "weight": 1350
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

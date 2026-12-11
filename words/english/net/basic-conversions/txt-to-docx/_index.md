@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to convert text files to Word documents using Aspose.Words for .NET. Efficiently manage document conversions with our comprehensive guide.
 weight: 10
 url: /net/basic-conversions/txt-to-docx/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

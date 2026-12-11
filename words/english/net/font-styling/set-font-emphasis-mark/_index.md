@@ -5,6 +5,8 @@ limit:
 description: Learn how to set an emphasis mark in Word documents using Aspose.Words for .NET. This step-by-step guide includes installation instructions and example code.
 keywords: [Aspose.Words for .NET, set emphasis mark, Word document, .NET library, document formatting, Word automation, C# examples]
 url: /net/font-styling/set-font-emphasis-mark/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

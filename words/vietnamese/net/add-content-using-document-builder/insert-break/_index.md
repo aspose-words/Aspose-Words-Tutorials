@@ -3,6 +3,8 @@
 "title": "Tạo một tài liệu Word nhiều trang với Aspose.Words"
 "url": "/vi/net/add-content-using-document-builder/insert-break/"
 "weight": 7700
+date: 2025-02-28
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

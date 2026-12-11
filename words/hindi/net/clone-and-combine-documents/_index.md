@@ -5,6 +5,8 @@
 "title": "दस्तावेज़ों को क्लोन और संयोजित करें"
 "url": "/hi/net/clone-and-combine-documents/"
 "weight": 1470
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

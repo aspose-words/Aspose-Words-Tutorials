@@ -5,6 +5,8 @@
 "title": "使用進階保護技術保護文檔"
 "url": "/zh-hant/python-net/document-combining-and-comparison/secure-documents-protection/"
 "weight": 16
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@
 "title": "XML-gegevens gebruiken in Aspose.Words voor Java"
 "url": "/nl/java/document-manipulation/using-xml-data/"
 "weight": 12
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

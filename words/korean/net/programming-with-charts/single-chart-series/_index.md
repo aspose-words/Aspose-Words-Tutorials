@@ -5,6 +5,8 @@
 "title": "차트에서 단일 차트 시리즈 사용자 지정"
 "url": "/ko/net/programming-with-charts/single-chart-series/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

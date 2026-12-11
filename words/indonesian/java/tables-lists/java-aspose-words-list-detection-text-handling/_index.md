@@ -4,6 +4,8 @@
 "title": "Deteksi Daftar Induk & Penanganan Teks di Java dengan Aspose.Words&#58; Panduan Lengkap"
 "url": "/id/java/tables-lists/java-aspose-words-list-detection-text-handling/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

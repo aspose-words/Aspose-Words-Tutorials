@@ -5,6 +5,8 @@ second_title: API การจัดการเอกสาร Aspose.Words Pyt
 description: เรียนรู้วิธีใช้บุ๊กมาร์กเอกสารอย่างมีประสิทธิภาพโดยใช้ Aspose.Words สำหรับ Python สร้าง จัดการ และนำทางบุ๊กมาร์กด้วยคำแนะนำทีละขั้นตอนและตัวอย่างโค้ด
 weight: 11
 url: /th/python-net/document-combining-and-comparison/document-bookmarks/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@
 "title": "로드 옵션이 있는 글꼴 설정"
 "url": "/ko/net/working-with-fonts/font-settings-with-load-options/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

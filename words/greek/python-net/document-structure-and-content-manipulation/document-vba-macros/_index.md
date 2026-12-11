@@ -5,6 +5,8 @@
 "title": "Ξεκλείδωμα προηγμένου αυτοματισμού με μακροεντολές VBA σε έγγραφα του Word"
 "url": "/el/python-net/document-structure-and-content-manipulation/document-vba-macros/"
 "weight": 26
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

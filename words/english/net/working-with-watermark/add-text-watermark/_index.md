@@ -5,6 +5,8 @@ limit:
 description: Learn how to add a text watermark with specific options to a Word document using Aspose.Words for .NET. Follow simple steps to customize and save your document.
 keywords: [Aspose.Words for .NET, add watermark, text watermark, Word document, watermark customization, .NET example, document processing]
 url: /net/working-with-watermark/add-text-watermark/
+date: 2025-01-31
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

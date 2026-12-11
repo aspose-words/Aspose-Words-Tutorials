@@ -5,6 +5,8 @@
 "title": "設定內容控制樣式"
 "url": "/zh-hant/net/programming-with-sdt/set-content-control-style/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

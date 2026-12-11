@@ -5,6 +5,8 @@ second_title: Aspose.Words Python Document Management API
 description: Learn how to optimize tables for data presentation in Word documents using Aspose.Words for Python. Enhance readability and visual appeal with step-by-step guidance and source code examples.
 weight: 11
 url: /python-net/tables-and-formatting/document-tables/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

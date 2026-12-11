@@ -3,6 +3,8 @@
 "title": "Aspose.Words Java&#58; Учебники по изображениям и фигурам | Master Your Docs"
 "url": "/ru/java/images-shapes/"
 "weight": 6
+date: 2025-04-30
+lastmod: 2026-12-03
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}
@@ -198,6 +200,16 @@
 ### [Создать документ Word с скрытым изображением в Java с использованием Aspose.Words](./create-word-document-with-a-hidden-image-in-java-using-aspos/)
 Узнайте, как добавить скрытое изображение в документ Word с помощью Aspose.Words для Java.
 
+### [Как использовать Aspose для вставки изображения и скрытия его в документе Word](./how-to-use-aspose-to-insert-image-and-hide-it-in-a-word-docu/)
+
+Узнайте, как вставить изображение в документ Word и скрыть его с помощью Aspose.Words для Java.
+
+### [Добавление прямоугольной фигуры и группировка фигур в Java](./add-rectangle-shape-and-group-shapes-in-java/)
+
+### [Как добавить фигуру в документы Word с помощью Aspose.Words для Java](./how-to-add-shape-to-word-documents-with-aspose-words-for-jav/)
+
+Узнайте, как добавить фигуру в документы Word с помощью Aspose.Words для Java.
+
 ## Дополнительные ресурсы
 - [Документация Aspose.Words для Java](https://reference.aspose.com/words/java/)
 - [Справочник API Aspose.Words для Java](https://reference.aspose.com/words/java/)
@@ -215,15 +227,3 @@
 
 
 {{< blocks/products/products-backtop-button >}}
-
-### [Как использовать Aspose для вставки изображения и скрытия его в документе Word](./how-to-use-aspose-to-insert-image-and-hide-it-in-a-word-docu/)
-
-Узнайте, как вставить изображение в документ Word и скрыть его с помощью Aspose.Words для Java.
-
-### [Добавление прямоугольной фигуры и группировка фигур в Java](./add-rectangle-shape-and-group-shapes-in-java/)
-
-### [Как добавить фигуру в документы Word с помощью Aspose.Words для Java](./how-to-add-shape-to-word-documents-with-aspose-words-for-jav/)
-
-Узнайте, как добавить фигуру в документы Word с помощью Aspose.Words для Java.
-
-{{< /blocks/products/products-backtop-button >}}

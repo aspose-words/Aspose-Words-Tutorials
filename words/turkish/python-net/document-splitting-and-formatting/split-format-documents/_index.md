@@ -5,6 +5,8 @@
 "title": "Verimli Belge Bölme ve Biçimlendirme Stratejileri"
 "url": "/tr/python-net/document-splitting-and-formatting/split-format-documents/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

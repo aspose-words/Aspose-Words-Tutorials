@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to add a CSS class name prefix when saving Word documents as HTML using Aspose.Words for .NET. Step-by-step guide, code snippets, and FAQs included.
 weight: 10
 url: /net/programming-with-htmlsaveoptions/add-css-class-name-prefix/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

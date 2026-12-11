@@ -4,6 +4,8 @@
 "title": "Master Aspose.Words για συγχώνευση εγγράφων σε Python - Διατήρηση αρίθμησης πηγής και εισαγωγή σε σελιδοδείκτη"
 "url": "/el/python-net/mail-merge-reporting/mastering-aspose-words-document-merging-python/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

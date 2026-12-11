@@ -5,6 +5,8 @@
 "title": "معالجة الكلمات باستخدام خيارات حفظ النصوص"
 "url": "/ar/net/programming-with-txtsaveoptions/"
 "weight": 1700
+date: 2025-03-10
+lastmod: 2026-11-27
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

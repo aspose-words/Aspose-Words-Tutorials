@@ -5,6 +5,8 @@
 "title": "Vložit objekt Ole do dokumentu Word jako ikonu"
 "url": "/cs/net/working-with-oleobjects-and-activex/insert-ole-object-as-icon/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

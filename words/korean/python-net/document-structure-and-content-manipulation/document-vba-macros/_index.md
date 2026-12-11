@@ -5,6 +5,8 @@
 "title": "Word 문서에서 VBA 매크로를 사용하여 고급 자동화 잠금 해제"
 "url": "/ko/python-net/document-structure-and-content-manipulation/document-vba-macros/"
 "weight": 26
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

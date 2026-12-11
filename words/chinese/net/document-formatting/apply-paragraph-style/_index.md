@@ -5,6 +5,8 @@
 "title": "在 Word 文档中应用段落样式"
 "url": "/zh/net/document-formatting/apply-paragraph-style/"
 "weight": 10
+date: 2025-02-25
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

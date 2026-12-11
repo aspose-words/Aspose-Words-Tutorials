@@ -5,6 +5,8 @@
 "title": "Wstaw tabelę z HTML"
 "url": "/pl/net/programming-with-tables/insert-table-from-html/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

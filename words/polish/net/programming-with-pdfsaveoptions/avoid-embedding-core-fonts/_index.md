@@ -5,6 +5,8 @@
 "title": "Zmniejsz rozmiar pliku PDF, nie osadzając podstawowych czcionek"
 "url": "/pl/net/programming-with-pdfsaveoptions/avoid-embedding-core-fonts/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

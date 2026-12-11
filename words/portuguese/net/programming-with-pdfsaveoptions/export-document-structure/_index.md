@@ -5,6 +5,8 @@
 "title": "Exportar estrutura de documento do Word para documento PDF"
 "url": "/pt/net/programming-with-pdfsaveoptions/export-document-structure/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

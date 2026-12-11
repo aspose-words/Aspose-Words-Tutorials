@@ -5,6 +5,8 @@
 "title": "Processamento de texto com marcadores"
 "url": "/pt/net/programming-with-bookmarks/"
 "weight": 1380
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

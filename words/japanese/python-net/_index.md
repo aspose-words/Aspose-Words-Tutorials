@@ -4,6 +4,8 @@
 "title": "ドキュメント管理 | Aspose.Words Python ドキュメント処理 API"
 "url": "/ja/python-net/"
 "weight": 12
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

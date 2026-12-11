@@ -5,6 +5,8 @@
 "title": "导出往返信息"
 "url": "/zh/net/programming-with-htmlsaveoptions/export-roundtrip-information/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

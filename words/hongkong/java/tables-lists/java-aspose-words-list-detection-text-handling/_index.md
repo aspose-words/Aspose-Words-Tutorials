@@ -4,6 +4,8 @@
 "title": "使用 Aspose.Words 在 Java 中進行主清單偵測和文字處理完整指南"
 "url": "/zh-hant/java/tables-lists/java-aspose-words-list-detection-text-handling/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

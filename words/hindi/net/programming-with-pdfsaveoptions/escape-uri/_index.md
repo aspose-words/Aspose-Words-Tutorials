@@ -5,6 +5,8 @@
 "title": "पीडीएफ दस्तावेज़ में एस्केप यूआरआई"
 "url": "/hi/net/programming-with-pdfsaveoptions/escape-uri/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

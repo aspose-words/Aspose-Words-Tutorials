@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to insert a floating image in a Word document using Aspose.Words for .NET with this detailed step-by-step guide. Perfect for enhancing your documents.
 weight: 10
 url: /net/add-content-using-documentbuilder/insert-floating-image/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

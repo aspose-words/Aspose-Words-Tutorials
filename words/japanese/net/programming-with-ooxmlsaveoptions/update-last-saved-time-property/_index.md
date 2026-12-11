@@ -5,6 +5,8 @@
 "title": "最終保存時刻プロパティの更新"
 "url": "/ja/net/programming-with-ooxmlsaveoptions/update-last-saved-time-property/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

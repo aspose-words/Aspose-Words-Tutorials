@@ -3,6 +3,8 @@
 "title": "Aspose.Words for .NET を使用して Word でスタイル付き表を作成する"
 "url": "/ja/net/working-with-table-styles-and-formatting/buildtable-with-style/"
 "weight": 7700
+date: 2025-02-26
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

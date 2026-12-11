@@ -3,6 +3,8 @@
 "title": "Word दस्तावेज़ में क्षेत्र चार्ट डालें | .NET के लिए Aspose.Words"
 "url": "/hi/net/working-with-charts/insert-area-chart/"
 "weight": 7700
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

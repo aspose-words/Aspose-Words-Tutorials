@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Elevate your document processing with Aspose.Words for .NET and Google AI to create concise summaries effortlessly.
 weight: 10
 url: /net/ai-powered-document-processing/working-with-google-ai-model/
+date: 2025-03-10
+lastmod: 2026-11-19
 ---
 
 

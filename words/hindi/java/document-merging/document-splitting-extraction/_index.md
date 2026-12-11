@@ -5,6 +5,8 @@ second_title: Aspose.Words जावा दस्तावेज़ प्रस
 description: Java के लिए Aspose.Words का उपयोग करके आसानी से दस्तावेज़ों को विभाजित और निकालना सीखें। चरण-दर-चरण मार्गदर्शन के साथ अपने दस्तावेज़ प्रसंस्करण कार्यों को सरल बनाएं।
 weight: 14
 url: /hi/java/document-merging/document-splitting-extraction/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

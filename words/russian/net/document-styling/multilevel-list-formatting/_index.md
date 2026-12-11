@@ -3,6 +3,8 @@
 "title": "Создание многоуровневых списков в Word с помощью Aspose.Words"
 "url": "/ru/net/document-styling/multilevel-list-formatting/"
 "weight": 7700
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

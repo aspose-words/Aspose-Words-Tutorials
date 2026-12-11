@@ -5,6 +5,8 @@
 "title": "Mục tiêu so sánh trong tài liệu Word"
 "url": "/vi/net/compare-documents/comparison-target/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

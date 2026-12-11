@@ -5,6 +5,8 @@ second_title: Aspose.Words Python Document Management API
 description: Secure your documents with advanced protection using Aspose.Words for Python. Learn how to add passwords, encrypt content, apply digital signatures, and more.
 weight: 16
 url: /python-net/document-combining-and-comparison/secure-documents-protection/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

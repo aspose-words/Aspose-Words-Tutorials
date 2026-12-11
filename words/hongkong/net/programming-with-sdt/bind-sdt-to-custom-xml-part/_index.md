@@ -5,6 +5,8 @@
 "title": "將 SDT 綁定到自訂 Xml 部分"
 "url": "/zh-hant/net/programming-with-sdt/bind-sdt-to-custom-xml-part/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

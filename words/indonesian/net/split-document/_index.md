@@ -5,6 +5,8 @@
 "title": "Pemisahan Dokumen Word"
 "url": "/id/net/split-document/"
 "weight": 1450
+date: 2025-03-10
+lastmod: 2026-11-27
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

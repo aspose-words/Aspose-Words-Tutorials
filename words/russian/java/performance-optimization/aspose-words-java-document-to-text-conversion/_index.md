@@ -4,6 +4,8 @@
 "title": "Оптимизируйте преобразование документов в текст с помощью Aspose.Words Java&#58; Освоение эффективности и производительности"
 "url": "/ru/java/performance-optimization/aspose-words-java-document-to-text-conversion/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

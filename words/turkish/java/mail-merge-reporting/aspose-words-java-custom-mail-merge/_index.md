@@ -4,6 +4,8 @@
 "title": "Aspose.Words Kullanarak Özel Verilerle Java'da Posta Birleştirme Kapsamlı Bir Kılavuz"
 "url": "/tr/java/mail-merge-reporting/aspose-words-java-custom-mail-merge/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

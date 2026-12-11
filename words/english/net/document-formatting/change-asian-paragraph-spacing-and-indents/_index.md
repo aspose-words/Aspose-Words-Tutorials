@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to change Asian paragraph spacing and indents in Word documents using Aspose.Words for .NET with this comprehensive, step-by-step guide.
 weight: 10
 url: /net/document-formatting/change-asian-paragraph-spacing-and-indents/
+date: 2025-03-10
+lastmod: 2026-11-21
 ---
 
 

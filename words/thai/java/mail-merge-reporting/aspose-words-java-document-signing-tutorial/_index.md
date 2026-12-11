@@ -4,6 +4,8 @@
 "title": "สร้างระบบอัตโนมัติในการลงนามเอกสารใน Java ด้วย Aspose.Words คำแนะนำที่ครอบคลุม"
 "url": "/th/java/mail-merge-reporting/aspose-words-java-document-signing-tutorial/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

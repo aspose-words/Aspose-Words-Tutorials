@@ -3,6 +3,8 @@
 "title": "Crea un grafico a dispersione di parole utilizzando Aspose.Words per .NET"
 "url": "/it/net/working-with-charts/insert-scatter-chart/"
 "weight": 7700
+date: 2025-02-26
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

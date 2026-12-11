@@ -4,6 +4,8 @@
 "title": "Aspose.Words for Java를 사용하여 Word 문서에서 테이블 조작 마스터하기&#58; 종합 가이드"
 "url": "/ko/java/tables-lists/aspose-words-java-table-manipulation/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

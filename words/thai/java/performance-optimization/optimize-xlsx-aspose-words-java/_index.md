@@ -4,6 +4,8 @@
 "title": "วิธีเพิ่มประสิทธิภาพไฟล์ Excel โดยใช้ Aspose.Words สำหรับ Java บีบอัดและแยกเวิร์กบุ๊กอย่างมีประสิทธิภาพ"
 "url": "/th/java/performance-optimization/optimize-xlsx-aspose-words-java/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

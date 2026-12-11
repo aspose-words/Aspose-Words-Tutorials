@@ -5,6 +5,8 @@
 "title": "डॉक्यूमेंटबिल्डर के साथ दस्तावेज़ों को मर्ज करना"
 "url": "/hi/java/document-merging/merging-documents-documentbuilder/"
 "weight": 13
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

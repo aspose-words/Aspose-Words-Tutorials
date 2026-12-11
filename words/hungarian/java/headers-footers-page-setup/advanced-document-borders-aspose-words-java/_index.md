@@ -4,6 +4,8 @@
 "title": "Haladó dokumentumszegélyek az Aspose.Words segítségével Java-hoz – Átfogó útmutató"
 "url": "/hu/java/headers-footers-page-setup/advanced-document-borders-aspose-words-java/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

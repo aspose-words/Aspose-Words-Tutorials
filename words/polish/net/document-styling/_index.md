@@ -3,6 +3,8 @@
 "title": "Formatowanie dokumentów za pomocą Aspose.Words dla .NET"
 "url": "/pl/net/document-styling/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

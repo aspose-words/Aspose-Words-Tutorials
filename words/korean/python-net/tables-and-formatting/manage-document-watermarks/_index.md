@@ -5,6 +5,8 @@
 "title": "문서 미학을 위한 워터마크 만들기 및 서식 지정"
 "url": "/ko/python-net/tables-and-formatting/manage-document-watermarks/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

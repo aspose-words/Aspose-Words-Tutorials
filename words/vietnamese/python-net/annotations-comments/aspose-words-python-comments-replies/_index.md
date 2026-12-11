@@ -4,6 +4,8 @@
 "title": "Cách triển khai bình luận và trả lời trong tài liệu Word bằng Aspose.Words cho Python"
 "url": "/vi/python-net/annotations-comments/aspose-words-python-comments-replies/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

@@ -4,6 +4,8 @@
 "title": "掌握 Python 中的 Aspose.Words&#58;高效插入、刪除和管理書籤和表格列"
 "url": "/zh-hant/python-net/tables-lists/master-aspose-words-python-bookmarks-table-columns/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

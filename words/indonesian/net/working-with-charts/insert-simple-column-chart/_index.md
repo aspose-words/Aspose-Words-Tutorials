@@ -3,6 +3,8 @@
 "title": "Menyisipkan Bagan Kolom Sederhana di Word Menggunakan Aspose.Words untuk .NET"
 "url": "/id/net/working-with-charts/insert-simple-column-chart/"
 "weight": 7700
+date: 2025-02-26
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

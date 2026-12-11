@@ -5,6 +5,8 @@
 "title": "Обработка слов с помощью Htmlsaveoptions"
 "url": "/ru/net/programming-with-htmlsaveoptions/"
 "weight": 1620
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

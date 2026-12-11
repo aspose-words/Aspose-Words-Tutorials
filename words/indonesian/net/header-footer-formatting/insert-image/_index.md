@@ -3,6 +3,8 @@
 "title": "Menyisipkan Gambar ke Header Dokumen Word | Aspose.Words untuk .NET"
 "url": "/id/net/header-footer-formatting/insert-image/"
 "weight": 7700
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

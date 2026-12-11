@@ -3,6 +3,8 @@ title: "Aspose.Words Python-net Security & Protection Tutorials"
 description: "Master Aspose.Words for Python-net with our expert tutorials on security and protection. Enhance your document handling skills today."
 weight: 10
 url: "/python-net/security-protection/"
+date: 2025-04-04
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

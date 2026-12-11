@@ -5,6 +5,8 @@
 "title": "HTML、RTF、TXTオプションによるドキュメント読み込みの最適化"
 "url": "/ja/java/word-processing/optimizing-document-loading-options/"
 "weight": 11
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

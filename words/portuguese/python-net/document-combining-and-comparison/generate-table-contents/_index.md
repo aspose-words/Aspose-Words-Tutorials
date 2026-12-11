@@ -5,6 +5,8 @@
 "title": "Elaborando um Sumário Abrangente para Documentos do Word"
 "url": "/pt/python-net/document-combining-and-comparison/generate-table-contents/"
 "weight": 15
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@
 "title": "종합 가이드 - Python을 사용하여 Word 문서 만들기"
 "url": "/ko/python-net/document-creation/creating-word-documents-using-python/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

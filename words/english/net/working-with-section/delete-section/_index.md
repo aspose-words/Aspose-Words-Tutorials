@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Master document manipulation with Aspose.Words for .NET. Learn how to delete sections from Word documents in a few simple steps.
 weight: 10
 url: /net/working-with-section/delete-section/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

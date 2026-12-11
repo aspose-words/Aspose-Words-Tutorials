@@ -5,6 +5,8 @@
 "title": "使用 Word 文档中的 VBA 宏解锁高级自动化"
 "url": "/zh/python-net/document-structure-and-content-manipulation/document-vba-macros/"
 "weight": 26
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

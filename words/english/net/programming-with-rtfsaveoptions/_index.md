@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Explore Words Processing with RTF save options in Aspose.Words for .NET. Learn how to save and customize RTF documents with step-by-step tutorials and C# code samples.
 weight: 1690
 url: /net/programming-with-rtfsaveoptions/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

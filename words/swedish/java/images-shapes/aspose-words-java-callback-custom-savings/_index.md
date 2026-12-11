@@ -4,6 +4,8 @@
 "title": "Spara anpassade sidor och bilder i Java med Aspose.Words-återanrop"
 "url": "/sv/java/images-shapes/aspose-words-java-callback-custom-savings/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@ second_title: Aspose.Words 문서 처리 API
 description: .NET용 Aspose.Words를 사용하여 Word 문서에서 얽힌 행 북마크를 쉽게 풀 수 있습니다. 이 가이드는 보다 깨끗하고 안전한 북마크 관리를 위한 과정을 안내합니다.
 weight: 10
 url: /ko/net/programming-with-bookmarks/untangle-row-bookmarks/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

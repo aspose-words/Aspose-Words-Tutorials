@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to append bookmarked text in a Word document using Aspose.Words for .NET with this step-by-step guide. Perfect for developers.
 weight: 10
 url: /net/programming-with-bookmarks/append-bookmarked-text/
+date: 2025-03-10
+lastmod: 2026-11-21
 ---
 
 

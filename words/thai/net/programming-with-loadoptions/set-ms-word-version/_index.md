@@ -5,6 +5,8 @@
 "title": "ตั้งค่าเวอร์ชัน Ms Word"
 "url": "/th/net/programming-with-loadoptions/set-ms-word-version/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

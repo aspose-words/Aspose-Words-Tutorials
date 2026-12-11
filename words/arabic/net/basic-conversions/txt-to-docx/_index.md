@@ -5,6 +5,8 @@
 "title": "تحويل ملف نصي إلى مستند Word"
 "url": "/ar/net/basic-conversions/txt-to-docx/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

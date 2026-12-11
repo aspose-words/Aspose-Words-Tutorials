@@ -5,6 +5,8 @@
 "title": "Bölümlere Dizinle Erişim"
 "url": "/tr/net/working-with-section/sections-access-by-index/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

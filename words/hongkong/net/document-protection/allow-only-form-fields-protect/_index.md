@@ -5,6 +5,8 @@
 "title": "僅允許在 Word 文件中保護表單字段"
 "url": "/zh-hant/net/document-protection/allow-only-form-fields-protect/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

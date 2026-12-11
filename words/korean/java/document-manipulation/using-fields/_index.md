@@ -5,6 +5,8 @@
 "title": "Java용 Aspose.Words에서 필드 사용"
 "url": "/ko/java/document-manipulation/using-fields/"
 "weight": 11
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

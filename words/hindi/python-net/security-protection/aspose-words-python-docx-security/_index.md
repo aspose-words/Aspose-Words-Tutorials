@@ -4,6 +4,8 @@
 "title": "दस्तावेज़ स्वचालन की शक्ति अनलॉक करें&#58; पायथन में Aspose.Words के साथ सुरक्षित और अनुपालन DOCX फ़ाइलें बनाना"
 "url": "/hi/python-net/security-protection/aspose-words-python-docx-security/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

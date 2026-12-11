@@ -4,6 +4,8 @@
 "title": "Dominando a Mesclagem de Células em Tabelas com Aspose.Words Java - Técnicas Verticais e Horizontais"
 "url": "/pt/java/tables-lists/aspose-words-java-cell-merging-tables/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

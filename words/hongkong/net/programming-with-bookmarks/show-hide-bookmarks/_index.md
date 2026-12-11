@@ -5,6 +5,8 @@ second_title: Aspose.Words 文件處理 API
 description: 透過我們的逐步指南，了解如何使用 Aspose.Words for .NET 在 Word 文件中動態顯示或隱藏書籤。非常適合開發人員。
 weight: 10
 url: /zh-hant/net/programming-with-bookmarks/show-hide-bookmarks/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

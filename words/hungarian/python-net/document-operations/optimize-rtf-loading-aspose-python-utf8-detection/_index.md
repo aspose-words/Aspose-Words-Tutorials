@@ -4,6 +4,8 @@
 "title": "Hatékony RTF betöltés Pythonban; UTF-8 kódolás észlelése Aspose.Words segítségével"
 "url": "/hu/python-net/document-operations/optimize-rtf-loading-aspose-python-utf8-detection/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

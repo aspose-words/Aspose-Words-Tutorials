@@ -5,6 +5,8 @@ second_title: Aspose.Words Java Document Processing API
 description: Learn how to apply watermarks and set up page configurations with Aspose.Words for Java. A comprehensive guide with source code.
 weight: 13
 url: /java/document-styling/document-watermarking-page-setup/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

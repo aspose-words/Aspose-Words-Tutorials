@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to insert documents at mail merge fields using Aspose.Words for .NET in this comprehensive, step-by-step tutorial.
 weight: 10
 url: /net/clone-and-combine-documents/insert-document-at-mail-merge/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

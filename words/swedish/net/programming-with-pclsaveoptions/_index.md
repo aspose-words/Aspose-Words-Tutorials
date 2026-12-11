@@ -5,6 +5,8 @@
 "title": "Ordbehandling med Pclsaveoptions"
 "url": "/sv/net/programming-with-pclsaveoptions/"
 "weight": 1670
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

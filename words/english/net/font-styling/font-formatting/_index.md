@@ -5,6 +5,8 @@ limit:
 description: Learn how to create a Word document with customized font formatting in .NET using Aspose.Words. Easy step-by-step example included.
 keywords: [Aspose.Words, .NET, Word document, font formatting, programming example, DocumentBuilder, font properties]
 url: /net/font-styling/font-formatting/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

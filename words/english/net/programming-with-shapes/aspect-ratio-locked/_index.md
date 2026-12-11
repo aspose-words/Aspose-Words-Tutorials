@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to lock the aspect ratio of shapes in Word documents using Aspose.Words for .NET. Follow this step-by-step guide to keep your images and shapes proportionate.
 weight: 10
 url: /net/programming-with-shapes/aspect-ratio-locked/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

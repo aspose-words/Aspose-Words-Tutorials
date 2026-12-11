@@ -5,6 +5,8 @@
 "title": "서식 있는 텍스트 상자 콘텐츠 컨트롤"
 "url": "/ko/net/programming-with-sdt/rich-text-box-content-control/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

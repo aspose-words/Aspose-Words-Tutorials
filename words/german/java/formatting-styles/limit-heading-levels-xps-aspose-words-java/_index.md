@@ -4,6 +4,8 @@
 "title": "So begrenzen Sie Überschriftenebenen in XPS-Dateien mit Aspose.Words für Java – Ein umfassender Leitfaden"
 "url": "/de/java/formatting-styles/limit-heading-levels-xps-aspose-words-java/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

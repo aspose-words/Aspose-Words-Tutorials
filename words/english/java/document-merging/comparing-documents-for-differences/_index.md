@@ -5,6 +5,8 @@ second_title: Aspose.Words Java Document Processing API
 description: Learn how to compare documents for differences using Aspose.Words in Java. Our step-by-step guide ensures accurate document management.
 weight: 12
 url: /java/document-merging/comparing-documents-for-differences/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

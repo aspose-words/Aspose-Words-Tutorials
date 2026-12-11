@@ -3,6 +3,8 @@
 "title": "Εφαρμογή μορφοποίησης γραμμών σε έγγραφα του Word με το Aspose.Words για .NET"
 "url": "/el/net/working-with-table-styles-and-formatting/apply-row-formatting/"
 "weight": 7700
+date: 2025-02-26
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

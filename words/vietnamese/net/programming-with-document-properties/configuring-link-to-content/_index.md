@@ -5,6 +5,8 @@
 "title": "Cấu hình liên kết đến nội dung"
 "url": "/vi/net/programming-with-document-properties/configuring-link-to-content/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

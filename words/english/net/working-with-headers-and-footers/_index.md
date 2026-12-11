@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to work with headers and footers in Word documents using Aspose.Words for .NET. Complete tutorials and practical examples.
 weight: 730
 url: /net/working-with-headers-and-footers/
+date: 2025-01-31
+lastmod: 2026-09-22
 ---
 
 

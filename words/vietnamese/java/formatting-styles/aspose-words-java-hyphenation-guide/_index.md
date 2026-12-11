@@ -4,6 +4,8 @@
 "title": "Làm chủ việc ngắt dòng với Aspose.Words for Java&#58; Hướng dẫn tối ưu của bạn về định dạng tài liệu"
 "url": "/vi/java/formatting-styles/aspose-words-java-hyphenation-guide/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

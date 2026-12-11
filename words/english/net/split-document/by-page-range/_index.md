@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to split a Word document by page range using Aspose.Words for .NET with our detailed step-by-step guide. Perfect for developers.
 weight: 10
 url: /net/split-document/by-page-range/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

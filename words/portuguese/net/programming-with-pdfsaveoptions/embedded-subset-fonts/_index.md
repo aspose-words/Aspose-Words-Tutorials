@@ -5,6 +5,8 @@
 "title": "Incorporar fontes de subconjunto em documento PDF"
 "url": "/pt/net/programming-with-pdfsaveoptions/embedded-subset-fonts/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

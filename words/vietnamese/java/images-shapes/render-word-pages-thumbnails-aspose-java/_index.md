@@ -4,6 +4,8 @@
 "title": "Cách kết xuất các trang tài liệu dưới dạng hình thu nhỏ bằng Aspose.Words cho Java"
 "url": "/vi/java/images-shapes/render-word-pages-thumbnails-aspose-java/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

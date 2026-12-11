@@ -5,6 +5,8 @@
 "title": "Node ile Kelime İşleme"
 "url": "/tr/net/working-with-node/"
 "weight": 1000
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

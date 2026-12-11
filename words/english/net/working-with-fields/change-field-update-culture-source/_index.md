@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to change the field update culture source in Aspose.Words for .NET with this guide. Control date formatting based on different cultures easily.
 weight: 10
 url: /net/working-with-fields/change-field-update-culture-source/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

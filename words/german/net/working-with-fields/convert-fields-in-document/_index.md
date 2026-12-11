@@ -5,6 +5,8 @@
 "title": "Felder im Dokument konvertieren"
 "url": "/de/net/working-with-fields/convert-fields-in-document/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

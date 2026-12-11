@@ -3,6 +3,8 @@
 "title": "Aspose.Words Java：開發人員入門教學"
 "url": "/zh-hant/java/getting-started/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2026-12-03
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

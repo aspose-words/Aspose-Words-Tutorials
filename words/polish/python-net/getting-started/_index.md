@@ -3,6 +3,8 @@
 "title": "Wprowadzenie do Aspose.Words dla Python-net&#58; podstawowe samouczki"
 "url": "/pl/python-net/getting-started/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2026-10-20
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

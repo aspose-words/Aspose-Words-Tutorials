@@ -3,6 +3,8 @@
 "title": "Práce s formulářovými poli v Aspose.Words pro .NET"
 "url": "/cs/net/working-with-form-fields/"
 "weight": 10
+date: 2025-02-26
+lastmod: 2026-11-27
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

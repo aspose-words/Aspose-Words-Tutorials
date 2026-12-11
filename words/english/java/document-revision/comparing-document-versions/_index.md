@@ -5,6 +5,8 @@ second_title: Aspose.Words Java Document Processing API
 description: Learn how to compare document versions using Aspose.Words for Java. Step-by-step guide for efficient version control.
 weight: 11
 url: /java/document-revision/comparing-document-versions/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

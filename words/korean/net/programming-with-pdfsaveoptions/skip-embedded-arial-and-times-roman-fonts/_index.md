@@ -5,6 +5,8 @@
 "title": "내장된 Arial 및 Times Roman 글꼴 건너뛰기로 PDF 크기 최적화"
 "url": "/ko/net/programming-with-pdfsaveoptions/skip-embedded-arial-and-times-roman-fonts/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

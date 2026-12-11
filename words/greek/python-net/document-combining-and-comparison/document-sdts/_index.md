@@ -5,6 +5,8 @@ second_title: Aspose.API διαχείρισης εγγράφων Words Python
 description: Ξεκλειδώστε τη δύναμη των ετικετών δομημένων εγγράφων (SDT) για την οργάνωση περιεχομένου. Μάθετε πώς να χρησιμοποιείτε το Aspose.Words για Python για την υλοποίηση SDT.
 weight: 13
 url: /el/python-net/document-combining-and-comparison/document-sdts/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@
 "title": "Tải Từ điển ngắt dòng cho ngôn ngữ"
 "url": "/vi/net/working-with-hyphenation/load-hyphenation-dictionary-for-language/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

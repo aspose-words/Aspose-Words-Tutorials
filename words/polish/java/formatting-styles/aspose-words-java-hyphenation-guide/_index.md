@@ -4,6 +4,8 @@
 "title": "Opanuj dzielenie wyrazów dzięki Aspose.Words for Java – Twój kompletny przewodnik po formatowaniu dokumentów"
 "url": "/pl/java/formatting-styles/aspose-words-java-hyphenation-guide/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

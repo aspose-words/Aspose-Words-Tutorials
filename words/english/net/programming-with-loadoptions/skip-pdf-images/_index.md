@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to skip images when loading PDF documents using Aspose.Words for .NET. Follow this step-by-step guide for seamless text extraction.
 weight: 10
 url: /net/programming-with-loadoptions/skip-pdf-images/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

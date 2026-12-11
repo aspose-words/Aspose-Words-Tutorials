@@ -3,6 +3,8 @@
 "title": "Zvládněte transformaci obsahu s využitím umělé inteligence s Aspose.Words Python-net"
 "url": "/cs/python-net/ai-content-transformation/"
 "weight": 18
+date: 2025-04-30
+lastmod: 2026-10-19
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

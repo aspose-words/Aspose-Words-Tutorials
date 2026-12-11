@@ -5,6 +5,8 @@ second_title: Aspose.Words Java Document Processing API
 description: Learn how to work with document lists in Java using Aspose.Words for Java. This step-by-step guide includes source code examples for efficient document manipulation.
 weight: 11
 url: /java/table-processing/working-with-document-lists/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

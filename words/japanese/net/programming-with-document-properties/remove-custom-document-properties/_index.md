@@ -5,6 +5,8 @@
 "title": "カスタムドキュメントプロパティを削除する"
 "url": "/ja/net/programming-with-document-properties/remove-custom-document-properties/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

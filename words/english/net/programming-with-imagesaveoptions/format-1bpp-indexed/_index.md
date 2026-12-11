@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to convert a Word document to a 1Bpp indexed image using Aspose.Words for .NET. Follow our step-by-step guide for easy conversion.
 weight: 10
 url: /net/programming-with-imagesaveoptions/format-1bpp-indexed/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

@@ -5,6 +5,8 @@ second_title: Aspose.Words Java Document Processing API
 description: Learn how to save documents in OOXML format with Aspose.Words for Java. Secure, optimize, and customize your files effortlessly. 
 weight: 20
 url: /java/document-loading-and-saving/saving-documents-as-ooxml-format/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

@@ -5,6 +5,8 @@
 "title": "Bir Grafiğin Eksenine Tarih Saat Değerleri Ekleme"
 "url": "/tr/net/programming-with-charts/date-time-values-to-axis/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

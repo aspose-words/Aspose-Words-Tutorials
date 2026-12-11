@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Discover how to get the actual shape bounds points in Word documents using Aspose.Words for .NET. Learn precise shape manipulation with this detailed guide.
 weight: 10
 url: /net/programming-with-shapes/get-actual-shape-bounds-points/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

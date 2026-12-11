@@ -5,6 +5,8 @@
 "title": "使用 OleObjects 和 ActiveX 进行文字处理"
 "url": "/zh/net/working-with-oleobjects-and-activex/"
 "weight": 1080
+date: 2025-03-10
+lastmod: 2026-12-03
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

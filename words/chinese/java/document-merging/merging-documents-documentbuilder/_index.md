@@ -5,6 +5,8 @@
 "title": "使用 DocumentBuilder 合并文档"
 "url": "/zh/java/document-merging/merging-documents-documentbuilder/"
 "weight": 13
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

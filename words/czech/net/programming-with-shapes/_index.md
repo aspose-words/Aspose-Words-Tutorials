@@ -5,6 +5,8 @@
 "title": "Zpracování slov s tvary"
 "url": "/cs/net/programming-with-shapes/"
 "weight": 1560
+date: 2025-03-10
+lastmod: 2026-12-03
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

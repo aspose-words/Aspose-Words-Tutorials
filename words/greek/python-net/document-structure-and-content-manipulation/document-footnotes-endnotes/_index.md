@@ -5,6 +5,8 @@ second_title: Aspose.API διαχείρισης εγγράφων Words Python
 description: Εξερευνήστε πώς να χρησιμοποιείτε αποτελεσματικά τις υποσημειώσεις και τις σημειώσεις τέλους σε έγγραφα του Word χρησιμοποιώντας το Aspose.Words για Python. Μάθετε να προσθέτετε, να προσαρμόζετε και να διαχειρίζεστε αυτά τα στοιχεία μέσω προγραμματισμού.
 weight: 14
 url: /el/python-net/document-structure-and-content-manipulation/document-footnotes-endnotes/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

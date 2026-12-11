@@ -3,6 +3,8 @@
 "title": "Membuat Dokumen Word dengan Daftar Isi di .NET"
 "url": "/id/net/add-content-using-document-builder/insert-table-contents/"
 "weight": 7700
+date: 2025-02-26
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

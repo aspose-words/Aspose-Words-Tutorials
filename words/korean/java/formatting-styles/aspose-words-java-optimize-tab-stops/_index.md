@@ -4,6 +4,8 @@
 "title": "Aspose.Words for Java를 사용하여 Word 문서에서 마스터 탭 정지 만들기"
 "url": "/ko/java/formatting-styles/aspose-words-java-optimize-tab-stops/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

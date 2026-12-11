@@ -4,6 +4,8 @@
 "title": "Anpassning av huvudkanter i Java-dokument med Aspose.Words"
 "url": "/sv/java/formatting-styles/master-border-customization-aspose-words-java/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

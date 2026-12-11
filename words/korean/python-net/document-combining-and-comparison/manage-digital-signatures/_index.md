@@ -5,6 +5,8 @@
 "title": "디지털 서명 및 진위성 관리"
 "url": "/ko/python-net/document-combining-and-comparison/manage-digital-signatures/"
 "weight": 17
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

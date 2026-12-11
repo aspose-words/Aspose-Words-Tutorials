@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to tick multi-line label alignment in a chart using Aspose.Words for .NET with our detailed step-by-step guide. Perfect for developers of all levels.
 weight: 10
 url: /net/programming-with-charts/tick-multi-line-label-alignment/
+date: 2025-03-10
+lastmod: 2026-11-21
 ---
 
 

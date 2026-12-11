@@ -5,6 +5,8 @@ second_title: Aspose.Words Java Document Processing API
 description: Learn how to secure your documents and redact sensitive data using Aspose.Words for Java. Step-by-step guide with source code.
 weight: 14
 url: /java/document-security/document-redaction-data-protection/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

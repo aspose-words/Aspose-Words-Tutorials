@@ -3,6 +3,8 @@
 "title": "Ustaw znak podkreślenia w dokumencie Word za pomocą Aspose.Words dla .NET"
 "url": "/pl/net/font-styling/set-font-emphasis-mark/"
 "weight": 7700
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

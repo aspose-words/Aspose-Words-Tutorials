@@ -5,6 +5,8 @@
 "title": "Mappage XML de démarrage de plage de balises de document structuré"
 "url": "/fr/net/programming-with-sdt/structured-document-tag-range-start-xml-mapping/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

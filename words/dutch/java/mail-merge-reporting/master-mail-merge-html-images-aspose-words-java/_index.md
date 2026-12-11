@@ -4,6 +4,8 @@
 "title": "Beheers samenvoeging met HTML en afbeeldingen met Aspose.Words voor Java"
 "url": "/nl/java/mail-merge-reporting/master-mail-merge-html-images-aspose-words-java/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

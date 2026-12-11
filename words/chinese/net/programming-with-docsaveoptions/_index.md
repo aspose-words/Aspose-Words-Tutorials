@@ -5,6 +5,8 @@
 "title": "使用 DocSaveOptions 进行文字处理"
 "url": "/zh/net/programming-with-docsaveoptions/"
 "weight": 1600
+date: 2025-03-10
+lastmod: 2026-11-21
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

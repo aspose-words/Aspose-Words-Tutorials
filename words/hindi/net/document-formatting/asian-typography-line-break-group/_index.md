@@ -5,6 +5,8 @@
 "title": "वर्ड दस्तावेज़ में एशियाई टाइपोग्राफी लाइन ब्रेक समूह"
 "url": "/hi/net/document-formatting/asian-typography-line-break-group/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

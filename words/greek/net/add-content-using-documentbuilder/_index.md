@@ -5,6 +5,8 @@
 "title": "Προσθήκη περιεχομένου χρησιμοποιώντας το DocumentBuilder"
 "url": "/el/net/add-content-using-documentbuilder/"
 "weight": 1460
+date: 2025-03-10
+lastmod: 2026-09-22
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

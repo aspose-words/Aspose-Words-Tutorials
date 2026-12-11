@@ -5,6 +5,8 @@
 "title": "दस्तावेज़ संशोधनों पर नज़र रखना और उनका प्रबंधन करना"
 "url": "/hi/java/document-revision/tracking-managing-document-revisions/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

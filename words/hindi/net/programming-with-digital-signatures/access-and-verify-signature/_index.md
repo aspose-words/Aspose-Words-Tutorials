@@ -5,6 +5,8 @@
 "title": "वर्ड दस्तावेज़ में हस्ताक्षर तक पहुँचें और सत्यापित करें"
 "url": "/hi/net/programming-with-digital-signatures/access-and-verify-signature/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

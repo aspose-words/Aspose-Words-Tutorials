@@ -4,6 +4,8 @@
 "title": "Οδηγός Aspose.Words για προσαρμοσμένο ζουμ και επιλογές προβολής Java για βελτιωμένη παρουσίαση εγγράφων"
 "url": "/el/java/headers-footers-page-setup/aspose-words-java-custom-zoom-options/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

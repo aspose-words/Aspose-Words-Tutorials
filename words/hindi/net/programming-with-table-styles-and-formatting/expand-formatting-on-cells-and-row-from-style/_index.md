@@ -5,6 +5,8 @@
 "title": "शैली से कक्षों और पंक्तियों पर स्वरूपण का विस्तार करें"
 "url": "/hi/net/programming-with-table-styles-and-formatting/expand-formatting-on-cells-and-row-from-style/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

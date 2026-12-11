@@ -5,6 +5,8 @@
 "title": "Joindre un document à un blanc"
 "url": "/fr/net/join-and-append-documents/append-document-to-blank/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

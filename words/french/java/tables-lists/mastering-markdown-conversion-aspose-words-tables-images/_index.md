@@ -4,6 +4,8 @@
 "title": "Guide de conversion Markdown avec Aspose.Words &#58; Tableaux et images"
 "url": "/fr/java/tables-lists/mastering-markdown-conversion-aspose-words-tables-images/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

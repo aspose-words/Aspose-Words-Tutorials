@@ -5,6 +5,8 @@
 "title": "문서 페이지를 이미지로 렌더링"
 "url": "/ko/java/document-rendering/rendering-document-pages-images/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

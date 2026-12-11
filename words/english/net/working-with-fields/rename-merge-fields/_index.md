@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to rename merge fields in Word documents using Aspose.Words for .NET. Follow our detailed, step-by-step guide to easily manipulate your documents.
 weight: 10
 url: /net/working-with-fields/rename-merge-fields/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

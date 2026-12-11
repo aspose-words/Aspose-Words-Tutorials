@@ -5,6 +5,8 @@
 "title": "グラフの軸の境界"
 "url": "/ja/net/programming-with-charts/bounds-of-axis/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

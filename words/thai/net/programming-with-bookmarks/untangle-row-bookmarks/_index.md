@@ -5,6 +5,8 @@ second_title: Aspose.Words API การประมวลผลเอกสา�
 description: แก้บุ๊กมาร์กแถวที่พันกันในเอกสาร Word ของคุณอย่างง่ายดายโดยใช้ Aspose.Words สำหรับ .NET คู่มือนี้จะแนะนำคุณตลอดกระบวนการเพื่อการจัดการบุ๊กมาร์กที่สะอาดและปลอดภัยยิ่งขึ้น
 weight: 10
 url: /th/net/programming-with-bookmarks/untangle-row-bookmarks/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@
 "title": "Chèn trường biểu mẫu hộp kiểm vào tài liệu Word"
 "url": "/vi/net/add-content-using-documentbuilder/insert-check-box-form-field/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

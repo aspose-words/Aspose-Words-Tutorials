@@ -5,6 +5,8 @@
 "title": "고급 보호 기술을 사용한 문서 보안"
 "url": "/ko/python-net/document-combining-and-comparison/secure-documents-protection/"
 "weight": 16
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to export Word documents into Markdown with aligned tables using Aspose.Words for .NET. Follow our step-by-step guide for perfect Markdown tables.
 weight: 10
 url: /net/programming-with-markdownsaveoptions/export-into-markdown-with-table-content-alignment/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

@@ -5,6 +5,8 @@
 "title": "문서 수정 사항 추적 및 검토"
 "url": "/ko/python-net/document-structure-and-content-manipulation/document-revisions/"
 "weight": 23
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

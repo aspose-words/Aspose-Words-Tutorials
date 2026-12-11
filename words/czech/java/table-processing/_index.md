@@ -5,6 +5,8 @@
 "title": "Snadné zpracování stolů"
 "url": "/cs/java/table-processing/"
 "weight": 11
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

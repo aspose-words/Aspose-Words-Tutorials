@@ -5,6 +5,8 @@
 "title": "コアフォントを埋め込まないことでPDFファイルのサイズを縮小する"
 "url": "/ja/net/programming-with-pdfsaveoptions/avoid-embedding-core-fonts/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

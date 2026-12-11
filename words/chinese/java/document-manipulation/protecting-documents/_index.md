@@ -5,6 +5,8 @@
 "title": "在 Aspose.Words for Java 中保护文档"
 "url": "/zh/java/document-manipulation/protecting-documents/"
 "weight": 22
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

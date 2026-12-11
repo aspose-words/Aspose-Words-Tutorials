@@ -5,6 +5,8 @@
 "title": "表单字段与属性配合使用"
 "url": "/zh/net/working-with-formfields/form-fields-work-with-properties/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

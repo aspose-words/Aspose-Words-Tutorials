@@ -5,6 +5,8 @@
 "title": "Hợp nhất tài liệu"
 "url": "/vi/java/document-merging/"
 "weight": 13
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

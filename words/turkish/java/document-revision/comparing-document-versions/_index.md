@@ -5,6 +5,8 @@
 "title": "Belge Sürümlerini Karşılaştırma"
 "url": "/tr/java/document-revision/comparing-document-versions/"
 "weight": 11
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

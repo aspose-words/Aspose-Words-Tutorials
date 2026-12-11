@@ -5,6 +5,8 @@
 "title": "Word 문서 구조를 PDF 문서로 내보내기"
 "url": "/ko/net/programming-with-pdfsaveoptions/export-document-structure/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

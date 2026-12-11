@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Explore Words Processing with Office Math formulas in Aspose.Words for .NET. Step-by-step tutorials and sample code for creating, editing, and formatting math equations in Word documents.
 weight: 1550
 url: /net/programming-with-officemath/
+date: 2025-03-10
+lastmod: 2026-11-24
 ---
 
 

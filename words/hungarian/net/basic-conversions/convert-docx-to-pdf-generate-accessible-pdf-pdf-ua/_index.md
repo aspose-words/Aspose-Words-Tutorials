@@ -214,9 +214,9 @@ namespace DocxToPdfDemo
 
 Most már beillesztheted ezt a kódrészletet nagyobb munkafolyamatokba – kötegelt feldolgozás, web‑API‑k vagy Azure Functions – tudva, hogy a létrehozott PDF‑ek vizuálisan hűek és minden felhasználó számára hozzáférhetőek. Ha érdekelnek a következő lépések, gondolj a következőkre:
 
-- Digitális aláírások hozzáadása a `PdfSignatureOptions`‑szal.  
+- Digitális aláírások hozzáadása a `PdfSaveOptions.DigitalSignatureDetails`‑szel.  
 - Több DOCX fájl egyesítése egyetlen PDF/UA dokumentummá.  
-- A validációs lépés automatizálása a `verap
+- A validációs lépés automatizálása a `veraPDF` segítségével a CI folyamatban.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

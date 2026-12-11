@@ -5,6 +5,8 @@
 "title": "Tekstverwerking met kop- en voetteksten"
 "url": "/nl/net/working-with-headers-and-footers/"
 "weight": 730
+date: 2025-02-26
+lastmod: 2026-09-22
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

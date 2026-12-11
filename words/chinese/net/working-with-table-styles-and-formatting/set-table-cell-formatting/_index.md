@@ -3,6 +3,8 @@
 "title": "使用 Aspose.Words 在 Word 文档中创建并格式化表格"
 "url": "/zh/net/working-with-table-styles-and-formatting/set-table-cell-formatting/"
 "weight": 7700
+date: 2025-02-25
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Easily optimize Word documents for different versions of MS Word using Aspose.Words for .NET with this step-by-step guide.
 weight: 10
 url: /net/programming-with-document-options-and-settings/optimize-for-ms-word/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

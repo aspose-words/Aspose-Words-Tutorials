@@ -3,6 +3,8 @@
 "title": "Aspose.Words for .NET を使用して Word 文書にグループ図形を作成する"
 "url": "/ja/net/working-with-shapes/add-group-shape/"
 "weight": 7700
+date: 2025-02-26
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

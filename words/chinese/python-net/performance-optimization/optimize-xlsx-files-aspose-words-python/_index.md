@@ -4,6 +4,8 @@
 "title": "使用 Aspose.Words for Python 的压缩和自定义技术优化 Excel 文件"
 "url": "/zh/python-net/performance-optimization/optimize-xlsx-files-aspose-words-python/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

@@ -4,6 +4,8 @@
 "title": "Anpassning av huvuddokument i Python med hjälp av Aspose.Words sidfärger, nodimport och bakgrunder"
 "url": "/sv/python-net/integration-interoperability/master-document-customization-aspose-words-python/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

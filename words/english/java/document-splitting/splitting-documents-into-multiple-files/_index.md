@@ -5,6 +5,8 @@ second_title: Aspose.Words Java Document Processing API
 description: Unlock the power of Aspose.Words for Java with our step-by-step guide on splitting documents into multiple files. Get expert insights and source code examples.
 weight: 10
 url: /java/document-splitting/splitting-documents-into-multiple-files/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

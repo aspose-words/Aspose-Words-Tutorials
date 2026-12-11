@@ -3,6 +3,8 @@
 "title": "Áp dụng Đường viền & Tô bóng cho Đoạn văn trong Aspose.Words cho .NET"
 "url": "/vi/net/document-styling/apply-border-and-shading/"
 "weight": 7700
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

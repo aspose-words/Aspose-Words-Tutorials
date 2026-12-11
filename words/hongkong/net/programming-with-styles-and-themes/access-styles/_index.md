@@ -5,6 +5,8 @@
 "title": "在 Word 中取得文件樣式"
 "url": "/zh-hant/net/programming-with-styles-and-themes/access-styles/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

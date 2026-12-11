@@ -5,6 +5,8 @@
 "title": "Word 문서에서 VBA 모듈 복제"
 "url": "/ko/net/working-with-vba-macros/clone-vba-module/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

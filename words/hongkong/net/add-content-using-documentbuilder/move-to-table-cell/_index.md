@@ -5,6 +5,8 @@
 "title": "移至 Word 文件中的表格儲存格"
 "url": "/zh-hant/net/add-content-using-documentbuilder/move-to-table-cell/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

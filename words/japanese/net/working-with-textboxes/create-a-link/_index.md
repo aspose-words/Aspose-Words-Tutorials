@@ -5,6 +5,8 @@
 "title": "Aspose.Words で Word のテキスト ボックスをリンクする"
 "url": "/ja/net/working-with-textboxes/create-a-link/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

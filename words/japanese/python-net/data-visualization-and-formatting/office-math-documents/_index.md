@@ -5,6 +5,8 @@ second_title: Aspose.Words Python ドキュメント管理 API
 description: Aspose.Words for Python を使用して、Office Math を活用して高度な数式を作成する方法を学びます。方程式を段階的に作成、書式設定、挿入します。
 weight: 12
 url: /ja/python-net/data-visualization-and-formatting/office-math-documents/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

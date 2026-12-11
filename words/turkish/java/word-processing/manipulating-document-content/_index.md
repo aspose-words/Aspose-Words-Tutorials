@@ -5,6 +5,8 @@
 "title": "Temizleme, Alanlar ve XML Verileri ile Belge İçeriğini Düzenleme"
 "url": "/tr/java/word-processing/manipulating-document-content/"
 "weight": 14
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

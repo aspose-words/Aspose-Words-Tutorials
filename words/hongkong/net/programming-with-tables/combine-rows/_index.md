@@ -5,6 +5,8 @@
 "title": "合併行"
 "url": "/zh-hant/net/programming-with-tables/combine-rows/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

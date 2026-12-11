@@ -3,6 +3,8 @@
 "title": "Aspose.Words Java チュートリアル&#58; ヘッダー、フッター、ページ設定の習得"
 "url": "/ja/java/headers-footers-page-setup/"
 "weight": 8
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

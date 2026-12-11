@@ -5,6 +5,8 @@
 "title": "संशोधन हटाएँ के अंदर पाठ को अनदेखा करें"
 "url": "/hi/net/find-and-replace-text/ignore-text-inside-delete-revisions/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

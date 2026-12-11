@@ -3,6 +3,8 @@
 "title": "Beheers Aspose.Words-opmaak en -stijlen met Python-net-zelfstudies"
 "url": "/nl/python-net/formatting-styles/"
 "weight": 4
+date: 2025-04-30
+lastmod: 2026-10-20
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

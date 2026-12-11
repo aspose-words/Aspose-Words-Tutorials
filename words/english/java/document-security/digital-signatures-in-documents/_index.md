@@ -5,6 +5,8 @@ second_title: Aspose.Words Java Document Processing API
 description: Learn how to implement secure digital signatures in documents using Aspose.Words for Java. Ensure document integrity with step-by-step guidance and source code
 weight: 13
 url: /java/document-security/digital-signatures-in-documents/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

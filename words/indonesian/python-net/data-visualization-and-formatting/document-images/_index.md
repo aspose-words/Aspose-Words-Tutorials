@@ -5,6 +5,8 @@ second_title: API Manajemen Dokumen Python Aspose.Words
 description: Tingkatkan dampak dokumen dengan gambar media kaya menggunakan Aspose.Words untuk Python. Pelajari cara menyisipkan, menata, dan mengoptimalkan gambar langkah demi langkah.
 weight: 11
 url: /id/python-net/data-visualization-and-formatting/document-images/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

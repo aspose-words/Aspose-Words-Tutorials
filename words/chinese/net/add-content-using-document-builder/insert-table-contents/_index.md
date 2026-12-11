@@ -3,6 +3,8 @@
 "title": "在 .NET 中创建带有目录的 Word 文档"
 "url": "/zh/net/add-content-using-document-builder/insert-table-contents/"
 "weight": 7700
+date: 2025-02-25
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

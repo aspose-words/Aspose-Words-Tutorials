@@ -4,6 +4,8 @@
 "title": "使用 Python 中的 Aspose.Words 进行自定义打印——高级文档管理开发人员指南"
 "url": "/zh/python-net/performance-optimization/custom-printing-aspose-words-python-guide/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

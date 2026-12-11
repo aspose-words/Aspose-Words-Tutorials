@@ -4,6 +4,8 @@
 "title": "Behärska tabellmanipulation i Word-dokument med Aspose.Words för Python"
 "url": "/sv/python-net/tables-lists/aspose-words-master-table-manipulation-word-documents/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

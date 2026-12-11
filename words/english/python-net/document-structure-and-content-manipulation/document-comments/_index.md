@@ -5,6 +5,8 @@ second_title: Aspose.Words Python Document Management API
 description: Learn how to utilize comment features in Word Documents using Aspose.Words for Python. Step-by-step guide with source code. Enhance collaboration and streamline reviews in documents.
 weight: 11
 url: /python-net/document-structure-and-content-manipulation/document-comments/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

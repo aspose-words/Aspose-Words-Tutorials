@@ -5,6 +5,8 @@ second_title: Aspose.Words Python 文档管理 API
 description: 了解如何使用 Aspose.Words for Python 发挥文档书签的强大功能。使用分步指南和代码示例创建、管理和浏览书签。
 weight: 11
 url: /zh/python-net/document-combining-and-comparison/document-bookmarks/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

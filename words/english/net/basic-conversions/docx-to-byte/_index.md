@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to convert Docx to byte array in .NET using Aspose.Words for efficient document processing. Step-by-step guide included.
 weight: 10
 url: /net/basic-conversions/docx-to-byte/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

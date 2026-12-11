@@ -3,6 +3,8 @@
 "title": "Aspose.Words Java 集成和互操作性教程"
 "url": "/zh/java/integration-interoperability/"
 "weight": 15
+date: 2025-04-30
+lastmod: 2026-10-20
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

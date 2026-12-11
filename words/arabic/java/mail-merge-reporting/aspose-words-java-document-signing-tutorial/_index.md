@@ -4,6 +4,8 @@
 "title": "أتمتة توقيع المستندات في جافا باستخدام Aspose.Words - دليل شامل"
 "url": "/ar/java/mail-merge-reporting/aspose-words-java-document-signing-tutorial/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

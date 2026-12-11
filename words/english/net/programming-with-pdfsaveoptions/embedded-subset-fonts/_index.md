@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Reduce PDF file size by embedding only necessary font subsets using Aspose.Words for .NET. Follow our step-by-step guide to optimize your PDFs efficiently.
 weight: 10
 url: /net/programming-with-pdfsaveoptions/embedded-subset-fonts/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

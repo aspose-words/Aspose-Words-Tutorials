@@ -5,6 +5,8 @@ limit:
 description: Learn to create a Word document with a table featuring various border and shading styles using Aspose.Words for .NET.
 keywords: [Aspose.Words, .NET, Word document, table borders, cell shading, document manipulation, programming example]
 url: /net/working-with-table-styles-and-formatting/format-table-and-cell/
+date: 2025-01-31
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@
 "title": "Tối ưu hóa việc tải tài liệu với các tùy chọn HTML, RTF và TXT"
 "url": "/vi/java/word-processing/optimizing-document-loading-options/"
 "weight": 11
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

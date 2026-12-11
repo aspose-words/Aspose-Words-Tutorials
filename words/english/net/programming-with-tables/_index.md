@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to program tables in Aspose.Words for .NET. Learn how to create, manipulate, and format tables in your Word documents with step-by-step tutorials and C# code examples.
 weight: 1590
 url: /net/programming-with-tables/
+date: 2025-03-10
+lastmod: 2026-02-22
 ---
 
 

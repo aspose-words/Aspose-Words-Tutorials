@@ -3,6 +3,8 @@
 "title": "Chèn Biểu đồ bong bóng vào Word bằng Aspose.Words cho .NET"
 "url": "/vi/net/working-with-charts/insert-bubble-chart/"
 "weight": 7700
+date: 2025-02-28
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -4,6 +4,8 @@
 "title": "Aspose.Words for Python の編集可能な範囲をマスターする包括的なガイド"
 "url": "/ja/python-net/content-management/aspose-words-python-editable-ranges-guide/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

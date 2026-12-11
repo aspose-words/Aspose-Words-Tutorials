@@ -4,6 +4,8 @@
 "title": "Aspose.Words API を使用して Python で RTF イメージ処理を最適化し、WMF として保存して互換性を確保する"
 "url": "/ja/python-net/images-shapes/optimize-rtf-image-handling-aspose-words-python/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

@@ -5,6 +5,8 @@
 "title": "Markdown-Dokument lesen"
 "url": "/de/net/working-with-markdown/read-markdown-document/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

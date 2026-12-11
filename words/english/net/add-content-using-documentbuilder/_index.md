@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to add content to your Word documents using DocumentBuilder with Aspose.Words for .NET. Hands-on tutorials with detailed code examples.
 weight: 1460
 url: /net/add-content-using-documentbuilder/
+date: 2025-03-10
+lastmod: 2026-09-22
 ---
 
 

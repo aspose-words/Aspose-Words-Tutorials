@@ -5,6 +5,8 @@
 "title": "Establecer carpetas de fuentes con prioridad"
 "url": "/es/net/working-with-fonts/set-fonts-folders-with-priority/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

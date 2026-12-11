@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to apply a metered license in Aspose.Words for .NET with our step-by-step guide. Flexible, cost-effective licensing made simple.
 weight: 10
 url: /net/apply-license/apply-metered-license/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

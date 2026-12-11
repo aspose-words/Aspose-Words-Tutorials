@@ -5,6 +5,8 @@
 "title": "Vkládání objektů OLE a ovládacích prvků ActiveX do dokumentů aplikace Word"
 "url": "/cs/python-net/document-structure-and-content-manipulation/document-ole-objects-active-x/"
 "weight": 21
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

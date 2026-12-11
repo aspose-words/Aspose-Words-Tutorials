@@ -3,6 +3,8 @@
 "title": "Tutoriales de Python-net para combinar correspondencia e informes de Aspose.Words"
 "url": "/es/python-net/mail-merge-reporting/"
 "weight": 7
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to dynamically bind XML data to structured document tags in Word using Aspose.Words for .NET. Follow our step-by-step guide.
 weight: 10
 url: /net/programming-with-sdt/structured-document-tag-range-start-xml-mapping/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

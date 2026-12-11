@@ -5,6 +5,8 @@ second_title: Aspose.Words Python Belge Yönetim API'si
 description: Hassas belgelerinizi Python için Aspose.Words ile güvenceye alın! Word dosyalarınıza erişimi programlı olarak şifreleyin, koruyun ve kontrol edin.
 weight: 10
 url: /tr/python-net/document-protection/document-security-python/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

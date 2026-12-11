@@ -5,6 +5,8 @@
 "title": "تحويل مستند Word إلى PDF 1.7"
 "url": "/ar/net/programming-with-pdfsaveoptions/conversion-to-pdf-17/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

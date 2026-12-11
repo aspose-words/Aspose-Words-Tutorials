@@ -4,6 +4,8 @@
 "title": "Java के लिए Aspose.Words का उपयोग करके दस्तावेज़ पृष्ठों को थंबनेल के रूप में कैसे प्रस्तुत करें"
 "url": "/hi/java/images-shapes/render-word-pages-thumbnails-aspose-java/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@ second_title: Aspose.Words Python Document Management API
 description: Learn how to extend document functionality with web extensions using Aspose.Words for Python. Step-by-step guide with source code for seamless integration.
 weight: 13
 url: /python-net/document-options-and-settings/document-functionality-web-extensions/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

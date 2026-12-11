@@ -4,6 +4,8 @@
 "title": "PythonでAspose.Wordsを使ってドキュメント管理をマスターする&#58; 見出しの制限とXPSドキュメントへの署名"
 "url": "/ja/python-net/document-operations/aspose-words-python-document-management/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

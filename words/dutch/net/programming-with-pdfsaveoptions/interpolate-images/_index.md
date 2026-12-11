@@ -5,6 +5,8 @@
 "title": "Afbeeldingen in een PDF-document interpoleren"
 "url": "/nl/net/programming-with-pdfsaveoptions/interpolate-images/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

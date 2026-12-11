@@ -5,6 +5,8 @@
 "title": "استخدم حرف المسافة لكل مستوى لتجويف القائمة"
 "url": "/ar/net/programming-with-txtsaveoptions/use-space-character-per-level-for-list-indentation/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

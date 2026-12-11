@@ -5,6 +5,8 @@
 "title": "Silbentrennung und Textfluss in Word-Dokumenten verwalten"
 "url": "/de/python-net/document-structure-and-content-manipulation/document-hyphenation/"
 "weight": 17
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

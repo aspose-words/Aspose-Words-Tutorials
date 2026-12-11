@@ -3,6 +3,8 @@
 "title": "Aspose.Words Java：效能與最佳化教學課程"
 "url": "/zh-hant/java/performance-optimization/"
 "weight": 14
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

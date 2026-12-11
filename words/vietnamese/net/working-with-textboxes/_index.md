@@ -5,6 +5,8 @@
 "title": "Xử lý từ ngữ bằng hộp văn bản"
 "url": "/vi/net/working-with-textboxes/"
 "weight": 1320
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

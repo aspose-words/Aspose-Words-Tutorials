@@ -5,6 +5,8 @@
 "title": "वर्ड दस्तावेज़ में बुकमार्क द्वारा पंक्ति हटाएं"
 "url": "/hi/net/programming-with-bookmarks/delete-row-by-bookmark/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

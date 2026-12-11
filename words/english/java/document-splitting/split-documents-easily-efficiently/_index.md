@@ -5,6 +5,8 @@ second_title: Aspose.Words Java Document Processing API
 description: Learn how to efficiently split documents using Aspose.Words for Java. Step-by-step guide for document processing and word manipulation. Boost productivity now!
 weight: 10
 url: /java/document-splitting/split-documents-easily-efficiently/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

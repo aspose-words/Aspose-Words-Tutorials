@@ -5,6 +5,8 @@
 "title": "تحسين وضع نص PDF باستخدام وضع نص إضافي"
 "url": "/ar/net/programming-with-pdfsaveoptions/additional-text-positioning/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

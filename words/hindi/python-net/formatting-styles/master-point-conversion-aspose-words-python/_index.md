@@ -4,6 +4,8 @@
 "title": "पायथन के इंच, मिलीमीटर और पिक्सेल के लिए Aspose.Words में बिंदु रूपांतरण के लिए व्यापक गाइड"
 "url": "/hi/python-net/formatting-styles/master-point-conversion-aspose-words-python/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to set Russian as the default editing language in Word documents using Aspose.Words for .NET. Follow our step-by-step guide for detailed instructions.
 weight: 10
 url: /net/programming-with-document-options-and-settings/set-russian-as-default-editing-language/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

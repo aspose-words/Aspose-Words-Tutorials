@@ -5,6 +5,8 @@
 "title": "Word 문서에서 데이터 표현을 위한 테이블 최적화"
 "url": "/ko/python-net/tables-and-formatting/document-tables/"
 "weight": 11
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

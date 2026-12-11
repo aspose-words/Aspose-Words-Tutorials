@@ -3,6 +3,8 @@
 "title": "Sửa đổi đường viền bảng trong Word bằng Aspose.Words cho .NET"
 "url": "/vi/net/working-with-table-styles-and-formatting/build-table-with-border/"
 "weight": 7700
+date: 2025-02-28
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

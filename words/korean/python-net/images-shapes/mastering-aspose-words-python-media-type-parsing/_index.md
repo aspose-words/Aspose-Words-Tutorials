@@ -4,6 +4,8 @@
 "title": "Aspose.Words for Python에서 미디어 유형 파싱 마스터하기&#58; 종합 가이드"
 "url": "/ko/python-net/images-shapes/mastering-aspose-words-python-media-type-parsing/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

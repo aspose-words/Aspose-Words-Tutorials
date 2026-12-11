@@ -5,6 +5,8 @@
 "title": "创建并签署新的签名行"
 "url": "/zh/net/programming-with-digital-signatures/creating-and-signing-new-signature-line/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

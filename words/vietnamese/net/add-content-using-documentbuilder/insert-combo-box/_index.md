@@ -5,6 +5,8 @@ limit:
 description: Tìm hiểu cách thêm trường biểu mẫu combo box với các mục đã định trước vào tài liệu Word bằng Aspose.Words for .NET.
 keywords: [combo box form field, Aspose.Words for .NET, documentbuilder combo box, add combo box word, word document form field]
 url: /net/add-content-using-documentbuilder/insert-combo-box/
+date: 2026-09-22
+lastmod: 2026-09-22
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

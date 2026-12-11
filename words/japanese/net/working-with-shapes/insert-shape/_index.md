@@ -3,6 +3,8 @@
 "title": "Aspose.Words for .NET を使用して Word 文書に図形を挿入する"
 "url": "/ja/net/working-with-shapes/insert-shape/"
 "weight": 7700
+date: 2025-02-26
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@ second_title: Aspose.Words Java Document Processing API
 description: Learn how to manage document changes effortlessly with Aspose.Words for Java. Accept and reject revisions seamlessly.
 weight: 12
 url: /java/document-revision/accepting-rejecting-document-changes/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

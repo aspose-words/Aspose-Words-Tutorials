@@ -5,6 +5,8 @@
 "title": "Mengamankan Dokumen dengan Teknik Perlindungan Canggih"
 "url": "/id/python-net/document-combining-and-comparison/secure-documents-protection/"
 "weight": 16
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

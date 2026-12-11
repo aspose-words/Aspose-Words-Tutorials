@@ -5,6 +5,8 @@
 "title": "將 Word 文件頁首頁腳書籤匯出為 PDF 文檔"
 "url": "/zh-hant/net/programming-with-pdfsaveoptions/export-header-footer-bookmarks/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

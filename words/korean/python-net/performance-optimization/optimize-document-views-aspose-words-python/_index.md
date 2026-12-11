@@ -4,6 +4,8 @@
 "title": "Python에서 Aspose.Words를 사용하여 문서 뷰를 최적화하고 뷰 설정을 사용자 정의하여 사용자 경험을 향상하세요."
 "url": "/ko/python-net/performance-optimization/optimize-document-views-aspose-words-python/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

@@ -5,6 +5,8 @@ second_title: Aspose.Words Java Document Processing API
 description: Learn how to create dynamic Table of Contents using Aspose.Words for Java. Master TOC generation with step-by-step guidance and source code examples.
 weight: 14
 url: /java/table-processing/table-contents-generation/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

@@ -3,6 +3,8 @@
 "title": "Praca z nagłówkami i stopkami w Aspose.Words dla .NET"
 "url": "/pl/net/header-footer-formatting/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

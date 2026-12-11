@@ -5,6 +5,8 @@
 "title": "Μετατροπή Doc σε Docx"
 "url": "/el/net/basic-conversions/doc-to-docx/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

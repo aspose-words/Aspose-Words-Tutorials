@@ -5,6 +5,8 @@
 "title": "DocumentBuilder를 사용하여 콘텐츠 추가"
 "url": "/ko/net/add-content-using-documentbuilder/"
 "weight": 1460
+date: 2025-03-10
+lastmod: 2026-09-22
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

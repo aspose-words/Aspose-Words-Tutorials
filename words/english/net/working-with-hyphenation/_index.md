@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to manage word hyphenation in Word documents with Aspose.Words for .NET. Complete tutorials and practical examples included.
 weight: 750
 url: /net/working-with-hyphenation/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

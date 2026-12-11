@@ -5,6 +5,8 @@
 "title": "Processamento de texto com macros VBA do Word"
 "url": "/pt/net/working-with-vba-macros/"
 "weight": 1350
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

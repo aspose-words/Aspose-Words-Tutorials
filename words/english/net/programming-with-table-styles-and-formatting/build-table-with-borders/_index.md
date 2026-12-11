@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to build and customize table borders in Word documents using Aspose.Words for .NET. Follow our step-by-step guide for detailed instructions.
 weight: 10
 url: /net/programming-with-table-styles-and-formatting/build-table-with-borders/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

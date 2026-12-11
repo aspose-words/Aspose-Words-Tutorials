@@ -3,6 +3,8 @@
 "title": "Fügen Sie mit Aspose.Words für .NET ein Textwasserzeichen in ein Word-Dokument ein"
 "url": "/de/net/working-with-watermark/add-text-watermark/"
 "weight": 7700
+date: 2025-02-26
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

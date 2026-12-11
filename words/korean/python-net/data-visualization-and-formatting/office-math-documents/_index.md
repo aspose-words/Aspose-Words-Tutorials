@@ -5,6 +5,8 @@ second_title: Aspose.Words 파이썬 문서 관리 API
 description: Aspose.Words for Python을 사용하여 고급 수학 표현식을 위해 Office Math를 활용하는 방법을 알아보세요. 단계별로 방정식을 만들고, 서식을 지정하고, 삽입합니다.
 weight: 12
 url: /ko/python-net/data-visualization-and-formatting/office-math-documents/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

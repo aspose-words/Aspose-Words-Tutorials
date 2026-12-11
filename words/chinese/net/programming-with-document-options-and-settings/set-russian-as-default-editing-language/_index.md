@@ -5,6 +5,8 @@
 "title": "将俄语设置为默认编辑语言"
 "url": "/zh/net/programming-with-document-options-and-settings/set-russian-as-default-editing-language/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

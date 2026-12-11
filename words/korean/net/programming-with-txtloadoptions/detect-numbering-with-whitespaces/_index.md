@@ -5,6 +5,8 @@
 "title": "공백이 있는 번호 매기기 감지"
 "url": "/ko/net/programming-with-txtloadoptions/detect-numbering-with-whitespaces/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

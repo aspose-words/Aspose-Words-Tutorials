@@ -5,6 +5,8 @@ limit:
 description: Learn how to style and format tables in Word documents using Aspose.Words for .NET. Customize table styles, borders, shading, and alignment effortlessly.
 keywords:
 url: /net/working-with-table-styles-and-formatting/
+date: 2025-01-31
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

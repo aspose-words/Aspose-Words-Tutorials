@@ -3,6 +3,8 @@
 "title": "Aspose.Words for .NET에서 섹션 작업"
 "url": "/ko/net/document-sections/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

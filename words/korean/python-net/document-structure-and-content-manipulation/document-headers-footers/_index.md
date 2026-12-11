@@ -5,6 +5,8 @@
 "title": "Word 문서에서 머리글 및 바닥글 조작"
 "url": "/ko/python-net/document-structure-and-content-manipulation/document-headers-footers/"
 "weight": 16
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

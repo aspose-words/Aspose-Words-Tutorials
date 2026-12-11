@@ -5,6 +5,8 @@
 "title": "Belge Sayfalarını Görüntü Olarak Oluşturma"
 "url": "/tr/java/document-rendering/rendering-document-pages-images/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

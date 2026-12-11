@@ -5,6 +5,8 @@ second_title: API quản lý tài liệu Python Aspose.Words
 description: Khám phá cách sử dụng chú thích và chú thích cuối trang hiệu quả trong tài liệu Word bằng Aspose.Words for Python. Tìm hiểu cách thêm, tùy chỉnh và quản lý các thành phần này theo chương trình.
 weight: 14
 url: /vi/python-net/document-structure-and-content-manipulation/document-footnotes-endnotes/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

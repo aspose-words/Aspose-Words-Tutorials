@@ -3,6 +3,8 @@
 "title": "Εισαγωγή ενός απλού γραφήματος στηλών στο Word χρησιμοποιώντας το Aspose.Words για .NET"
 "url": "/el/net/working-with-charts/insert-simple-column-chart/"
 "weight": 7700
+date: 2025-02-26
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

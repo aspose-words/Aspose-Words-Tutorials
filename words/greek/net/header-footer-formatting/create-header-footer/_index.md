@@ -3,6 +3,8 @@
 "title": "Δημιουργία εγγράφου Word με κεφαλίδα και υποσέλιδο χρησιμοποιώντας το Aspose.Words"
 "url": "/el/net/header-footer-formatting/create-header-footer/"
 "weight": 7700
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

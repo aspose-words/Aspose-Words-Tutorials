@@ -5,6 +5,8 @@
 "title": "Word dokumentum - Szöveg keresése és cseréje"
 "url": "/hu/net/find-and-replace-text/"
 "weight": 1360
+date: 2025-03-10
+lastmod: 2026-11-21
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

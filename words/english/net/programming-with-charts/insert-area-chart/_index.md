@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to insert an area chart into a document using Aspose.Words for .NET. Add series data and save the document with the chart.
 weight: 10
 url: /net/programming-with-charts/insert-area-chart/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

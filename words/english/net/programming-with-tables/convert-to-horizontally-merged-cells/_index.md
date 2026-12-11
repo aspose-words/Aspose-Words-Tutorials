@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Convert vertically merged cells to horizontally merged cells in Word documents using Aspose.Words for .NET. Step-by-step guide for a seamless table layout.
 weight: 10
 url: /net/programming-with-tables/convert-to-horizontally-merged-cells/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

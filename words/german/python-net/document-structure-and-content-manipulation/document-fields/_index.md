@@ -5,6 +5,8 @@
 "title": "Umgang mit Feldern und Daten in Word-Dokumenten"
 "url": "/de/python-net/document-structure-and-content-manipulation/document-fields/"
 "weight": 12
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

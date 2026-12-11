@@ -5,6 +5,8 @@
 "title": "Imposta il segno di enfasi del carattere"
 "url": "/it/net/working-with-fonts/set-font-emphasis-mark/"
 "weight": 10
+date: 2025-02-26
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

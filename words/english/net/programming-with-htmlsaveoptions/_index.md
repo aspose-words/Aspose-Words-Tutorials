@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to program with HTML save options in Aspose.Words for .NET. Easily convert Word documents to HTML while retaining formatting and content.
 weight: 1620
 url: /net/programming-with-htmlsaveoptions/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

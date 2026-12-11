@@ -3,6 +3,8 @@
 "title": ".NET के लिए Aspose.Words में पैडिंग के साथ वर्ड टेबल सेल बनाएं"
 "url": "/hi/net/working-with-table-styles-and-formatting/cell-padding/"
 "weight": 7700
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@
 "title": "พฤติกรรมสไตล์สมาร์ท"
 "url": "/th/net/join-and-append-documents/smart-style-behavior/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@
 "title": "Zmień styl spisu treści w dokumencie Word"
 "url": "/pl/net/programming-with-table-of-content/change-style-of-toc-level/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

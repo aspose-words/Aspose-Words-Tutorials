@@ -5,6 +5,8 @@
 "title": "在 Word 文件中新增雙向標記"
 "url": "/zh-hant/net/programming-with-txtsaveoptions/add-bidi-marks/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

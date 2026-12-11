@@ -5,6 +5,8 @@ limit:
 description: Learn how to create a line chart in a Word document using Aspose.Words for .NET. Step-by-step guide with code examples and images for easy implementation.
 keywords: [Aspose.Words for .NET, create line chart, Word document chart, .NET chart example, Word line chart, chart creation in Word, Aspose tutorial, C# Word chart example]
 url: /net/working-with-charts/create-chart-using-shape/
+date: 2025-01-31
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

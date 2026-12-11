@@ -3,6 +3,8 @@
 "title": "使用 Aspose.Words 建立帶有表格的 Word 文檔"
 "url": "/zh-hant/net/add-content-using-document-builder/build-table/"
 "weight": 7700
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

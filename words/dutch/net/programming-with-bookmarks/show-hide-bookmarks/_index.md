@@ -5,6 +5,8 @@ second_title: Aspose.Words-API voor documentverwerking
 description: Leer hoe u bladwijzers in een Word-document dynamisch kunt weergeven of verbergen met Aspose.Words voor .NET met onze stapsgewijze handleiding. Ideaal voor ontwikkelaars.
 weight: 10
 url: /nl/net/programming-with-bookmarks/show-hide-bookmarks/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

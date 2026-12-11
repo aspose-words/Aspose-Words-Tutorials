@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to set up Font Fallback Settings in Aspose.Words for .NET. This comprehensive guide ensures all characters in your documents are displayed correctly.
 weight: 10
 url: /net/working-with-fonts/set-font-fallback-settings/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

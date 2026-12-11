@@ -5,6 +5,8 @@
 "title": "문서 결합 및 추가"
 "url": "/ko/net/join-and-append-documents/"
 "weight": 1500
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

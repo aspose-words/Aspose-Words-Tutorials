@@ -5,6 +5,8 @@
 "title": "Docx를 MHTML로 변환하고 이메일 보내기"
 "url": "/ko/net/basic-conversions/docx-to-mhtml-and-sending-email/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

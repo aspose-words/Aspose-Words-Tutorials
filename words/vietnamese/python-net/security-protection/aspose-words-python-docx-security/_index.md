@@ -4,6 +4,8 @@
 "title": "Mở khóa sức mạnh của Tự động hóa tài liệu&#58; Tạo các tệp DOCX an toàn và tuân thủ với Aspose.Words trong Python"
 "url": "/vi/python-net/security-protection/aspose-words-python-docx-security/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

@@ -5,6 +5,8 @@ limit:
 description: Learn how to create, customize, and manipulate charts in Word documents using Aspose.Words for .NET. Simplify data visualization with powerful features.
 keywords:
 url: /net/working-with-charts/
+date: 2025-01-31
+lastmod: 2026-11-27
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

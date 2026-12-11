@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Master Aspose.Words for .NET with this step-by-step guide on using the WarningSource class for handling Markdown warnings. Perfect for C# developers.
 weight: 10
 url: /net/working-with-markdown/use-warning-source/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

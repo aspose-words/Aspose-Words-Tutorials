@@ -5,6 +5,8 @@
 "title": "Java के लिए Aspose.Words में दस्तावेज़ प्रिंट करना"
 "url": "/hi/java/printing-documents/printing-documents/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

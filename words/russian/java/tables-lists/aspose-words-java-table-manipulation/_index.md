@@ -4,6 +4,8 @@
 "title": "Обработка основных таблиц в документах Word с использованием Aspose.Words для Java&#58; Полное руководство"
 "url": "/ru/java/tables-lists/aspose-words-java-table-manipulation/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@
 "title": "Word 문서에서 아시아 텍스트와 라틴 텍스트 사이의 공백"
 "url": "/ko/net/document-formatting/space-between-asian-and-latin-text/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

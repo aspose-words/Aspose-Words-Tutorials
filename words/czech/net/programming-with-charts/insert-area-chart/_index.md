@@ -5,6 +5,8 @@
 "title": "Vložení plošného grafu do dokumentu Word"
 "url": "/cs/net/programming-with-charts/insert-area-chart/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

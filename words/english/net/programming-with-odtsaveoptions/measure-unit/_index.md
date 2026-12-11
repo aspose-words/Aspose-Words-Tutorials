@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to configure the unit of measurement feature in Aspose.Words for .NET to preserve document formatting during ODT conversion.
 weight: 10
 url: /net/programming-with-odtsaveoptions/measure-unit/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

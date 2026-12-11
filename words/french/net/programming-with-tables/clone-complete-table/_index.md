@@ -5,6 +5,8 @@
 "title": "Cloner la table complète"
 "url": "/fr/net/programming-with-tables/clone-complete-table/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

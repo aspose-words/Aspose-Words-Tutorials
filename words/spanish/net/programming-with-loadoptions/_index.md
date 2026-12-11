@@ -5,6 +5,8 @@
 "title": "Procesamiento de palabras con Loadoptions"
 "url": "/es/net/programming-with-loadoptions/"
 "weight": 1610
+date: 2025-03-10
+lastmod: 2026-11-22
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

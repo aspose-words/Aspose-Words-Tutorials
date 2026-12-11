@@ -5,6 +5,8 @@
 "title": "在 Word 中合并和比较文档"
 "url": "/zh/python-net/document-combining-and-comparison/merge-compare-documents/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

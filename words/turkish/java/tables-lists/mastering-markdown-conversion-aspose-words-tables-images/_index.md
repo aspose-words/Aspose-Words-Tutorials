@@ -4,6 +4,8 @@
 "title": "Aspose.Words&#58; Tablolar ve Görüntüler Kılavuzu ile Markdown Dönüşümünde Ustalaşın"
 "url": "/tr/java/tables-lists/mastering-markdown-conversion-aspose-words-tables-images/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

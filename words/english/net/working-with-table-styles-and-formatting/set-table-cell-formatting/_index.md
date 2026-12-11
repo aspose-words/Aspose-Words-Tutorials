@@ -5,6 +5,8 @@ limit:
 description: Learn how to create and format a table in a Word document using the Aspose.Words DocumentBuilder class. Includes step-by-step instructions and sample code.
 keywords: [Aspose.Words for .NET, create table in Word, format table cell, DocumentBuilder example, Word automation .NET, table formatting, Aspose.Words tutorial, .NET library for Word]
 url: /net/working-with-table-styles-and-formatting/set-table-cell-formatting/
+date: 2025-01-31
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

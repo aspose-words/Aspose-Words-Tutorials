@@ -5,6 +5,8 @@ second_title: Aspose.Words Python Document Management API
 description: Learn how to master document formatting using Aspose.Words for Python. Create visually appealing documents with font styles, tables, images, and more. Step-by-step guide with code examples.
 weight: 14
 url: /python-net/document-splitting-and-formatting/document-formatting-techniques/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

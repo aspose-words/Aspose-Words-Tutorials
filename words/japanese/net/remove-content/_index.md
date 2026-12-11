@@ -5,6 +5,8 @@
 "title": "Word文書 - コンテンツを削除する方法"
 "url": "/ja/net/remove-content/"
 "weight": 1370
+date: 2025-03-10
+lastmod: 2026-01-13
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

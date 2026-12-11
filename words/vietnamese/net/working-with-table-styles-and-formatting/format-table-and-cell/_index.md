@@ -3,6 +3,8 @@
 "title": "Tạo tài liệu Word với đường viền bảng và đổ bóng tùy chỉnh"
 "url": "/vi/net/working-with-table-styles-and-formatting/format-table-and-cell/"
 "weight": 7700
+date: 2025-02-28
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

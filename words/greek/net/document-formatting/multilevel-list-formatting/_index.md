@@ -5,6 +5,8 @@
 "title": "Μορφοποίηση λίστας πολλαπλών επιπέδων σε έγγραφο του Word"
 "url": "/el/net/document-formatting/multilevel-list-formatting/"
 "weight": 10
+date: 2025-02-26
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

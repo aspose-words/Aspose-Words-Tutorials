@@ -3,6 +3,8 @@
 "title": "Aspose.Words Java&#58; Hướng dẫn bắt đầu dành cho nhà phát triển"
 "url": "/vi/java/getting-started/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2026-12-03
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

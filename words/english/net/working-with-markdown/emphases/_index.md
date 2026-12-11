@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to create emphasized text in Markdown using Aspose.Words for .NET. This guide covers bold, italic, and combined styles with step-by-step instructions.
 weight: 10
 url: /net/working-with-markdown/emphases/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

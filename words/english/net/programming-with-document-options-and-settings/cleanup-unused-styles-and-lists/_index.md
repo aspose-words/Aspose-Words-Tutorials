@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Clean up your Word documents with Aspose.Words for .NET by removing unused styles and lists. Follow this step-by-step guide to streamline your documents effortlessly.
 weight: 10
 url: /net/programming-with-document-options-and-settings/cleanup-unused-styles-and-lists/
+date: 2025-03-10
+lastmod: 2026-11-21
 ---
 
 

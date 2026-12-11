@@ -3,6 +3,8 @@
 "title": "在 Aspose.Words for .NET 中使用頁首和頁尾"
 "url": "/zh-hant/net/header-footer-formatting/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

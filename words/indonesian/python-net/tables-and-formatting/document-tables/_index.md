@@ -5,6 +5,8 @@
 "title": "Mengoptimalkan Tabel untuk Presentasi Data dalam Dokumen Word"
 "url": "/id/python-net/tables-and-formatting/document-tables/"
 "weight": 11
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

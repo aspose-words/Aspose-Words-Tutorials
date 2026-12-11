@@ -4,6 +4,8 @@
 "title": "Aspose.Words for Java का उपयोग करके Excel फ़ाइलों को अनुकूलित कैसे करें, कार्यपुस्तिकाओं को कुशलतापूर्वक संपीड़ित और विभाजित करें"
 "url": "/hi/java/performance-optimization/optimize-xlsx-aspose-words-java/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

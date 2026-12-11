@@ -5,6 +5,8 @@
 "title": "Přidat textový vodoznak se specifickými možnostmi"
 "url": "/cs/net/programming-with-watermark/add-text-watermark-with-specific-options/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

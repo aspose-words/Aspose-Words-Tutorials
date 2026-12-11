@@ -3,6 +3,8 @@
 "title": "Aspose.Words를 사용하여 .NET용 문단 서식 지정"
 "url": "/ko/net/document-styling/paragraph-formatting/"
 "weight": 7700
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

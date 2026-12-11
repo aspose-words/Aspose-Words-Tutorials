@@ -5,6 +5,8 @@
 "title": "하이픈을 사용한 단어 처리"
 "url": "/ko/net/working-with-hyphenation/"
 "weight": 750
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

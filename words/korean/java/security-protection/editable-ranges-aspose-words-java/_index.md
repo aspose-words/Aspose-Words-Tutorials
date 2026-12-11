@@ -4,6 +4,8 @@
 "title": "Aspose.Words for Java를 사용하여 읽기 전용 문서에서 편집 가능한 범위를 만드는 방법"
 "url": "/ko/java/security-protection/editable-ranges-aspose-words-java/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

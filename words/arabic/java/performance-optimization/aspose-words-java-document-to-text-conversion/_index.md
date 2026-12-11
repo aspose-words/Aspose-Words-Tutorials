@@ -4,6 +4,8 @@
 "title": "تحسين تحويل المستندات إلى نص باستخدام Aspose.Words Java - إتقان الكفاءة والأداء"
 "url": "/ar/java/performance-optimization/aspose-words-java-document-to-text-conversion/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

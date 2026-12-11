@@ -5,6 +5,8 @@
 "title": "在 Word 文件中插入組合方塊表單網域"
 "url": "/zh-hant/net/add-content-using-documentbuilder/insert-combo-box-form-field/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

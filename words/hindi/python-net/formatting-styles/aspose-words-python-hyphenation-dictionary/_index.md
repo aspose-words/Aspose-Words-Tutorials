@@ -4,6 +4,8 @@
 "title": "पायथन के लिए Aspose.Words का उपयोग करके बहुभाषी दस्तावेज़ों में हाइफ़नेशन में महारत हासिल करना"
 "url": "/hi/python-net/formatting-styles/aspose-words-python-hyphenation-dictionary/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

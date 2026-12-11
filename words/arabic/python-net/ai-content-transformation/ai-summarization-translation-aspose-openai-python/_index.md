@@ -4,6 +4,8 @@
 "title": "تلخيص وترجمة الذكاء الاصطناعي في بايثون - دليل Aspose.Words و OpenAI"
 "url": "/ar/python-net/ai-content-transformation/ai-summarization-translation-aspose-openai-python/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

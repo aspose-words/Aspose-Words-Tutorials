@@ -4,6 +4,8 @@
 "title": "Aspose.Words를 사용하여 Python에서 디지털 서명을 로드하고 확인하는 방법"
 "url": "/ko/python-net/security-protection/python-aspose-words-digital-signatures-guide/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

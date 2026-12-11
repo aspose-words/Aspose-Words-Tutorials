@@ -3,6 +3,8 @@ title: "Insert and Manipulate Images & Shapes in DOCX with Aspose.Words for Java
 description: "Learn how to integrate and customize images and shapes in Aspose.Words for Java, enabling professional‑grade document outputs in your Java applications."
 weight: 6
 url: "/java/images-shapes/"
+date: 2025-03-29
+lastmod: 2026-12-03
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

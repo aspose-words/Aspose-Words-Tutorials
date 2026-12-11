@@ -5,6 +5,8 @@
 "title": "फ़ुटनोट और एंडनोट स्थिति सेट करें"
 "url": "/hi/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

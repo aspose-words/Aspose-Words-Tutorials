@@ -5,6 +5,8 @@
 "title": "将日期时间值添加到图表的轴上"
 "url": "/zh/net/programming-with-charts/date-time-values-to-axis/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

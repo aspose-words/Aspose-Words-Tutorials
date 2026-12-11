@@ -5,6 +5,8 @@
 "title": "Belge Oluşturma"
 "url": "/tr/python-net/document-creation/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2026-10-20
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

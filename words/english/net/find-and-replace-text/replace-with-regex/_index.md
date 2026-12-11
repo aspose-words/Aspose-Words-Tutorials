@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to use regex for find and replace in Word documents with Aspose.Words for .NET. Follow our detailed, step-by-step guide to master text manipulation.
 weight: 10
 url: /net/find-and-replace-text/replace-with-regex/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

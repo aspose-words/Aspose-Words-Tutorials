@@ -4,6 +4,8 @@
 "title": "Aspose.Words के साथ जावा में मास्टर सूची पहचान और पाठ हैंडलिंग एक पूर्ण गाइड"
 "url": "/hi/java/tables-lists/java-aspose-words-list-detection-text-handling/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

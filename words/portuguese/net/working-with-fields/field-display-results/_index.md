@@ -5,6 +5,8 @@
 "title": "Resultados da exibição de campo"
 "url": "/pt/net/working-with-fields/field-display-results/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

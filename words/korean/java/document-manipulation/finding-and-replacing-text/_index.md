@@ -5,6 +5,8 @@
 "title": "Java용 Aspose.Words에서 텍스트 찾기 및 바꾸기"
 "url": "/ko/java/document-manipulation/finding-and-replacing-text/"
 "weight": 15
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

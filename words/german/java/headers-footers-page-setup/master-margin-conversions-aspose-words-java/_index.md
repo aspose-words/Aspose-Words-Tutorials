@@ -4,6 +4,8 @@
 "title": "Master-Randkonvertierungen in Aspose.Words für Java – Eine vollständige Anleitung zur Seiteneinrichtung"
 "url": "/de/java/headers-footers-page-setup/master-margin-conversions-aspose-words-java/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@
 "title": "掌握文件格式化技術以實現視覺衝擊"
 "url": "/zh-hant/python-net/document-splitting-and-formatting/document-formatting-techniques/"
 "weight": 14
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@ limit:
 description: Aprenda cómo agregar programáticamente un campo de formulario de casilla de verificación a un nuevo documento Word usando Aspose.Words for .NET y guardar el archivo.
 keywords: [Aspose.Words for .NET, insert check box, check box form field, .NET DocumentBuilder, Word document automation, add form field programmatically]
 url: /net/add-content-using-documentbuilder/insert-check-box/
+date: 2026-09-22
+lastmod: 2026-09-22
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

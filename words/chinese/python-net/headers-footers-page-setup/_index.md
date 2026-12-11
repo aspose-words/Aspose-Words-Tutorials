@@ -3,6 +3,8 @@
 "title": "Aspose.Words Python-net：页眉、页脚和页面设置教程"
 "url": "/zh/python-net/headers-footers-page-setup/"
 "weight": 8
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

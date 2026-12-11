@@ -4,6 +4,8 @@
 "title": "ฝึกฝนการแปลง Markdown ให้เชี่ยวชาญด้วย Aspose.Words&#58; ตารางและรูปภาพ"
 "url": "/th/java/tables-lists/mastering-markdown-conversion-aspose-words-tables-images/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

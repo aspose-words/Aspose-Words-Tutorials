@@ -5,6 +5,8 @@
 "title": "문서 목록 작업"
 "url": "/ko/java/table-processing/working-with-document-lists/"
 "weight": 11
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -3,6 +3,8 @@
 "title": "在 Aspose.Words for .NET 中建立帶有填入的 Word 表格儲存格"
 "url": "/zh-hant/net/working-with-table-styles-and-formatting/cell-padding/"
 "weight": 7700
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

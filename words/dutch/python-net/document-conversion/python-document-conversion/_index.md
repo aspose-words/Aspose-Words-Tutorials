@@ -5,6 +5,8 @@
 "title": "Python-documentconversie - De complete gids"
 "url": "/nl/python-net/document-conversion/python-document-conversion/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

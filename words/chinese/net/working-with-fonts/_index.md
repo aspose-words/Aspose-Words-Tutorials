@@ -5,6 +5,8 @@
 "title": "使用字体进行文字处理"
 "url": "/zh/net/working-with-fonts/"
 "weight": 420
+date: 2025-02-25
+lastmod: 2026-11-27
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

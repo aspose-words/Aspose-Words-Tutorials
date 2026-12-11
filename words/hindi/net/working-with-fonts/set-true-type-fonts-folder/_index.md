@@ -5,6 +5,8 @@
 "title": "ट्रू टाइप फ़ॉन्ट्स फ़ोल्डर सेट करें"
 "url": "/hi/net/working-with-fonts/set-true-type-fonts-folder/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

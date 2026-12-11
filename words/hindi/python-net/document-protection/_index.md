@@ -5,6 +5,8 @@ second_title: Aspose.Words पायथन दस्तावेज़ प्र
 description: Aspose.Words for Python के साथ अपने दस्तावेज़ सुरक्षित करें! मजबूत दस्तावेज़ सुरक्षा के लिए पासवर्ड एन्क्रिप्शन, उपयोगकर्ता अनुमतियाँ और डिजिटल हस्ताक्षर लागू करें।
 weight: 14
 url: /hi/python-net/document-protection/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -3,6 +3,8 @@
 "title": "الحصول على تباعد أسطر الخطوط في مستند Word | Aspose.Words لـ .NET"
 "url": "/ar/net/font-styling/get-font-line-spacing/"
 "weight": 7700
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

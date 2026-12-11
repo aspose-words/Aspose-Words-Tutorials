@@ -5,6 +5,8 @@
 "title": "Gestion des tableaux et des mises en page dans les documents"
 "url": "/fr/java/table-processing/managing-tables-layouts/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

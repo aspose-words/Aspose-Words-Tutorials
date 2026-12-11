@@ -5,6 +5,8 @@
 "title": "Establecer el nivel de compresión"
 "url": "/es/net/programming-with-ooxmlsaveoptions/set-compression-level/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

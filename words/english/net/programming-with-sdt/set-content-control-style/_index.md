@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to set content control styles in Word documents using Aspose.Words for .NET with this detailed, step-by-step guide. Perfect for enhancing document aesthetics.
 weight: 10
 url: /net/programming-with-sdt/set-content-control-style/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

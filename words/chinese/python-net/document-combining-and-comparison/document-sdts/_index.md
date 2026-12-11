@@ -5,6 +5,8 @@ second_title: Aspose.Words Python 文档管理 API
 description: 释放结构化文档标签 (SDT) 的强大功能，用于组织内容。了解如何使用 Aspose.Words for Python 实现 SDT。
 weight: 13
 url: /zh/python-net/document-combining-and-comparison/document-sdts/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@
 "title": "दस्तावेज़ों को जोड़ने और जोड़ने की उन्नत तकनीकें"
 "url": "/hi/python-net/document-options-and-settings/join-append-documents/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

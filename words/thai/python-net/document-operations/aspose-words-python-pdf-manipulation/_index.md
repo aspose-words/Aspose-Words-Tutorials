@@ -4,6 +4,8 @@
 "title": "การจัดการ PDF ขั้นสูงด้วย Aspose.Words สำหรับ Python - คู่มือที่ครอบคลุม"
 "url": "/th/python-net/document-operations/aspose-words-python-pdf-manipulation/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

@@ -4,6 +4,8 @@
 "title": "在 Aspose.Words for Python 中掌握主題自訂&#58;格式和樣式綜合指南"
 "url": "/zh-hant/python-net/formatting-styles/aspose-words-python-theme-customization/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

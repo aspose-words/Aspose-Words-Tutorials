@@ -3,6 +3,8 @@
 "title": "Word dokumentum létrehozása az Aspose.Words for .NET segítségével"
 "url": "/hu/net/add-content-using-document-builder/insert-paragraph/"
 "weight": 7700
+date: 2025-02-26
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

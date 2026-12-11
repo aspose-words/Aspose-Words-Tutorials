@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to handle PDF render warnings in Aspose.Words for .NET. This detailed guide ensures your documents are processed and saved correctly.
 weight: 10
 url: /net/programming-with-pdfsaveoptions/pdf-render-warnings/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

@@ -5,6 +5,8 @@
 "title": "Celopmaak wijzigen"
 "url": "/nl/net/programming-with-table-styles-and-formatting/modify-cell-formatting/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

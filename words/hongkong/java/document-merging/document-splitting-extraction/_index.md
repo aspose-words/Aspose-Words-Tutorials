@@ -5,6 +5,8 @@ second_title: Aspose.Words Java 文件處理 API
 description: 了解如何使用 Aspose.Words for Java 輕鬆分割和擷取文件。透過逐步指導簡化您的文件處理任務。
 weight: 14
 url: /zh-hant/java/document-merging/document-splitting-extraction/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

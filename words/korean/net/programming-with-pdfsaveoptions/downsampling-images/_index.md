@@ -5,6 +5,8 @@
 "title": "이미지 다운샘플링으로 PDF 문서 크기 줄이기"
 "url": "/ko/net/programming-with-pdfsaveoptions/downsampling-images/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

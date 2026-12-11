@@ -5,6 +5,8 @@
 "title": "Αναγνώριση κειμένου Utf8"
 "url": "/el/net/programming-with-rtfloadoptions/recognize-utf8-text/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

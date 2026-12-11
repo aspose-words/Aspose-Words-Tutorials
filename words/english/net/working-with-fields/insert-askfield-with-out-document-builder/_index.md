@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to insert an ASK field without using Document Builder in Aspose.Words for .NET. Follow this guide to enhance your Word documents dynamically.
 weight: 10
 url: /net/working-with-fields/insert-askfield-with-out-document-builder/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

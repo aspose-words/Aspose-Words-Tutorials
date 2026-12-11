@@ -5,6 +5,8 @@
 "title": "Traitement de texte"
 "url": "/fr/java/word-processing/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2026-10-21
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@
 "title": "Marquer les colonnes du tableau dans un document Word"
 "url": "/fr/net/programming-with-bookmarks/bookmark-table-columns/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

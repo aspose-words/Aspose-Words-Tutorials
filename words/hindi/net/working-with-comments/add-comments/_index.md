@@ -5,6 +5,8 @@
 "title": "टिप्पणी करें"
 "url": "/hi/net/working-with-comments/add-comments/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

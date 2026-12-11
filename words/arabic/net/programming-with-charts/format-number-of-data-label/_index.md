@@ -5,6 +5,8 @@
 "title": "تنسيق رقم تسمية البيانات في الرسم البياني"
 "url": "/ar/net/programming-with-charts/format-number-of-data-label/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

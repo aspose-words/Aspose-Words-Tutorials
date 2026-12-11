@@ -4,6 +4,8 @@
 "title": "Markdown-Ladeoptionen meistern mit Aspose.Words für Java"
 "url": "/de/java/document-operations/master-markdown-load-options-aspose-words-java/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -3,6 +3,8 @@
 "title": "Aspose.Words जावा ट्यूटोरियल&#58; हेडर, फूटर और पेज सेटअप महारत"
 "url": "/hi/java/headers-footers-page-setup/"
 "weight": 8
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

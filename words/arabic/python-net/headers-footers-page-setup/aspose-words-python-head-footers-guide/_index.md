@@ -4,6 +4,8 @@
 "title": "دليل شامل لرؤوس وتذييلات Aspose.Words لـ Python"
 "url": "/ar/python-net/headers-footers-page-setup/aspose-words-python-head-footers-guide/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

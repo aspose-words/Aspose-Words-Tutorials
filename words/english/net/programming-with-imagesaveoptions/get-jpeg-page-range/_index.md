@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Convert specific pages of Word documents to JPEG with custom settings using Aspose.Words for .NET. Learn how to adjust brightness, contrast, and resolution step-by-step.
 weight: 10
 url: /net/programming-with-imagesaveoptions/get-jpeg-page-range/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

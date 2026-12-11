@@ -5,6 +5,8 @@
 "title": "웹 확장을 사용하여 문서 기능 확장"
 "url": "/ko/python-net/document-options-and-settings/document-functionality-web-extensions/"
 "weight": 13
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

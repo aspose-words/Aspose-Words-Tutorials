@@ -4,6 +4,8 @@
 "title": "使用 Python 中的 Aspose.Words 优化文档视图 — 通过自定义视图设置增强用户体验"
 "url": "/zh/python-net/performance-optimization/optimize-document-views-aspose-words-python/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

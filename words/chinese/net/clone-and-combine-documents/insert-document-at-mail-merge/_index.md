@@ -5,6 +5,8 @@
 "title": "在邮件合并中插入文档"
 "url": "/zh/net/clone-and-combine-documents/insert-document-at-mail-merge/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

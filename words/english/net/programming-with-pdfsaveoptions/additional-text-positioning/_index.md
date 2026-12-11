@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to improve PDF text positioning with Aspose.Words for .NET in a few easy steps. Enhance your document's appearance.
 weight: 10
 url: /net/programming-with-pdfsaveoptions/additional-text-positioning/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

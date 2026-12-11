@@ -4,6 +4,8 @@
 "title": "पायथन और .NET में Aspose.Words संस्करण कैसे प्रदर्शित करें - एक चरण-दर-चरण मार्गदर्शिका"
 "url": "/hi/python-net/document-properties-metadata/display-aspose-words-version-python-net/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

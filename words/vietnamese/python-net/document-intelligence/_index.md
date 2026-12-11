@@ -5,6 +5,8 @@ second_title: API quản lý tài liệu Python Aspose.Words
 description: Mở khóa những thông tin chi tiết có giá trị từ tài liệu của bạn với Aspose.Words for Python's Document Intelligence. Tự động phân tích, trích xuất văn bản và phân loại.
 weight: 12
 url: /vi/python-net/document-intelligence/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

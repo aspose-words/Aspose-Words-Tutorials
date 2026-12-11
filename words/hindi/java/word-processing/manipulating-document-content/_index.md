@@ -5,6 +5,8 @@
 "title": "क्लीनअप, फ़ील्ड्स और XML डेटा के साथ दस्तावेज़ सामग्री में हेरफेर करना"
 "url": "/hi/java/word-processing/manipulating-document-content/"
 "weight": 14
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

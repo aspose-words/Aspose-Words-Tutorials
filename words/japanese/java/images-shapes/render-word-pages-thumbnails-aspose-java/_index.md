@@ -4,6 +4,8 @@
 "title": "Aspose.Words for Java を使用してドキュメントページをサムネイルとしてレンダリングする方法"
 "url": "/ja/java/images-shapes/render-word-pages-thumbnails-aspose-java/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

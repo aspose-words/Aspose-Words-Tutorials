@@ -5,6 +5,8 @@
 "title": "Zpracování různých formátů dokumentů"
 "url": "/cs/java/word-processing/handling-different-document-formats/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

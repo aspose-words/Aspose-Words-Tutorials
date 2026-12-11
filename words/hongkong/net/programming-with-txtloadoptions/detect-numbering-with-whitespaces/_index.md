@@ -5,6 +5,8 @@
 "title": "檢測帶有空格的數字"
 "url": "/zh-hant/net/programming-with-txtloadoptions/detect-numbering-with-whitespaces/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

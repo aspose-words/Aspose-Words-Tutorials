@@ -5,6 +5,8 @@
 "title": "Palabras con guiones en idiomas"
 "url": "/es/net/working-with-hyphenation/hyphenate-words-of-languages/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

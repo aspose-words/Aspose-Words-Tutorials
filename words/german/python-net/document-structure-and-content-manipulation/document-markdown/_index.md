@@ -5,6 +5,8 @@
 "title": "Verwenden der Markdown-Formatierung in Word-Dokumenten"
 "url": "/de/python-net/document-structure-and-content-manipulation/document-markdown/"
 "weight": 19
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -197,9 +197,9 @@ Prošli jsme celý proces, jak **převést DOCX na PDF** a zároveň **vytvořit
 
 Nyní můžete tento úryvek integrovat do větších pracovních toků—dávkové zpracování, webové API nebo Azure Functions—s vědomím, že vytvářené PDF jsou vizuálně věrné a přístupné všem uživatelům. Pokud vás zajímají další kroky, zvažte:
 
-- Přidání digitálních podpisů pomocí `PdfSignatureOptions`.  
+- Přidání digitálních podpisů pomocí `PdfSaveOptions.DigitalSignatureDetails`.  
 - Sloučení více souborů DOCX do jednoho PDF/UA dokumentu.  
-- Automatizace validačního kroku pomocí `verap
+- Automatizace validačního kroku pomocí `veraPDF` ve vaší CI pipeline.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

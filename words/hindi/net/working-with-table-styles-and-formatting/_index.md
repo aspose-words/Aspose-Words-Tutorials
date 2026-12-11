@@ -3,6 +3,8 @@
 "title": ".NET के लिए Aspose.Words में तालिका शैलियों और स्वरूपण के साथ कार्य करना"
 "url": "/hi/net/working-with-table-styles-and-formatting/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

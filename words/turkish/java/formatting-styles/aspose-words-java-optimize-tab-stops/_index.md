@@ -4,6 +4,8 @@
 "title": "Aspose.Words for Java Kullanılarak Word Belgelerinde Ana Sekme Durakları"
 "url": "/tr/java/formatting-styles/aspose-words-java-optimize-tab-stops/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

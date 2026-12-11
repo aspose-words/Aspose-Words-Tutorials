@@ -5,6 +5,8 @@ second_title: Aspose.Words-API voor documentverwerking
 description: Ontwar eenvoudig verwarde rijbladwijzers in uw Word-documenten met Aspose.Words voor .NET. Deze gids leidt u door het proces voor een schoner en veiliger bladwijzerbeheer.
 weight: 10
 url: /nl/net/programming-with-bookmarks/untangle-row-bookmarks/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

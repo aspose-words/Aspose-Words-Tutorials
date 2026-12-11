@@ -5,6 +5,8 @@
 "title": "पासवर्ड के साथ Docx एन्क्रिप्ट करें"
 "url": "/hi/net/programming-with-ooxmlsaveoptions/encrypt-docx-with-password/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

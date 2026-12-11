@@ -3,6 +3,8 @@
 "title": "Tworzenie i stylizowanie dokumentu Word w Aspose.Words dla .NET"
 "url": "/pl/net/document-styling/apply-paragraph-style/"
 "weight": 7700
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

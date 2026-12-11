@@ -5,6 +5,8 @@
 "title": "Maak en pas een grafiek aan met behulp van vorm"
 "url": "/nl/net/programming-with-charts/create-chart-using-shape/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

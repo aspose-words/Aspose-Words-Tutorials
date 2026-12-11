@@ -5,6 +5,8 @@ second_title: Aspose.Words Python-API voor documentbeheer
 description: Ontdek hoe u effectief voetnoten en eindnoten kunt gebruiken in Word-documenten met Aspose.Words voor Python. Leer hoe u deze elementen programmatisch kunt toevoegen, aanpassen en beheren.
 weight: 14
 url: /nl/python-net/document-structure-and-content-manipulation/document-footnotes-endnotes/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

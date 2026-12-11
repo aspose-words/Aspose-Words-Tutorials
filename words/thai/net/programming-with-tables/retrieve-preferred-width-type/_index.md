@@ -5,6 +5,8 @@
 "title": "ดึงข้อมูลประเภทความกว้างที่ต้องการ"
 "url": "/th/net/programming-with-tables/retrieve-preferred-width-type/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

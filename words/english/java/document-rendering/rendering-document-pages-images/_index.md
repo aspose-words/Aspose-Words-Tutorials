@@ -5,6 +5,8 @@ second_title: Aspose.Words Java Document Processing API
 description: Learn how to render document pages as images using Aspose.Words for Java. Step-by-step guide with code examples for efficient document conversion.
 weight: 10
 url: /java/document-rendering/rendering-document-pages-images/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

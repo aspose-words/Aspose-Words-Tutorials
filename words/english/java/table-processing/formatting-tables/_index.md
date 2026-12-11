@@ -5,6 +5,8 @@ second_title: Aspose.Words Java Document Processing API
 description: Master the art of formatting tables in documents using Aspose.Words for Java. Explore step-by-step guidance and source code examples for precise table formatting.
 weight: 13
 url: /java/table-processing/formatting-tables/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

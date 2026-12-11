@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to work with Markdown syntax in Word documents using Aspose.Words for .NET with these step-by-step tutorials and hands-on examples.
 weight: 810
 url: /net/working-with-markdown/
+date: 2025-03-10
+lastmod: 2026-11-28
 ---
 
 

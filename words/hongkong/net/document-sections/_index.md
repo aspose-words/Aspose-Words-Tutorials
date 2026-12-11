@@ -3,6 +3,8 @@
 "title": "使用 Aspose.Words for .NET 中的部分"
 "url": "/zh-hant/net/document-sections/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

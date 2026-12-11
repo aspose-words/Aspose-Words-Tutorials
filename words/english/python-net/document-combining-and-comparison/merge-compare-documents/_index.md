@@ -5,6 +5,8 @@ second_title: Aspose.Words Python Document Management API
 description: Merge and compare Word documents effortlessly using Aspose.Words for Python. Learn how to manipulate documents, highlight differences, and automate tasks.
 weight: 10
 url: /python-net/document-combining-and-comparison/merge-compare-documents/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

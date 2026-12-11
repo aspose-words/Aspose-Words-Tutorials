@@ -5,6 +5,8 @@
 "title": "围栏代码"
 "url": "/zh/net/working-with-markdown/fenced-code/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

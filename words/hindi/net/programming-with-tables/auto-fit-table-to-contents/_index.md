@@ -5,6 +5,8 @@
 "title": "ऑटो फ़िट तालिका सामग्री के लिए"
 "url": "/hi/net/programming-with-tables/auto-fit-table-to-contents/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

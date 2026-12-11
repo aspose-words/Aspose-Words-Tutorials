@@ -5,6 +5,8 @@
 "title": "在 Word 文件中取得文字範圍"
 "url": "/zh-hant/net/programming-with-ranges/ranges-get-text/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

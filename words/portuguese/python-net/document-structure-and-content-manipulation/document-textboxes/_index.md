@@ -5,6 +5,8 @@
 "title": "Aprimorando o conteúdo visual com caixas de texto em documentos do Word"
 "url": "/pt/python-net/document-structure-and-content-manipulation/document-textboxes/"
 "weight": 25
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

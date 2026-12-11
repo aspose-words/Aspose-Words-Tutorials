@@ -5,6 +5,8 @@
 "title": "Ajouter le contenu de la section Word"
 "url": "/fr/net/working-with-section/append-section-content/"
 "weight": 10
+date: 2025-02-26
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@
 "title": "Använda dokumentegenskaper i Aspose.Words för Java"
 "url": "/sv/java/document-manipulation/using-document-properties/"
 "weight": 32
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

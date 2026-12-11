@@ -4,6 +4,8 @@
 "title": "Integrar firmas digitales en Python con Aspose.Words&#58; una guía completa"
 "url": "/es/python-net/security-protection/integrate-digital-signatures-aspose-words-python/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

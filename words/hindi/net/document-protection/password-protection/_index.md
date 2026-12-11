@@ -5,6 +5,8 @@
 "title": "वर्ड दस्तावेज़ में पासवर्ड सुरक्षा"
 "url": "/hi/net/document-protection/password-protection/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

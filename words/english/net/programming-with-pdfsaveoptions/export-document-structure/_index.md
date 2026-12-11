@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Export the structure of a Word document to a PDF with Aspose.Words for .NET. Follow our step-by-step guide to preserve document layout and improve PDF navigation.
 weight: 10
 url: /net/programming-with-pdfsaveoptions/export-document-structure/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

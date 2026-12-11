@@ -5,6 +5,8 @@
 "title": "การแยกเอกสาร"
 "url": "/th/java/document-splitting/"
 "weight": 18
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -3,6 +3,8 @@
 "title": "Aspose.Words जावा&#58; सुरक्षा और संरक्षण ट्यूटोरियल"
 "url": "/hi/java/security-protection/"
 "weight": 10
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

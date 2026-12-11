@@ -5,6 +5,8 @@ second_title: Aspose.Words Java Document Processing API
 description: Learn to print documents programmatically in Java using Aspose.Words for Java. Step-by-step guide for document processing and word processing. Boost productivity now!
 weight: 15
 url: /java/document-printing/guide-to-document-printing/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

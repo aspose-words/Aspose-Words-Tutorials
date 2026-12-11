@@ -4,6 +4,8 @@
 "title": "Aspose.Words を使用して Python でデジタル署名を読み込み、検証するためのガイド"
 "url": "/ja/python-net/security-protection/python-aspose-words-digital-signatures-guide/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

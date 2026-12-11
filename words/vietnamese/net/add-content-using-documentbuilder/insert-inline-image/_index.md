@@ -5,6 +5,8 @@
 "title": "Chèn hình ảnh trực tuyến vào tài liệu Word"
 "url": "/vi/net/add-content-using-documentbuilder/insert-inline-image/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

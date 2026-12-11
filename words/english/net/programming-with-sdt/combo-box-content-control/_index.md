@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Create a combo box content control in Word documents using Aspose.Words for .NET with our detailed, tutorial. Perfect for enhancing your document's interactivity.
 weight: 10
 url: /net/programming-with-sdt/combo-box-content-control/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

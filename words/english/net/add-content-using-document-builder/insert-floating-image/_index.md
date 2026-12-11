@@ -5,6 +5,8 @@ limit:
 description: Learn how to use Aspose.Words for .NET to create a Word document and insert a floating image. Step-by-step example provided.
 keywords: [Aspose.Words, .NET, Word document, insert image, floating layout, DocumentBuilder, C# example]
 url: /net/add-content-using-document-builder/insert-floating-image/
+date: 2025-01-31
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

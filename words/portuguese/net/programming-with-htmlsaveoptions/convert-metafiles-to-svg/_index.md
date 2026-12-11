@@ -5,6 +5,8 @@
 "title": "Converter metarquivos para SVG"
 "url": "/pt/net/programming-with-htmlsaveoptions/convert-metafiles-to-svg/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@
 "title": "Konvertieren Sie Docx in Byte"
 "url": "/de/net/basic-conversions/docx-to-byte/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

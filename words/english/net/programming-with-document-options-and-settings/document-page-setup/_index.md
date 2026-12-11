@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Master document page setup with Aspose.Words for .NET in easy steps. Learn to load, set layout, define characters per line, lines per page, and save your document.
 weight: 10
 url: /net/programming-with-document-options-and-settings/document-page-setup/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

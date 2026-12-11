@@ -5,6 +5,8 @@ second_title: Aspose.Words - واجهة برمجة تطبيقات إدارة ا�
 description: تعرف على كيفية إنشاء مخططات مستندات ديناميكية باستخدام Aspose.Words for Python. قم بتعزيز تصور البيانات في مستنداتك باستخدام المخططات التفاعلية.
 weight: 10
 url: /ar/python-net/data-visualization-and-formatting/visualize-data-document-charts/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

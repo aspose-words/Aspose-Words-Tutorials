@@ -5,6 +5,8 @@
 "title": "Word 문서에 북마크된 텍스트 복사"
 "url": "/ko/net/programming-with-bookmarks/copy-bookmarked-text/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

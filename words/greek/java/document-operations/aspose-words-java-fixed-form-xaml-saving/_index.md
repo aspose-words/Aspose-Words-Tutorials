@@ -4,6 +4,8 @@
 "title": "Aspose.Words Java Αποθήκευση εγγράφων σε μορφή XAML σταθερής μορφής με διαχείριση συνδεδεμένων πόρων"
 "url": "/el/java/document-operations/aspose-words-java-fixed-form-xaml-saving/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

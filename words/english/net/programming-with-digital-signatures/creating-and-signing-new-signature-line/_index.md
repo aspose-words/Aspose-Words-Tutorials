@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to create and digitally sign a signature line in a Word document using Aspose.Words for .NET with this step-by-step tutorial. Perfect for document automation.
 weight: 10
 url: /net/programming-with-digital-signatures/creating-and-signing-new-signature-line/
+date: 2025-03-10
+lastmod: 2026-11-21
 ---
 
 

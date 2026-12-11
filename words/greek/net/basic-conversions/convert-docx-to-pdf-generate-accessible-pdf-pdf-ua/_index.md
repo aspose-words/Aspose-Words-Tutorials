@@ -214,9 +214,9 @@ namespace DocxToPdfDemo
 
 Τώρα μπορείτε να ενσωματώσετε αυτό το snippet σε μεγαλύτερες ροές εργασίας—batch processing, web APIs ή Azure Functions—γνωρίζοντας ότι τα PDF που παράγετε είναι τόσο οπτικά πιστά όσο και προσβάσιμα σε όλους τους χρήστες. Αν είστε περίεργοι για τα επόμενα βήματα, σκεφτείτε:
 
-- Προσθήκη ψηφιακών υπογραφών με `PdfSignatureOptions`.  
+- Προσθήκη ψηφιακών υπογραφών με `PdfSaveOptions.DigitalSignatureDetails`.  
 - Συγχώνευση πολλαπλών αρχείων DOCX σε ένα ενιαίο έγγραφο PDF/UA.  
-- Αυτοματοποίηση του βήματος επικύρωσης χρησιμοποιώντας `verap
+- Αυτοματοποίηση του βήματος επικύρωσης χρησιμοποιώντας `veraPDF` στο CI pipeline σας.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

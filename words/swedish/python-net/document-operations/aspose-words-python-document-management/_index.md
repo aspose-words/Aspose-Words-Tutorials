@@ -4,6 +4,8 @@
 "title": "Bemästra dokumenthantering med Aspose.Words i Python &#50; Begränsa rubriker och signera XPS-dokument"
 "url": "/sv/python-net/document-operations/aspose-words-python-document-management/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

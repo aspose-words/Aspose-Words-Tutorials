@@ -3,6 +3,8 @@
 "title": "Właściwości i metadane dokumentu głównego z Aspose.Words Python-net Tutorials"
 "url": "/pl/python-net/document-properties-metadata/"
 "weight": 9
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

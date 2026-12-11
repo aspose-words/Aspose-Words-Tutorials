@@ -4,6 +4,8 @@
 "title": "Sajátítsa el a digitális aláírásokat Java nyelven az Aspose.Words segítségével – Átfogó útmutató"
 "url": "/hu/java/security-protection/master-digital-signatures-aspose-words-java/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

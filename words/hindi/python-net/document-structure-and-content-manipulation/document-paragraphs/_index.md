@@ -5,6 +5,8 @@
 "title": "वर्ड दस्तावेज़ों में पैराग्राफ़ और टेक्स्ट को फ़ॉर्मेट करना"
 "url": "/hi/python-net/document-structure-and-content-manipulation/document-paragraphs/"
 "weight": 22
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

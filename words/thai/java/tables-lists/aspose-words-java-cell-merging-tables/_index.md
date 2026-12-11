@@ -4,6 +4,8 @@
 "title": "เรียนรู้การผสานเซลล์ในตารางด้วย Aspose.Words เทคนิคแนวตั้งและแนวนอนของ Java"
 "url": "/th/java/tables-lists/aspose-words-java-cell-merging-tables/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

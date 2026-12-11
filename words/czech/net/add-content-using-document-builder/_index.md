@@ -3,6 +3,8 @@
 "title": "Přidání obsahu pomocí nástroje pro tvorbu dokumentů v Aspose.Words pro .NET"
 "url": "/cs/net/add-content-using-document-builder/"
 "weight": 10
+date: 2025-02-26
+lastmod: 2026-11-16
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

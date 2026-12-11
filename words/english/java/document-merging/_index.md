@@ -5,6 +5,8 @@ second_title: Aspose.Words Java Document Processing API
 description: Unlock the potential of document merging in Java using Aspose.Words! Learn efficient word processing and document processing with detailed tutorials. 
 weight: 13
 url: /java/document-merging/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

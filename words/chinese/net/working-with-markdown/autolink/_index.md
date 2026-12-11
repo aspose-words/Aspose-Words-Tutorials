@@ -5,6 +5,8 @@
 "title": "自动链接"
 "url": "/zh/net/working-with-markdown/autolink/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

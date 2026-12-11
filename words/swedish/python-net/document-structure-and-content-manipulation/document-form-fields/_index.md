@@ -5,6 +5,8 @@
 "title": "Bemästra formulärfält och datainsamling i Word-dokument"
 "url": "/sv/python-net/document-structure-and-content-manipulation/document-form-fields/"
 "weight": 15
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@
 "title": "पैराग्राफ़ में फ़ील्ड परिवर्तित करें"
 "url": "/hi/net/working-with-fields/convert-fields-in-paragraph/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

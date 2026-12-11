@@ -4,6 +4,8 @@
 "title": "Guide complet de conversion de points dans Aspose. Mots pour Python &#58; pouces, millimètres et pixels"
 "url": "/fr/python-net/formatting-styles/master-point-conversion-aspose-words-python/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

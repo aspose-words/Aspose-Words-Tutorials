@@ -5,6 +5,8 @@ second_title: Aspose.Words पायथन दस्तावेज़ प्र
 description: सामग्री को व्यवस्थित करने के लिए संरचित दस्तावेज़ टैग (SDTs) की शक्ति को अनलॉक करें। SDTs को लागू करने के लिए पायथन के लिए Aspose.Words का उपयोग करना सीखें।
 weight: 13
 url: /hi/python-net/document-combining-and-comparison/document-sdts/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

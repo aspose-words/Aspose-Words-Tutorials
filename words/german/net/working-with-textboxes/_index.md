@@ -5,6 +5,8 @@
 "title": "Textverarbeitung mit Textfeldern"
 "url": "/de/net/working-with-textboxes/"
 "weight": 1320
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

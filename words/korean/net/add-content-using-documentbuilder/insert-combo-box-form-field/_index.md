@@ -5,6 +5,8 @@
 "title": "Word 문서에 콤보 상자 양식 필드 삽입"
 "url": "/ko/net/add-content-using-documentbuilder/insert-combo-box-form-field/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

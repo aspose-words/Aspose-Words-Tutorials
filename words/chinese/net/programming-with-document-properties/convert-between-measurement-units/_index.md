@@ -5,6 +5,8 @@
 "title": "测量单位转换"
 "url": "/zh/net/programming-with-document-properties/convert-between-measurement-units/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

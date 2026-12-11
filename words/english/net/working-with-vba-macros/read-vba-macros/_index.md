@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to read VBA macros from Word documents using Aspose.Words for .NET. Follow our detailed guide for seamless document automation!
 weight: 10
 url: /net/working-with-vba-macros/read-vba-macros/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

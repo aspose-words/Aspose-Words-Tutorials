@@ -5,6 +5,8 @@ limit:
 description: Learn to create a Word document with a styled table using Aspose.Words for .NET, including headers and formatted data rows.
 keywords: [Aspose.Words, .NET, Word document, styled table, table formatting, DocumentBuilder, C# example, document generation]
 url: /net/working-with-table-styles-and-formatting/buildtable-with-style/
+date: 2025-01-31
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

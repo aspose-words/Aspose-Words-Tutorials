@@ -5,6 +5,8 @@
 "title": "Word 文档中的高级查找和替换技巧"
 "url": "/zh/python-net/content-extraction-and-manipulation/find-replace-documents/"
 "weight": 12
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

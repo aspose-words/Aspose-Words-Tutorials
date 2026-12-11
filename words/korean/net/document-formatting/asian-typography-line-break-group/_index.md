@@ -5,6 +5,8 @@
 "title": "Word 문서의 아시아 타이포그래피 줄 바꿈 그룹"
 "url": "/ko/net/document-formatting/asian-typography-line-break-group/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

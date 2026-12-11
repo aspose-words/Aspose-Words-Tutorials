@@ -5,6 +5,8 @@
 "title": "跳过 PDF 图像"
 "url": "/zh/net/programming-with-loadoptions/skip-pdf-images/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

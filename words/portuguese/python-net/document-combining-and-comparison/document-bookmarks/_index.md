@@ -5,6 +5,8 @@ second_title: API de gerenciamento de documentos Python Aspose.Words
 description: Aprenda a aproveitar o poder dos marcadores de documentos usando Aspose.Words para Python. Crie, gerencie e navegue pelos marcadores com guias passo a passo e exemplos de código.
 weight: 11
 url: /pt/python-net/document-combining-and-comparison/document-bookmarks/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

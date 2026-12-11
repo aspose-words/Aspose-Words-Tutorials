@@ -5,6 +5,8 @@
 "title": "미터링 라이센스 적용"
 "url": "/ko/net/apply-license/apply-metered-license/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

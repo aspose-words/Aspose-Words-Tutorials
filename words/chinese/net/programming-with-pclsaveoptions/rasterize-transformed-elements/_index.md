@@ -5,6 +5,8 @@
 "title": "栅格化变换元素"
 "url": "/zh/net/programming-with-pclsaveoptions/rasterize-transformed-elements/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

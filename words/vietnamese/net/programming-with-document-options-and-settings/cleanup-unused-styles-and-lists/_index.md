@@ -5,6 +5,8 @@
 "title": "Dọn dẹp các kiểu và danh sách không sử dụng"
 "url": "/vi/net/programming-with-document-options-and-settings/cleanup-unused-styles-and-lists/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

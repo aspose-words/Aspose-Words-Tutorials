@@ -5,6 +5,8 @@ second_title: Aspose.Words Java Document Processing API
 description: Explore font formatting in Aspose.Words for Java; size, style, color, and more. Create beautifully formatted documents with ease.
 weight: 12
 url: /java/using-document-elements/using-fonts/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

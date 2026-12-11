@@ -3,6 +3,8 @@
 "title": "Aspose.Words Java 教學：頁首、頁尾和頁面設定精通"
 "url": "/zh-hant/java/headers-footers-page-setup/"
 "weight": 8
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

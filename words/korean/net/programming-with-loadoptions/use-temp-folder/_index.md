@@ -5,6 +5,8 @@
 "title": "Word 문서에서 임시 폴더 사용"
 "url": "/ko/net/programming-with-loadoptions/use-temp-folder/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

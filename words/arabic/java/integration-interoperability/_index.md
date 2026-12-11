@@ -3,6 +3,8 @@
 "title": "دروس تكامل وتوافقية جافا مع Aspose.Words"
 "url": "/ar/java/integration-interoperability/"
 "weight": 15
+date: 2025-04-30
+lastmod: 2026-10-20
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

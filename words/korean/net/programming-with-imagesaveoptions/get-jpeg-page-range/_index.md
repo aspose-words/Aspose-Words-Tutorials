@@ -5,6 +5,8 @@
 "title": "JPEG 페이지 범위 가져오기"
 "url": "/ko/net/programming-with-imagesaveoptions/get-jpeg-page-range/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

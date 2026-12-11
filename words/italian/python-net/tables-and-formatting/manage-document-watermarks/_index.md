@@ -5,6 +5,8 @@
 "title": "Creazione e formattazione di filigrane per l'estetica dei documenti"
 "url": "/it/python-net/tables-and-formatting/manage-document-watermarks/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

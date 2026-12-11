@@ -5,6 +5,8 @@
 "title": "Traitement de texte avec Htmlloadoptions"
 "url": "/fr/net/programming-with-htmlloadoptions/"
 "weight": 1600
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

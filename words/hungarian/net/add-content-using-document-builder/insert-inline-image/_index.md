@@ -3,6 +3,8 @@
 "title": "Szúrjon be beágyazott képet Word-dokumentumba az Aspose.Words használatával"
 "url": "/hu/net/add-content-using-document-builder/insert-inline-image/"
 "weight": 7700
+date: 2025-02-26
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

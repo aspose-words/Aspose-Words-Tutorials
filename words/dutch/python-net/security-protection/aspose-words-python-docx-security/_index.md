@@ -4,6 +4,8 @@
 "title": "Ontgrendel de kracht van documentautomatisering&#58; maak veilige en conforme DOCX-bestanden met Aspose.Words in Python"
 "url": "/nl/python-net/security-protection/aspose-words-python-docx-security/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

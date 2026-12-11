@@ -3,6 +3,8 @@ title: "Aspose.Words Java: Security & Protection Tutorials"
 description: "Enhance document security with our Aspose.Words Java tutorials. Learn how to protect, encrypt, and manage access for Word documents efficiently."
 weight: 10
 url: "/java/security-protection/"
+date: 2025-03-29
+lastmod: 2025-04-30
 ---
 
 

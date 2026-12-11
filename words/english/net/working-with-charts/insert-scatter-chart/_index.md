@@ -5,6 +5,8 @@ limit:
 description: Learn how to create a Word document with a scatter chart using Aspose.Words for .NET. Step-by-step guide with code and instructions included.
 keywords: [Aspose.Words for .NET, scatter chart, Word scatter chart, create scatter chart, insert chart in Word, .NET Word document, document builder]
 url: /net/working-with-charts/insert-scatter-chart/
+date: 2025-01-31
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

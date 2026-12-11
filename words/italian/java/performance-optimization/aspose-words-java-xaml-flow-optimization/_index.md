@@ -4,6 +4,8 @@
 "title": "Padroneggia l'ottimizzazione del flusso XAML con Aspose.Words per Java&#58; una guida completa"
 "url": "/it/java/performance-optimization/aspose-words-java-xaml-flow-optimization/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

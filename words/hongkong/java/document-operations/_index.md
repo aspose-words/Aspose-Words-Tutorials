@@ -3,6 +3,8 @@
 "title": "掌握 Aspose.Words Java：文件操作教學"
 "url": "/zh-hant/java/document-operations/"
 "weight": 2
+date: 2025-04-30
+lastmod: 2026-10-18
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

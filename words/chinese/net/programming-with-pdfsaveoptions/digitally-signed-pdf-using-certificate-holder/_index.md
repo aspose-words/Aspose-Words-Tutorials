@@ -5,6 +5,8 @@
 "title": "使用证书持有者将数字签名添加到 PDF"
 "url": "/zh/net/programming-with-pdfsaveoptions/digitally-signed-pdf-using-certificate-holder/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

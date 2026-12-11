@@ -5,6 +5,8 @@ limit:
 description: Learn how to insert a simple column chart in a Word document using Aspose.Words for .NET. Follow step-by-step instructions to create and customize your chart.
 keywords: [Aspose.Words for .NET, insert column chart, create Word chart, .NET Word chart example, Word document chart, Aspose chart example]
 url: /net/working-with-charts/insert-simple-column-chart/
+date: 2025-01-31
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

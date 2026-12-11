@@ -5,6 +5,8 @@
 "title": "Applica bordi e ombreggiature al paragrafo nel documento Word"
 "url": "/it/net/document-formatting/apply-borders-and-shading-to-paragraph/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@
 "title": "透過不嵌入核心字體來減少 PDF 文件大小"
 "url": "/zh-hant/net/programming-with-pdfsaveoptions/avoid-embedding-core-fonts/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

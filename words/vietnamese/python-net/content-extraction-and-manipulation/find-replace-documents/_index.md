@@ -5,6 +5,8 @@
 "title": "Kỹ thuật tìm và thay thế nâng cao trong tài liệu Word"
 "url": "/vi/python-net/content-extraction-and-manipulation/find-replace-documents/"
 "weight": 12
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

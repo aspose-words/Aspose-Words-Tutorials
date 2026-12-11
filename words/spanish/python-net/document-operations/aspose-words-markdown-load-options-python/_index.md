@@ -4,6 +4,8 @@
 "title": "Domine las opciones de carga de Markdown de Aspose.Words en Python para un mejor procesamiento de documentos"
 "url": "/es/python-net/document-operations/aspose-words-markdown-load-options-python/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

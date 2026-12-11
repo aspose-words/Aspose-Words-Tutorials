@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Explore TOC programming in Aspose.Words for .NET. Learn how to create and manipulate tables of contents in your Word documents with step-by-step tutorials and C# code examples.
 weight: 1420
 url: /net/programming-with-table-of-content/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

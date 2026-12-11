@@ -5,6 +5,8 @@
 "title": "Verwenden der Silbentrennung in Aspose.Words für Java"
 "url": "/de/java/using-document-elements/using-hyphenation/"
 "weight": 17
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

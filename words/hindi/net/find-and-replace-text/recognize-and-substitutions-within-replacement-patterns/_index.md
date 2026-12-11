@@ -5,6 +5,8 @@
 "title": "प्रतिस्थापन पैटर्न के भीतर प्रतिस्थापन को पहचानें"
 "url": "/hi/net/find-and-replace-text/recognize-and-substitutions-within-replacement-patterns/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

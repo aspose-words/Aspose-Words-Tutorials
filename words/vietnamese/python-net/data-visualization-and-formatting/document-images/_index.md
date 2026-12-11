@@ -5,6 +5,8 @@ second_title: API quản lý tài liệu Python Aspose.Words
 description: Tăng cường tác động của tài liệu bằng hình ảnh đa phương tiện bằng Aspose.Words cho Python. Tìm hiểu cách chèn, định dạng và tối ưu hóa hình ảnh từng bước.
 weight: 11
 url: /vi/python-net/data-visualization-and-formatting/document-images/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

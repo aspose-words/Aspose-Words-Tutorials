@@ -5,6 +5,8 @@ second_title: Aspose.Words Java Document Processing API
 description: Discover how to secure documents with passwords using Aspose.Words for Java. This step-by-step guide includes source code and expert tips. Keep your data protected.
 weight: 10
 url: /java/document-security/securing-documents-passwords/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

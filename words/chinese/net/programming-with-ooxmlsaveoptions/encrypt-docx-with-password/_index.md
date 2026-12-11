@@ -5,6 +5,8 @@
 "title": "使用密码加密 Docx"
 "url": "/zh/net/programming-with-ooxmlsaveoptions/encrypt-docx-with-password/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

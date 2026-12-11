@@ -5,6 +5,8 @@
 "title": "การประมวลผลคำด้วย Txtsaveoptions"
 "url": "/th/net/programming-with-txtsaveoptions/"
 "weight": 1700
+date: 2025-03-10
+lastmod: 2026-11-26
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

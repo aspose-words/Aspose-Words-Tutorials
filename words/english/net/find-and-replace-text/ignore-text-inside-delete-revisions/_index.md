@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to handle tracked revisions in Word documents using Aspose.Words for .NET. Master document automation with this comprehensive tutorial.
 weight: 10
 url: /net/find-and-replace-text/ignore-text-inside-delete-revisions/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

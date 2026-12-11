@@ -3,6 +3,8 @@
 "title": "إضافة عنوان ووصف إلى الجدول في Word باستخدام Aspose.Words"
 "url": "/ar/net/working-with-table-styles-and-formatting/table-tittle-and-description/"
 "weight": 7700
+date: 2025-02-26
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

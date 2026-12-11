@@ -5,6 +5,8 @@
 "title": "Déplacer vers le début et la fin du document dans le document Word"
 "url": "/fr/net/add-content-using-documentbuilder/move-to-document-start-end/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

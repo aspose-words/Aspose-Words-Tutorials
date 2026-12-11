@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to modify structured document tags in Word using Aspose.Words for .NET. Update text, dropdowns, and images step-by-step.
 weight: 10
 url: /net/programming-with-sdt/modify-content-controls/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

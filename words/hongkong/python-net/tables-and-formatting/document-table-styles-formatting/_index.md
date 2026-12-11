@@ -5,6 +5,8 @@
 "title": "使用 Aspose.Words Python 進行文件表格樣式和格式化"
 "url": "/zh-hant/python-net/tables-and-formatting/document-table-styles-formatting/"
 "weight": 12
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

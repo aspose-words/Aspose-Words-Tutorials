@@ -5,6 +5,8 @@ limit:
 description: Master working with sections in Aspose.Words for .NET. Learn to create, modify, and manage sections for professional Word document layouts.
 keywords:
 url: /net/document-sections/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

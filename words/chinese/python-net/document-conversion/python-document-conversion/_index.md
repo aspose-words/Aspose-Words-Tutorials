@@ -5,6 +5,8 @@
 "title": "Python 文档转换 - 完整指南"
 "url": "/zh/python-net/document-conversion/python-document-conversion/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

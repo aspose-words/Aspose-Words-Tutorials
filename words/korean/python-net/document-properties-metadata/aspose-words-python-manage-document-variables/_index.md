@@ -4,6 +4,8 @@
 "title": "Python에서 Aspose.Words를 사용하여 문서 변수를 관리하는 방법&#58; 완벽한 가이드"
 "url": "/ko/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

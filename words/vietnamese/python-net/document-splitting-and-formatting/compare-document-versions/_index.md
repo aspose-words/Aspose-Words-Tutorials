@@ -5,6 +5,8 @@
 "title": "So sánh các phiên bản tài liệu để kiểm soát hiệu quả việc sửa đổi"
 "url": "/vi/python-net/document-splitting-and-formatting/compare-document-versions/"
 "weight": 13
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

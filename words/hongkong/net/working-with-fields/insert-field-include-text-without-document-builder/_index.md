@@ -5,6 +5,8 @@
 "title": "插入欄位包含文字（無需文件產生器）"
 "url": "/zh-hant/net/working-with-fields/insert-field-include-text-without-document-builder/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

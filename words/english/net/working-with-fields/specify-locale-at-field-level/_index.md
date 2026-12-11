@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to specify the locale for fields in Word documents using Aspose.Words for .NET. Follow our guide to customize your document formatting easily.
 weight: 10
 url: /net/working-with-fields/specify-locale-at-field-level/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

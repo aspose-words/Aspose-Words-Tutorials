@@ -5,6 +5,8 @@ second_title: API quản lý tài liệu Python Aspose.Words
 description: Bảo mật tài liệu nhạy cảm của bạn bằng Aspose.Words for Python! Mã hóa, bảo vệ và kiểm soát quyền truy cập vào các tệp Word của bạn theo chương trình.
 weight: 10
 url: /vi/python-net/document-protection/document-security-python/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

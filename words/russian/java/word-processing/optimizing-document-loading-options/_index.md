@@ -5,6 +5,8 @@
 "title": "Оптимизация загрузки документов с параметрами HTML, RTF и TXT"
 "url": "/ru/java/word-processing/optimizing-document-loading-options/"
 "weight": 11
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

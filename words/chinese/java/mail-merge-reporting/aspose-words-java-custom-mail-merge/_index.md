@@ -4,6 +4,8 @@
 "title": "使用 Aspose.Words 在 Java 中使用自定义数据进行邮件合并的综合指南"
 "url": "/zh/java/mail-merge-reporting/aspose-words-java-custom-mail-merge/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

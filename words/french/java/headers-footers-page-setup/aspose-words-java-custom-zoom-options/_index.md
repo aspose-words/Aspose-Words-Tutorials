@@ -4,6 +4,8 @@
 "title": "Guide des options de zoom et d'affichage personnalisées d'Aspose.Words Java pour une présentation améliorée des documents"
 "url": "/fr/java/headers-footers-page-setup/aspose-words-java-custom-zoom-options/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

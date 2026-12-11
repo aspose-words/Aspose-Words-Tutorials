@@ -4,6 +4,8 @@
 "title": "使用 Aspose.Words 回呼在 Java 中儲存自訂頁面和映像"
 "url": "/zh-hant/java/images-shapes/aspose-words-java-callback-custom-savings/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

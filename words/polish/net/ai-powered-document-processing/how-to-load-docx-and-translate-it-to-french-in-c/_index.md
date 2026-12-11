@@ -268,7 +268,6 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 
 - [Jak przetłumaczyć docx na francuski przy użyciu AI w C#](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)
 - [Jak wczytać DOCX w C# – Kompletny przewodnik](/words/english/net/working-with-fonts/how-to-load-docx-in-c-complete-guide/)
-- [Jak przepisać dokument w C# – Wczytaj, wyodrębnij i edytuj DOCX](/words/english/net/add-content-using-document-builder/how-to-rewrite-document-in-c-load-extract-and-edit-docx/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

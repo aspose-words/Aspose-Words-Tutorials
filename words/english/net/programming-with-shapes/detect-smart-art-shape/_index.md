@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to detect SmartArt shapes in Word documents using Aspose.Words for .NET with this comprehensive, guide. Perfect for automating your document workflow.
 weight: 10
 url: /net/programming-with-shapes/detect-smart-art-shape/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

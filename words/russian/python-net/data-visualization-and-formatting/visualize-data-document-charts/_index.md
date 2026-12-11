@@ -5,6 +5,8 @@ second_title: API управления документами Python Aspose.Word
 description: Узнайте, как создавать динамические диаграммы документов с помощью Aspose.Words для Python. Улучшите визуализацию данных в ваших документах с помощью интерактивных диаграмм.
 weight: 10
 url: /ru/python-net/data-visualization-and-formatting/visualize-data-document-charts/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

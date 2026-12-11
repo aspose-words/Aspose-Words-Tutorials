@@ -3,6 +3,8 @@
 "title": "पायथन-नेट में Aspose.Words के साथ मास्टर दस्तावेज़ तुलना और ट्रैकिंग"
 "url": "/hi/python-net/document-comparison-tracking/"
 "weight": 13
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

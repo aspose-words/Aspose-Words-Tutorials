@@ -5,6 +5,8 @@
 "title": "Mở khóa Tự động hóa Nâng cao với Macro VBA trong Tài liệu Word"
 "url": "/vi/python-net/document-structure-and-content-manipulation/document-vba-macros/"
 "weight": 26
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

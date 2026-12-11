@@ -5,6 +5,8 @@
 "title": "連接並附加文檔"
 "url": "/zh-hant/net/join-and-append-documents/"
 "weight": 1500
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

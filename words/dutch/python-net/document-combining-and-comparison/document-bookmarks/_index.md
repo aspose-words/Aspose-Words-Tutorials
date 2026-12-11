@@ -5,6 +5,8 @@ second_title: Aspose.Words Python-API voor documentbeheer
 description: Leer hoe u de kracht van documentbladwijzers kunt benutten met Aspose.Words voor Python. Maak, beheer en navigeer door bladwijzers met stapsgewijze handleidingen en codevoorbeelden.
 weight: 11
 url: /nl/python-net/document-combining-and-comparison/document-bookmarks/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

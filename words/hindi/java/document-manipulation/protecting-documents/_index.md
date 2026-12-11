@@ -5,6 +5,8 @@
 "title": "Java के लिए Aspose.Words में दस्तावेज़ों की सुरक्षा करना"
 "url": "/hi/java/document-manipulation/protecting-documents/"
 "weight": 22
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

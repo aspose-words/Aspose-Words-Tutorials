@@ -5,6 +5,8 @@
 "title": "Oldalszámozás újraindítása"
 "url": "/hu/net/join-and-append-documents/restart-page-numbering/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@
 "title": "Java용 Aspose.Words에서 콘텐츠 추출을 위한 도우미 메서드"
 "url": "/ko/java/document-manipulation/helper-methods-for-extracting-content/"
 "weight": 14
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

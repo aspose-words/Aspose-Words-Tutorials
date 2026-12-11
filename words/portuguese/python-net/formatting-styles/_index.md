@@ -3,6 +3,8 @@
 "title": "Domine a formatação e os estilos do Aspose.Words com os tutoriais do Python-net"
 "url": "/pt/python-net/formatting-styles/"
 "weight": 4
+date: 2025-04-30
+lastmod: 2026-10-20
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

@@ -5,6 +5,8 @@ second_title: Aspose.Words Python Document Management API
 description: Learn how to track and review document revisions using Aspose.Words for Python. Step-by-step guide with source code for efficient collaboration. Enhance your document management today!
 weight: 23
 url: /python-net/document-structure-and-content-manipulation/document-revisions/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

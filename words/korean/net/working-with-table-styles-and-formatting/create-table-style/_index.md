@@ -3,6 +3,8 @@
 "title": "Aspose.Words for .NET을 사용하여 Word 문서에 스타일이 적용된 테이블 만들기"
 "url": "/ko/net/working-with-table-styles-and-formatting/create-table-style/"
 "weight": 7700
+date: 2025-02-28
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

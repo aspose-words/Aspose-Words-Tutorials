@@ -5,6 +5,8 @@
 "title": "CSS 클래스 이름 접두사 추가"
 "url": "/ko/net/programming-with-htmlsaveoptions/add-css-class-name-prefix/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

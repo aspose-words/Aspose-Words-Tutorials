@@ -5,6 +5,8 @@ second_title: Aspose.Words Java Document Processing API
 description: Naučte se, jak snadno rozdělit a extrahovat dokumenty pomocí Aspose.Words for Java. Zjednodušte si úlohy zpracování dokumentů pomocí podrobných pokynů.
 weight: 14
 url: /cs/java/document-merging/document-splitting-extraction/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -4,6 +4,8 @@
 "title": "Améliorez vos projets Python &#58; maîtrisez la manipulation des champs de formulaire avec Aspose.Words pour Python"
 "url": "/fr/python-net/mail-merge-reporting/aspose-words-python-form-fields-manipulation-guide/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

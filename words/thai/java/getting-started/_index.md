@@ -3,6 +3,8 @@
 "title": "Aspose.Words Java&#58; บทช่วยสอนการเริ่มต้นใช้งานสำหรับนักพัฒนา"
 "url": "/th/java/getting-started/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2026-12-03
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

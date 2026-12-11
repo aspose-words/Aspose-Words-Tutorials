@@ -4,6 +4,8 @@
 "title": "Optimalkan Penanganan Gambar RTF di Python menggunakan API Aspose.Words; Simpan sebagai WMF dan Pastikan Kompatibilitas"
 "url": "/id/python-net/images-shapes/optimize-rtf-image-handling-aspose-words-python/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

@@ -5,6 +5,8 @@
 "title": "वर्ड दस्तावेज़ पर हस्ताक्षर करें"
 "url": "/hi/net/programming-with-digital-signatures/sign-document/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

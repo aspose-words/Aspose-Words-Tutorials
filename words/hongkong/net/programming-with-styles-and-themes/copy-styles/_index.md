@@ -5,6 +5,8 @@
 "title": "複製 Word 文件樣式"
 "url": "/zh-hant/net/programming-with-styles-and-themes/copy-styles/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

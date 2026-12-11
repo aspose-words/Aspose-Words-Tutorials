@@ -5,6 +5,8 @@
 "title": "문서 분할 및 서식 지정"
 "url": "/ko/python-net/document-splitting-and-formatting/"
 "weight": 13
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@
 "title": "Mostrar y ocultar contenido marcado en un documento de Word"
 "url": "/es/net/programming-with-bookmarks/show-hide-bookmarked-content/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -3,6 +3,8 @@
 "title": "Insertar campo de formulario de cuadro combinado en un documento de Word"
 "url": "/es/net/working-with-form-fields/insert-form-fields/"
 "weight": 7700
+date: 2025-02-26
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@
 "title": "Word 文档中不受限制的可编辑区域"
 "url": "/zh/net/document-protection/unrestricted-editable-regions/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

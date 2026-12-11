@@ -5,6 +5,8 @@
 "title": "Ekleme Revizyonlarındaki Metni Yoksay"
 "url": "/tr/net/find-and-replace-text/ignore-text-inside-insert-revisions/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

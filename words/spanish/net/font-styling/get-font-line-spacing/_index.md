@@ -3,6 +3,8 @@
 "title": "Obtener el interlineado de fuentes en un documento de Word | Aspose.Words para .NET"
 "url": "/es/net/font-styling/get-font-line-spacing/"
 "weight": 7700
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

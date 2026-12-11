@@ -5,6 +5,8 @@ limit:
 description: Learn how to create a Word document with charts, customize Y-axis bounds, and save as DOCX using Aspose.Words for .NET with step-by-step instructions.
 keywords: [Aspose.Words for .NET, create chart in Word, customize Y-axis, DOCX chart creation, Word document chart tutorial, .NET Word chart example]
 url: /net/working-with-charts/bounds-of-axis/
+date: 2025-01-31
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

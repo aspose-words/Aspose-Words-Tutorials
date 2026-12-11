@@ -5,6 +5,8 @@ second_title: Aspose.Words Python Document Management API
 description: Learn to manipulate headers and footers in Word documents using Aspose.Words for Python. Step-by-step guide with source code for customizing, adding, removing, and more. Enhance your document formatting now!
 weight: 16
 url: /python-net/document-structure-and-content-manipulation/document-headers-footers/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

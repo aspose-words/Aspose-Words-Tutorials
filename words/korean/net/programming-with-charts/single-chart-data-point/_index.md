@@ -5,6 +5,8 @@
 "title": "차트에서 단일 차트 데이터 포인트 사용자 지정"
 "url": "/ko/net/programming-with-charts/single-chart-data-point/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

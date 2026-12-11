@@ -5,6 +5,8 @@
 "title": "Word文書の比較粒度"
 "url": "/ja/net/compare-documents/comparison-granularity/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

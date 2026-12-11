@@ -4,6 +4,8 @@
 "title": "Tạo thẻ thông minh trong Word với Aspose.Words cho Python"
 "url": "/vi/python-net/content-management/aspose-words-python-create-smart-tags-word/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

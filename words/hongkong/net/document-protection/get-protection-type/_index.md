@@ -5,6 +5,8 @@
 "title": "取得 Word 文件中的保護類型"
 "url": "/zh-hant/net/document-protection/get-protection-type/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

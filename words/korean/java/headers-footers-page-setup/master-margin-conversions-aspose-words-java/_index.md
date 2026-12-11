@@ -4,6 +4,8 @@
 "title": "Aspose.Words for Java에서 여백 변환 마스터하기&#58; 페이지 설정에 대한 완벽한 가이드"
 "url": "/ko/java/headers-footers-page-setup/master-margin-conversions-aspose-words-java/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

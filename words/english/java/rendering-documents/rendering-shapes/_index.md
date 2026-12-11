@@ -5,6 +5,8 @@ second_title: Aspose.Words Java Document Processing API
 description: Learn to render shapes in Aspose.Words for Java with this step-by-step tutorial. Create EMF images programmatically.
 weight: 10
 url: /java/rendering-documents/rendering-shapes/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

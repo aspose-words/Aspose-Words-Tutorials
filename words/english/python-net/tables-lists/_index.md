@@ -3,6 +3,8 @@ title: "Aspose.Words Python-net: Master Tables & Lists Tutorials"
 description: "Enhance your document processing skills with Aspose.Words tutorials focused on tables and lists in Python-net. Perfect for developers seeking practical, actionable insights."
 weight: 5
 url: "/python-net/tables-lists/"
+date: 2025-04-04
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

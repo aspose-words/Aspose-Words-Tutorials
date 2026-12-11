@@ -5,6 +5,8 @@ second_title: Aspose.Words Python Document Management API
 description: Enhance document aesthetics with Aspose.Words for Python. Apply styles, themes, and customizations effortlessly.
 weight: 14
 url: /python-net/document-combining-and-comparison/apply-styles-themes-documents/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

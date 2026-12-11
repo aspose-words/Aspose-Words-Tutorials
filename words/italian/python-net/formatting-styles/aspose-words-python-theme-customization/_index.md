@@ -4,6 +4,8 @@
 "title": "Personalizzazione del tema principale in Aspose.Words per Python&#58; una guida completa alla formattazione e agli stili"
 "url": "/it/python-net/formatting-styles/aspose-words-python-theme-customization/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

@@ -3,6 +3,8 @@
 "title": "使用 Aspose.Words 将轮廓边框应用于 Word 中的表格"
 "url": "/zh/net/working-with-table-styles-and-formatting/apply-outline-border/"
 "weight": 7700
+date: 2025-02-25
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

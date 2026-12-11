@@ -5,6 +5,8 @@ second_title: Aspose.Words - واجهة برمجة تطبيقات إدارة ا�
 description: قم بتعزيز تأثير المستند باستخدام صور الوسائط الغنية باستخدام Aspose.Words for Python. تعرّف على كيفية إدراج الصور وتصميمها وتحسينها خطوة بخطوة.
 weight: 11
 url: /ar/python-net/data-visualization-and-formatting/document-images/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

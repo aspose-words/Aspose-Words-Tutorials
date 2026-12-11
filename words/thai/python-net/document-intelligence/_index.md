@@ -5,6 +5,8 @@ second_title: API การจัดการเอกสาร Aspose.Words Pyt
 description: ปลดล็อกข้อมูลเชิงลึกอันมีค่าจากเอกสารของคุณด้วย Aspose.Words สำหรับ Document Intelligence ของ Python วิเคราะห์ สกัดข้อความ และจำแนกประเภทโดยอัตโนมัติ
 weight: 12
 url: /th/python-net/document-intelligence/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

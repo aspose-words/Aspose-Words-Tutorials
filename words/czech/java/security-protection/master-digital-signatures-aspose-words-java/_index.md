@@ -4,6 +4,8 @@
 "title": "Zvládněte digitální podpisy v Javě s Aspose.Words – komplexní průvodce"
 "url": "/cs/java/security-protection/master-digital-signatures-aspose-words-java/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

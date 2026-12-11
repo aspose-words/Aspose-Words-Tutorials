@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to load encrypted PDFs using Aspose.Words for .NET with our step-by-step tutorial. Master PDF encryption and decryption in no time.
 weight: 10
 url: /net/programming-with-pdfloadoptions/load-encrypted-pdf/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

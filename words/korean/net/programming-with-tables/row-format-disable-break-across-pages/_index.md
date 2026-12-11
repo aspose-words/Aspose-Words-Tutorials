@@ -5,6 +5,8 @@
 "title": "행 형식 페이지 간 나누기 비활성화"
 "url": "/ko/net/programming-with-tables/row-format-disable-break-across-pages/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

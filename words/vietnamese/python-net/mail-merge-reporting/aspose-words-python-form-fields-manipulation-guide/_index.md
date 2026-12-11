@@ -4,6 +4,8 @@
 "title": "Nâng cao dự án Python của bạn&#58; Làm chủ thao tác trường biểu mẫu với Aspose.Words cho Python"
 "url": "/vi/python-net/mail-merge-reporting/aspose-words-python-form-fields-manipulation-guide/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

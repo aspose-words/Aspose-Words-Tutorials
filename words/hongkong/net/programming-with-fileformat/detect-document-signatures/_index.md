@@ -5,6 +5,8 @@
 "title": "偵測Word文件上的數位簽名"
 "url": "/zh-hant/net/programming-with-fileformat/detect-document-signatures/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

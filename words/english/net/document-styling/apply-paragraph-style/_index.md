@@ -5,6 +5,8 @@ limit:
 description: Learn how to create a Word document, apply a paragraph style, and save it as a .docx file using Aspose.Words for .NET in this step-by-step tutorial.
 keywords: [Aspose.Words for .NET, create Word document, paragraph style, save .docx, C# Word example, apply styles in Word, document builder, Aspose tutorial]
 url: /net/document-styling/apply-paragraph-style/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

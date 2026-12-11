@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Secure your PDF files with a digital signature using Aspose.Words for .NET. Follow this step-by-step guide to add a digital signature to your PDFs effortlessly.
 weight: 10
 url: /net/programming-with-pdfsaveoptions/digitally-signed-pdf-using-certificate-holder/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

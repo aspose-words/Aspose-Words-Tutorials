@@ -5,6 +5,8 @@
 "title": "在 Word 文档中插入内嵌图像"
 "url": "/zh/net/add-content-using-documentbuilder/insert-inline-image/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -4,6 +4,8 @@
 "title": "Руководство по измерению лицензирования для Aspose.Words в Python&#58; Эффективное отслеживание использования документов"
 "url": "/ru/python-net/getting-started/aspose-words-python-metered-licensing-guide/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

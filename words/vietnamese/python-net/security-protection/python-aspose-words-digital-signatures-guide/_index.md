@@ -4,6 +4,8 @@
 "title": "Hướng dẫn tải và xác minh chữ ký số trong Python bằng Aspose.Words"
 "url": "/vi/python-net/security-protection/python-aspose-words-digital-signatures-guide/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

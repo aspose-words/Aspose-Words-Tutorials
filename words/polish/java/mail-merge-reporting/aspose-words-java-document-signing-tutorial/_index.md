@@ -4,6 +4,8 @@
 "title": "Automatyzacja podpisywania dokumentów w Javie za pomocą Aspose.Words&#58; Kompleksowy przewodnik"
 "url": "/pl/java/mail-merge-reporting/aspose-words-java-document-signing-tutorial/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

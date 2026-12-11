@@ -5,6 +5,8 @@
 "title": "在 Word 文档中复制书签文本"
 "url": "/zh/net/programming-with-bookmarks/copy-bookmarked-text/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

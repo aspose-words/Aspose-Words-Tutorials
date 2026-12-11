@@ -3,6 +3,8 @@
 "title": "Aspose.Words for .NET을 사용하여 Word에서 글꼴 서식 만들기"
 "url": "/ko/net/font-styling/font-formatting/"
 "weight": 7700
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

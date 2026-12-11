@@ -5,6 +5,8 @@ second_title: Aspose.Words Java Document Processing API
 description: Learn to manipulate nodes in Aspose.Words for Java with this step-by-step tutorial. Unlock document processing power.
 weight: 20
 url: /java/using-document-elements/using-nodes/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

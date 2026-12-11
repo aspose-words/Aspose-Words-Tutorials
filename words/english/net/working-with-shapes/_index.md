@@ -5,6 +5,8 @@ limit:
 description: Learn how to work with shapes in Word documents using Aspose.Words for .NET. Explore adding, customizing, and manipulating shapes with ease.
 keywords:
 url: /net/working-with-shapes/
+date: 2025-01-31
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

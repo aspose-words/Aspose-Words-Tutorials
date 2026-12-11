@@ -4,6 +4,8 @@
 "title": "Manipulación de tablas maestras en documentos de Word con Aspose.Words para Python"
 "url": "/es/python-net/tables-lists/aspose-words-master-table-manipulation-word-documents/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

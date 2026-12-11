@@ -5,6 +5,8 @@
 "title": "Přesunout na odstavec v dokumentu Word"
 "url": "/cs/net/add-content-using-documentbuilder/move-to-paragraph/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

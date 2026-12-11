@@ -4,6 +4,8 @@
 "title": "Aspose.Words का उपयोग करके कस्टम डेटा के साथ जावा में मेल मर्ज एक व्यापक गाइड"
 "url": "/hi/java/mail-merge-reporting/aspose-words-java-custom-mail-merge/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

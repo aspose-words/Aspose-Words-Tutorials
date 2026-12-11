@@ -5,6 +5,8 @@
 "title": "內聯程式碼"
 "url": "/zh-hant/net/working-with-markdown/inline-code/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

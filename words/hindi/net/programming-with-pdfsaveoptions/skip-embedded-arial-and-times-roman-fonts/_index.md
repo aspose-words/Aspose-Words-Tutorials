@@ -5,6 +5,8 @@
 "title": "एरियल और टाइम्स रोमन फ़ॉन्ट्स को छोड़कर पीडीएफ आकार को अनुकूलित करें"
 "url": "/hi/net/programming-with-pdfsaveoptions/skip-embedded-arial-and-times-roman-fonts/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

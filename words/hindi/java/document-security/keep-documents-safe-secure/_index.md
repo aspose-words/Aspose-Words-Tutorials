@@ -5,6 +5,8 @@
 "title": "अपने दस्तावेज़ों को सुरक्षित कैसे रखें"
 "url": "/hi/java/document-security/keep-documents-safe-secure/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

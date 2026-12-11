@@ -3,6 +3,8 @@
 "title": "Aspose.Words for .NET에서 머리글 및 바닥글 작업"
 "url": "/ko/net/header-footer-formatting/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@
 "title": "การส่งออกบุ๊กมาร์กส่วนหัวส่วนท้ายของเอกสาร Word ไปยังเอกสาร PDF"
 "url": "/th/net/programming-with-pdfsaveoptions/export-header-footer-bookmarks/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

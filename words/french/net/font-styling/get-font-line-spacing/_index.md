@@ -3,6 +3,8 @@
 "title": "Obtenir l'espacement des lignes de police dans un document Word | Aspose.Words pour .NET"
 "url": "/fr/net/font-styling/get-font-line-spacing/"
 "weight": 7700
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

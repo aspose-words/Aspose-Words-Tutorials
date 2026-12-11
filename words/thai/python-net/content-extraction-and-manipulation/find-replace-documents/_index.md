@@ -5,6 +5,8 @@
 "title": "เทคนิคการค้นหาและแทนที่ขั้นสูงในเอกสาร Word"
 "url": "/th/python-net/content-extraction-and-manipulation/find-replace-documents/"
 "weight": 12
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

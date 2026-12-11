@@ -3,6 +3,8 @@
 "title": "Einen neuen Abschnitt zum Word-Dokument hinzufügen | Aspose.Words für .NET"
 "url": "/de/net/document-sections/add-section/"
 "weight": 7700
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

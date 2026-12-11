@@ -6,6 +6,8 @@ description: Learn how to set MS Word versions using Aspose.Words for .NET with 
 
 weight: 10
 url: /net/programming-with-loadoptions/set-ms-word-version/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

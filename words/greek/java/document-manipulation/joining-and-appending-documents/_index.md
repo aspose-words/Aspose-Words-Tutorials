@@ -5,6 +5,8 @@
 "title": "Ένωση και προσάρτηση εγγράφων στο Aspose.Words για Java"
 "url": "/el/java/document-manipulation/joining-and-appending-documents/"
 "weight": 30
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

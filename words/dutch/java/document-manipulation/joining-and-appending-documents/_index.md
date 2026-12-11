@@ -5,6 +5,8 @@
 "title": "Documenten samenvoegen en toevoegen in Aspose.Words voor Java"
 "url": "/nl/java/document-manipulation/joining-and-appending-documents/"
 "weight": 30
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

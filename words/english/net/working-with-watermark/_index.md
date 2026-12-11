@@ -5,6 +5,8 @@ limit:
 description: Learn how to add, remove, and manage watermarks in Word documents with Aspose.Words for .NET. Simplify watermarking tasks with step-by-step guidance.
 keywords:
 url: /net/working-with-watermark/
+date: 2025-01-31
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

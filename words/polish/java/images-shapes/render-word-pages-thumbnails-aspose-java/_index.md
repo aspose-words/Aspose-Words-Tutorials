@@ -4,6 +4,8 @@
 "title": "Jak renderować strony dokumentu jako miniatury za pomocą Aspose.Words dla Java"
 "url": "/pl/java/images-shapes/render-word-pages-thumbnails-aspose-java/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

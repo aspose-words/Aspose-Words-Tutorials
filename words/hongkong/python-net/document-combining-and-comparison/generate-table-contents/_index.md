@@ -5,6 +5,8 @@
 "title": "為Word文檔製作全面的目錄"
 "url": "/zh-hant/python-net/document-combining-and-comparison/generate-table-contents/"
 "weight": 15
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

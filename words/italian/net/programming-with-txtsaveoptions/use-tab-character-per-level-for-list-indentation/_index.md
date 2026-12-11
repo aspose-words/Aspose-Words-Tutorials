@@ -5,6 +5,8 @@
 "title": "Usa il carattere di tabulazione per livello per l'indentazione dell'elenco"
 "url": "/it/net/programming-with-txtsaveoptions/use-tab-character-per-level-for-list-indentation/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

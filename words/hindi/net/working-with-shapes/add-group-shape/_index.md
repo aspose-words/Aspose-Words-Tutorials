@@ -3,6 +3,8 @@
 "title": ".NET के लिए Aspose.Words का उपयोग करके Word दस्तावेज़ में समूह आकार बनाएँ"
 "url": "/hi/net/working-with-shapes/add-group-shape/"
 "weight": 7700
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

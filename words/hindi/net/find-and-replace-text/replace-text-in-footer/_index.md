@@ -5,6 +5,8 @@
 "title": "फ़ुटर में टेक्स्ट बदलें"
 "url": "/hi/net/find-and-replace-text/replace-text-in-footer/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -3,6 +3,8 @@
 "title": "मास्टर Aspose.Words जावा&#58; दस्तावेज़ संचालन ट्यूटोरियल"
 "url": "/hi/java/document-operations/"
 "weight": 2
+date: 2025-04-30
+lastmod: 2026-10-18
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -4,6 +4,8 @@
 "title": "Làm chủ chữ ký số trong Java với Aspose.Words&#58; Hướng dẫn toàn diện"
 "url": "/vi/java/security-protection/master-digital-signatures-aspose-words-java/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

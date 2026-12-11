@@ -5,6 +5,8 @@
 "title": "掌握 Word 文档中的表单字段和数据捕获"
 "url": "/zh/python-net/document-structure-and-content-manipulation/document-form-fields/"
 "weight": 15
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

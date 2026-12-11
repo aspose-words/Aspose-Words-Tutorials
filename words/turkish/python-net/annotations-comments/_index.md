@@ -3,6 +3,8 @@
 "title": "Aspose.Words'de Python-net ile Ana Açıklamalar ve Yorumlar"
 "url": "/tr/python-net/annotations-comments/"
 "weight": 11
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

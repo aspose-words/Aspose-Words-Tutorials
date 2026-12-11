@@ -5,6 +5,8 @@
 "title": "更新页面布局"
 "url": "/zh/net/join-and-append-documents/update-page-layout/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

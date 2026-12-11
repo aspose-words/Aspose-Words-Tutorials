@@ -5,6 +5,8 @@
 "title": "Yazı Tipleri Klasör Sistemi ve Özel Klasör Ayarla"
 "url": "/tr/net/working-with-fonts/set-fonts-folders-system-and-custom-folder/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

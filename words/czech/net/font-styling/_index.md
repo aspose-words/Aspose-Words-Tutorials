@@ -3,6 +3,8 @@
 "title": "Práce s fonty v Aspose.Words pro .NET"
 "url": "/cs/net/font-styling/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@
 "title": "Optymalizacja ładowania dokumentów za pomocą opcji HTML, RTF i TXT"
 "url": "/pl/java/word-processing/optimizing-document-loading-options/"
 "weight": 11
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

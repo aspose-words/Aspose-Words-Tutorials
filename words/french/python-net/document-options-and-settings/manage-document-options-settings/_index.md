@@ -5,6 +5,8 @@
 "title": "Ajuster les options et les paramètres du document pour plus d'efficacité"
 "url": "/fr/python-net/document-options-and-settings/manage-document-options-settings/"
 "weight": 11
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

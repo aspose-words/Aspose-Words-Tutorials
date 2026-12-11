@@ -3,6 +3,8 @@
 "title": "บทช่วยสอน Java ของ Aspose.Words&#58; การเรียนรู้ตารางและรายการ"
 "url": "/th/java/tables-lists/"
 "weight": 5
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

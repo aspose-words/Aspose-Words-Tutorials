@@ -5,6 +5,8 @@
 "title": "ओपनटाइप सुविधाएँ सक्षम करें"
 "url": "/hi/net/enable-opentype-features/"
 "weight": 40
+date: 2025-03-10
+lastmod: 2026-11-25
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

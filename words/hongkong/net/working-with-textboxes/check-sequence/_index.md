@@ -5,6 +5,8 @@
 "title": "Word 中的文字方塊序列檢查"
 "url": "/zh-hant/net/working-with-textboxes/check-sequence/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@
 "title": "Dodaj wartości daty i godziny do osi wykresu"
 "url": "/pl/net/programming-with-charts/date-time-values-to-axis/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -4,6 +4,8 @@
 "title": "Meistern Sie die Silbentrennung mit Aspose.Words für Java – Ihr ultimativer Leitfaden zur Dokumentformatierung"
 "url": "/de/java/formatting-styles/aspose-words-java-hyphenation-guide/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

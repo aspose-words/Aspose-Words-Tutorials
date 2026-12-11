@@ -5,6 +5,8 @@
 "title": "Προστασία εγγράφων Word"
 "url": "/el/net/document-protection/"
 "weight": 1430
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

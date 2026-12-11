@@ -4,6 +4,8 @@
 "title": "Master List Detection & Text Handling Java nyelven az Aspose.Words segítségével – Teljes körű útmutató"
 "url": "/hu/java/tables-lists/java-aspose-words-list-detection-text-handling/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

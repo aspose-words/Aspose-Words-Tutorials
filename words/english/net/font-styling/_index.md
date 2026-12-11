@@ -5,6 +5,8 @@ limit:
 description: Learn to work with fonts in Aspose.Words for .NET, including changing font styles, sizes, colors, effects, and more. Enhance your Word documents with ease.
 keywords:
 url: /net/font-styling/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

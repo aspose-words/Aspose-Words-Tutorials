@@ -5,6 +5,8 @@
 "title": "Excluir conteúdo do cabeçalho e rodapé"
 "url": "/pt/net/working-with-section/delete-header-footer-content/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

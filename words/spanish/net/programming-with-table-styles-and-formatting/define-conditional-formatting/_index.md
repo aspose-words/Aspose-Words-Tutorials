@@ -5,6 +5,8 @@
 "title": "Definir formato condicional"
 "url": "/es/net/programming-with-table-styles-and-formatting/define-conditional-formatting/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

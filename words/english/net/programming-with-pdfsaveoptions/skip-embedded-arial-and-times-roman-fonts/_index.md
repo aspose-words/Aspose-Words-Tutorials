@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Optimize PDF size by skipping embedded Arial and Times Roman fonts using Aspose.Words for .NET. Follow this step-by-step guide to streamline your PDF files.
 weight: 10
 url: /net/programming-with-pdfsaveoptions/skip-embedded-arial-and-times-roman-fonts/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

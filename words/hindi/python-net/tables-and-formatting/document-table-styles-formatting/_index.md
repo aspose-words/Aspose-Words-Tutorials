@@ -5,6 +5,8 @@
 "title": "Aspose.Words पायथन का उपयोग करके दस्तावेज़ तालिका शैलियाँ और स्वरूपण"
 "url": "/hi/python-net/tables-and-formatting/document-table-styles-formatting/"
 "weight": 12
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

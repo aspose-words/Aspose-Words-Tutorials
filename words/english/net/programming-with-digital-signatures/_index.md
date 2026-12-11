@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to add and manage digital signatures in Word documents using Aspose.Words for .NET. The tutorials guide you through the steps to generate digital signatures, add them to your documents.
 weight: 1440
 url: /net/programming-with-digital-signatures/
+date: 2025-03-10
+lastmod: 2026-11-21
 ---
 
 

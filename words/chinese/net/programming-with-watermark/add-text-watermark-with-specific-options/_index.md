@@ -5,6 +5,8 @@
 "title": "使用特定选项添加文本水印"
 "url": "/zh/net/programming-with-watermark/add-text-watermark-with-specific-options/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

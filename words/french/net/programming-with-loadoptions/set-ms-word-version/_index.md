@@ -5,6 +5,8 @@
 "title": "Définir la version de MS Word"
 "url": "/fr/net/programming-with-loadoptions/set-ms-word-version/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -3,6 +3,8 @@
 "title": "Aspose.Words Python-net&#58; จัดการเอกสารอย่างเชี่ยวชาญด้วยบทช่วยสอน 11 บท"
 "url": "/th/python-net/document-operations/"
 "weight": 2
+date: 2025-04-30
+lastmod: 2026-10-22
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

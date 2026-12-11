@@ -5,6 +5,8 @@ limit:
 description: Tanulja meg, hogyan adhat hozzá egy vízszintes vonal alakzatot egy Word-dokumentumhoz az Aspose.Words for .NET és a DocumentBuilder használatával.
 keywords: [Aspose.Words for .NET, insert horizontal rule shape, documentbuilder horizontal line, create Word document .NET, horizontal rule shape tutorial]
 url: /net/add-content-using-documentbuilder/insert-horizontal-rule-shape/
+date: 2026-09-22
+lastmod: 2026-09-22
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@
 "title": "克隆Word文檔"
 "url": "/zh-hant/net/clone-and-combine-documents/cloning-document/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

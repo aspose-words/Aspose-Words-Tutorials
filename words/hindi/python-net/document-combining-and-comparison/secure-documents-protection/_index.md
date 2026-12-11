@@ -5,6 +5,8 @@
 "title": "उन्नत सुरक्षा तकनीकों से दस्तावेज़ों को सुरक्षित करना"
 "url": "/hi/python-net/document-combining-and-comparison/secure-documents-protection/"
 "weight": 16
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

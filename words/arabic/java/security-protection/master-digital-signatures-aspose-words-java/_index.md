@@ -4,6 +4,8 @@
 "title": "إتقان التوقيعات الرقمية في جافا باستخدام Aspose.Words - دليل شامل"
 "url": "/ar/java/security-protection/master-digital-signatures-aspose-words-java/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

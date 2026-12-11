@@ -4,6 +4,8 @@
 "title": "Salvamento personalizado de páginas e imagens em Java com retornos de chamada Aspose.Words"
 "url": "/pt/java/images-shapes/aspose-words-java-callback-custom-savings/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

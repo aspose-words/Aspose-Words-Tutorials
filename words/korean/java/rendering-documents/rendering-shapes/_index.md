@@ -5,6 +5,8 @@
 "title": "Java용 Aspose.Words에서 모양 렌더링"
 "url": "/ko/java/rendering-documents/rendering-shapes/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

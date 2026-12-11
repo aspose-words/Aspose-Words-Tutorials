@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to load specific page ranges from a PDF using Aspose.Words for .NET in this comprehensive, step-by-step tutorial. Perfect for .NET developers.
 weight: 10
 url: /net/programming-with-pdfloadoptions/load-page-range-of-pdf/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

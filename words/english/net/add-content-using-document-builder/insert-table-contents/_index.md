@@ -5,6 +5,8 @@ limit:
 description: Learn to create a Word document with a Table of Contents using Aspose.Words for .NET. Step-by-step guide included.
 keywords: [Aspose.Words, .NET, Word document, Table of Contents, DocumentBuilder, example, code snippet]
 url: /net/add-content-using-document-builder/insert-table-contents/
+date: 2025-01-31
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

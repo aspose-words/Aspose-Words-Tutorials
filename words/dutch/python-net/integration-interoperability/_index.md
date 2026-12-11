@@ -3,6 +3,8 @@
 "title": "Aspose.Words Python-net integratie- en interoperabiliteitstutorials"
 "url": "/nl/python-net/integration-interoperability/"
 "weight": 15
+date: 2025-04-30
+lastmod: 2026-10-20
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

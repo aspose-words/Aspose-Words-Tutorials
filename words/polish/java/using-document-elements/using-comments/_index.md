@@ -5,6 +5,8 @@
 "title": "Korzystanie z komentarzy w Aspose.Words dla Java"
 "url": "/pl/java/using-document-elements/using-comments/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

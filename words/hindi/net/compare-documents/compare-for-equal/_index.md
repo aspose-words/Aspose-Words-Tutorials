@@ -5,6 +5,8 @@
 "title": "वर्ड डॉक्यूमेंट में बराबर की तुलना करें"
 "url": "/hi/net/compare-documents/compare-for-equal/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

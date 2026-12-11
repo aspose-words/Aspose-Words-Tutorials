@@ -3,6 +3,8 @@
 "title": "Tutoriels d'intégration et d'interopérabilité Java Aspose.Words"
 "url": "/fr/java/integration-interoperability/"
 "weight": 15
+date: 2025-04-30
+lastmod: 2026-10-20
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@
 "title": "Szövegfeldolgozás a Txtloadoptions segítségével"
 "url": "/hu/net/programming-with-txtloadoptions/"
 "weight": 1640
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

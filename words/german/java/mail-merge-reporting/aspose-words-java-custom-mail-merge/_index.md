@@ -4,6 +4,8 @@
 "title": "Serienbriefe in Java mit benutzerdefinierten Daten unter Verwendung von Aspose.Words – Ein umfassender Leitfaden"
 "url": "/de/java/mail-merge-reporting/aspose-words-java-custom-mail-merge/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

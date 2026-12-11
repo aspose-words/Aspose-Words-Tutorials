@@ -5,6 +5,8 @@
 "title": "使用页眉和页脚进行文字处理"
 "url": "/zh/net/working-with-headers-and-footers/"
 "weight": 730
+date: 2025-02-25
+lastmod: 2026-09-22
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

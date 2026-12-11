@@ -5,6 +5,8 @@
 "title": "Konvertera mellan måttenheter"
 "url": "/sv/net/programming-with-document-properties/convert-between-measurement-units/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

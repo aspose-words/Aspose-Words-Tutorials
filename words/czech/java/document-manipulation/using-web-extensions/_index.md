@@ -5,6 +5,8 @@
 "title": "Používání webových rozšíření v Aspose.Words pro Javu"
 "url": "/cs/java/document-manipulation/using-web-extensions/"
 "weight": 33
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

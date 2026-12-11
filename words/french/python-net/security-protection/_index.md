@@ -3,6 +3,8 @@
 "title": "Tutoriels Aspose.Words sur la sécurité et la protection Python-net"
 "url": "/fr/python-net/security-protection/"
 "weight": 10
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

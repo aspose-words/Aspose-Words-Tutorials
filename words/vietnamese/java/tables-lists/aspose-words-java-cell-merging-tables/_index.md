@@ -4,6 +4,8 @@
 "title": "Làm chủ việc hợp nhất ô trong bảng với Aspose.Words Java&#58; Kỹ thuật theo chiều dọc và chiều ngang"
 "url": "/vi/java/tables-lists/aspose-words-java-cell-merging-tables/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

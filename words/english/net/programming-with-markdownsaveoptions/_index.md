@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to export Word documents to Markdown using the Aspose.Words API for .NET with MarkdownSaveOptions. Detailed tutorials with sample C# code for saving Word files in Markdown format, covering image handling, table alignment, style conversion, and advanced customization options.
 weight: 1640
 url: /net/programming-with-markdownsaveoptions/
+date: 2025-03-10
+lastmod: 2026-11-26
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

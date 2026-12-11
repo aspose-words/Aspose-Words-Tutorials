@@ -5,6 +5,8 @@
 "title": "OLE 패키지를 사용하여 Word에 OLE 개체 삽입"
 "url": "/ko/net/working-with-oleobjects-and-activex/insert-ole-object-with-ole-package/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

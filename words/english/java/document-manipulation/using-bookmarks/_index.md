@@ -5,6 +5,8 @@ second_title: Aspose.Words Java Document Processing API
 description: Optimize your document processing with Aspose.Words for Java. Learn to use bookmarks for efficient content navigation and manipulation in this step-by-step guide.
 weight: 17
 url: /java/document-manipulation/using-bookmarks/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

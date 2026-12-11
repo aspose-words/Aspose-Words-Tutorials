@@ -5,6 +5,8 @@
 "title": "Przetwarzanie tekstu za pomocą makr VBA w programie Word"
 "url": "/pl/net/working-with-vba-macros/"
 "weight": 1350
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

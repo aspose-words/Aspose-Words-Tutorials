@@ -5,6 +5,8 @@ second_title: API de processamento de documentos Aspose.Words
 description: Aprenda como mostrar ou ocultar marcadores dinamicamente em um documento do Word usando Aspose.Words for .NET com nosso guia passo a passo. Perfeito para desenvolvedores.
 weight: 10
 url: /pt/net/programming-with-bookmarks/show-hide-bookmarks/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

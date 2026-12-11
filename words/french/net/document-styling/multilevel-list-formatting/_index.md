@@ -3,6 +3,8 @@
 "title": "Créer des listes multiniveaux dans Word avec Aspose.Words"
 "url": "/fr/net/document-styling/multilevel-list-formatting/"
 "weight": 7700
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

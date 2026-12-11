@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to program table styles and formatting in Aspose.Words for .NET. Learn how to apply predefined styles, customize cell formatting, borders, and more with step-by-step tutorials and sample code in C#.
 weight: 1580
 url: /net/programming-with-table-styles-and-formatting/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

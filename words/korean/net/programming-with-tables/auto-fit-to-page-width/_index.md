@@ -5,6 +5,8 @@
 "title": "창에 자동 맞춤"
 "url": "/ko/net/programming-with-tables/auto-fit-to-page-width/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

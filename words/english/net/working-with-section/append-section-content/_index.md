@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: In this tutorial, learn how to add word content to specific sections of a Word document using Aspose.Words for .NET. 
 weight: 10
 url: /net/working-with-section/append-section-content/
+date: 2025-01-31
+lastmod: 2025-04-30
 ---
 
 

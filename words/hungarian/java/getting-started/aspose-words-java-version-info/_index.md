@@ -4,6 +4,8 @@
 "title": "Az Aspose.Words verzióinformációinak megjelenítése Java-ban – Átfogó útmutató"
 "url": "/hu/java/getting-started/aspose-words-java-version-info/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

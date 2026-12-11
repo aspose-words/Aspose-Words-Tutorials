@@ -4,6 +4,8 @@
 "title": "Personalização de documentos mestre em Python usando cores de página, importação de nós e fundos do Aspose.Words"
 "url": "/pt/python-net/integration-interoperability/master-document-customization-aspose-words-python/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

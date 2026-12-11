@@ -3,6 +3,8 @@
 "title": "Tutoriels Java Aspose.Words &#58; Maîtrise des en-têtes, pieds de page et mise en page"
 "url": "/fr/java/headers-footers-page-setup/"
 "weight": 8
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

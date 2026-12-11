@@ -4,6 +4,8 @@
 "title": "Integrasikan Tanda Tangan Digital dalam Python Menggunakan Aspose.Words&#58; Panduan Lengkap"
 "url": "/id/python-net/security-protection/integrate-digital-signatures-aspose-words-python/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

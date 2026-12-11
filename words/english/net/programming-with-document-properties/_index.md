@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to manage Word document properties with Aspose.Words for .NET. The tutorials walk you through the various features such as reading and writing properties, customizing default properties.
 weight: 1520
 url: /net/programming-with-document-properties/
+date: 2025-03-10
+lastmod: 2026-11-21
 ---
 
 

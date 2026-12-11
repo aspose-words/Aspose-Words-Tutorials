@@ -4,6 +4,8 @@
 "title": "Configuración de licencias de Java de Aspose.Words&#58; métodos de archivo y secuencia"
 "url": "/es/java/getting-started/aspose-words-java-license-setup-guide/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@
 "title": "使用不同的邊框格式化表格和儲存格"
 "url": "/zh-hant/net/programming-with-table-styles-and-formatting/format-table-and-cell-with-different-borders/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

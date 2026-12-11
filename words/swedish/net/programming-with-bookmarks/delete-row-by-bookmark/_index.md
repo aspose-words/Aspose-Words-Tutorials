@@ -5,6 +5,8 @@
 "title": "Ta bort rad via bokmärke i Word-dokument"
 "url": "/sv/net/programming-with-bookmarks/delete-row-by-bookmark/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

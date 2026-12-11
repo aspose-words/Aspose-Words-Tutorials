@@ -5,6 +5,8 @@
 "title": "텍스트를 둘러싼 테이블 사이의 거리 가져오기"
 "url": "/ko/net/programming-with-table-styles-and-formatting/get-distance-between-table-surrounding-text/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

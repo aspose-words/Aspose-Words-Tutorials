@@ -5,6 +5,8 @@ second_title: Aspose.Words Java Document Processing API
 description: Learn document splitting and extraction using Aspose.Words for Java. Step-by-step guide with source code for efficient manipulation. Unlock the power of Aspose
 weight: 14
 url: /java/document-splitting/document-splitting-extraction-techniques/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

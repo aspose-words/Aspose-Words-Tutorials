@@ -3,6 +3,8 @@
 "title": "Aspose.Words Java&#58; Εκπαιδευτικά βίντεο για εικόνες και σχήματα | Κατακτήστε τα έγγραφά σας"
 "url": "/el/java/images-shapes/"
 "weight": 6
+date: 2025-04-30
+lastmod: 2026-12-03
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@
 "title": "Thêm Dấu Bidi vào Tài liệu Word"
 "url": "/vi/net/programming-with-txtsaveoptions/add-bidi-marks/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@ limit:
 description: Learn how to insert HTML with specific alignment into a Word document using Aspose.Words for .NET.
 keywords: [insert aligned html, Aspose.Words for .NET, documentbuilder html insertion, html alignment in word, c# insert html word]
 url: /net/add-content-using-documentbuilder/insert-aligned-html/
+date: 2026-09-22
+lastmod: 2026-09-22
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

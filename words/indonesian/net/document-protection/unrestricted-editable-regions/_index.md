@@ -5,6 +5,8 @@
 "title": "Wilayah yang Dapat Diedit Tanpa Batas di Dokumen Word"
 "url": "/id/net/document-protection/unrestricted-editable-regions/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

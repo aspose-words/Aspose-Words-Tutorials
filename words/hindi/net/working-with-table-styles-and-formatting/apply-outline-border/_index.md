@@ -3,6 +3,8 @@
 "title": "Aspose.Words का उपयोग करके Word में किसी तालिका पर आउटलाइन बॉर्डर लागू करें"
 "url": "/hi/net/working-with-table-styles-and-formatting/apply-outline-border/"
 "weight": 7700
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

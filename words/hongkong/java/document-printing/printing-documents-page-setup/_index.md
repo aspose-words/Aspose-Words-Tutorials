@@ -5,6 +5,8 @@
 "title": "使用頁面設定列印文檔"
 "url": "/zh-hant/java/document-printing/printing-documents-page-setup/"
 "weight": 11
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

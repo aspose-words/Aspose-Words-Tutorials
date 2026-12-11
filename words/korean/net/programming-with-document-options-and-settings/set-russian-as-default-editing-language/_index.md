@@ -5,6 +5,8 @@
 "title": "기본 편집 언어로 러시아어 설정"
 "url": "/ko/net/programming-with-document-options-and-settings/set-russian-as-default-editing-language/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

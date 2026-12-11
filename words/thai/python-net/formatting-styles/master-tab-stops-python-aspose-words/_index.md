@@ -4,6 +4,8 @@
 "title": "เรียนรู้การใช้แท็บหยุดใน Python ด้วย Aspose.Words สำหรับการจัดรูปแบบเอกสาร"
 "url": "/th/python-net/formatting-styles/master-tab-stops-python-aspose-words/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

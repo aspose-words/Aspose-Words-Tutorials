@@ -5,6 +5,8 @@ second_title: Aspose.Words Java Document Processing API
 description: Learn how to split Word documents into HTML pages using Aspose.Words for Java. Our step-by-step guide with source code makes the process easy and efficient. Start converting your documents today!
 weight: 11
 url: /java/document-splitting/splitting-documents-into-html-pages/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

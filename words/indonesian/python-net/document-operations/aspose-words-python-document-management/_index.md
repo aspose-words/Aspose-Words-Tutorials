@@ -4,6 +4,8 @@
 "title": "Kuasai Manajemen Dokumen dengan Aspose.Words di Python&#58; Batasi Judul & Tanda Tangani Dokumen XPS"
 "url": "/id/python-net/document-operations/aspose-words-python-document-management/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

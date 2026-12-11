@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to set up different page configurations when merging Word documents using Aspose.Words for .NET. Step-by-step guide included.
 weight: 10
 url: /net/join-and-append-documents/different-page-setup/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

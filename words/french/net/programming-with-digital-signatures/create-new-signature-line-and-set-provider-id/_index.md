@@ -5,6 +5,8 @@
 "title": "Créer une nouvelle ligne de signature et définir l'ID du fournisseur"
 "url": "/fr/net/programming-with-digital-signatures/create-new-signature-line-and-set-provider-id/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

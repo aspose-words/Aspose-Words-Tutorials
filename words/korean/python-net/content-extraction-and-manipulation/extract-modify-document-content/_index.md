@@ -5,6 +5,8 @@
 "title": "Word 문서에서 콘텐츠 추출 및 수정"
 "url": "/ko/python-net/content-extraction-and-manipulation/extract-modify-document-content/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Merge Word documents with Aspose.Words for .NET, ensuring text box formatting is preserved. Follow this step-by-step guide for seamless document processing.
 weight: 10
 url: /net/join-and-append-documents/ignore-text-boxes/
+date: 2025-03-10
+lastmod: 2026-11-21
 ---
 
 

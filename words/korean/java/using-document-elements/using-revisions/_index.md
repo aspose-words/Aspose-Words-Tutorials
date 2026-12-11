@@ -5,6 +5,8 @@
 "title": "Java용 Aspose.Words에서 수정 사항 사용"
 "url": "/ko/java/using-document-elements/using-revisions/"
 "weight": 22
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

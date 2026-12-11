@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to set the bounds of an axis in a chart using Aspose.Words for .NET controlling the range of values displayed on the axis.
 weight: 10
 url: /net/programming-with-charts/bounds-of-axis/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

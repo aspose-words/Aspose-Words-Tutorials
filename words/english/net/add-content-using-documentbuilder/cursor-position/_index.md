@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to manage cursor positions in Word documents using Aspose.Words for .NET with this detailed, step-by-step guide. Perfect for .NET developers.
 weight: 10
 url: /net/add-content-using-documentbuilder/cursor-position/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

@@ -4,6 +4,8 @@
 "title": "Quản lý tài liệu | Aspose.Words Python Document Processing API"
 "url": "/vi/python-net/"
 "weight": 12
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

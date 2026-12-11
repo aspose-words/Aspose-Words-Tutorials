@@ -5,6 +5,8 @@
 "title": "Właściwości dokumentu i zarządzanie metadanymi"
 "url": "/pl/python-net/document-options-and-settings/document-properties-metadata/"
 "weight": 12
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

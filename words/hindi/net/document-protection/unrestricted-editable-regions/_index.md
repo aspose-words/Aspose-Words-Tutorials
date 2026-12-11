@@ -5,6 +5,8 @@
 "title": "वर्ड दस्तावेज़ में अप्रतिबंधित संपादन योग्य क्षेत्र"
 "url": "/hi/net/document-protection/unrestricted-editable-regions/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

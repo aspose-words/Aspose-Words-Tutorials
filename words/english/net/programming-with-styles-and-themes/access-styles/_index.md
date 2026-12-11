@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to get document styles in Word using Aspose.Words for .NET with this detailed step-by-step tutorial. Access and manage styles programmatically in your .NET applications.
 weight: 10
 url: /net/programming-with-styles-and-themes/access-styles/
+date: 2025-03-10
+lastmod: 2026-11-26
 ---
 
 

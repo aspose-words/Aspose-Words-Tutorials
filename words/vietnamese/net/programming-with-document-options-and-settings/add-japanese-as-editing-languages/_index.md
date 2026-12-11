@@ -5,6 +5,8 @@
 "title": "Thêm tiếng Nhật làm ngôn ngữ chỉnh sửa"
 "url": "/vi/net/programming-with-document-options-and-settings/add-japanese-as-editing-languages/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

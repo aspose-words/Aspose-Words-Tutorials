@@ -4,6 +4,8 @@
 "title": "Bemästra Aspose.Words Java &#50; Förbättra dokumentsäkerhet och prestanda"
 "url": "/sv/java/security-protection/mastering-aspose-words-java-document-security/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

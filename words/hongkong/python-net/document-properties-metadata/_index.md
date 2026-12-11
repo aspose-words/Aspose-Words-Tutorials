@@ -3,6 +3,8 @@
 "title": "使用 Aspose.Words Python-net 教學掌握文件屬性和元數據"
 "url": "/zh-hant/python-net/document-properties-metadata/"
 "weight": 9
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

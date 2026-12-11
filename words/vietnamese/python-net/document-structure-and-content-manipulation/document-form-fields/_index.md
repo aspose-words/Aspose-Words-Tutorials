@@ -5,6 +5,8 @@
 "title": "Làm chủ các trường biểu mẫu và thu thập dữ liệu trong tài liệu Word"
 "url": "/vi/python-net/document-structure-and-content-manipulation/document-form-fields/"
 "weight": 15
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

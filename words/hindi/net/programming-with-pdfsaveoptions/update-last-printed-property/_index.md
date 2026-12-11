@@ -5,6 +5,8 @@
 "title": "पीडीएफ दस्तावेज़ में अंतिम मुद्रित संपत्ति अपडेट करें"
 "url": "/hi/net/programming-with-pdfsaveoptions/update-last-printed-property/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

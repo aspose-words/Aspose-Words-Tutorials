@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to create Word documents using Aspose.Words for .NET. This step-by-step guide will walk you through the process, making document automation easy.
 weight: 10
 url: /net/add-content-using-documentbuilder/create-new-document/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

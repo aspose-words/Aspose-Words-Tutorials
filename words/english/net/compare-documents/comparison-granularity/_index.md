@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn Compare Granularity in word document feature of Aspose.Words for .NET that allows documents to be compared character by character, reporting changes made.
 weight: 10
 url: /net/compare-documents/comparison-granularity/
+date: 2025-03-10
+lastmod: 2026-11-20
 ---
 
 

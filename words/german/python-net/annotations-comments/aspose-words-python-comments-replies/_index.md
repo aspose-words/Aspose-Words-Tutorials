@@ -4,6 +4,8 @@
 "title": "So implementieren Sie Kommentare und Antworten in Word-Dokumenten mit Aspose.Words für Python"
 "url": "/de/python-net/annotations-comments/aspose-words-python-comments-replies/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

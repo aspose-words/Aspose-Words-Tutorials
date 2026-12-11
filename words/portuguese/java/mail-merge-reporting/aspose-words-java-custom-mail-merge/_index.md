@@ -4,6 +4,8 @@
 "title": "Mala direta em Java com dados personalizados usando Aspose.Words&#58; um guia completo"
 "url": "/pt/java/mail-merge-reporting/aspose-words-java-custom-mail-merge/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

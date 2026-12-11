@@ -5,6 +5,8 @@
 "title": "Utilisation des champs de formulaire dans Aspose.Words pour Java"
 "url": "/fr/java/using-document-elements/using-form-fields/"
 "weight": 14
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

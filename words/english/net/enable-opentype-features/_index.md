@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to enable OpenType features in Word documents with Aspose.Words for .NET. The tutorials will guide you through the steps to enable advanced features of OpenType fonts.
 weight: 40
 url: /net/enable-opentype-features/
+date: 2025-03-10
+lastmod: 2026-11-25
 ---
 
 

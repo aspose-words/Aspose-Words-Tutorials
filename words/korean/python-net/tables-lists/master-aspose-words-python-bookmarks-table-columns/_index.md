@@ -4,6 +4,8 @@
 "title": "Python에서 Aspose.Words를 효율적으로 사용하여 북마크 및 테이블 열을 삽입, 제거 및 관리하기"
 "url": "/ko/python-net/tables-lists/master-aspose-words-python-bookmarks-table-columns/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

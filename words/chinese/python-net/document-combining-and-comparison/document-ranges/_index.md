@@ -5,6 +5,8 @@
 "title": "导航文档范围以进行精确编辑"
 "url": "/zh/python-net/document-combining-and-comparison/document-ranges/"
 "weight": 12
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

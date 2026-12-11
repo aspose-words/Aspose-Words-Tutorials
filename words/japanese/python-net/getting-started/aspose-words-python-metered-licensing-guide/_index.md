@@ -4,6 +4,8 @@
 "title": "Python の Aspose.Words の従量制ライセンスガイド - 効率的なドキュメント使用状況の追跡"
 "url": "/ja/python-net/getting-started/aspose-words-python-metered-licensing-guide/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

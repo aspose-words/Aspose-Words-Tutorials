@@ -5,6 +5,8 @@
 "title": "Word दस्तावेज़ में सुरक्षा प्रकार प्राप्त करें"
 "url": "/hi/net/document-protection/get-protection-type/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

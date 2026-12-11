@@ -3,6 +3,8 @@
 "title": "Maîtriser les propriétés et métadonnées des documents avec Aspose.Words (tutoriels Python-net)"
 "url": "/fr/python-net/document-properties-metadata/"
 "weight": 9
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

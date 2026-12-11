@@ -5,6 +5,8 @@
 "title": "Especificar la configuración regional a nivel de campo"
 "url": "/es/net/working-with-fields/specify-locale-at-field-level/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

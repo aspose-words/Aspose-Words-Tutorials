@@ -5,6 +5,8 @@
 "title": "Rédaction d'une table des matières complète pour les documents Word"
 "url": "/fr/python-net/document-combining-and-comparison/generate-table-contents/"
 "weight": 15
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

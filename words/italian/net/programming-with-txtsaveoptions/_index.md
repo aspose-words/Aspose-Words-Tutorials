@@ -5,6 +5,8 @@
 "title": "Elaborazione di testi con Txtsaveoptions"
 "url": "/it/net/programming-with-txtsaveoptions/"
 "weight": 1700
+date: 2025-03-10
+lastmod: 2026-11-27
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

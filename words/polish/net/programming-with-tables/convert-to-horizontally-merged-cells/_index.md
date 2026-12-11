@@ -5,6 +5,8 @@
 "title": "Konwertuj do komórek połączonych poziomo"
 "url": "/pl/net/programming-with-tables/convert-to-horizontally-merged-cells/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

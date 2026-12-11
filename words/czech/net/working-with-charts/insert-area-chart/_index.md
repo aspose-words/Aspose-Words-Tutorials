@@ -3,6 +3,8 @@
 "title": "Vložení plošného grafu do dokumentu Word | Aspose.Words pro .NET"
 "url": "/cs/net/working-with-charts/insert-area-chart/"
 "weight": 7700
+date: 2025-02-26
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

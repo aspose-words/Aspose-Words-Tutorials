@@ -3,6 +3,8 @@
 "title": "Word Belgesine Yeni Bir Bölüm Ekleme | Aspose.Words for .NET"
 "url": "/tr/net/document-sections/add-section/"
 "weight": 7700
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

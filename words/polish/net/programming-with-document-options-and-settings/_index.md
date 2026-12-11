@@ -5,6 +5,8 @@
 "title": "Przetwarzanie tekstu z opcjami i ustawieniami dokumentu"
 "url": "/pl/net/programming-with-document-options-and-settings/"
 "weight": 1510
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

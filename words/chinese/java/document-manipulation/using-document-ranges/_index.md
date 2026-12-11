@@ -5,6 +5,8 @@
 "title": "在 Aspose.Words for Java 中使用文档范围"
 "url": "/zh/java/document-manipulation/using-document-ranges/"
 "weight": 18
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

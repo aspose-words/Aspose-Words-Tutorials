@@ -5,6 +5,8 @@
 "title": "Přizpůsobení popisku dat grafu"
 "url": "/cs/net/programming-with-charts/chart-data-label/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

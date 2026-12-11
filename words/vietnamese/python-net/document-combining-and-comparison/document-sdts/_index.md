@@ -5,6 +5,8 @@ second_title: API quản lý tài liệu Python Aspose.Words
 description: Mở khóa sức mạnh của Thẻ tài liệu có cấu trúc (SDT) để sắp xếp nội dung. Tìm hiểu cách sử dụng Aspose.Words cho Python để triển khai SDT.
 weight: 13
 url: /vi/python-net/document-combining-and-comparison/document-sdts/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

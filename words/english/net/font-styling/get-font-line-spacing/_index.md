@@ -5,6 +5,8 @@ limit:
 description: Learn how to create a Word document and retrieve font line spacing using Aspose.Words for .NET. Step-by-step instructions with code examples included.
 keywords: [Aspose.Words for .NET, get font line spacing, create Word document, .NET Word library, font properties, .NET document creation, line spacing example]
 url: /net/font-styling/get-font-line-spacing/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

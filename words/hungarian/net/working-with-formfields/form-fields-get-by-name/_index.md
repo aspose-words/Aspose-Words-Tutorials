@@ -5,6 +5,8 @@
 "title": "Űrlapmezők név szerinti beolvasása"
 "url": "/hu/net/working-with-formfields/form-fields-get-by-name/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@
 "title": "Vložit pole TOA bez nástroje pro tvorbu dokumentů"
 "url": "/cs/net/working-with-fields/insert-toafield-without-document-builder/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

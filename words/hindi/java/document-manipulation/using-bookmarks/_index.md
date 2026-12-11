@@ -5,6 +5,8 @@
 "title": "Java के लिए Aspose.Words में बुकमार्क का उपयोग करना"
 "url": "/hi/java/document-manipulation/using-bookmarks/"
 "weight": 17
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

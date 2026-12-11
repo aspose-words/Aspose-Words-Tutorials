@@ -4,6 +4,8 @@
 "title": "Tối ưu hóa kiểu chữ trong Java bằng Aspose.Words&#58; Xóa các kiểu chữ không sử dụng và trùng lặp"
 "url": "/vi/java/formatting-styles/optimize-word-styles-aspose-java/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

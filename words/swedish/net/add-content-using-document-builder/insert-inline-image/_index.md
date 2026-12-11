@@ -3,6 +3,8 @@
 "title": "Infoga inbäddad bild i Word-dokument med Aspose.Words"
 "url": "/sv/net/add-content-using-document-builder/insert-inline-image/"
 "weight": 7700
+date: 2025-02-26
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

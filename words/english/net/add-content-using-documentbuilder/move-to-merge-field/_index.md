@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to move to a merge field in a Word document using Aspose.Words for .NET with our comprehensive step-by-step guide. Perfect for .NET developers.
 weight: 10
 url: /net/add-content-using-documentbuilder/move-to-merge-field/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

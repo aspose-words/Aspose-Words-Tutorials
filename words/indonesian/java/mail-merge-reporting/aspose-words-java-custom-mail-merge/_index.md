@@ -4,6 +4,8 @@
 "title": "Mail Merge di Java dengan Data Kustom Menggunakan Aspose.Words&#58; Panduan Lengkap"
 "url": "/id/java/mail-merge-reporting/aspose-words-java-custom-mail-merge/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

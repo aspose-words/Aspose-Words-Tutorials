@@ -4,6 +4,8 @@
 "title": "تحسين أنماط الكلمات في جافا باستخدام Aspose.Words - إزالة الأنماط غير المستخدمة والمكررة"
 "url": "/ar/java/formatting-styles/optimize-word-styles-aspose-java/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

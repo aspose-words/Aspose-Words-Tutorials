@@ -5,6 +5,8 @@
 "title": "优化 Word 文档中的表格数据呈现"
 "url": "/zh/python-net/tables-and-formatting/document-tables/"
 "weight": 11
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

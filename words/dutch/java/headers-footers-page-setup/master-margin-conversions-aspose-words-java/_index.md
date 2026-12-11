@@ -4,6 +4,8 @@
 "title": "Master Marge Conversies in Aspose.Words voor Java&#58; Een complete gids voor pagina-instelling"
 "url": "/nl/java/headers-footers-page-setup/master-margin-conversions-aspose-words-java/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

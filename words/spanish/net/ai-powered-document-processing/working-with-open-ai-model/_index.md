@@ -5,6 +5,8 @@
 "title": "Trabajar con el modelo de IA abierta"
 "url": "/es/net/ai-powered-document-processing/working-with-open-ai-model/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

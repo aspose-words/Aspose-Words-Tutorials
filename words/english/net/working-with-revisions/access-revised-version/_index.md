@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to access and display the revised version of a document using Aspose.Words for .NET. Follow our step-by-step guide for seamless document management.
 weight: 10
 url: /net/working-with-revisions/access-revised-version/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

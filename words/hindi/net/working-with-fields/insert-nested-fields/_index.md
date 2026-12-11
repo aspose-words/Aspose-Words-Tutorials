@@ -5,6 +5,8 @@
 "title": "नेस्टेड फ़ील्ड्स डालें"
 "url": "/hi/net/working-with-fields/insert-nested-fields/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@
 "title": "Word 문서의 단락에 테두리 및 음영 적용"
 "url": "/ko/net/document-formatting/apply-borders-and-shading-to-paragraph/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

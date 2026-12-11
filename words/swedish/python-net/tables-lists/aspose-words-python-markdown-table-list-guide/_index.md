@@ -4,6 +4,8 @@
 "title": "Bemästra Aspose.Words för Python &#58; Formatering av markdown-tabeller och listor"
 "url": "/sv/python-net/tables-lists/aspose-words-python-markdown-table-list-guide/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

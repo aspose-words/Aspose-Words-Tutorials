@@ -3,6 +3,8 @@
 "title": "Aspose.Words Java formázás és stílusok oktatóanyagok - Dokumentumai gazdagítása"
 "url": "/hu/java/formatting-styles/"
 "weight": 4
+date: 2025-04-30
+lastmod: 2026-11-16
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

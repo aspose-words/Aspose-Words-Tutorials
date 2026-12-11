@@ -3,6 +3,8 @@
 "title": "Aspose.Words for .NET을 사용하여 Word에 간단한 막대형 차트 삽입"
 "url": "/ko/net/working-with-charts/insert-simple-column-chart/"
 "weight": 7700
+date: 2025-02-28
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

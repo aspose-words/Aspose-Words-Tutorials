@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to insert a document style separator in Word using Aspose.Words for .NET. This guide provides instructions and tips for managing document styles.
 weight: 10
 url: /net/programming-with-styles-and-themes/insert-style-separator/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to create multi-level lists with space character indentation in Aspose.Words for .NET. Step-by-step guide for precise document formatting.
 weight: 10
 url: /net/programming-with-txtsaveoptions/use-space-character-per-level-for-list-indentation/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

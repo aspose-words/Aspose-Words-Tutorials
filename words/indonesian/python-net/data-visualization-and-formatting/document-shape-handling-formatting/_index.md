@@ -5,6 +5,8 @@ second_title: API Manajemen Dokumen Python Aspose.Words
 description: Buat tata letak dokumen yang memukau secara visual menggunakan Aspose.Words untuk Python. Pelajari cara menambahkan bentuk, menyesuaikan gaya, menyisipkan gambar, mengelola alur teks, dan meningkatkan daya tarik.
 weight: 13
 url: /id/python-net/data-visualization-and-formatting/document-shape-handling-formatting/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

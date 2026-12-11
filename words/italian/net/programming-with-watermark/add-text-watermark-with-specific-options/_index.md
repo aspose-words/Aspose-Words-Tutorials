@@ -5,6 +5,8 @@
 "title": "Aggiungi filigrana di testo con opzioni specifiche"
 "url": "/it/net/programming-with-watermark/add-text-watermark-with-specific-options/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

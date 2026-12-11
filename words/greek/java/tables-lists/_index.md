@@ -3,6 +3,8 @@
 "title": "Aspose.Words Εκπαιδευτικά Βίντεο Java&#58; Κατανόηση Πινάκων & Λιστών"
 "url": "/el/java/tables-lists/"
 "weight": 5
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

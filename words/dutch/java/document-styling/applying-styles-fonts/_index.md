@@ -5,6 +5,8 @@
 "title": "Stijlen en lettertypen toepassen in documenten"
 "url": "/nl/java/document-styling/applying-styles-fonts/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

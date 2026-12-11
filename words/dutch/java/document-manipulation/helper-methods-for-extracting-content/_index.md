@@ -5,6 +5,8 @@
 "title": "Hulpmethoden voor het extraheren van inhoud in Aspose.Words voor Java"
 "url": "/nl/java/document-manipulation/helper-methods-for-extracting-content/"
 "weight": 14
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

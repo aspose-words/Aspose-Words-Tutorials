@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to customize saving options for Word documents using Aspose.Words for .NET. The tutorials walk you through the various options available, such as file format, compression, password protection.
 weight: 1600
 url: /net/programming-with-docsaveoptions/
+date: 2025-03-10
+lastmod: 2026-11-21
 ---
 
 

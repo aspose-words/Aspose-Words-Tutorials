@@ -5,6 +5,8 @@
 "title": "Docx를 Epub로 변환"
 "url": "/ko/net/basic-conversions/docx-to-epub/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

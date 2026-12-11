@@ -5,6 +5,8 @@
 "title": "访问Word文档中的书签"
 "url": "/zh/net/programming-with-bookmarks/access-bookmarks/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

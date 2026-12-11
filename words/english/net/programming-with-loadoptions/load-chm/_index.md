@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Easily load CHM files into Word documents using Aspose.Words for .NET with this step-by-step tutorial. Perfect for consolidating your technical documentation.
 weight: 10
 url: /net/programming-with-loadoptions/load-chm/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

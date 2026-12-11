@@ -3,6 +3,8 @@
 "title": "Aspose.Words Python-net&#58; Başlıklar, Altbilgiler ve Sayfa Kurulumu Eğitimleri"
 "url": "/tr/python-net/headers-footers-page-setup/"
 "weight": 8
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

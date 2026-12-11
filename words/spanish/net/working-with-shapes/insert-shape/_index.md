@@ -3,6 +3,8 @@
 "title": "Insertar formas en documentos de Word con Aspose.Words para .NET"
 "url": "/es/net/working-with-shapes/insert-shape/"
 "weight": 7700
+date: 2025-02-26
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

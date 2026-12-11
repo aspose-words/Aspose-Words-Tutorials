@@ -3,6 +3,8 @@
 "title": "Работа со стилями таблиц и форматированием в Aspose.Words для .NET"
 "url": "/ru/net/working-with-table-styles-and-formatting/"
 "weight": 10
+date: 2025-02-26
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

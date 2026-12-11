@@ -4,6 +4,8 @@
 "title": "Aspose.Words for Java를 사용하여 Word 병합 필드 이름 바꾸기"
 "url": "/ko/java/mail-merge-reporting/rename-word-merge-fields-aspose-words-java/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

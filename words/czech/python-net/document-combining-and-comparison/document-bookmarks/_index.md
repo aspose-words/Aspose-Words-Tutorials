@@ -5,6 +5,8 @@ second_title: Aspose.Words Python Document Management API
 description: Naučte se, jak využít sílu záložek dokumentu pomocí Aspose.Words pro Python. Vytvářejte, spravujte a procházejte záložky pomocí podrobných průvodců a příkladů kódu.
 weight: 11
 url: /cs/python-net/document-combining-and-comparison/document-bookmarks/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

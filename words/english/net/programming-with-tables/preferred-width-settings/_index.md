@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to create tables with absolute, relative, and automatic width settings in Aspose.Words for .NET with this step-by-step guide.
 weight: 10
 url: /net/programming-with-tables/preferred-width-settings/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

@@ -5,6 +5,8 @@
 "title": "搜索模式中的元字符"
 "url": "/zh/net/find-and-replace-text/meta-characters-in-search-pattern/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

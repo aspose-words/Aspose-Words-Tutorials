@@ -5,6 +5,8 @@ second_title: Aspose.Words Java Document Processing API
 description: Learn to add tables in Word using Aspose.Words for Java. Generate well-formatted tables with ease in Word documents.
 weight: 10
 url: /java/table-processing/add-table-in-word/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

@@ -4,6 +4,8 @@
 "title": "Otimize estilos de palavras em Java usando Aspose.Words - Remova estilos não utilizados e duplicados"
 "url": "/pt/java/formatting-styles/optimize-word-styles-aspose-java/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

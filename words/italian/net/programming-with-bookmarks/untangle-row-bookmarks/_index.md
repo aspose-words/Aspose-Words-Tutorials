@@ -5,6 +5,8 @@ second_title: API di elaborazione dei documenti Aspose.Words
 description: Districa facilmente i segnalibri di righe aggrovigliati nei tuoi documenti Word utilizzando Aspose.Words per .NET. Questa guida ti guida attraverso il processo per una gestione dei segnalibri più pulita e sicura.
 weight: 10
 url: /it/net/programming-with-bookmarks/untangle-row-bookmarks/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -4,6 +4,8 @@
 "title": "如何使用 Aspose.Words for Python 在 Word 文档中实现评论和回复"
 "url": "/zh/python-net/annotations-comments/aspose-words-python-comments-replies/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

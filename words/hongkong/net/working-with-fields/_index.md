@@ -5,6 +5,8 @@
 "title": "使用欄位進行文字處理"
 "url": "/zh-hant/net/working-with-fields/"
 "weight": 140
+date: 2025-03-10
+lastmod: 2026-11-27
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

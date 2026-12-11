@@ -5,6 +5,8 @@
 "title": "Обработка слов с комментариями"
 "url": "/ru/net/working-with-comments/"
 "weight": 50
+date: 2025-03-10
+lastmod: 2026-10-14
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@
 "title": "圖表軸上標籤之間的間隔單位"
 "url": "/zh-hant/net/programming-with-charts/interval-unit-between-labels-on-axis/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

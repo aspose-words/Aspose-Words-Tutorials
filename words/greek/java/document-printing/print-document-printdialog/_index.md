@@ -5,6 +5,8 @@
 "title": "Εκτύπωση εγγράφου με το PrintDialog"
 "url": "/el/java/document-printing/print-document-printdialog/"
 "weight": 14
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

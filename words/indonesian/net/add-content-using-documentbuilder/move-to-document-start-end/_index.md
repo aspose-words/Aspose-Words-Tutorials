@@ -5,6 +5,8 @@
 "title": "Pindah Ke Dokumen Mulai Akhiri Di Dokumen Word"
 "url": "/id/net/add-content-using-documentbuilder/move-to-document-start-end/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

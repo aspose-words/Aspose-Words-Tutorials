@@ -4,6 +4,8 @@
 "title": "Как ограничить уровни заголовков в файлах XPS с помощью Aspose.Words для Java&#58; Подробное руководство"
 "url": "/ru/java/formatting-styles/limit-heading-levels-xps-aspose-words-java/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

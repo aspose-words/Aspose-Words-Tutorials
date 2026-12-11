@@ -5,6 +5,8 @@
 "title": "文档格式"
 "url": "/zh/net/document-formatting/"
 "weight": 1490
+date: 2025-02-25
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

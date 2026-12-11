@@ -5,6 +5,8 @@ second_title: API de gestion de documents Python Aspose.Words
 description: Découvrez comment exploiter la puissance des signets de documents à l'aide d'Aspose.Words pour Python. Créez, gérez et parcourez les signets avec des guides étape par étape et des exemples de code.
 weight: 11
 url: /fr/python-net/document-combining-and-comparison/document-bookmarks/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

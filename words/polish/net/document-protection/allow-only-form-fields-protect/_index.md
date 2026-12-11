@@ -5,6 +5,8 @@
 "title": "Zezwalaj tylko na ochronę pól formularza w dokumencie Word"
 "url": "/pl/net/document-protection/allow-only-form-fields-protect/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

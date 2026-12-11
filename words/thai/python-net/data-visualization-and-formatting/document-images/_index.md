@@ -5,6 +5,8 @@ second_title: API การจัดการเอกสาร Aspose.Words Pyt
 description: เพิ่มผลกระทบของเอกสารด้วยรูปภาพมีเดียที่หลากหลายโดยใช้ Aspose.Words สำหรับ Python เรียนรู้วิธีการแทรก สไตล์ และปรับแต่งรูปภาพทีละขั้นตอน
 weight: 11
 url: /th/python-net/data-visualization-and-formatting/document-images/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

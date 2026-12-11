@@ -5,6 +5,8 @@
 "title": "Kopf- und Fußzeilenlesezeichen eines Word-Dokuments in ein PDF-Dokument exportieren"
 "url": "/de/net/programming-with-pdfsaveoptions/export-header-footer-bookmarks/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

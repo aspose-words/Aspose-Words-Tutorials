@@ -5,6 +5,8 @@
 "title": "ربط المستندات وإضافتها في Aspose.Words لـ Java"
 "url": "/ar/java/document-manipulation/joining-and-appending-documents/"
 "weight": 30
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to easily convert Word files to PDF using Aspose.Words for .NET with our guide. Perfect for developers seeking quick and reliable document conversion.
 weight: 10
 url: /net/basic-conversions/docx-to-pdf/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

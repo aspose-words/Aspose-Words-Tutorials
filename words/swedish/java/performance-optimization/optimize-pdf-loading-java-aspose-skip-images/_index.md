@@ -4,6 +4,8 @@
 "title": "Optimera PDF-inläsning i Java med Aspose.Words &#5; Hoppa över bilder för bättre prestanda"
 "url": "/sv/java/performance-optimization/optimize-pdf-loading-java-aspose-skip-images/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

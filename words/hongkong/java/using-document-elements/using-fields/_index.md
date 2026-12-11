@@ -5,6 +5,8 @@
 "title": "在 Aspose.Words for Java 中使用字段"
 "url": "/zh-hant/java/using-document-elements/using-fields/"
 "weight": 11
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to program with Structured Content Controls (SDT) in Aspose.Words for .NET. Follow step-by-step tutorials and sample code in C# to manipulate and customize structured content controls in your Word documents.
 weight: 1400
 url: /net/programming-with-sdt/
+date: 2025-03-10
+lastmod: 2026-11-25
 ---
 
 

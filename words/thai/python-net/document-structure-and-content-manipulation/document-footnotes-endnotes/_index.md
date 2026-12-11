@@ -5,6 +5,8 @@ second_title: API การจัดการเอกสาร Aspose.Words Pyt
 description: สำรวจวิธีใช้เชิงอรรถและเชิงท้ายในเอกสาร Word อย่างมีประสิทธิภาพโดยใช้ Aspose.Words สำหรับ Python เรียนรู้การเพิ่ม ปรับแต่ง และจัดการองค์ประกอบเหล่านี้ด้วยโปรแกรม
 weight: 14
 url: /th/python-net/document-structure-and-content-manipulation/document-footnotes-endnotes/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

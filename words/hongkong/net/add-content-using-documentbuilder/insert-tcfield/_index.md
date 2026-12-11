@@ -5,6 +5,8 @@
 "title": "在 Word 文件中插入 TCField"
 "url": "/zh-hant/net/add-content-using-documentbuilder/insert-tcfield/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

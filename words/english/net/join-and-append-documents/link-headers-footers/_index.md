@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to link headers and footers between documents in Aspose.Words for .NET. Ensure consistency and formatting integrity effortlessly.
 weight: 10
 url: /net/join-and-append-documents/link-headers-footers/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

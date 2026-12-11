@@ -3,6 +3,8 @@
 "title": "取得 Word 文件中的字體行距 | Aspose.Words for .NET"
 "url": "/zh-hant/net/font-styling/get-font-line-spacing/"
 "weight": 7700
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

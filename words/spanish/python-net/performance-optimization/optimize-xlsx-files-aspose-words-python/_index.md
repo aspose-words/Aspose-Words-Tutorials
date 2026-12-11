@@ -4,6 +4,8 @@
 "title": "Optimice archivos de Excel con Aspose.Words para Python&#58; técnicas de compresión y personalización"
 "url": "/es/python-net/performance-optimization/optimize-xlsx-files-aspose-words-python/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

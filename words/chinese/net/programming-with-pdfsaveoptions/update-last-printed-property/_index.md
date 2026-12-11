@@ -5,6 +5,8 @@
 "title": "更新 PDF 文档中的最后打印属性"
 "url": "/zh/net/programming-with-pdfsaveoptions/update-last-printed-property/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

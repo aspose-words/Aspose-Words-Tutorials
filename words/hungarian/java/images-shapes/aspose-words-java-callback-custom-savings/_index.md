@@ -4,6 +4,8 @@
 "title": "Egyéni oldal és kép mentése Java-ban Aspose.Words visszahívásokkal"
 "url": "/hu/java/images-shapes/aspose-words-java-callback-custom-savings/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

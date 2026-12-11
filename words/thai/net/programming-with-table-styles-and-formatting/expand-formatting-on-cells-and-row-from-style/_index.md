@@ -5,6 +5,8 @@
 "title": "ขยายการจัดรูปแบบในเซลล์และแถวจากสไตล์"
 "url": "/th/net/programming-with-table-styles-and-formatting/expand-formatting-on-cells-and-row-from-style/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to resolve font names in Word documents when converting to HTML using Aspose.Words for .NET. Step-by-step guide with detailed explanations.
 weight: 10
 url: /net/programming-with-htmlsaveoptions/resolve-font-names/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

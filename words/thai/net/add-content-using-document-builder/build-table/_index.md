@@ -3,6 +3,8 @@
 "title": "สร้างเอกสาร Word ที่มีตารางโดยใช้ Aspose.Words"
 "url": "/th/net/add-content-using-document-builder/build-table/"
 "weight": 7700
+date: 2025-02-28
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

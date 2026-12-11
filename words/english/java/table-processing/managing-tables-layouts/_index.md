@@ -5,6 +5,8 @@ second_title: Aspose.Words Java Document Processing API
 description: Learn how to efficiently manage tables and layouts in your Java documents using Aspose.Words. Get step-by-step guidance and source code examples for seamless document layout management.
 weight: 10
 url: /java/table-processing/managing-tables-layouts/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

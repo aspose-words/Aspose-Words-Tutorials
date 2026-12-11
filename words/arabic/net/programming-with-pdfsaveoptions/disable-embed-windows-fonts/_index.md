@@ -5,6 +5,8 @@
 "title": "تقليل حجم ملف PDF عن طريق تعطيل الخطوط المضمنة"
 "url": "/ar/net/programming-with-pdfsaveoptions/disable-embed-windows-fonts/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

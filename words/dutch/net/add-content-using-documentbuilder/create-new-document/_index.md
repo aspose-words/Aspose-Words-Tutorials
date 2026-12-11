@@ -5,6 +5,8 @@
 "title": "Nieuw Word-document maken"
 "url": "/nl/net/add-content-using-documentbuilder/create-new-document/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

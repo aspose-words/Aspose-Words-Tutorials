@@ -4,6 +4,8 @@
 "title": "Master-Tabstopps in Word-Dokumenten mit Aspose.Words für Java"
 "url": "/de/java/formatting-styles/aspose-words-java-optimize-tab-stops/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

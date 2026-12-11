@@ -5,6 +5,8 @@
 "title": "Průvodce tiskem dokumentů"
 "url": "/cs/java/document-printing/guide-to-document-printing/"
 "weight": 15
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

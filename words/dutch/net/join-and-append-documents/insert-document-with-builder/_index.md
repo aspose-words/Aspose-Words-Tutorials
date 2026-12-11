@@ -5,6 +5,8 @@
 "title": "Document invoegen met Builder"
 "url": "/nl/net/join-and-append-documents/insert-document-with-builder/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

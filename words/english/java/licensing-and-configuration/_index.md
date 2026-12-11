@@ -5,6 +5,8 @@ second_title: Aspose.Words Java Document Processing API
 description: Discover how to license and configure Aspose.Words for Java with ease. Dive into the intricacies of setting up this powerful toolkit for document processing in your Java applications.
 weight: 23
 url: /java/licensing-and-configuration/
+date: 2025-03-10
+lastmod: 2026-10-20
 ---
 
 

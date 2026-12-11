@@ -5,6 +5,8 @@
 "title": "फ़ॉन्ट सेटिंग डिफ़ॉल्ट इंस्टेंस"
 "url": "/hi/net/working-with-fonts/font-settings-default-instance/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@
 "title": "Пробел между азиатским и латинским текстом в документе Word"
 "url": "/ru/net/document-formatting/space-between-asian-and-latin-text/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

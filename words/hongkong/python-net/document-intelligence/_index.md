@@ -5,6 +5,8 @@ second_title: Aspose.Words Python 文件管理 API
 description: 使用 Aspose.Words for Python 的文件智慧從文件中釋放有價值的見解。自動分析、文字擷取和分類。
 weight: 12
 url: /zh-hant/python-net/document-intelligence/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

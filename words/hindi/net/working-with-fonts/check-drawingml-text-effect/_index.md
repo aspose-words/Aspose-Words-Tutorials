@@ -5,6 +5,8 @@
 "title": "DrawingML टेक्स्ट प्रभाव की जाँच करें"
 "url": "/hi/net/working-with-fonts/check-drawingml-text-effect/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

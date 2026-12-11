@@ -5,6 +5,8 @@ second_title: Aspose.Words Java Document Processing API
 description: Learn how to style document headers and footers using Aspose.Words for Java in this detailed guide. Step-by-step instructions and source code included.
 weight: 14
 url: /java/document-styling/document-header-footer-styling/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

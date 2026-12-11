@@ -4,6 +4,8 @@
 "title": "Aspose.Words for Java를 사용하여 문서 페이지를 썸네일로 렌더링하는 방법"
 "url": "/ko/java/images-shapes/render-word-pages-thumbnails-aspose-java/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

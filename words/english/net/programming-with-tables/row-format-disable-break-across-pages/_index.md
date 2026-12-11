@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to disable row breaks across pages in Word documents using Aspose.Words for .NET to maintain table readability and formatting.
 weight: 10
 url: /net/programming-with-tables/row-format-disable-break-across-pages/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

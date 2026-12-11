@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to set outline options in a PDF document using Aspose.Words for .NET. Enhance PDF navigation by configuring heading levels and expanded outlines.
 weight: 10
 url: /net/programming-with-pdfsaveoptions/set-outline-options/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

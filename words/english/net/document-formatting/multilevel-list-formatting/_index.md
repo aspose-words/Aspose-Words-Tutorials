@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to master multilevel list formatting in Word documents using Aspose.Words for .NET with our step-by-step guide. Enhance document structure effortlessly.
 weight: 10
 url: /net/document-formatting/multilevel-list-formatting/
+date: 2025-01-31
+lastmod: 2025-04-30
 ---
 
 

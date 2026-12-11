@@ -3,6 +3,8 @@
 "title": ".NET विज़ुअल ट्यूटोरियल के लिए Aspose.Words"
 "url": "/hi/net/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Unlock specific sections in your Word document using Aspose.Words for .NET with this step-by-step guide. Perfect for protecting sensitive content.
 weight: 10
 url: /net/document-protection/unrestricted-section/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

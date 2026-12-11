@@ -5,6 +5,8 @@
 "title": "Τεχνικές διαχωρισμού και εξαγωγής εγγράφων"
 "url": "/el/java/document-splitting/document-splitting-extraction-techniques/"
 "weight": 14
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

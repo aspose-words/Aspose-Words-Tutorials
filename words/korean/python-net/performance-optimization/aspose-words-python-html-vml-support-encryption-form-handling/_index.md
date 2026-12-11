@@ -4,6 +4,8 @@
 "title": "VML, 암호화 및 양식 처리를 통한 Python용 Aspose.Words 마스터 HTML 최적화"
 "url": "/ko/python-net/performance-optimization/aspose-words-python-html-vml-support-encryption-form-handling/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

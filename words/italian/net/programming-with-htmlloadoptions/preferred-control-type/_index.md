@@ -5,6 +5,8 @@
 "title": "Tipo di controllo preferito nel documento Word"
 "url": "/it/net/programming-with-htmlloadoptions/preferred-control-type/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

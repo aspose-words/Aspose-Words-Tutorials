@@ -3,6 +3,8 @@
 "title": "使用 Aspose.Words for .NET 在 Word 中建立格式化表格"
 "url": "/zh-hant/net/working-with-table-styles-and-formatting/set-table-row-formatting/"
 "weight": 7700
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

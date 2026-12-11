@@ -4,6 +4,8 @@
 "title": "Enregistrement de pages et d'images personnalisées en Java avec les rappels Aspose.Words"
 "url": "/fr/java/images-shapes/aspose-words-java-callback-custom-savings/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

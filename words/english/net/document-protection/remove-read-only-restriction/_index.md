@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Easily remove read-only restrictions from Word documents using Aspose.Words for .NET with our detailed, step-by-step guide. Perfect for developers.
 weight: 10
 url: /net/document-protection/remove-read-only-restriction/
+date: 2025-03-10
+lastmod: 2026-11-21
 ---
 
 

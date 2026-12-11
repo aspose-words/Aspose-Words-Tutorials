@@ -4,6 +4,8 @@
 "title": "Aspose.Words에서 DocSaveOptions의 비밀번호 및 임시 폴더 관리하기"
 "url": "/ko/python-net/document-operations/mastering-docsaveoptions-password-temp-folder-aspose-words-python/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

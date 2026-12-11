@@ -4,6 +4,8 @@
 "title": "Aspose.Words Java&#58; Menyimpan Dokumen dalam Format XAML Bentuk Tetap dengan Manajemen Sumber Daya Tertaut"
 "url": "/id/java/document-operations/aspose-words-java-fixed-form-xaml-saving/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

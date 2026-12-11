@@ -3,6 +3,8 @@
 "title": "การทำงานกับ Watermark ใน Aspose.Words สำหรับ .NET"
 "url": "/th/net/working-with-watermark/"
 "weight": 10
+date: 2025-02-28
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

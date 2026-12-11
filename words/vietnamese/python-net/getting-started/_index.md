@@ -3,6 +3,8 @@
 "title": "Bắt đầu với Aspose.Words cho Python-net&#58; Hướng dẫn thiết yếu"
 "url": "/vi/python-net/getting-started/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2026-10-20
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

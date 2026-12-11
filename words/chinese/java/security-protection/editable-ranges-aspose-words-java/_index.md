@@ -4,6 +4,8 @@
 "title": "如何使用 Aspose.Words for Java 在只读文档中创建可编辑范围"
 "url": "/zh/java/security-protection/editable-ranges-aspose-words-java/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to effectively remove content from Word documents using Aspose.Words for .NET. Follow step-by-step tutorials and use C# code samples to learn different content removal techniques.
 weight: 1370
 url: /net/remove-content/
+date: 2025-03-10
+lastmod: 2026-01-13
 ---
 
 

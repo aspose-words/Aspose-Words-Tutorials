@@ -4,6 +4,8 @@
 "title": "Gestion de documents | API de traitement de documents Python Aspose.Words"
 "url": "/fr/python-net/"
 "weight": 12
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

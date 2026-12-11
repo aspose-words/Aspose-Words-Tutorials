@@ -4,6 +4,8 @@
 "title": "Aspose.Words Java를 활용한 테이블 셀 병합 마스터하기&#58; 수직 및 수평 기법"
 "url": "/ko/java/tables-lists/aspose-words-java-cell-merging-tables/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

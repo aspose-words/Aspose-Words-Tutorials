@@ -5,6 +5,8 @@
 "title": "Uso de opciones y configuraciones de documento en Aspose.Words para Java"
 "url": "/es/java/document-manipulation/using-document-options-and-settings/"
 "weight": 31
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

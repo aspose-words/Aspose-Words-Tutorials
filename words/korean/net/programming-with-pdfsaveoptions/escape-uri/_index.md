@@ -5,6 +5,8 @@
 "title": "PDF 문서에서 URI 이스케이프"
 "url": "/ko/net/programming-with-pdfsaveoptions/escape-uri/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

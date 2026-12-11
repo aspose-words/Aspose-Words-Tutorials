@@ -5,6 +5,8 @@
 "title": "글꼴 대체 활성화 비활성화"
 "url": "/ko/net/working-with-fonts/enable-disable-font-substitution/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

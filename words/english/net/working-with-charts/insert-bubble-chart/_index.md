@@ -5,6 +5,8 @@ limit:
 description: Learn how to insert a Bubble chart into a Word document using Aspose.Words for .NET. Step-by-step instructions and code example included.
 keywords: [Aspose.Words for .NET, insert Bubble chart, Word document, .NET Bubble chart example, create Bubble chart Word]
 url: /net/working-with-charts/insert-bubble-chart/
+date: 2025-01-31
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

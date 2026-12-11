@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to configure a link to content in a Word document using Aspose.Words for .NET with our detailed, step-by-step tutorial.
 weight: 10
 url: /net/programming-with-document-properties/configuring-link-to-content/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

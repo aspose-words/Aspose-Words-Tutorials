@@ -5,6 +5,8 @@ second_title: API de gestion de documents Python Aspose.Words
 description: Améliorez l'impact de vos documents avec des images multimédias enrichies à l'aide d'Aspose.Words pour Python. Apprenez à insérer, styliser et optimiser des images étape par étape.
 weight: 11
 url: /fr/python-net/data-visualization-and-formatting/document-images/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -4,6 +4,8 @@
 "title": "Aspose.Words Java-licentie-instellingen - Bestands- en streammethoden"
 "url": "/nl/java/getting-started/aspose-words-java-license-setup-guide/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

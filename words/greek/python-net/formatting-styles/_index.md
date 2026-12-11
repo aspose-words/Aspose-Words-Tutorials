@@ -3,6 +3,8 @@
 "title": "Master Aspose.Words Μορφοποίηση & Στυλ με Python-net Tutorials"
 "url": "/el/python-net/formatting-styles/"
 "weight": 4
+date: 2025-04-30
+lastmod: 2026-10-20
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

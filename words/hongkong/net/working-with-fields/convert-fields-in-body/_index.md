@@ -5,6 +5,8 @@
 "title": "轉換正文中的字段"
 "url": "/zh-hant/net/working-with-fields/convert-fields-in-body/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

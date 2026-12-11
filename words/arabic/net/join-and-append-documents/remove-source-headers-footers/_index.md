@@ -5,6 +5,8 @@
 "title": "إزالة رؤوس وتذييلات المصدر"
 "url": "/ar/net/join-and-append-documents/remove-source-headers-footers/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

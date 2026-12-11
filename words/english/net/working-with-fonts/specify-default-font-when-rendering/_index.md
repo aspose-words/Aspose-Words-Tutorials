@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to specify a default font when rendering Word documents using Aspose.Words for .NET. Ensure consistent document appearance across platforms.
 weight: 10
 url: /net/working-with-fonts/specify-default-font-when-rendering/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

@@ -5,6 +5,8 @@
 "title": "結構化文檔標籤範圍開始 XML 映射"
 "url": "/zh-hant/net/programming-with-sdt/structured-document-tag-range-start-xml-mapping/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

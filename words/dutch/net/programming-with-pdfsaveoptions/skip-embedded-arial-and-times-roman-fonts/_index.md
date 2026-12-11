@@ -5,6 +5,8 @@
 "title": "Optimaliseer de PDF-grootte met Skip Embedded Arial- en Times Roman-lettertypen"
 "url": "/nl/net/programming-with-pdfsaveoptions/skip-embedded-arial-and-times-roman-fonts/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

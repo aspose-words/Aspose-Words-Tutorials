@@ -5,6 +5,8 @@ second_title: Aspose.Words Python Document Management API
 description: Divide and conquer your documents with precision using Aspose.Words for Python. Learn how to leverage Content Builder for efficient content extraction and organization.
 weight: 11
 url: /python-net/document-splitting-and-formatting/divide-documents-content-builder/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

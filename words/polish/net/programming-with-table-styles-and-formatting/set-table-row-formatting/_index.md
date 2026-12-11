@@ -5,6 +5,8 @@
 "title": "Ustaw formatowanie wierszy tabeli"
 "url": "/pl/net/programming-with-table-styles-and-formatting/set-table-row-formatting/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

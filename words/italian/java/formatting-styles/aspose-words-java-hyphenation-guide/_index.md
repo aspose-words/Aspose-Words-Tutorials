@@ -4,6 +4,8 @@
 "title": "Padroneggia la sillabazione con Aspose.Words per Java&#58; la tua guida definitiva alla formattazione dei documenti"
 "url": "/it/java/formatting-styles/aspose-words-java-hyphenation-guide/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

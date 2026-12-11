@@ -5,6 +5,8 @@ limit:
 description: 了解如何使用 Aspose.Words for .NET 以程式方式在新建的 Word 文件中加入核取方塊表單欄位，並儲存檔案。
 keywords: [Aspose.Words for .NET, insert check box, check box form field, .NET DocumentBuilder, Word document automation, add form field programmatically]
 url: /net/add-content-using-documentbuilder/insert-check-box/
+date: 2026-09-22
+lastmod: 2026-09-22
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

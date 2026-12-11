@@ -5,6 +5,8 @@
 "title": "Kết xuất hình dạng trong Aspose.Words cho Java"
 "url": "/vi/java/rendering-documents/rendering-shapes/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

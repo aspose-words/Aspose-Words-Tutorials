@@ -5,6 +5,8 @@
 "title": "वर्ड दस्तावेज़ में विकल्पों की तुलना करें"
 "url": "/hi/net/compare-documents/compare-options/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

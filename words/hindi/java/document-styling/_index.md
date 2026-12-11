@@ -5,6 +5,8 @@
 "title": "दस्तावेज़ स्टाइलिंग"
 "url": "/hi/java/document-styling/"
 "weight": 12
+date: 2025-03-10
+lastmod: 2026-10-22
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

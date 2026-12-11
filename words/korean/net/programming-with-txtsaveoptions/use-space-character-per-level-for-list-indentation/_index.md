@@ -5,6 +5,8 @@
 "title": "목록 들여쓰기에 레벨당 공백 문자 사용"
 "url": "/ko/net/programming-with-txtsaveoptions/use-space-character-per-level-for-list-indentation/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

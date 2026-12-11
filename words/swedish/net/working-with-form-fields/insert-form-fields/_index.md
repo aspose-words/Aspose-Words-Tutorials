@@ -3,6 +3,8 @@
 "title": "Infoga kombinationsruteformulärfält i Word-dokument"
 "url": "/sv/net/working-with-form-fields/insert-form-fields/"
 "weight": 7700
+date: 2025-02-26
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@
 "title": "文档选项和设置"
 "url": "/zh/python-net/document-options-and-settings/"
 "weight": 14
+date: 2025-03-10
+lastmod: 2026-11-16
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

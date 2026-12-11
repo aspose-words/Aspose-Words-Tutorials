@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to replace strings in Word documents using Aspose.Words for .NET with this step-by-step guide. Perfect for developers looking to automate document editing.
 weight: 10
 url: /net/find-and-replace-text/replace-with-string/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

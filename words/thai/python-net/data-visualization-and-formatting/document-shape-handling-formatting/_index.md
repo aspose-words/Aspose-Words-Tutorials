@@ -5,6 +5,8 @@ second_title: API การจัดการเอกสาร Aspose.Words Pyt
 description: สร้างเค้าโครงเอกสารที่สวยงามโดยใช้ Aspose.Words สำหรับ Python เรียนรู้วิธีการเพิ่มรูปร่าง ปรับแต่งสไตล์ แทรกภาพ จัดการการไหลของข้อความ และเพิ่มความน่าสนใจ
 weight: 13
 url: /th/python-net/data-visualization-and-formatting/document-shape-handling-formatting/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

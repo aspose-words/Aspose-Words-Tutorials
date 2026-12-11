@@ -5,6 +5,8 @@
 "title": "Använd tillfällig mapp i Word-dokument"
 "url": "/sv/net/programming-with-loadoptions/use-temp-folder/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

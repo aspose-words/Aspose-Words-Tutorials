@@ -5,6 +5,8 @@
 "title": "行格式禁用跨页"
 "url": "/zh/net/programming-with-tables/row-format-disable-break-across-pages/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

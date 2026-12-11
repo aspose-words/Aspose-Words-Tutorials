@@ -5,6 +5,8 @@
 "title": "Εξαγωγή και Χειρισμός Περιεχομένου"
 "url": "/el/python-net/content-extraction-and-manipulation/"
 "weight": 11
+date: 2025-03-10
+lastmod: 2026-10-19
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

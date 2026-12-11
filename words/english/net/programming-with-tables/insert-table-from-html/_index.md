@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to insert a table from HTML into a Word document using Aspose.Words for .NET. Follow our detailed, guide for seamless document integration.
 weight: 10
 url: /net/programming-with-tables/insert-table-from-html/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to remove page breaks in a Word document using Aspose.Words for .NET with our step-by-step guide. Enhance your document manipulation skills. 
 weight: 10
 url: /net/remove-content/remove-page-breaks/
+date: 2025-03-10
+lastmod: 2026-11-27
 ---
 
 

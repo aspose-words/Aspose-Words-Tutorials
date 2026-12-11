@@ -5,6 +5,8 @@
 "title": "TIFF 二值化的曝光閾值控制"
 "url": "/zh-hant/net/programming-with-imagesaveoptions/expose-threshold-control-for-tiff-binarization/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

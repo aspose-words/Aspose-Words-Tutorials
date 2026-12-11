@@ -5,6 +5,8 @@ second_title: Aspose.Words Java Document Processing API
 description: Enhance document security with Aspose.Words for Java! Implement protection, encryption, and digital signatures for robust data safeguarding. 
 weight: 17
 url: /java/document-security/
+date: 2025-03-10
+lastmod: 2026-10-22
 ---
 
 

@@ -3,6 +3,8 @@
 "title": "Ajouter un filigrane de texte dans un document Word avec Aspose.Words pour .NET"
 "url": "/fr/net/working-with-watermark/add-text-watermark/"
 "weight": 7700
+date: 2025-02-26
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

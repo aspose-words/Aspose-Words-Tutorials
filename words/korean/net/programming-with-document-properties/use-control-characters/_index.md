@@ -5,6 +5,8 @@
 "title": "제어 문자 사용"
 "url": "/ko/net/programming-with-document-properties/use-control-characters/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

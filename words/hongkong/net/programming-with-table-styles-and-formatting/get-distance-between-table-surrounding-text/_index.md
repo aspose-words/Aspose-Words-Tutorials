@@ -5,6 +5,8 @@
 "title": "取得表格周圍文字之間的距離"
 "url": "/zh-hant/net/programming-with-table-styles-and-formatting/get-distance-between-table-surrounding-text/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

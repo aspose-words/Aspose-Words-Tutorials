@@ -5,6 +5,8 @@ second_title: Aspose.Words 파이썬 문서 관리 API
 description: Aspose.Words for Python을 사용하여 시각적으로 멋진 문서 레이아웃을 만드세요. 모양을 추가하고, 스타일을 사용자 지정하고, 이미지를 삽입하고, 텍스트 흐름을 관리하고, 매력을 높이는 방법을 알아보세요.
 weight: 13
 url: /ko/python-net/data-visualization-and-formatting/document-shape-handling-formatting/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -4,6 +4,8 @@
 "title": "เรียนรู้ Aspose.Words ใน Python ได้อย่างมีประสิทธิภาพด้วยการแทรก ลบ และจัดการบุ๊กมาร์กและคอลัมน์ตาราง"
 "url": "/th/python-net/tables-lists/master-aspose-words-python-bookmarks-table-columns/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

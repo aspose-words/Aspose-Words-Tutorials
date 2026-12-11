@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Effortlessly update content within Word docs using bookmarks & Aspose.Words .NET.  This guide unlocks the power to automate reports, personalize templates & more.
 weight: 10
 url: /net/programming-with-bookmarks/update-bookmark-data/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

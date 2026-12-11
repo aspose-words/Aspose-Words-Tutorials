@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to protect Word documents, allowing only form fields to be edited using Aspose.Words for .NET. Follow our guide to ensure your documents are secure and easily editable.
 weight: 10
 url: /net/document-protection/allow-only-form-fields-protect/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

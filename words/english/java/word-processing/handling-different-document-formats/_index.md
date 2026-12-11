@@ -5,6 +5,8 @@ second_title: Aspose.Words Java Document Processing API
 description: Unlock the power of Aspose.Words for Java in handling diverse document formats. Learn text editing, conversions, and more with practical examples.
 weight: 10
 url: /java/word-processing/handling-different-document-formats/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

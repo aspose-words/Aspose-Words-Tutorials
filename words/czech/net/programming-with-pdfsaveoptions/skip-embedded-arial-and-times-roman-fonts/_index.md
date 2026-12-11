@@ -5,6 +5,8 @@
 "title": "Optimalizujte velikost PDF pomocí funkce Přeskočit vložená písma Arial a Times Roman"
 "url": "/cs/net/programming-with-pdfsaveoptions/skip-embedded-arial-and-times-roman-fonts/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

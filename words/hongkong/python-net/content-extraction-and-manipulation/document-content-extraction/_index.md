@@ -5,6 +5,8 @@
 "title": "Word文件中高效率內容擷取"
 "url": "/zh-hant/python-net/content-extraction-and-manipulation/document-content-extraction/"
 "weight": 11
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

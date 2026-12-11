@@ -5,6 +5,8 @@ second_title: Aspose.Words Java Document Processing API
 description: Unlock the Power of Aspose.Words for Java. Master Document Options and Settings for Seamless Document Management. Optimize, Customize, and More.
 weight: 31
 url: /java/document-manipulation/using-document-options-and-settings/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

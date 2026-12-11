@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to set vertical anchor positions for textboxes in Word documents using Aspose.Words for .NET. Easy step-by-step guide included.
 weight: 10
 url: /net/programming-with-shapes/vertical-anchor/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

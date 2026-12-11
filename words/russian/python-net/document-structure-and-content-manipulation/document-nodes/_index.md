@@ -5,6 +5,8 @@ second_title: API управления документами Python Aspose.Word
 description: Научитесь работать с документами Word с помощью Aspose.Words для Python. Это пошаговое руководство охватывает загрузку, форматирование, таблицы, изображения и многое другое. Повысьте свои навыки обработки документов сегодня!
 weight: 20
 url: /ru/python-net/document-structure-and-content-manipulation/document-nodes/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

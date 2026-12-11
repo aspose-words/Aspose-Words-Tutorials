@@ -5,6 +5,8 @@
 "title": "Utilice la fuente de advertencia"
 "url": "/es/net/working-with-markdown/use-warning-source/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

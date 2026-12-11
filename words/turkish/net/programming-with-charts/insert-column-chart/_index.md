@@ -5,6 +5,8 @@
 "title": "Word Belgesine Sütun Grafiği Ekle"
 "url": "/tr/net/programming-with-charts/insert-column-chart/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

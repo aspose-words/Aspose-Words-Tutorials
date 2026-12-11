@@ -3,6 +3,8 @@
 "title": "在 Aspose.Words for .NET 中使用表單字段"
 "url": "/zh-hant/net/working-with-form-fields/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2026-11-27
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

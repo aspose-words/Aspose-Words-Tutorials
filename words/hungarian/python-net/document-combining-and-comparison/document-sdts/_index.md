@@ -5,6 +5,8 @@ second_title: Aspose.Words Python Document Management API
 description: Fedezze fel a strukturált dokumentumcímkék (SDT) erejét a tartalom rendszerezéséhez. Tanulja meg az Aspose.Words for Python használatát SDT-k megvalósítására.
 weight: 13
 url: /hu/python-net/document-combining-and-comparison/document-sdts/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

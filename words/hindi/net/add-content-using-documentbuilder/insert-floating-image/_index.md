@@ -5,6 +5,8 @@
 "title": "वर्ड डॉक्यूमेंट में फ्लोटिंग इमेज डालें"
 "url": "/hi/net/add-content-using-documentbuilder/insert-floating-image/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

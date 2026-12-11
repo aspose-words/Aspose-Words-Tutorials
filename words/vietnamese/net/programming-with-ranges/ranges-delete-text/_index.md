@@ -5,6 +5,8 @@
 "title": "Xóa Phạm Vi Văn Bản Trong Tài Liệu Word"
 "url": "/vi/net/programming-with-ranges/ranges-delete-text/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

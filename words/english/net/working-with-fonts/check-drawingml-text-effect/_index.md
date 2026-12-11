@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to check DrawingML text effects in Word documents using Aspose.Words for .NET with our detailed, step-by-step guide. Enhance your documents with ease.
 weight: 10
 url: /net/working-with-fonts/check-drawingml-text-effect/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

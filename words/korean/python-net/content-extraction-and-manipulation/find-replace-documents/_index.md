@@ -5,6 +5,8 @@
 "title": "Word 문서의 고급 찾기 및 바꾸기 기술"
 "url": "/ko/python-net/content-extraction-and-manipulation/find-replace-documents/"
 "weight": 12
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

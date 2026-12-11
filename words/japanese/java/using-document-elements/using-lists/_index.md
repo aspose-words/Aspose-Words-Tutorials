@@ -5,6 +5,8 @@
 "title": "Aspose.Words for Java でリストを使用する"
 "url": "/ja/java/using-document-elements/using-lists/"
 "weight": 18
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@ second_title: Aspose.Words Java Document Processing API
 description: Unlock the Power of Aspose.Words for Java. Learn XML Data Handling, Mail Merge, and Mustache Syntax with Step-by-Step Tutorials.
 weight: 12
 url: /java/document-manipulation/using-xml-data/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

@@ -5,6 +5,8 @@
 "title": "Documentconversie"
 "url": "/nl/python-net/document-conversion/"
 "weight": 13
+date: 2025-03-10
+lastmod: 2026-12-07
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

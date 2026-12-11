@@ -3,6 +3,8 @@
 "title": "使用 Aspose.Words for .NET 建立單字散佈圖"
 "url": "/zh-hant/net/working-with-charts/insert-scatter-chart/"
 "weight": 7700
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

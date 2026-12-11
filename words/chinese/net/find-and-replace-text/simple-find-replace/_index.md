@@ -5,6 +5,8 @@
 "title": "在 Word 中简单查找和替换文本"
 "url": "/zh/net/find-and-replace-text/simple-find-replace/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

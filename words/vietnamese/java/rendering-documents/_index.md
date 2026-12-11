@@ -5,6 +5,8 @@
 "title": "Kết xuất tài liệu bằng Aspose.Words Java"
 "url": "/vi/java/rendering-documents/"
 "weight": 26
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

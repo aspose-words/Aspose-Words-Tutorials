@@ -4,6 +4,8 @@
 "title": "如何在 Python 和 .NET 中顯示 Aspose.Words 版本&#58;逐步指南"
 "url": "/zh-hant/python-net/document-properties-metadata/display-aspose-words-version-python-net/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

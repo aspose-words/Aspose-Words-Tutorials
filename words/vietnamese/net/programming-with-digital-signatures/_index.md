@@ -5,6 +5,8 @@
 "title": "Xử lý văn bản bằng chữ ký số"
 "url": "/vi/net/programming-with-digital-signatures/"
 "weight": 1440
+date: 2025-03-10
+lastmod: 2026-11-21
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

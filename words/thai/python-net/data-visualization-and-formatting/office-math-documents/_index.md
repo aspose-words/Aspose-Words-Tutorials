@@ -5,6 +5,8 @@ second_title: API การจัดการเอกสาร Aspose.Words Pyt
 description: เรียนรู้วิธีใช้ประโยชน์จาก Office Math สำหรับนิพจน์ทางคณิตศาสตร์ขั้นสูงโดยใช้ Aspose.Words สำหรับ Python สร้าง จัดรูปแบบ และแทรกสมการทีละขั้นตอน
 weight: 12
 url: /th/python-net/data-visualization-and-formatting/office-math-documents/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

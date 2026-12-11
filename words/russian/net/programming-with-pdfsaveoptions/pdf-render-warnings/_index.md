@@ -5,6 +5,8 @@
 "title": "Предупреждения о визуализации PDF-файлов"
 "url": "/ru/net/programming-with-pdfsaveoptions/pdf-render-warnings/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

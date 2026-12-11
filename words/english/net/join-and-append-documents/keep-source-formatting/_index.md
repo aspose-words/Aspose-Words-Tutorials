@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to merge Word documents while preserving formatting using Aspose.Words for .NET. Ideal for developers looking to automate document assembly tasks.
 weight: 10
 url: /net/join-and-append-documents/keep-source-formatting/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

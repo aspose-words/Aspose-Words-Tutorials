@@ -3,6 +3,8 @@
 "title": "Crie formatação de fonte no Word usando Aspose.Words para .NET"
 "url": "/pt/net/font-styling/font-formatting/"
 "weight": 7700
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

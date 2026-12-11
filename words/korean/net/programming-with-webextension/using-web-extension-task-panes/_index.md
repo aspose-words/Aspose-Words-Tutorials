@@ -5,6 +5,8 @@
 "title": "웹 확장 작업창 사용"
 "url": "/ko/net/programming-with-webextension/using-web-extension-task-panes/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

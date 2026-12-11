@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to convert Word documents to PDF, HTML, RTF, EPUB, and many other formats using the Aspose.Words for .NET API. This guide provides clear examples, code snippets, and step‑by‑step instructions to automate document conversions efficiently in your .NET applications.
 weight: 1600
 url: /net/basic-conversions/
+date: 2025-03-10
+lastmod: 2026-11-21
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

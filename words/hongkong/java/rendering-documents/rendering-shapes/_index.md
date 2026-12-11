@@ -5,6 +5,8 @@
 "title": "在 Aspose.Words for Java 中渲染形狀"
 "url": "/zh-hant/java/rendering-documents/rendering-shapes/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

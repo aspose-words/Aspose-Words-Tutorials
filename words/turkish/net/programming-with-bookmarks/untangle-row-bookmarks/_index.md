@@ -5,6 +5,8 @@ second_title: Aspose.Words Belge İşleme API'si
 description: Aspose.Words for .NET'i kullanarak Word belgelerinizdeki karışık satır yer işaretlerini kolaylıkla çözün. Bu kılavuz, daha temiz ve daha güvenli yer imi yönetimi süreci boyunca size yol gösterir.
 weight: 10
 url: /tr/net/programming-with-bookmarks/untangle-row-bookmarks/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

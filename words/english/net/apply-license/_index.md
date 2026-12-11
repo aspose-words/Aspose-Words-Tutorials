@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Get step-by-step instructions for applying an Aspose.Words license in your .NET projects. Follow the steps to enable full functionality of the Aspose.Words library.
 weight: 10
 url: /net/apply-license/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

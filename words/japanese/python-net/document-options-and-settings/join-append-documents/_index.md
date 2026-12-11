@@ -5,6 +5,8 @@
 "title": "ドキュメントの結合と追加に関する高度なテクニック"
 "url": "/ja/python-net/document-options-and-settings/join-append-documents/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

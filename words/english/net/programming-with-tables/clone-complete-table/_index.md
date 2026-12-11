@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to clone complete tables in Word documents using Aspose.Words for .NET with this detailed, step-by-step tutorial.
 weight: 10
 url: /net/programming-with-tables/clone-complete-table/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

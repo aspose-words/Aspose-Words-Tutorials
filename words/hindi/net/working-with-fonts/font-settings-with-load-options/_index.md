@@ -5,6 +5,8 @@
 "title": "लोड विकल्पों के साथ फ़ॉन्ट सेटिंग"
 "url": "/hi/net/working-with-fonts/font-settings-with-load-options/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

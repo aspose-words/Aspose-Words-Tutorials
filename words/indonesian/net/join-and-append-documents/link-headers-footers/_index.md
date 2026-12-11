@@ -5,6 +5,8 @@
 "title": "Tautan Header dan Footer"
 "url": "/id/net/join-and-append-documents/link-headers-footers/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

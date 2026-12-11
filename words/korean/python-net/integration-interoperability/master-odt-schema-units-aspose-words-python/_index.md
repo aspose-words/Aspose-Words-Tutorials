@@ -4,6 +4,8 @@
 "title": "Python에서 Aspose.Words를 사용하여 ODT 스키마 및 단위 마스터하기"
 "url": "/ko/python-net/integration-interoperability/master-odt-schema-units-aspose-words-python/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

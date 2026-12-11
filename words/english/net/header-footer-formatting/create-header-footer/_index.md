@@ -5,6 +5,8 @@ limit:
 description: Learn how to create a Word document with a primary header and footer using Aspose.Words for .NET. Step-by-step guide with code and explanations.
 keywords: [Aspose.Words for .NET, create Word document, add header in Word, add footer in Word, Word document header and footer, .NET Word processing, Aspose.Words examples]
 url: /net/header-footer-formatting/create-header-footer/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

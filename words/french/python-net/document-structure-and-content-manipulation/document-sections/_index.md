@@ -5,6 +5,8 @@
 "title": "Gestion des sections et de la mise en page des documents"
 "url": "/fr/python-net/document-structure-and-content-manipulation/document-sections/"
 "weight": 24
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@
 "title": "Python 문서 변환 - 완전 가이드"
 "url": "/ko/python-net/document-conversion/python-document-conversion/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

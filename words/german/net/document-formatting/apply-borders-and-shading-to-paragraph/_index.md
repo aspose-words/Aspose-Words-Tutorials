@@ -5,6 +5,8 @@
 "title": "Wenden Sie Rahmen und Schattierungen auf Absätze im Word-Dokument an"
 "url": "/de/net/document-formatting/apply-borders-and-shading-to-paragraph/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

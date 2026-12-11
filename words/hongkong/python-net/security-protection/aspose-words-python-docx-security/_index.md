@@ -4,6 +4,8 @@
 "title": "釋放文件自動化的力量&#58;使用 Python 中的 Aspose.Words 建立安全且相容的 DOCX 文件"
 "url": "/zh-hant/python-net/security-protection/aspose-words-python-docx-security/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

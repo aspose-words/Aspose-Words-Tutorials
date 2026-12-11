@@ -5,6 +5,8 @@
 "title": "PDF 文件中的轉義 URI"
 "url": "/zh-hant/net/programming-with-pdfsaveoptions/escape-uri/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

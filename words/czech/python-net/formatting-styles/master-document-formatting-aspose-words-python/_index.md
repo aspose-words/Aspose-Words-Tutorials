@@ -4,6 +4,8 @@
 "title": "Zvládnutí formátování dokumentů s Aspose.Words pro Python – Zlepšení čitelnosti XML a efektivity paměti"
 "url": "/cs/python-net/formatting-styles/master-document-formatting-aspose-words-python/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

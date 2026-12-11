@@ -4,6 +4,8 @@
 "title": "Documentpagina's als miniaturen weergeven met Aspose.Words voor Java"
 "url": "/nl/java/images-shapes/render-word-pages-thumbnails-aspose-java/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

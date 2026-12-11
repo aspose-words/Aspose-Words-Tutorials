@@ -5,6 +5,8 @@ second_title: Aspose.Words API zarządzania dokumentami Python
 description: Dowiedz się, jak tworzyć dynamiczne wykresy dokumentów za pomocą Aspose.Words dla Pythona. Ulepsz wizualizację danych w swoich dokumentach za pomocą interaktywnych wykresów.
 weight: 10
 url: /pl/python-net/data-visualization-and-formatting/visualize-data-document-charts/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

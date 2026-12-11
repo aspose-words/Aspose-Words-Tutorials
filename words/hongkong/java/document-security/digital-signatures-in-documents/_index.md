@@ -5,6 +5,8 @@
 "title": "文件中的數位簽名"
 "url": "/zh-hant/java/document-security/digital-signatures-in-documents/"
 "weight": 13
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

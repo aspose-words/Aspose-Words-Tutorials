@@ -5,6 +5,8 @@
 "title": "문단 노드 만들기 및 추가"
 "url": "/ko/net/working-with-node/create-and-add-paragraph-node/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

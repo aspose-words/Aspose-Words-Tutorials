@@ -4,6 +4,8 @@
 "title": "Otomatiskan Penandatanganan Dokumen di Java dengan Aspose.Words&#58; Panduan Lengkap"
 "url": "/id/java/mail-merge-reporting/aspose-words-java-document-signing-tutorial/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@
 "title": "设置字体文件夹多个文件夹"
 "url": "/zh/net/working-with-fonts/set-fonts-folders-multiple-folders/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

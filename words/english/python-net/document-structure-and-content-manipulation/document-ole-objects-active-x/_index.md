@@ -5,6 +5,8 @@ second_title: Aspose.Words Python Document Management API
 description: Learn how to embed OLE objects and ActiveX controls in Word documents using Aspose.Words for Python. Create interactive and dynamic documents seamlessly.
 weight: 21
 url: /python-net/document-structure-and-content-manipulation/document-ole-objects-active-x/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

@@ -5,6 +5,8 @@
 "title": "替換表格中的文字"
 "url": "/zh-hant/net/find-and-replace-text/replace-text-in-table/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

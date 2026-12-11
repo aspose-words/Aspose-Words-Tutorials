@@ -5,6 +5,8 @@
 "title": "Menggunakan Kolom Formulir di Aspose.Words untuk Java"
 "url": "/id/java/using-document-elements/using-form-fields/"
 "weight": 14
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

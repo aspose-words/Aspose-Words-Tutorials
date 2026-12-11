@@ -4,6 +4,8 @@
 "title": "Python용 Aspose.Words를 사용하여 텍스트에서 목록 감지를 구현하는 방법 가이드"
 "url": "/ko/python-net/tables-lists/aspose-words-python-list-detection-guide/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

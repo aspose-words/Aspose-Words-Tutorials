@@ -4,6 +4,8 @@
 "title": "Aspose.Words Java&#58; 향상된 문서 프레젠테이션을 위한 사용자 정의 확대/축소 및 보기 옵션 가이드"
 "url": "/ko/java/headers-footers-page-setup/aspose-words-java-custom-zoom-options/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

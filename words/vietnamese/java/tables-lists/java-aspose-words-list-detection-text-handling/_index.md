@@ -4,6 +4,8 @@
 "title": "Phát hiện danh sách chính và xử lý văn bản trong Java với Aspose.Words&#58; Hướng dẫn đầy đủ"
 "url": "/vi/java/tables-lists/java-aspose-words-list-detection-text-handling/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

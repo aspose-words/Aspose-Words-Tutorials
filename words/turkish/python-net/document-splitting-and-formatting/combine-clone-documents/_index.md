@@ -5,6 +5,8 @@
 "title": "Karmaşık İş Akışları için Belgeleri Birleştirme ve Kopyalama"
 "url": "/tr/python-net/document-splitting-and-formatting/combine-clone-documents/"
 "weight": 12
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

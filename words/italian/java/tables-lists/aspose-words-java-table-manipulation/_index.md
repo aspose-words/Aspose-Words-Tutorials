@@ -4,6 +4,8 @@
 "title": "Manipolazione delle tabelle master nei documenti Word utilizzando Aspose.Words per Java&#58; una guida completa"
 "url": "/it/java/tables-lists/aspose-words-java-table-manipulation/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

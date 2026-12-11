@@ -3,6 +3,8 @@
 "title": "Insertar imagen en línea en un documento de Word usando Aspose.Words"
 "url": "/es/net/add-content-using-document-builder/insert-inline-image/"
 "weight": 7700
+date: 2025-02-26
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -3,6 +3,8 @@
 "title": "Aspose.Words を使用して Word の表にタイトルと説明を追加する"
 "url": "/ja/net/working-with-table-styles-and-formatting/table-tittle-and-description/"
 "weight": 7700
+date: 2025-02-26
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

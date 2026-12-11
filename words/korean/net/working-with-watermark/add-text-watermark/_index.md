@@ -3,6 +3,8 @@
 "title": "Aspose.Words for .NET을 사용하여 Word 문서에 텍스트 워터마크 추가"
 "url": "/ko/net/working-with-watermark/add-text-watermark/"
 "weight": 7700
+date: 2025-02-28
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

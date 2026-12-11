@@ -5,6 +5,8 @@
 "title": "更新 PDF 文件中的最後列印屬性"
 "url": "/zh-hant/net/programming-with-pdfsaveoptions/update-last-printed-property/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

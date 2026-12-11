@@ -5,6 +5,8 @@
 "title": "إدراج حقل نموذج إدخال النص في مستند Word"
 "url": "/ar/net/add-content-using-documentbuilder/insert-text-input-form-field/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

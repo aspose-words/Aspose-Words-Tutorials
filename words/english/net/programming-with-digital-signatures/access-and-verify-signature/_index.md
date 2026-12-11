@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Access and verify digital signatures in Word documents using Aspose.Words for .NET with this comprehensive step-by-step guide. Ensure document authenticity effortlessly.
 weight: 10
 url: /net/programming-with-digital-signatures/access-and-verify-signature/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

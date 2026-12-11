@@ -3,6 +3,8 @@
 "title": "Word Belgesine Alan Grafiği Ekleme | Aspose.Words for .NET"
 "url": "/tr/net/working-with-charts/insert-area-chart/"
 "weight": 7700
+date: 2025-02-26
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@
 "title": "텍스트 입력 양식 필드를 텍스트로 내보내기"
 "url": "/ko/net/programming-with-htmlsaveoptions/export-text-input-form-field-as-text/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -4,6 +4,8 @@
 "title": "Integreer digitale handtekeningen in Python met behulp van Aspose.Words&#58; een uitgebreide handleiding"
 "url": "/nl/python-net/security-protection/integrate-digital-signatures-aspose-words-python/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

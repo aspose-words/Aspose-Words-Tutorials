@@ -3,6 +3,8 @@
 "title": "Trabalhando com marca d'água no Aspose.Words para .NET"
 "url": "/pt/net/working-with-watermark/"
 "weight": 10
+date: 2025-02-26
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

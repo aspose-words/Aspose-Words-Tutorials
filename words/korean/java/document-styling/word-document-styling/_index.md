@@ -5,6 +5,8 @@
 "title": "Word 문서 스타일링"
 "url": "/ko/java/document-styling/word-document-styling/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

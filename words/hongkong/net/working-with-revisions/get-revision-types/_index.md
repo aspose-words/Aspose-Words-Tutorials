@@ -5,6 +5,8 @@
 "title": "取得單字的修訂類型"
 "url": "/zh-hant/net/working-with-revisions/get-revision-types/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

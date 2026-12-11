@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to use Aspose.Words for .NET to summarize documents with AI. Easy steps for enhancing document management.
 weight: 10
 url: /net/ai-powered-document-processing/working-with-ai-model/
+date: 2025-03-10
+lastmod: 2026-11-19
 ---
 
 

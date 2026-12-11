@@ -3,6 +3,8 @@
 "title": "Aspose.Words Kullanarak Word Belgelerinde İçerik Ekleme ve Öne Ekleme"
 "url": "/tr/net/document-sections/append-section-content/"
 "weight": 7700
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

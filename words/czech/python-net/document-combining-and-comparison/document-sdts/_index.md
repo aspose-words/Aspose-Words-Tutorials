@@ -5,6 +5,8 @@ second_title: Aspose.Words Python Document Management API
 description: Odemkněte sílu strukturovaných značek dokumentu (SDT) pro organizaci obsahu. Naučte se používat Aspose.Words pro Python k implementaci SDT.
 weight: 13
 url: /cs/python-net/document-combining-and-comparison/document-sdts/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

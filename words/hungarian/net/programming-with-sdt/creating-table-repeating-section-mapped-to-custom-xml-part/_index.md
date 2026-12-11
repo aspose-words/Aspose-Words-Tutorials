@@ -5,6 +5,8 @@
 "title": "Egyéni XML-alkatrészhez rendelt ismétlődő szakasz táblázat létrehozása"
 "url": "/hu/net/programming-with-sdt/creating-table-repeating-section-mapped-to-custom-xml-part/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

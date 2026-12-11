@@ -3,6 +3,8 @@
 "title": "إضافة قسم جديد إلى مستند Word | Aspose.Words لـ .NET"
 "url": "/ar/net/document-sections/add-section/"
 "weight": 7700
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

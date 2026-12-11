@@ -5,6 +5,8 @@
 "title": "Előre mutató hivatkozás megszakítása Word dokumentumban"
 "url": "/hu/net/working-with-textboxes/break-a-link/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

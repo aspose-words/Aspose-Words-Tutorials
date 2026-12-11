@@ -5,6 +5,8 @@
 "title": "在 Aspose.Words for Java 中合并和附加文档"
 "url": "/zh/java/document-manipulation/joining-and-appending-documents/"
 "weight": 30
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

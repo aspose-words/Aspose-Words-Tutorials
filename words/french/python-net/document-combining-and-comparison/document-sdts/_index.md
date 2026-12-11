@@ -5,6 +5,8 @@ second_title: API de gestion de documents Python Aspose.Words
 description: Exploitez la puissance des balises de document structurées (SDT) pour organiser le contenu. Apprenez à utiliser Aspose.Words pour Python pour implémenter les balises de document structurées (SDT).
 weight: 13
 url: /fr/python-net/document-combining-and-comparison/document-sdts/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

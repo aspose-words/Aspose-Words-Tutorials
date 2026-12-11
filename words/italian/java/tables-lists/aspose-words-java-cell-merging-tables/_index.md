@@ -4,6 +4,8 @@
 "title": "Padroneggiare l'unione delle celle nelle tabelle con le tecniche verticali e orizzontali di Aspose.Words Java"
 "url": "/it/java/tables-lists/aspose-words-java-cell-merging-tables/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

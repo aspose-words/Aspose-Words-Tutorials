@@ -4,6 +4,8 @@
 "title": "Улучшите свои проекты Python&#58; освойте манипуляцию полями форм с помощью Aspose.Words для Python"
 "url": "/ru/python-net/mail-merge-reporting/aspose-words-python-form-fields-manipulation-guide/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

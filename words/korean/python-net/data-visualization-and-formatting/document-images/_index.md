@@ -5,6 +5,8 @@ second_title: Aspose.Words 파이썬 문서 관리 API
 description: Aspose.Words for Python을 사용하여 리치 미디어 이미지로 문서의 임팩트를 강화하세요. 이미지를 삽입하고, 스타일을 지정하고, 최적화하는 방법을 단계별로 알아보세요.
 weight: 11
 url: /ko/python-net/data-visualization-and-formatting/document-images/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

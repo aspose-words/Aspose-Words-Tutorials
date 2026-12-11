@@ -4,6 +4,8 @@
 "title": "使用 Aspose.Words 掌握 Python 中的制表位用于文档格式化"
 "url": "/zh/python-net/formatting-styles/master-tab-stops-python-aspose-words/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

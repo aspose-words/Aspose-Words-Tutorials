@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Explore Words Processing with PDF save options in Aspose.Words for .NET. Learn how to generate Word documents to PDF with advanced features through step-by-step tutorials and sample code.
 weight: 1680
 url: /net/programming-with-pdfsaveoptions/
+date: 2025-03-10
+lastmod: 2026-11-26
 ---
 
 

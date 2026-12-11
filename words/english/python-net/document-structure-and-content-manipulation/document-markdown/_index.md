@@ -5,6 +5,8 @@ second_title: Aspose.Words Python Document Management API
 description: Learn how to integrate Markdown formatting into Word documents using Aspose.Words for Python. Step-by-step guide with code examples for dynamic and visually appealing content creation. 
 weight: 19
 url: /python-net/document-structure-and-content-manipulation/document-markdown/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

@@ -5,6 +5,8 @@
 "title": "合併和附加文檔"
 "url": "/zh-hant/java/document-merging/joining-appending-documents/"
 "weight": 11
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@
 "title": "使用范围进行文字处理"
 "url": "/zh/net/programming-with-ranges/"
 "weight": 1390
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

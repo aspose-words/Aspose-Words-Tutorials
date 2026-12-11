@@ -5,6 +5,8 @@ second_title: API управления документами Python Aspose.Word
 description: Изучите, как эффективно использовать сноски и концевые сноски в документах Word с помощью Aspose.Words для Python. Научитесь добавлять, настраивать и управлять этими элементами программно.
 weight: 14
 url: /ru/python-net/document-structure-and-content-manipulation/document-footnotes-endnotes/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@
 "title": "معالجة المستندات المدعومة بالذكاء الاصطناعي باستخدام Aspose.Words"
 "url": "/ar/net/ai-powered-document-processing/"
 "weight": 1461
+date: 2025-03-10
+lastmod: 2026-12-03
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

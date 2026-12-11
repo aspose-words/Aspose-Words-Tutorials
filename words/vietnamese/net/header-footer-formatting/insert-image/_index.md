@@ -3,6 +3,8 @@
 "title": "Chèn hình ảnh vào tiêu đề tài liệu Word | Aspose.Words cho .NET"
 "url": "/vi/net/header-footer-formatting/insert-image/"
 "weight": 7700
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

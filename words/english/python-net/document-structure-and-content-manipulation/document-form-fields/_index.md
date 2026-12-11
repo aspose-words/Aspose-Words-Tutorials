@@ -5,6 +5,8 @@ second_title: Aspose.Words Python Document Management API
 description: Master the art of creating and managing form fields in Word documents with Aspose.Words for Python. Learn to capture data efficiently and enhance user engagement. 
 weight: 15
 url: /python-net/document-structure-and-content-manipulation/document-form-fields/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

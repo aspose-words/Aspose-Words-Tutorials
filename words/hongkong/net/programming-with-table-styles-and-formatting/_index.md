@@ -5,6 +5,8 @@
 "title": "使用表格樣式和格式進行文字處理"
 "url": "/zh-hant/net/programming-with-table-styles-and-formatting/"
 "weight": 1580
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

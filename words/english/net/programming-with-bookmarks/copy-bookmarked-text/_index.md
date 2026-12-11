@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Effortlessly copy bookmarked text between Word documents using Aspose.Words for .NET. Learn how with this step-by-step guide.
 weight: 10
 url: /net/programming-with-bookmarks/copy-bookmarked-text/
+date: 2025-03-10
+lastmod: 2026-11-21
 ---
 
 

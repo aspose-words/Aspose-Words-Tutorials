@@ -3,6 +3,8 @@
 "title": "使用 Aspose.Words 在 Word 中为表格添加标题和说明"
 "url": "/zh/net/working-with-table-styles-and-formatting/table-tittle-and-description/"
 "weight": 7700
+date: 2025-02-25
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

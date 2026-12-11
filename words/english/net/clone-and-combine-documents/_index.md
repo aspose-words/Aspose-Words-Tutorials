@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to clone and combine Word documents with Aspose.Words for .NET. Learn how to create copies of documents, merge multiple documents into one, manage sections, headers and footers.
 weight: 1470
 url: /net/clone-and-combine-documents/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

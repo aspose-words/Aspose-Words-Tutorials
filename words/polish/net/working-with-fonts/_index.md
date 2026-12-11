@@ -5,6 +5,8 @@
 "title": "Przetwarzanie tekstu za pomocą czfontek"
 "url": "/pl/net/working-with-fonts/"
 "weight": 420
+date: 2025-02-28
+lastmod: 2026-11-27
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

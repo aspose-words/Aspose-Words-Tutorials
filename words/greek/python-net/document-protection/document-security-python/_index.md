@@ -5,6 +5,8 @@ second_title: Aspose.API διαχείρισης εγγράφων Words Python
 description: Ασφαλίστε τα ευαίσθητα έγγραφά σας με το Aspose.Words for Python! Κρυπτογράφηση, προστασία και έλεγχος της πρόσβασης στα αρχεία Word σας μέσω προγραμματισμού.
 weight: 10
 url: /el/python-net/document-protection/document-security-python/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

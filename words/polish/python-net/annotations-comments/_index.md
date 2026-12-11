@@ -3,6 +3,8 @@
 "title": "Opracuj adnotacje i komentarze w Aspose.Words z Python-net"
 "url": "/pl/python-net/annotations-comments/"
 "weight": 11
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

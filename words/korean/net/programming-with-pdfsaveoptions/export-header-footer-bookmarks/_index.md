@@ -5,6 +5,8 @@
 "title": "Word 문서 머리글, 바닥글, 북마크를 PDF 문서로 내보내기"
 "url": "/ko/net/programming-with-pdfsaveoptions/export-header-footer-bookmarks/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

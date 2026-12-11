@@ -5,6 +5,8 @@
 "title": "Word 문서에서 구역 나누기 제거"
 "url": "/ko/net/remove-content/remove-section-breaks/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

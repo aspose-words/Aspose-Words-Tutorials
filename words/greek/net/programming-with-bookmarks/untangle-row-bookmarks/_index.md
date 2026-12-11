@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Ξεμπερδέψτε τους μπερδεμένους σελιδοδείκτες σειρών στα έγγραφά σας του Word με ευκολία χρησιμοποιώντας το Aspose.Words για .NET. Αυτός ο οδηγός σας καθοδηγεί στη διαδικασία για καθαρότερη και ασφαλέστερη διαχείριση σελιδοδεικτών.
 weight: 10
 url: /el/net/programming-with-bookmarks/untangle-row-bookmarks/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

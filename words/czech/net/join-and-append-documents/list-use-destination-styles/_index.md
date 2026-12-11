@@ -5,6 +5,8 @@
 "title": "Styly cíle pro použití v seznamu"
 "url": "/cs/net/join-and-append-documents/list-use-destination-styles/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@
 "title": "Μην αποθηκεύετε την κουκκίδα εικόνας"
 "url": "/el/net/programming-with-docsaveoptions/do-not-save-picture-bullet/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

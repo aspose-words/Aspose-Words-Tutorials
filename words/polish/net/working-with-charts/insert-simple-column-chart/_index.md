@@ -3,6 +3,8 @@
 "title": "Wstawianie prostego wykresu kolumnowego w programie Word przy użyciu Aspose.Words dla platformy .NET"
 "url": "/pl/net/working-with-charts/insert-simple-column-chart/"
 "weight": 7700
+date: 2025-02-28
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

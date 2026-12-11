@@ -5,6 +5,8 @@
 "title": "在窗口标题栏中显示文档标题"
 "url": "/zh/net/programming-with-pdfsaveoptions/display-doc-title-in-window-titlebar/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

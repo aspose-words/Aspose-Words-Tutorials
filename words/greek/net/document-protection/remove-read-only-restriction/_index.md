@@ -5,6 +5,8 @@
 "title": "Κατάργηση περιορισμού μόνο για ανάγνωση"
 "url": "/el/net/document-protection/remove-read-only-restriction/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

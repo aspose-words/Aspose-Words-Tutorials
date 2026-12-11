@@ -4,6 +4,8 @@
 "title": "Aspose.Words for Python 英寸、毫米和像素点转换综合指南"
 "url": "/zh/python-net/formatting-styles/master-point-conversion-aspose-words-python/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

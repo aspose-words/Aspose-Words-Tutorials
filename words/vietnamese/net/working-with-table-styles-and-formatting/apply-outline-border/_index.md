@@ -3,6 +3,8 @@
 "title": "Áp dụng Đường viền phác thảo cho Bảng trong Word bằng Aspose.Words"
 "url": "/vi/net/working-with-table-styles-and-formatting/apply-outline-border/"
 "weight": 7700
+date: 2025-02-28
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

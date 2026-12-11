@@ -5,6 +5,8 @@
 "title": "Ole パッケージを使用して Word に Ole オブジェクトを挿入する"
 "url": "/ja/net/working-with-oleobjects-and-activex/insert-ole-object-with-ole-package/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

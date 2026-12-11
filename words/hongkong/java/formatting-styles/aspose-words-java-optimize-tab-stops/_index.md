@@ -4,6 +4,8 @@
 "title": "使用 Aspose.Words for Java 掌握 Word 文件中的製表位"
 "url": "/zh-hant/java/formatting-styles/aspose-words-java-optimize-tab-stops/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

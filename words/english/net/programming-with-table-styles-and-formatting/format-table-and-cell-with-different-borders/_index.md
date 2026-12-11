@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to format tables and cells with different borders using Aspose.Words for .NET. Enhance your Word documents with customized table styles and cell shading.
 weight: 10
 url: /net/programming-with-table-styles-and-formatting/format-table-and-cell-with-different-borders/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

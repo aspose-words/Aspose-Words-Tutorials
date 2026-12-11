@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Securely set a Signature Provider ID in Word documents using Aspose.Words for .NET. Follow our detailed, 2000-word guide to digitally sign your documents.
 weight: 10
 url: /net/programming-with-digital-signatures/set-signature-provider-id/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

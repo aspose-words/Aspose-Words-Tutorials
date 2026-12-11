@@ -3,6 +3,8 @@
 "title": "Aspose.Words for .NET에서 문단에 테두리 및 음영 적용"
 "url": "/ko/net/document-styling/apply-border-and-shading/"
 "weight": 7700
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -4,6 +4,8 @@
 "title": "Handleiding voor het implementeren van lijstdetectie in tekst met behulp van Aspose.Words voor Python"
 "url": "/nl/python-net/tables-lists/aspose-words-python-list-detection-guide/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

@@ -5,6 +5,8 @@
 "title": "获取浮动表格位置"
 "url": "/zh/net/programming-with-tables/get-floating-table-position/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

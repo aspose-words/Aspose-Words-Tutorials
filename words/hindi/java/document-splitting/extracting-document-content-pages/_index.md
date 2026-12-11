@@ -5,6 +5,8 @@
 "title": "पृष्ठों के आधार पर दस्तावेज़ सामग्री निकालना"
 "url": "/hi/java/document-splitting/extracting-document-content-pages/"
 "weight": 13
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

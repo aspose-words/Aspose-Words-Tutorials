@@ -5,6 +5,8 @@
 "title": "相対的な水平または垂直位置を設定する"
 "url": "/ja/net/programming-with-tables/set-relative-horizontal-or-vertical-position/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

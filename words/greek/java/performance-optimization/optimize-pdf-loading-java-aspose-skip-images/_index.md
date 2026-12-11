@@ -4,6 +4,8 @@
 "title": "Βελτιστοποίηση φόρτωσης PDF σε Java χρησιμοποιώντας το Aspose.Words - Παράλειψη εικόνων για καλύτερη απόδοση"
 "url": "/el/java/performance-optimization/optimize-pdf-loading-java-aspose-skip-images/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

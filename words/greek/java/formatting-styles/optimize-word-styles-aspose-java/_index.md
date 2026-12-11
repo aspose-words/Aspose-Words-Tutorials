@@ -4,6 +4,8 @@
 "title": "Βελτιστοποίηση στυλ λέξεων σε Java χρησιμοποιώντας το Aspose.Words - Αφαίρεση αχρησιμοποίητων και διπλότυπων στυλ"
 "url": "/el/java/formatting-styles/optimize-word-styles-aspose-java/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

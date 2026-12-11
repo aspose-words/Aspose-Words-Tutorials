@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to insert paragraphs in Word documents using Aspose.Words for .NET. Follow our detailed tutorial for seamless document manipulation.
 weight: 10
 url: /net/add-content-using-documentbuilder/insert-paragraph/
+date: 2025-03-10
+lastmod: 2026-12-01
 ---
 
 

@@ -5,6 +5,8 @@ second_title: Aspose.Words - واجهة برمجة تطبيقات إدارة ا�
 description: تعرف على كيفية الاستفادة من Office Math للتعبيرات الرياضية المتقدمة باستخدام Aspose.Words for Python. قم بإنشاء المعادلات وتنسيقها وإدراجها خطوة بخطوة.
 weight: 12
 url: /ar/python-net/data-visualization-and-formatting/office-math-documents/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

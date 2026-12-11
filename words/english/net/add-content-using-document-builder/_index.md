@@ -5,6 +5,8 @@ limit:
 description: Learn how to insert content using the DocumentBuilder API in Aspose.Words for .NET. Insert text, images, tables, and shapes into Word documents with step‑by‑step guidance.
 keywords:
 url: /net/add-content-using-document-builder/
+date: 2025-01-31
+lastmod: 2026-11-16
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Discover how to access and manage document theme properties in Word using Aspose.Words for .NET. Learn to retrieve fonts and colors with our guide.
 weight: 10
 url: /net/programming-with-styles-and-themes/get-theme-properties/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

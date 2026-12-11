@@ -5,6 +5,8 @@
 "title": "Zpracování textu s obrázky a možnostmi ukládání"
 "url": "/cs/net/programming-with-imagesaveoptions/"
 "weight": 1630
+date: 2025-03-10
+lastmod: 2026-11-22
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

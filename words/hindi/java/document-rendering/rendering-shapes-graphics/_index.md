@@ -5,6 +5,8 @@
 "title": "दस्तावेज़ों में आकृतियाँ और ग्राफ़िक्स प्रस्तुत करना"
 "url": "/hi/java/document-rendering/rendering-shapes-graphics/"
 "weight": 12
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

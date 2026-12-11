@@ -5,6 +5,8 @@
 "title": "글꼴 강조 표시 설정"
 "url": "/ko/net/working-with-fonts/set-font-emphasis-mark/"
 "weight": 10
+date: 2025-02-28
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

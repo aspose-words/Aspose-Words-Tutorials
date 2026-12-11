@@ -5,6 +5,8 @@
 "title": "वर्ड डॉक्यूमेंट में बीड़ी मार्क जोड़ें"
 "url": "/hi/net/programming-with-txtsaveoptions/add-bidi-marks/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to apply a license from a file in Aspose.Words for .NET with our detailed, step-by-step guide. Unlock the full potential of your library effortlessly.
 weight: 10
 url: /net/apply-license/apply-license-from-file/
+date: 2025-03-10
+lastmod: 2026-11-20
 ---
 
 

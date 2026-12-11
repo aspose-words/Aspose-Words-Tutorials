@@ -5,6 +5,8 @@
 "title": "Word 문서의 VBA 매크로 수정"
 "url": "/ko/net/working-with-vba-macros/modify-vba-macros/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to insert a simple column chart in Word using Aspose.Words for .NET. Enhance your documents with dynamic visual data presentations.
 weight: 10
 url: /net/programming-with-charts/insert-simple-column-chart/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

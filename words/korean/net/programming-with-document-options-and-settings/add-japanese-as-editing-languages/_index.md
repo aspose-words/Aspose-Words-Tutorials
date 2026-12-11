@@ -5,6 +5,8 @@
 "title": "편집 언어로 일본어 추가"
 "url": "/ko/net/programming-with-document-options-and-settings/add-japanese-as-editing-languages/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

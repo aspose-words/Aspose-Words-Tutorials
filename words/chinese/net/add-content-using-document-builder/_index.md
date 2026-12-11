@@ -3,6 +3,8 @@
 "title": "使用 Aspose.Words for .NET 中的 Document Builder 添加内容"
 "url": "/zh/net/add-content-using-document-builder/"
 "weight": 10
+date: 2025-02-25
+lastmod: 2026-11-16
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

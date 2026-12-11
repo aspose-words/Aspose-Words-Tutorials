@@ -5,6 +5,8 @@
 "title": "Satır Biçimi Sayfalar Arası Kesmeyi Devre Dışı Bırak"
 "url": "/tr/net/programming-with-tables/row-format-disable-break-across-pages/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to convert a PDF to a Word document (Docx) using Aspose.Words for .NET in this detailed, step-by-step guide. Perfect for developers.
 weight: 10
 url: /net/basic-conversions/pdf-to-docx/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

@@ -5,6 +5,8 @@
 "title": "Διαίρεση εγγράφου Word ανά εύρος σελίδων"
 "url": "/el/net/split-document/by-page-range/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

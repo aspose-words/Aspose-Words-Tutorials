@@ -5,6 +5,8 @@
 "title": "Chuyển đổi các trường trong nội dung"
 "url": "/vi/net/working-with-fields/convert-fields-in-body/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

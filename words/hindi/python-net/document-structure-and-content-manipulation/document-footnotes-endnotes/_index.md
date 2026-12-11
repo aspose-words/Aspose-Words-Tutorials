@@ -5,6 +5,8 @@ second_title: Aspose.Words पायथन दस्तावेज़ प्र
 description: पायथन के लिए Aspose.Words का उपयोग करके Word दस्तावेज़ों में फ़ुटनोट्स और एंडनोट्स का प्रभावी ढंग से उपयोग करने का तरीका जानें। इन तत्वों को प्रोग्रामेटिक रूप से जोड़ना, कस्टमाइज़ करना और प्रबंधित करना सीखें।
 weight: 14
 url: /hi/python-net/document-structure-and-content-manipulation/document-footnotes-endnotes/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

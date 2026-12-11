@@ -5,6 +5,8 @@
 "title": "在 Word 文件中建立和管理列表"
 "url": "/zh-hant/python-net/document-structure-and-content-manipulation/document-lists/"
 "weight": 18
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

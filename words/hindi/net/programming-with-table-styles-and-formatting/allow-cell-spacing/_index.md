@@ -5,6 +5,8 @@
 "title": "सेल स्पेसिंग की अनुमति दें"
 "url": "/hi/net/programming-with-table-styles-and-formatting/allow-cell-spacing/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

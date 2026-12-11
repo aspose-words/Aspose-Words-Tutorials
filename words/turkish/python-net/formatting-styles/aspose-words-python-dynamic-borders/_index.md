@@ -4,6 +4,8 @@
 "title": "Aspose.Words for Python ile Dinamik Belge Kenarlıkları&#58; Kapsamlı Bir Kılavuz"
 "url": "/tr/python-net/formatting-styles/aspose-words-python-dynamic-borders/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

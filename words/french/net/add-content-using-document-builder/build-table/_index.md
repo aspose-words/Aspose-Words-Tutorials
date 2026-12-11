@@ -3,6 +3,8 @@
 "title": "Créer un document Word avec un tableau à l'aide d'Aspose.Words"
 "url": "/fr/net/add-content-using-document-builder/build-table/"
 "weight": 7700
+date: 2025-02-26
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

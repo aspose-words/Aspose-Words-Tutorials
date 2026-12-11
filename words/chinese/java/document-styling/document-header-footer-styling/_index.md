@@ -5,6 +5,8 @@
 "title": "文档页眉和页脚样式"
 "url": "/zh/java/document-styling/document-header-footer-styling/"
 "weight": 14
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

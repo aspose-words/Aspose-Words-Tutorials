@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to program with watermarks in Aspose.Words for .NET. Learn how to add text or image watermarks, customize their appearance, place them on pages, and more with step-by-step tutorials and sample C# code.
 weight: 1570
 url: /net/programming-with-watermark/
+date: 2025-03-10
+lastmod: 2026-10-22
 ---
 
 

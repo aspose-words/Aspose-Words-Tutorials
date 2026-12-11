@@ -5,6 +5,8 @@
 "title": "वर्ड दस्तावेज़ों में फ़ॉर्म फ़ील्ड और डेटा कैप्चर में महारत हासिल करना"
 "url": "/hi/python-net/document-structure-and-content-manipulation/document-form-fields/"
 "weight": 15
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

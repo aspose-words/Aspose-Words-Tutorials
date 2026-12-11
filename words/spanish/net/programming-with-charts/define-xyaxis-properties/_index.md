@@ -5,6 +5,8 @@
 "title": "Definir las propiedades del eje XY en un gráfico"
 "url": "/es/net/programming-with-charts/define-xyaxis-properties/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

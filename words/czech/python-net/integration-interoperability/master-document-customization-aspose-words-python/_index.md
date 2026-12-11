@@ -4,6 +4,8 @@
 "title": "Přizpůsobení hlavního dokumentu v Pythonu pomocí barev stránek, importu uzlů a pozadí v Aspose.Words"
 "url": "/cs/python-net/integration-interoperability/master-document-customization-aspose-words-python/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

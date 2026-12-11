@@ -5,6 +5,8 @@
 "title": "ย้ายไปที่ส่วนหัว ส่วนท้าย ในเอกสาร Word"
 "url": "/th/net/add-content-using-documentbuilder/move-to-headers-footers/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

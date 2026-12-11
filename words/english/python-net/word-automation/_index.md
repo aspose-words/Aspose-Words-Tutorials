@@ -5,6 +5,8 @@ second_title: Aspose.Words Python Document Management API
 description: Automate word processing tasks with Aspose.Words for Python. Streamline document management and boost efficiency in word automation. 
 weight: 11
 url: /python-net/word-automation/
+date: 2025-03-10
+lastmod: 2026-10-21
 ---
 
 

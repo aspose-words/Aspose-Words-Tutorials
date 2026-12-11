@@ -4,6 +4,8 @@
 "title": "Aspose.Words WordML kimenetének optimalizálása Java-hoz&#58; Pretty Formázás és memóriakezelés"
 "url": "/hu/java/performance-optimization/master-wordml-optimization-aspose-words-java/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

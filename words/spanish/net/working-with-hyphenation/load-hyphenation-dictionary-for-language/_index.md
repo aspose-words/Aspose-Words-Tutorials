@@ -5,6 +5,8 @@
 "title": "Cargar diccionario de separación de palabras para el idioma"
 "url": "/es/net/working-with-hyphenation/load-hyphenation-dictionary-for-language/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

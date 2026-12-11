@@ -4,6 +4,8 @@
 "title": "Umfassender Leitfaden zur Punktkonvertierung in Aspose.Words für Python&#58; Zoll, Millimeter und Pixel"
 "url": "/de/python-net/formatting-styles/master-point-conversion-aspose-words-python/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

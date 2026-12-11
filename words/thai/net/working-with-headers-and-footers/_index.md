@@ -5,6 +5,8 @@
 "title": "การประมวลผลคำด้วยส่วนหัวและส่วนท้าย"
 "url": "/th/net/working-with-headers-and-footers/"
 "weight": 730
+date: 2025-02-28
+lastmod: 2026-09-22
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@
 "title": "حقول النموذج الحصول على مجموعة حقول النموذج"
 "url": "/ar/net/working-with-formfields/form-fields-get-form-fields-collection/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

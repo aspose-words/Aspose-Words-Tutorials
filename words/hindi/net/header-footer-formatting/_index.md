@@ -3,6 +3,8 @@
 "title": ".NET के लिए Aspose.Words में हेडर और फूटर के साथ कार्य करना"
 "url": "/hi/net/header-footer-formatting/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

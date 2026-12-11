@@ -3,6 +3,8 @@
 "title": "Lavorare con i grafici in Aspose.Words per .NET"
 "url": "/it/net/working-with-charts/"
 "weight": 10
+date: 2025-02-26
+lastmod: 2026-11-27
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

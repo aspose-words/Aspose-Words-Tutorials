@@ -5,6 +5,8 @@ second_title: Aspose.Words Python 文档管理 API
 description: 使用 Aspose.Words for Python 通过富媒体图像增强文档影响力。逐步了解如何插入、设置样式和优化图像。
 weight: 11
 url: /zh/python-net/data-visualization-and-formatting/document-images/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

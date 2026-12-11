@@ -3,6 +3,8 @@
 "title": "कस्टम टेबल बॉर्डर और शेडिंग के साथ वर्ड डॉक्यूमेंट बनाएं"
 "url": "/hi/net/working-with-table-styles-and-formatting/format-table-and-cell/"
 "weight": 7700
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

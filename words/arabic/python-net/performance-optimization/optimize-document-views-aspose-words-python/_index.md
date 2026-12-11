@@ -4,6 +4,8 @@
 "title": "تحسين عرض المستندات باستخدام Aspose.Words في Python - تحسين تجربة المستخدم من خلال تخصيص إعدادات العرض"
 "url": "/ar/python-net/performance-optimization/optimize-document-views-aspose-words-python/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

@@ -5,6 +5,8 @@
 "title": "ส่งออกเป็นมาร์กดาวน์พร้อมการจัดตำแหน่งเนื้อหาตาราง"
 "url": "/th/net/programming-with-markdownsaveoptions/export-into-markdown-with-table-content-alignment/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

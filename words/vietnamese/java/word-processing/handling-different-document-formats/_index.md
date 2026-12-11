@@ -5,6 +5,8 @@
 "title": "Xử lý các định dạng tài liệu khác nhau"
 "url": "/vi/java/word-processing/handling-different-document-formats/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

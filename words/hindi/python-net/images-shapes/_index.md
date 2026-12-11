@@ -3,6 +3,8 @@
 "title": "Aspose.Words पायथन-नेट&#58; छवियों और आकृतियों में महारत हासिल करने के ट्यूटोरियल"
 "url": "/hi/python-net/images-shapes/"
 "weight": 6
+date: 2025-04-30
+lastmod: 2026-12-02
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

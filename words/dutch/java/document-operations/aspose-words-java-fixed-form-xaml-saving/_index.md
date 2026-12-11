@@ -4,6 +4,8 @@
 "title": "Aspose.Words Java&#58; documenten opslaan in een vast XAML-formaat met gekoppeld bronnenbeheer"
 "url": "/nl/java/document-operations/aspose-words-java-fixed-form-xaml-saving/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

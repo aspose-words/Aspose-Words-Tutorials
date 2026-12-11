@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to sign a Word document using Aspose.Words for .NET with this step-by-step guide. Secure your documents with ease.
 weight: 10
 url: /net/programming-with-digital-signatures/sign-document/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

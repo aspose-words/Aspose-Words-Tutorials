@@ -5,6 +5,8 @@ second_title: Aspose.Words - واجهة برمجة تطبيقات إدارة ا�
 description: أنشئ تخطيطات مستندات مذهلة بصريًا باستخدام Aspose.Words for Python. تعرّف على كيفية إضافة الأشكال وتخصيص الأنماط وإدراج الصور وإدارة تدفق النص وتعزيز الجاذبية.
 weight: 13
 url: /ar/python-net/data-visualization-and-formatting/document-shape-handling-formatting/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@
 "title": "형식 1Bpp 색인"
 "url": "/ko/net/programming-with-imagesaveoptions/format-1bpp-indexed/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

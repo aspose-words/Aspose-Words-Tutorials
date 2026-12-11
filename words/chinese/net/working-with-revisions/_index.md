@@ -5,6 +5,8 @@
 "title": "文字处理与修订"
 "url": "/zh/net/working-with-revisions/"
 "weight": 1130
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

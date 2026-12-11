@@ -5,6 +5,8 @@ limit:
 description: Aspose.Words for .NET का उपयोग करके एक नए Word दस्तावेज़ में प्रोग्रामेटिक रूप से चेक बॉक्स फ़ॉर्म फ़ील्ड कैसे जोड़ें और फ़ाइल को सहेजें, सीखें।
 keywords: [Aspose.Words for .NET, insert check box, check box form field, .NET DocumentBuilder, Word document automation, add form field programmatically]
 url: /net/add-content-using-documentbuilder/insert-check-box/
+date: 2026-09-22
+lastmod: 2026-09-22
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

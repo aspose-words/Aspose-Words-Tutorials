@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to add and style indented code blocks in Word documents using Aspose.Words for .NET with this detailed, step-by-step tutorial.
 weight: 10
 url: /net/working-with-markdown/indented-code/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

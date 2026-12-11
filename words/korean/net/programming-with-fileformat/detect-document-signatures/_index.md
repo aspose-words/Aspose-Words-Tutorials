@@ -5,6 +5,8 @@
 "title": "Word 문서에서 디지털 서명 감지"
 "url": "/ko/net/programming-with-fileformat/detect-document-signatures/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

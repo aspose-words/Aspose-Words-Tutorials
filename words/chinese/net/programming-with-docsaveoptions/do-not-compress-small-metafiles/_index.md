@@ -5,6 +5,8 @@
 "title": "不要压缩小的图元文件"
 "url": "/zh/net/programming-with-docsaveoptions/do-not-compress-small-metafiles/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

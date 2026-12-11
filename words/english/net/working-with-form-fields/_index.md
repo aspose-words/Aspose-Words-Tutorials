@@ -5,6 +5,8 @@ limit:
 description: Learn how to work with form fields in Aspose.Words for .NET. Explore features for adding, editing, and managing text input, combo box, and check box fields easily.
 keywords:
 url: /net/working-with-form-fields/
+date: 2025-01-31
+lastmod: 2026-11-27
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

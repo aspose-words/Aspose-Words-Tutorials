@@ -5,6 +5,8 @@
 "title": "Word에서 간단한 텍스트 찾기 및 바꾸기"
 "url": "/ko/net/find-and-replace-text/simple-find-replace/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

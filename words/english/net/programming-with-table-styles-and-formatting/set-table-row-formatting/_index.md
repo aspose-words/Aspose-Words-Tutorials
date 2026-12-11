@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to set table row formatting in Word documents using Aspose.Words for .NET with our guide. Perfect for creating well-formatted and professional documents.
 weight: 10
 url: /net/programming-with-table-styles-and-formatting/set-table-row-formatting/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

@@ -5,6 +5,8 @@
 "title": "Optimera dokumentinläsning med HTML-, RTF- och TXT-alternativ"
 "url": "/sv/java/word-processing/optimizing-document-loading-options/"
 "weight": 11
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

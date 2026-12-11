@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to load a hyphenation dictionary for any language using Aspose.Words for .NET in this comprehensive, step-by-step tutorial.
 weight: 10
 url: /net/working-with-hyphenation/load-hyphenation-dictionary-for-language/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

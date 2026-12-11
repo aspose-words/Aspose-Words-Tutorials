@@ -5,6 +5,8 @@
 "title": "使用形状创建和自定义图表"
 "url": "/zh/net/programming-with-charts/create-chart-using-shape/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}
