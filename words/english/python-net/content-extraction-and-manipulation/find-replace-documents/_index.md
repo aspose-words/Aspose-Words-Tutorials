@@ -5,6 +5,8 @@ second_title: Aspose.Words Python Document Management API
 description: Learn advanced find and replace techniques in Word documents using Aspose.Words for Python. Replace text, use regex, formatting, and more.
 weight: 12
 url: /python-net/content-extraction-and-manipulation/find-replace-documents/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

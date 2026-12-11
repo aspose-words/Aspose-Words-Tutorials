@@ -3,6 +3,8 @@
 "title": "Tạo danh sách đa cấp trong Word với Aspose.Words"
 "url": "/vi/net/document-styling/multilevel-list-formatting/"
 "weight": 7700
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

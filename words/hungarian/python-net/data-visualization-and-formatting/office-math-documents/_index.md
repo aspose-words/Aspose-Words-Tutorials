@@ -5,6 +5,8 @@ second_title: Aspose.Words Python Document Management API
 description: Ismerje meg, hogyan használhatja ki az Office Math-ot fejlett matematikai kifejezésekhez az Aspose.Words for Python használatával. Egyenletek létrehozása, formázása és beillesztése lépésről lépésre.
 weight: 12
 url: /hu/python-net/data-visualization-and-formatting/office-math-documents/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

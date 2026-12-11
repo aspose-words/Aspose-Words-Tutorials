@@ -5,6 +5,8 @@
 "title": "Inserir campo avançado sem construtor de documentos"
 "url": "/pt/net/working-with-fields/insert-advance-field-with-out-document-builder/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@
 "title": "Belge Manipülasyonu"
 "url": "/tr/java/document-manipulation/"
 "weight": 21
+date: 2025-03-10
+lastmod: 2026-11-16
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

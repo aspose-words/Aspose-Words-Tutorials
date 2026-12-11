@@ -5,6 +5,8 @@
 "title": "문서 테마 사용자 지정"
 "url": "/ko/java/document-styling/customizing-document-themes/"
 "weight": 12
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

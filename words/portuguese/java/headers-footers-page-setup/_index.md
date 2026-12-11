@@ -3,6 +3,8 @@
 "title": "Tutoriais Java Aspose.Words&#58; Domínio de Cabeçalhos, Rodapés e Configuração de Página"
 "url": "/pt/java/headers-footers-page-setup/"
 "weight": 8
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

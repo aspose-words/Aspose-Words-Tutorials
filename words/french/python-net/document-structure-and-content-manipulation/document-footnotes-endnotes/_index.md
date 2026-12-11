@@ -5,6 +5,8 @@ second_title: API de gestion de documents Python Aspose.Words
 description: Découvrez comment utiliser efficacement les notes de bas de page et les notes de fin dans les documents Word à l'aide d'Aspose.Words pour Python. Apprenez à ajouter, personnaliser et gérer ces éléments par programmation.
 weight: 14
 url: /fr/python-net/document-structure-and-content-manipulation/document-footnotes-endnotes/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

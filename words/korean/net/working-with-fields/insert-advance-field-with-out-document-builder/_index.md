@@ -5,6 +5,8 @@
 "title": "문서 작성기 없이 고급 필드 삽입"
 "url": "/ko/net/working-with-fields/insert-advance-field-with-out-document-builder/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@
 "title": "在 Aspose.Words for Java 中使用部分"
 "url": "/zh/java/using-document-elements/using-sections/"
 "weight": 23
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

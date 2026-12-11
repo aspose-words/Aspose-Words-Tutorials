@@ -4,6 +4,8 @@
 "title": "Beherrschen der Zellzusammenführung in Tabellen mit Aspose.Words Java – Vertikale und horizontale Techniken"
 "url": "/de/java/tables-lists/aspose-words-java-cell-merging-tables/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

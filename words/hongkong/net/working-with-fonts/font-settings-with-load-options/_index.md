@@ -5,6 +5,8 @@
 "title": "帶有加載選項的字體設置"
 "url": "/zh-hant/net/working-with-fonts/font-settings-with-load-options/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

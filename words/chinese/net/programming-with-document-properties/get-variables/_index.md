@@ -5,6 +5,8 @@
 "title": "获取变量"
 "url": "/zh/net/programming-with-document-properties/get-variables/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

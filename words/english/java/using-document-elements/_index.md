@@ -5,6 +5,8 @@ second_title: Aspose.Words Java Document Processing API
 description: Learn how to efficiently use document elements in Aspose.Words for Java with our comprehensive tutorials. Enhance your Java document processing skills today!
 weight: 24
 url: /java/using-document-elements/
+date: 2025-03-10
+lastmod: 2026-12-03
 ---
 
 

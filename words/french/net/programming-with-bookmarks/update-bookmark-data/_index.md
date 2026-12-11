@@ -5,6 +5,8 @@
 "title": "Mettre à jour les données des signets dans un document Word"
 "url": "/fr/net/programming-with-bookmarks/update-bookmark-data/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

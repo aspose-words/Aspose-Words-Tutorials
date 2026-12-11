@@ -3,6 +3,8 @@
 "title": ".NET के लिए Aspose.Words का उपयोग करके Word में बबल चार्ट डालें"
 "url": "/hi/net/working-with-charts/insert-bubble-chart/"
 "weight": 7700
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

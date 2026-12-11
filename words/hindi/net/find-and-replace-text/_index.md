@@ -5,6 +5,8 @@
 "title": "वर्ड दस्तावेज़ - टेक्स्ट ढूंढें और बदलें"
 "url": "/hi/net/find-and-replace-text/"
 "weight": 1360
+date: 2025-03-10
+lastmod: 2026-11-21
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

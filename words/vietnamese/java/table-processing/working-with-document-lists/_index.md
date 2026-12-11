@@ -5,6 +5,8 @@
 "title": "Làm việc với danh sách tài liệu"
 "url": "/vi/java/table-processing/working-with-document-lists/"
 "weight": 11
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

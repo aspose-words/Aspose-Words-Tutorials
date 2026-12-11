@@ -4,6 +4,8 @@
 "title": "使用 Aspose.Words 的页面颜色、节点导入和背景在 Python 中掌握文档定制"
 "url": "/zh/python-net/integration-interoperability/master-document-customization-aspose-words-python/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

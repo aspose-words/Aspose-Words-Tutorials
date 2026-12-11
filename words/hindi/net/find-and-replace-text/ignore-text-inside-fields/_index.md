@@ -5,6 +5,8 @@
 "title": "फ़ील्ड के अंदर टेक्स्ट को अनदेखा करें"
 "url": "/hi/net/find-and-replace-text/ignore-text-inside-fields/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

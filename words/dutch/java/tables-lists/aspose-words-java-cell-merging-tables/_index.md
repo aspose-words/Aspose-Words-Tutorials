@@ -4,6 +4,8 @@
 "title": "Het beheersen van het samenvoegen van cellen in tabellen met Aspose.Words Java&#58; verticale en horizontale technieken"
 "url": "/nl/java/tables-lists/aspose-words-java-cell-merging-tables/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

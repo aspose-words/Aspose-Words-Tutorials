@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to merge Word documents using Aspose.Words for .NET without losing list formatting. Step-by-step guide to keep your document styles intact.
 weight: 10
 url: /net/join-and-append-documents/list-use-destination-styles/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

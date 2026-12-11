@@ -4,6 +4,8 @@
 "title": "使用 Aspose.Words API 掌握 Java 中的 VBA 專案操作"
 "url": "/zh-hant/java/integration-interoperability/master-vba-project-manipulation-aspose-java/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

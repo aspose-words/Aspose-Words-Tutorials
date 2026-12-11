@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn to implement hyphenation callback in Aspose.Words for .NET to enhance document formatting with this comprehensive step-by-step guide.
 weight: 10
 url: /net/working-with-hyphenation/hyphenation-callback/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

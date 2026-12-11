@@ -4,6 +4,8 @@
 "title": "掌握 Aspose.Words for Python&#58;格式化 Markdown 表格和列表"
 "url": "/zh-hant/python-net/tables-lists/aspose-words-python-markdown-table-list-guide/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

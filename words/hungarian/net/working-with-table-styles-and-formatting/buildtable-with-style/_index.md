@@ -3,6 +3,8 @@
 "title": "Stílusos táblázatok létrehozása Wordben az Aspose.Words for .NET segítségével"
 "url": "/hu/net/working-with-table-styles-and-formatting/buildtable-with-style/"
 "weight": 7700
+date: 2025-02-26
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

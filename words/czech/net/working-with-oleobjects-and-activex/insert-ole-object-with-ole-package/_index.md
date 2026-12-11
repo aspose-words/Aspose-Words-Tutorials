@@ -5,6 +5,8 @@
 "title": "Vložení objektu Ole do Wordu pomocí balíčku Ole"
 "url": "/cs/net/working-with-oleobjects-and-activex/insert-ole-object-with-ole-package/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@
 "title": "在 Word 文档中插入 Hml"
 "url": "/zh/net/add-content-using-documentbuilder/insert-html/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

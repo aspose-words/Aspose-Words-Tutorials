@@ -5,6 +5,8 @@
 "title": "Eliminar contenido de la sección"
 "url": "/es/net/working-with-section/delete-section-content/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

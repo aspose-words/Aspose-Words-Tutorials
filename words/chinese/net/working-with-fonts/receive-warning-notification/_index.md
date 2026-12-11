@@ -5,6 +5,8 @@
 "title": "接收警告通知"
 "url": "/zh/net/working-with-fonts/receive-warning-notification/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

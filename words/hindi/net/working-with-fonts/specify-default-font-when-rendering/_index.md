@@ -5,6 +5,8 @@
 "title": "रेंडरिंग करते समय डिफ़ॉल्ट फ़ॉन्ट निर्दिष्ट करें"
 "url": "/hi/net/working-with-fonts/specify-default-font-when-rendering/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

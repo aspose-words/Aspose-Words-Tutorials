@@ -5,6 +5,8 @@
 "title": "Использование полей формы в Aspose.Words для Java"
 "url": "/ru/java/using-document-elements/using-form-fields/"
 "weight": 14
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

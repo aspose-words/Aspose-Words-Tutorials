@@ -3,6 +3,8 @@
 "title": "Aspose.Words Java&#58; 이미지 및 도형 튜토리얼 | 문서 마스터하기"
 "url": "/ko/java/images-shapes/"
 "weight": 6
+date: 2025-04-30
+lastmod: 2026-12-03
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

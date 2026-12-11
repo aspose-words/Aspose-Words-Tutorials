@@ -5,6 +5,8 @@
 "title": "목적지 스타일 사용"
 "url": "/ko/net/join-and-append-documents/use-destination-styles/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

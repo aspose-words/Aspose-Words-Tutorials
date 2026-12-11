@@ -3,6 +3,8 @@
 "title": "Aspose.Words for .NET でのフォントの操作"
 "url": "/ja/net/font-styling/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

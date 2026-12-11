@@ -3,6 +3,8 @@
 "title": "Работа с верхними и нижними колонтитулами в Aspose.Words для .NET"
 "url": "/ru/net/header-footer-formatting/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

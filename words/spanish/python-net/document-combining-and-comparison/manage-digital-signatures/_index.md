@@ -5,6 +5,8 @@
 "title": "Gestión de firmas digitales y autenticidad"
 "url": "/es/python-net/document-combining-and-comparison/manage-digital-signatures/"
 "weight": 17
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

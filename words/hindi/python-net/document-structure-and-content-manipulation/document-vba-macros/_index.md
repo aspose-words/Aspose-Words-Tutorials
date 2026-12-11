@@ -5,6 +5,8 @@
 "title": "Word दस्तावेज़ों में VBA मैक्रोज़ के साथ उन्नत स्वचालन को अनलॉक करना"
 "url": "/hi/python-net/document-structure-and-content-manipulation/document-vba-macros/"
 "weight": 26
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

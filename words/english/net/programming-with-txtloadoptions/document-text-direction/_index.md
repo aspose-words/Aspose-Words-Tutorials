@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to set document text direction in Word using Aspose.Words for .NET with this step-by-step guide. Perfect for handling right-to-left languages.
 weight: 10
 url: /net/programming-with-txtloadoptions/document-text-direction/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

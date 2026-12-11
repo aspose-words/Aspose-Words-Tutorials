@@ -4,6 +4,8 @@
 "title": "Ukládání vlastních stránek a obrázků v Javě pomocí zpětných volání Aspose.Words"
 "url": "/cs/java/images-shapes/aspose-words-java-callback-custom-savings/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

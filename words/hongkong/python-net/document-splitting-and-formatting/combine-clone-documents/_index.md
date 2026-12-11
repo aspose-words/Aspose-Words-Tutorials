@@ -5,6 +5,8 @@
 "title": "合併和複製文件以實現複雜的工作流程"
 "url": "/zh-hant/python-net/document-splitting-and-formatting/combine-clone-documents/"
 "weight": 12
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

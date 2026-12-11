@@ -5,6 +5,8 @@
 "title": "Kötőjelek használata az Aspose.Words programban Java-ban"
 "url": "/hu/java/using-document-elements/using-hyphenation/"
 "weight": 17
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

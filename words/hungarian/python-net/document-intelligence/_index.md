@@ -5,6 +5,8 @@ second_title: Aspose.Words Python Document Management API
 description: Az Aspose.Words for Python's Document Intelligence segítségével értékes betekintést nyerhet dokumentumaiból. Automatizálja az elemzést, a szövegkivonást és az osztályozást.
 weight: 12
 url: /hu/python-net/document-intelligence/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

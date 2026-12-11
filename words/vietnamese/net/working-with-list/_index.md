@@ -5,6 +5,8 @@
 "title": "Xử lý từ ngữ bằng danh sách"
 "url": "/vi/net/working-with-list/"
 "weight": 780
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

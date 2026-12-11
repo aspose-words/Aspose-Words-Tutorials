@@ -3,6 +3,8 @@
 "title": ".NET에서 가로줄을 사용하여 Word 문서 만들기"
 "url": "/ko/net/add-content-using-document-builder/insert-horizontal-rule/"
 "weight": 7700
+date: 2025-02-28
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

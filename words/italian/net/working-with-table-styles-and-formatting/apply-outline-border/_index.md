@@ -3,6 +3,8 @@
 "title": "Applica il bordo del contorno a una tabella in Word utilizzando Aspose.Words"
 "url": "/it/net/working-with-table-styles-and-formatting/apply-outline-border/"
 "weight": 7700
+date: 2025-02-26
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

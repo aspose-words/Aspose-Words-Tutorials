@@ -4,6 +4,8 @@
 "title": "كيفية تحسين ملفات Excel باستخدام Aspose.Words لـ Java - ضغط وتقسيم المصنفات بكفاءة"
 "url": "/ar/java/performance-optimization/optimize-xlsx-aspose-words-java/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

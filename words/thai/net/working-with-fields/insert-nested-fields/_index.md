@@ -5,6 +5,8 @@
 "title": "แทรกฟิลด์ที่ซ้อนกัน"
 "url": "/th/net/working-with-fields/insert-nested-fields/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

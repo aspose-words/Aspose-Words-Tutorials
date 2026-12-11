@@ -3,6 +3,8 @@
 "title": "Crear y dar formato a una tabla en un documento de Word con Aspose.Words"
 "url": "/es/net/working-with-table-styles-and-formatting/set-table-cell-formatting/"
 "weight": 7700
+date: 2025-02-26
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

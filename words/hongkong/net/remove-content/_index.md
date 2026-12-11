@@ -5,6 +5,8 @@
 "title": "Word 文件 - 如何刪除內容"
 "url": "/zh-hant/net/remove-content/"
 "weight": 1370
+date: 2025-03-10
+lastmod: 2026-01-13
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

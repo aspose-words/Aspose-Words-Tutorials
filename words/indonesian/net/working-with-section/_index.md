@@ -5,6 +5,8 @@
 "title": "Pengolahan Kata dengan Bagian"
 "url": "/id/net/working-with-section/"
 "weight": 1220
+date: 2025-02-26
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

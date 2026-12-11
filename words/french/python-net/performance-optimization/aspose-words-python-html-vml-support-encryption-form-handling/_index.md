@@ -4,6 +4,8 @@
 "title": "Aspose.Words pour Python &#58; maîtrisez l'optimisation HTML avec VML, le chiffrement et la gestion des formulaires"
 "url": "/fr/python-net/performance-optimization/aspose-words-python-html-vml-support-encryption-form-handling/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

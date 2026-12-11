@@ -5,6 +5,8 @@
 "title": "Belge Revizyonu"
 "url": "/tr/java/document-revision/"
 "weight": 19
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

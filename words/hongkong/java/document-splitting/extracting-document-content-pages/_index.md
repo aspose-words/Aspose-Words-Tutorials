@@ -5,6 +5,8 @@
 "title": "按頁面擷取文檔內容"
 "url": "/zh-hant/java/document-splitting/extracting-document-content-pages/"
 "weight": 13
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@
 "title": "ثقافة التحديث الميداني"
 "url": "/ar/net/working-with-fields/field-update-culture/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

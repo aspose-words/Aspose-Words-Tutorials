@@ -5,6 +5,8 @@
 "title": "이미지를 WMF로 저장"
 "url": "/ko/net/programming-with-rtfsaveoptions/saving-images-as-wmf/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

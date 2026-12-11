@@ -5,6 +5,8 @@ limit:
 description: Learn how to insert an image into the header of a Word document using Aspose.Words for .NET. Step-by-step guide with sample code and installation instructions.
 keywords: [Aspose.Words for .NET, insert image in header, Word document, .NET library, Word automation, header customization, document processing, C# example]
 url: /net/header-footer-formatting/insert-image/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

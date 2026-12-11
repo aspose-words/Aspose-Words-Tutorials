@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to export resources like CSS and fonts while saving Word documents as HTML using Aspose.Words for .NET. Follow our step-by-step guide.
 weight: 10
 url: /net/programming-with-htmlsaveoptions/export-resources/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

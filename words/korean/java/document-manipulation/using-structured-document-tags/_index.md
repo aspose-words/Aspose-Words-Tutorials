@@ -5,6 +5,8 @@
 "title": "Java용 Aspose.Words에서 구조화된 문서 태그(SDT) 사용"
 "url": "/ko/java/document-manipulation/using-structured-document-tags/"
 "weight": 19
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

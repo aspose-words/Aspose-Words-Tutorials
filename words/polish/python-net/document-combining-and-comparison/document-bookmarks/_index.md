@@ -5,6 +5,8 @@ second_title: Aspose.Words API zarządzania dokumentami Python
 description: Dowiedz się, jak wykorzystać moc zakładek dokumentów za pomocą Aspose.Words for Python. Twórz, zarządzaj i nawiguj po zakładkach dzięki przewodnikom krok po kroku i przykładom kodu.
 weight: 11
 url: /pl/python-net/document-combining-and-comparison/document-bookmarks/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

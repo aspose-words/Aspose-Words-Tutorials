@@ -5,6 +5,8 @@
 "title": "वर्ड दस्तावेज़ तैयार करें"
 "url": "/hi/java/word-processing/generate-word-document/"
 "weight": 11
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

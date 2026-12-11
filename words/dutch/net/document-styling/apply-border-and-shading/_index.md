@@ -3,6 +3,8 @@
 "title": "Randen en arcering toepassen op een alinea in Aspose.Words voor .NET"
 "url": "/nl/net/document-styling/apply-border-and-shading/"
 "weight": 7700
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

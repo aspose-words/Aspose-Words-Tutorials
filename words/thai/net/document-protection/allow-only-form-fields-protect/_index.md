@@ -5,6 +5,8 @@
 "title": "อนุญาติให้ป้องกันเฉพาะช่องฟอร์มในเอกสาร Word เท่านั้น"
 "url": "/th/net/document-protection/allow-only-form-fields-protect/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

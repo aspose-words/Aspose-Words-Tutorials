@@ -5,6 +5,8 @@
 "title": "Minska PDF-filstorleken genom att inte bädda in kärnteckensnitt"
 "url": "/sv/net/programming-with-pdfsaveoptions/avoid-embedding-core-fonts/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@
 "title": "Použití vlastností dokumentu v Aspose.Words pro Javu"
 "url": "/cs/java/document-manipulation/using-document-properties/"
 "weight": 32
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

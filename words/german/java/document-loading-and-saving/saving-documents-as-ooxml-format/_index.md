@@ -5,6 +5,8 @@
 "title": "Speichern von Dokumenten im OOXML-Format in Aspose.Words für Java"
 "url": "/de/java/document-loading-and-saving/saving-documents-as-ooxml-format/"
 "weight": 20
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

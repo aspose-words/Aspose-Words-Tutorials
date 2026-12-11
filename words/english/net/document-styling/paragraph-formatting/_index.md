@@ -5,6 +5,8 @@ limit:
 description: Learn how to format paragraphs in a Word document with Aspose.Words for .NET, including alignment, indentation, and spacing.
 keywords: [Aspose.Words, .NET, paragraph formatting, Word document, document builder, alignment, indentation, Word API]
 url: /net/document-styling/paragraph-formatting/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

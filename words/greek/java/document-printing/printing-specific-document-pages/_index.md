@@ -5,6 +5,8 @@
 "title": "Εκτύπωση συγκεκριμένων σελίδων εγγράφων"
 "url": "/el/java/document-printing/printing-specific-document-pages/"
 "weight": 13
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

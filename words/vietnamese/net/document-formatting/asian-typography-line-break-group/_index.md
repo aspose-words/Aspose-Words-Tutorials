@@ -5,6 +5,8 @@
 "title": "Nhóm ngắt dòng kiểu chữ Châu Á trong tài liệu Word"
 "url": "/vi/net/document-formatting/asian-typography-line-break-group/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

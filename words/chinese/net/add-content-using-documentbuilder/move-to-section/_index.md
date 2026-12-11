@@ -5,6 +5,8 @@
 "title": "移动到 Word 文档中的部分"
 "url": "/zh/net/add-content-using-documentbuilder/move-to-section/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

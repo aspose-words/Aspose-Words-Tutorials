@@ -5,6 +5,8 @@
 "title": "將 Docx 轉換為位元組"
 "url": "/zh-hant/net/basic-conversions/docx-to-byte/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

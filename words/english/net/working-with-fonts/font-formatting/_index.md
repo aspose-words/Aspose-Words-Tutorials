@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to format fonts in Word documents using Aspose.Words for .NET with a detailed, step-by-step guide.
 weight: 10
 url: /net/working-with-fonts/font-formatting/
+date: 2025-01-31
+lastmod: 2025-04-30
 ---
 
 

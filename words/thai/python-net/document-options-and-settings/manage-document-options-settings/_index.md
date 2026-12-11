@@ -5,6 +5,8 @@
 "title": "ปรับแต่งตัวเลือกเอกสารและการตั้งค่าเพื่อประสิทธิภาพ"
 "url": "/th/python-net/document-options-and-settings/manage-document-options-settings/"
 "weight": 11
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

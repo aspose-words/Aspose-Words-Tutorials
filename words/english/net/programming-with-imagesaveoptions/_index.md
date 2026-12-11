@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to program with image saving options in Aspose.Words for .NET. Step-by-step tutorials with sample code for saving and manipulating images in your Word documents.
 weight: 1630
 url: /net/programming-with-imagesaveoptions/
+date: 2025-03-10
+lastmod: 2026-11-22
 ---
 
 

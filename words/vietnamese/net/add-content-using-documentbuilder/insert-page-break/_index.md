@@ -5,6 +5,8 @@ limit:
 description: Học cách thêm ngắt trang vào tệp Word bằng Aspose.Words for .NET sử dụng Document và DocumentBuilder.
 keywords: [Aspose.Words for .NET, insert page break, documentbuilder page break, c# add page break, word document pagination]
 url: /net/add-content-using-documentbuilder/insert-page-break/
+date: 2026-09-22
+lastmod: 2026-09-22
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

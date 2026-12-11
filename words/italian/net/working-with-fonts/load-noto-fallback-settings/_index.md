@@ -5,6 +5,8 @@
 "title": "Carica le impostazioni di fallback di Noto"
 "url": "/it/net/working-with-fonts/load-noto-fallback-settings/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -3,6 +3,8 @@
 "title": "Chèn hình ảnh trực tuyến vào tài liệu Word bằng Aspose.Words"
 "url": "/vi/net/add-content-using-document-builder/insert-inline-image/"
 "weight": 7700
+date: 2025-02-28
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

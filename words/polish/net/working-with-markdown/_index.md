@@ -5,6 +5,8 @@
 "title": "Przetwarzanie słów za pomocą Markdown"
 "url": "/pl/net/working-with-markdown/"
 "weight": 810
+date: 2025-03-10
+lastmod: 2026-11-28
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

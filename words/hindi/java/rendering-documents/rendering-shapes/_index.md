@@ -5,6 +5,8 @@
 "title": "जावा के लिए Aspose.Words में आकृतियाँ प्रस्तुत करना"
 "url": "/hi/java/rendering-documents/rendering-shapes/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

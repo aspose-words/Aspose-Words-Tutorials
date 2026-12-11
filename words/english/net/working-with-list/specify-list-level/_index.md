@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to create multi-level numbered and bulleted lists in Word documents using Aspose.Words for .NET. Step-by-step guide included. Perfect for .NET developers.
 weight: 10
 url: /net/working-with-list/specify-list-level/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

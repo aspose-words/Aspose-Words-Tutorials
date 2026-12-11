@@ -3,6 +3,8 @@
 "title": "Betűtípus-sorköz lekérése Word dokumentumban | Aspose.Words .NET-hez"
 "url": "/hu/net/font-styling/get-font-line-spacing/"
 "weight": 7700
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

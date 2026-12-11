@@ -5,6 +5,8 @@ second_title: Aspose.Words Python Document Management API
 description: Naučte se, jak využít Office Math pro pokročilé matematické výrazy pomocí Aspose.Words pro Python. Vytvářejte, formátujte a vkládejte rovnice krok za krokem.
 weight: 12
 url: /cs/python-net/data-visualization-and-formatting/office-math-documents/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

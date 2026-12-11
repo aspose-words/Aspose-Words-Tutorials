@@ -5,6 +5,8 @@
 "title": "从上一节复制页眉页脚"
 "url": "/zh/net/working-with-headers-and-footers/copy-headers-footers-from-previous-section/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

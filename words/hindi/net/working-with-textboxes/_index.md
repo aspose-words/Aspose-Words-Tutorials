@@ -5,6 +5,8 @@
 "title": "टेक्स्टबॉक्स के साथ शब्द प्रसंस्करण"
 "url": "/hi/net/working-with-textboxes/"
 "weight": 1320
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

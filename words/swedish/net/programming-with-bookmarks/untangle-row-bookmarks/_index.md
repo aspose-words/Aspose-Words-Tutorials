@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Lossa upp trassliga bokmärken i dina Word-dokument med lätthet med Aspose.Words för .NET. Den här guiden leder dig genom processen för renare och säkrare bokmärkeshantering.
 weight: 10
 url: /sv/net/programming-with-bookmarks/untangle-row-bookmarks/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

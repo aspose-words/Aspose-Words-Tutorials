@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to recognize and substitute text within replacement patterns using Aspose.Words for .NET. Step-by-step guide with detailed examples.
 weight: 10
 url: /net/find-and-replace-text/recognize-and-substitutions-within-replacement-patterns/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

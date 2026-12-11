@@ -4,6 +4,8 @@
 "title": "การปรับแต่งเอกสารหลักใน Python โดยใช้ Aspose.Words&#58; สีหน้า การนำเข้าโหนด และพื้นหลัง"
 "url": "/th/python-net/integration-interoperability/master-document-customization-aspose-words-python/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

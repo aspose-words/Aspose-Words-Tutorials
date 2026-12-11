@@ -3,6 +3,8 @@
 "title": "Vytvoření formátování písma ve Wordu pomocí Aspose.Words pro .NET"
 "url": "/cs/net/font-styling/font-formatting/"
 "weight": 7700
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

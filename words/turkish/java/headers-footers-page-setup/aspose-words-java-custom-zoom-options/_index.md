@@ -4,6 +4,8 @@
 "title": "Aspose.Words Java&#58; Gelişmiş Belge Sunumu için Özel Yakınlaştırma ve Görünüm Seçenekleri Kılavuzu"
 "url": "/tr/java/headers-footers-page-setup/aspose-words-java-custom-zoom-options/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@
 "title": "删除Word文档中的分页符"
 "url": "/zh/net/remove-content/remove-page-breaks/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

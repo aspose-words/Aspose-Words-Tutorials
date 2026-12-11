@@ -5,6 +5,8 @@
 "title": "Word 文件中的多層清單格式"
 "url": "/zh-hant/net/document-formatting/multilevel-list-formatting/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

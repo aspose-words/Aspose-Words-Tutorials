@@ -5,6 +5,8 @@
 "title": "फॉर्मफील्ड्स के साथ शब्द प्रसंस्करण"
 "url": "/hi/net/working-with-formfields/"
 "weight": 690
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

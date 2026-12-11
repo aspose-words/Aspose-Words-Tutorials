@@ -5,6 +5,8 @@
 "title": "Lägg till bokmärkt text i Word-dokument"
 "url": "/sv/net/programming-with-bookmarks/append-bookmarked-text/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

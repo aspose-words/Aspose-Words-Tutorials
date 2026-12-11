@@ -5,6 +5,8 @@
 "title": "Thoát khỏi URI trong Tài liệu PDF"
 "url": "/vi/net/programming-with-pdfsaveoptions/escape-uri/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

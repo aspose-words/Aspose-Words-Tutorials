@@ -5,6 +5,8 @@ second_title: Aspose.Words Python Document Management API
 description: Learn how to extract and modify content in Word documents using Aspose.Words for Python. Step-by-step guide with source code.
 weight: 10
 url: /python-net/content-extraction-and-manipulation/extract-modify-document-content/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

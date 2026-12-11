@@ -4,6 +4,8 @@
 "title": "Aspose.Words 콜백을 사용한 Java에서 사용자 정의 페이지 및 이미지 저장"
 "url": "/ko/java/images-shapes/aspose-words-java-callback-custom-savings/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

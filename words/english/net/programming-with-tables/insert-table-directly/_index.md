@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to insert tables directly into Word documents using Aspose.Words for .NET. Follow our detailed, step-by-step guide to streamline your document creation.
 weight: 10
 url: /net/programming-with-tables/insert-table-directly/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

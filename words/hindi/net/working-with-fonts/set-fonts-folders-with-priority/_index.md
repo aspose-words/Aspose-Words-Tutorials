@@ -5,6 +5,8 @@
 "title": "प्राथमिकता के साथ फ़ॉन्ट फ़ोल्डर सेट करें"
 "url": "/hi/net/working-with-fonts/set-fonts-folders-with-priority/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

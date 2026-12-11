@@ -3,6 +3,8 @@
 "title": ".NET में फ्लोटिंग इमेज के साथ वर्ड डॉक्यूमेंट बनाएं"
 "url": "/hi/net/add-content-using-document-builder/insert-floating-image/"
 "weight": 7700
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@
 "title": "Rendern Sie 3D-DML-3DEffects in einem PDF-Dokument"
 "url": "/de/net/programming-with-pdfsaveoptions/dml-3deffects-rendering/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

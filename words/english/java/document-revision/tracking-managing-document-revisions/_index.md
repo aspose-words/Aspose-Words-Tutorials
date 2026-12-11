@@ -5,6 +5,8 @@ second_title: Aspose.Words Java Document Processing API
 description: Learn how to track and manage document revisions with Aspose.Words for Java in this comprehensive guide. Get step-by-step instructions and source code examples.
 weight: 10
 url: /java/document-revision/tracking-managing-document-revisions/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

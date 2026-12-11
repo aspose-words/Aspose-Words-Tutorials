@@ -5,6 +5,8 @@
 "title": "비밀번호로 문서 보안"
 "url": "/ko/java/document-security/securing-documents-passwords/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

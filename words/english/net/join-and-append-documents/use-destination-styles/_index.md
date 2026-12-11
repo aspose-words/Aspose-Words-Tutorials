@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to use destination styles with Aspose.Words for .NET to append documents seamlessly while maintaining consistent formatting.
 weight: 10
 url: /net/join-and-append-documents/use-destination-styles/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

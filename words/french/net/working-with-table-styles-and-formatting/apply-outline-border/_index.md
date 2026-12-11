@@ -3,6 +3,8 @@
 "title": "Appliquer une bordure de contour à un tableau dans Word à l'aide d'Aspose.Words"
 "url": "/fr/net/working-with-table-styles-and-formatting/apply-outline-border/"
 "weight": 7700
+date: 2025-02-26
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

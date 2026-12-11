@@ -4,6 +4,8 @@
 "title": "जावा के लिए Aspose.Words का उपयोग करके केवल-पढ़ने योग्य दस्तावेज़ों में संपादन योग्य रेंज कैसे बनाएँ"
 "url": "/hi/java/security-protection/editable-ranges-aspose-words-java/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -3,6 +3,8 @@
 "title": "บทช่วยสอน Java ของ Aspose.Words&#58; ส่วนหัว ส่วนท้าย และการตั้งค่าหน้าอย่างเชี่ยวชาญ"
 "url": "/th/java/headers-footers-page-setup/"
 "weight": 8
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

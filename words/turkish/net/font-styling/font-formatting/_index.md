@@ -3,6 +3,8 @@
 "title": "Aspose.Words for .NET Kullanarak Word'de Yazı Tipi Biçimlendirmesi Oluşturma"
 "url": "/tr/net/font-styling/font-formatting/"
 "weight": 7700
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

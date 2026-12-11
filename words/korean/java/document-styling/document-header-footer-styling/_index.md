@@ -5,6 +5,8 @@
 "title": "문서 머리글 및 바닥글 스타일"
 "url": "/ko/java/document-styling/document-header-footer-styling/"
 "weight": 14
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@
 "title": "Pdfsaveoptions를 사용한 단어 처리"
 "url": "/ko/net/programming-with-pdfsaveoptions/"
 "weight": 1680
+date: 2025-03-10
+lastmod: 2026-11-26
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

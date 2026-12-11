@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to get the parent node of a document section using Aspose.Words for .NET with this detailed, step-by-step tutorial.
 weight: 10
 url: /net/working-with-node/get-parent-node/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

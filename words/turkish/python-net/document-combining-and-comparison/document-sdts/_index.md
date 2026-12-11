@@ -5,6 +5,8 @@ second_title: Aspose.Words Python Belge Yönetim API'si
 description: İçeriği Düzenlemek İçin Yapılandırılmış Belge Etiketlerinin (SDT'ler) Gücünü Açın. SDT'leri Uygulamak İçin Aspose.Words for Python'ı Nasıl Kullanacağınızı Öğrenin.
 weight: 13
 url: /tr/python-net/document-combining-and-comparison/document-sdts/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

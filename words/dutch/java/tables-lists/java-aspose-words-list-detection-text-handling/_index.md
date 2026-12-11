@@ -4,6 +4,8 @@
 "title": "Detectie van hoofdlijsten en tekstverwerking in Java met Aspose.Words&#58; een complete gids"
 "url": "/nl/java/tables-lists/java-aspose-words-list-detection-text-handling/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@ second_title: Aspose.Words Python-API voor documentbeheer
 description: Beveilig uw documenten met Aspose.Words voor Python! Implementeer wachtwoordversleuteling, gebruikersmachtigingen en digitale handtekeningen voor robuuste documentbeveiliging.
 weight: 14
 url: /nl/python-net/document-protection/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

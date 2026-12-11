@@ -5,6 +5,8 @@
 "title": "Salvataggio efficiente dei documenti con opzioni DOC, HTML e immagine"
 "url": "/it/java/word-processing/efficient-document-saving-options/"
 "weight": 12
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@
 "title": "文檔頁首和頁尾樣式"
 "url": "/zh-hant/java/document-styling/document-header-footer-styling/"
 "weight": 14
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

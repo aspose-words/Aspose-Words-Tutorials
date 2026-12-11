@@ -5,6 +5,8 @@
 "title": "구조화된 문서 태그 범위 시작 XML 매핑"
 "url": "/ko/net/programming-with-sdt/structured-document-tag-range-start-xml-mapping/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

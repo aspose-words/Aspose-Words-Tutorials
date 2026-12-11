@@ -5,6 +5,8 @@
 "title": "حذف محتوى الرأس والتذييل"
 "url": "/ar/net/working-with-section/delete-header-footer-content/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

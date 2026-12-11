@@ -5,6 +5,8 @@
 "title": "머리글과 바닥글을 사용한 단어 처리"
 "url": "/ko/net/working-with-headers-and-footers/"
 "weight": 730
+date: 2025-02-28
+lastmod: 2026-09-22
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@
 "title": "แบ่งเอกสาร Word ตามหน้า"
 "url": "/th/net/split-document/page-by-page/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

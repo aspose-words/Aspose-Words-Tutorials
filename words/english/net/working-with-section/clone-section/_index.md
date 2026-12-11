@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to clone sections in Word documents using Aspose.Words for .NET. This guide covers step-by-step instructions for efficient document manipulation.
 weight: 10
 url: /net/working-with-section/clone-section/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

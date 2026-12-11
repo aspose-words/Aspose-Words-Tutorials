@@ -5,6 +5,8 @@
 "title": "Tối ưu hóa kích thước PDF bằng cách bỏ qua phông chữ Arial và Times Roman nhúng"
 "url": "/vi/net/programming-with-pdfsaveoptions/skip-embedded-arial-and-times-roman-fonts/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

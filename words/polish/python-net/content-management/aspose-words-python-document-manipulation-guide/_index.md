@@ -4,6 +4,8 @@
 "title": "Opanowanie manipulacji dokumentami za pomocą Aspose.Words dla języka Python – kompleksowy przewodnik"
 "url": "/pl/python-net/content-management/aspose-words-python-document-manipulation-guide/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

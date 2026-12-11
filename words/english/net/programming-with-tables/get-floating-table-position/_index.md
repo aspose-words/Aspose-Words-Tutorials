@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to get floating table positions in Word documents using Aspose.Words for .NET. This detailed, step-by-step guide will walk you through everything you need to know.
 weight: 10
 url: /net/programming-with-tables/get-floating-table-position/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

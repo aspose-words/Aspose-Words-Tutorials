@@ -5,6 +5,8 @@ second_title: Riferimento all'API Aspose.Words per .NET
 description: Scopri come garantire la conformità Ooxml Iso 29500_2008_Strict durante il salvataggio di documenti con Aspose.Words per .NET.
 weight: 10
 url: /it/net/programming-with-ooxmlsaveoptions/ooxml-compliance-iso-29500_2008_strict/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

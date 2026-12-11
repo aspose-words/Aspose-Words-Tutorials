@@ -5,6 +5,8 @@
 "title": "Formato de documento"
 "url": "/es/net/document-formatting/"
 "weight": 1490
+date: 2025-02-26
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

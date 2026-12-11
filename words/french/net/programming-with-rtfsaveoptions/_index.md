@@ -5,6 +5,8 @@
 "title": "Traitement de texte avec Rtfsaveoptions"
 "url": "/fr/net/programming-with-rtfsaveoptions/"
 "weight": 1690
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

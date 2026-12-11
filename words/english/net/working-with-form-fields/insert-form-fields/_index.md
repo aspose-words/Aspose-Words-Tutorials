@@ -5,6 +5,8 @@ limit:
 description: Learn how to insert a combo box form field in a Word document using Aspose.Words for .NET. Step-by-step guide with code examples and predefined items.
 keywords: [Aspose.Words for .NET, insert combo box, form field, Word document, .NET example, combo box predefined items, C# code example, Word form fields]
 url: /net/working-with-form-fields/insert-form-fields/
+date: 2025-01-31
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -3,6 +3,8 @@ title: "Master Document Properties & Metadata with Aspose.Words Python-net Tutor
 description: "Explore three expertly crafted tutorials on managing document properties and metadata using Aspose.Words for Python-net. Enhance your skills in manipulating essential document attributes."
 weight: 9
 url: "/python-net/document-properties-metadata/"
+date: 2025-04-04
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

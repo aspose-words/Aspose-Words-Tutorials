@@ -3,6 +3,8 @@
 "title": "ใช้ขอบและแรเงาให้กับย่อหน้าใน Aspose.Words สำหรับ .NET"
 "url": "/th/net/document-styling/apply-border-and-shading/"
 "weight": 7700
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

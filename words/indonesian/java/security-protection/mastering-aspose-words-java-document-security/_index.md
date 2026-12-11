@@ -4,6 +4,8 @@
 "title": "Master Aspose.Words Java&#58; Meningkatkan Keamanan dan Performa Dokumen"
 "url": "/id/java/security-protection/mastering-aspose-words-java-document-security/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

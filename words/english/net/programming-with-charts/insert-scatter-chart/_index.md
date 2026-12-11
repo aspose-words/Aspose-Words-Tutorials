@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to insert a scatter chart in Word with Aspose.Words for .NET. Easy steps for integrating visual data representations into your documents.
 weight: 10
 url: /net/programming-with-charts/insert-scatter-chart/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

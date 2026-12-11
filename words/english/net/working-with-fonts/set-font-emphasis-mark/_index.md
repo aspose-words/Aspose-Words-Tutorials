@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to set font emphasis marks in Word documents using Aspose.Words for .NET with this detailed, step-by-step guide. Perfect for .NET developers.
 weight: 10
 url: /net/working-with-fonts/set-font-emphasis-mark/
+date: 2025-01-31
+lastmod: 2025-04-30
 ---
 
 

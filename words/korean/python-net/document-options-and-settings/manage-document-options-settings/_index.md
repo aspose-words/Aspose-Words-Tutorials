@@ -5,6 +5,8 @@
 "title": "효율성을 위한 문서 옵션 및 설정 미세 조정"
 "url": "/ko/python-net/document-options-and-settings/manage-document-options-settings/"
 "weight": 11
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@ second_title: Aspose.Words Java Document Processing API
 description: Master advanced document save settings with Aspose.Words for Java. Learn to format, protect, optimize, and automate document creation effortlessly.
 weight: 13
 url: /java/word-processing/mastering-advanced-save-settings/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

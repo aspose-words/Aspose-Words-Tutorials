@@ -5,6 +5,8 @@
 "title": "Ordbehandling med Sdt"
 "url": "/sv/net/programming-with-sdt/"
 "weight": 1400
+date: 2025-03-10
+lastmod: 2026-11-25
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

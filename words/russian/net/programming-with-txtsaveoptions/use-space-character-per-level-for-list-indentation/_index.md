@@ -5,6 +5,8 @@
 "title": "Используйте пробел на каждом уровне для отступа списка"
 "url": "/ru/net/programming-with-txtsaveoptions/use-space-character-per-level-for-list-indentation/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

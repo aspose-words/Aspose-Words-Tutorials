@@ -3,6 +3,8 @@
 "title": "Word 文書に新しいセクションを追加する | Aspose.Words for .NET"
 "url": "/ja/net/document-sections/add-section/"
 "weight": 7700
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

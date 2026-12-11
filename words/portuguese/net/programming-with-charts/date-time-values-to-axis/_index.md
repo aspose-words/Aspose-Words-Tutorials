@@ -5,6 +5,8 @@
 "title": "Adicionar valores de data e hora ao eixo de um gráfico"
 "url": "/pt/net/programming-with-charts/date-time-values-to-axis/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

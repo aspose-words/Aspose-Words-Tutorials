@@ -5,6 +5,8 @@
 "title": "Inzicht in lettertypen en tekstopmaak in Word-documenten"
 "url": "/nl/python-net/document-structure-and-content-manipulation/document-fonts/"
 "weight": 13
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

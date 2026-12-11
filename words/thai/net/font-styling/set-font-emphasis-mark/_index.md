@@ -3,6 +3,8 @@
 "title": "ตั้งค่าเครื่องหมายเน้นข้อความในเอกสาร Word โดยใช้ Aspose.Words สำหรับ .NET"
 "url": "/th/net/font-styling/set-font-emphasis-mark/"
 "weight": 7700
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

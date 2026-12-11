@@ -5,6 +5,8 @@
 "title": "Использовать шрифт с целевого компьютера"
 "url": "/ru/net/programming-with-htmlfixedsaveoptions/use-font-from-target-machine/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

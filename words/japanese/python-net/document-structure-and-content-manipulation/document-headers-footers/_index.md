@@ -5,6 +5,8 @@
 "title": "Word文書のヘッダーとフッターの操作"
 "url": "/ja/python-net/document-structure-and-content-manipulation/document-headers-footers/"
 "weight": 16
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

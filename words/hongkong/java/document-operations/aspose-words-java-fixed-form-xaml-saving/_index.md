@@ -4,6 +4,8 @@
 "title": "Aspose.Words Java&#58;使用連結資源管理將文件儲存為固定格式的 XAML 格式"
 "url": "/zh-hant/java/document-operations/aspose-words-java-fixed-form-xaml-saving/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

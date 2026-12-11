@@ -5,6 +5,8 @@
 "title": "수정을 포함한 단어 처리"
 "url": "/ko/net/working-with-revisions/"
 "weight": 1130
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

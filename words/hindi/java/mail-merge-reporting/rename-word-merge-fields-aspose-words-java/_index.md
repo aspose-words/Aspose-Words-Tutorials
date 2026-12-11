@@ -4,6 +4,8 @@
 "title": "Java के लिए Aspose.Words के साथ Word मर्ज फ़ील्ड का नाम बदलें"
 "url": "/hi/java/mail-merge-reporting/rename-word-merge-fields-aspose-words-java/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

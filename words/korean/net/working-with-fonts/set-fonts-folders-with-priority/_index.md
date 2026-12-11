@@ -5,6 +5,8 @@
 "title": "우선순위를 지정하여 글꼴 폴더 설정"
 "url": "/ko/net/working-with-fonts/set-fonts-folders-with-priority/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

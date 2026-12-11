@@ -4,6 +4,8 @@
 "title": "PDF betöltésének optimalizálása Pythonban – Képek kihagyása az Aspose.Words segítségével a gyorsabb feldolgozás érdekében"
 "url": "/hu/python-net/performance-optimization/optimize-pdf-loading-python-aspose-words-skip-images/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

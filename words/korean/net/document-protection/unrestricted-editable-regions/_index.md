@@ -5,6 +5,8 @@
 "title": "Word 문서의 제한 없는 편집 가능 영역"
 "url": "/ko/net/document-protection/unrestricted-editable-regions/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

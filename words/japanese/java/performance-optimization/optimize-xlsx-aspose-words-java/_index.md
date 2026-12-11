@@ -4,6 +4,8 @@
 "title": "Aspose.Words for Java を使用して Excel ファイルを最適化する方法 - ワークブックを効率的に圧縮および分割"
 "url": "/ja/java/performance-optimization/optimize-xlsx-aspose-words-java/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

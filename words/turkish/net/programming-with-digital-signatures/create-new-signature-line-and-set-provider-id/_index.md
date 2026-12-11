@@ -5,6 +5,8 @@
 "title": "Yeni İmza Satırı Oluşturun ve Sağlayıcı Kimliğini Ayarlayın"
 "url": "/tr/net/programming-with-digital-signatures/create-new-signature-line-and-set-provider-id/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

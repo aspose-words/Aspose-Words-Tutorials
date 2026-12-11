@@ -4,6 +4,8 @@
 "title": "إتقان علامات التبويب في مستندات Word باستخدام Aspose.Words لـ Java"
 "url": "/ar/java/formatting-styles/aspose-words-java-optimize-tab-stops/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

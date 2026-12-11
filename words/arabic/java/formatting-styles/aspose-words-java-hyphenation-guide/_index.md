@@ -4,6 +4,8 @@
 "title": "إتقان استخدام علامات الوصل مع Aspose.Words لجافا - دليلك الشامل لتنسيق المستندات"
 "url": "/ar/java/formatting-styles/aspose-words-java-hyphenation-guide/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

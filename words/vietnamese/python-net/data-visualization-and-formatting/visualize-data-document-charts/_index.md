@@ -5,6 +5,8 @@ second_title: API quản lý tài liệu Python Aspose.Words
 description: Tìm hiểu cách tạo biểu đồ tài liệu động bằng Aspose.Words cho Python. Nâng cao khả năng trực quan hóa dữ liệu trong tài liệu của bạn bằng biểu đồ tương tác.
 weight: 10
 url: /vi/python-net/data-visualization-and-formatting/visualize-data-document-charts/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

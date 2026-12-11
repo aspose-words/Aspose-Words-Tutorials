@@ -5,6 +5,8 @@
 "title": "Použití uzlů v Aspose.Words pro Javu"
 "url": "/cs/java/using-document-elements/using-nodes/"
 "weight": 20
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

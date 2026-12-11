@@ -5,6 +5,8 @@
 "title": "Riduci le dimensioni del documento PDF con il downsampling delle immagini"
 "url": "/it/net/programming-with-pdfsaveoptions/downsampling-images/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

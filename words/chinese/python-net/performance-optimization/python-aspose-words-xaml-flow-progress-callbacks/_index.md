@@ -4,6 +4,8 @@
 "title": "优化 Python 和 Aspose.Words XAML 流程和进度回调中的文档保存"
 "url": "/zh/python-net/performance-optimization/python-aspose-words-xaml-flow-progress-callbacks/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

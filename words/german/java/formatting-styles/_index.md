@@ -3,6 +3,8 @@
 "title": "Aspose.Words Java-Formatierungs- und Stil-Tutorials – Verbessern Sie Ihre Dokumente"
 "url": "/de/java/formatting-styles/"
 "weight": 4
+date: 2025-04-30
+lastmod: 2026-11-16
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

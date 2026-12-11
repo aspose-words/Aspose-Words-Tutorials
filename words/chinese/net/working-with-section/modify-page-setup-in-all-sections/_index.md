@@ -5,6 +5,8 @@
 "title": "修改所有部分的 Word 页面设置"
 "url": "/zh/net/working-with-section/modify-page-setup-in-all-sections/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

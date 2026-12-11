@@ -5,6 +5,8 @@
 "title": "Word 文档 - 如何删除内容"
 "url": "/zh/net/remove-content/"
 "weight": 1370
+date: 2025-03-10
+lastmod: 2026-01-13
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

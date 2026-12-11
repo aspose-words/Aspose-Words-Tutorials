@@ -4,6 +4,8 @@
 "title": "Personnaliser les couleurs et les polices du thème dans Aspose.Words Java &#58; un guide complet"
 "url": "/fr/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

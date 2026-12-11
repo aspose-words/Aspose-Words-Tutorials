@@ -5,6 +5,8 @@
 "title": "เพิ่มส่วนต่างๆ ใน Word"
 "url": "/th/net/working-with-section/add-section/"
 "weight": 10
+date: 2025-02-28
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

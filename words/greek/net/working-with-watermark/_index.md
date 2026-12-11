@@ -3,6 +3,8 @@
 "title": "Εργασία με υδατογράφημα στο Aspose.Words για .NET"
 "url": "/el/net/working-with-watermark/"
 "weight": 10
+date: 2025-02-26
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -3,6 +3,8 @@
 "title": "Aspose.Words Java：安全與保護教學課程"
 "url": "/zh-hant/java/security-protection/"
 "weight": 10
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

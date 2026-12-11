@@ -5,6 +5,8 @@
 "title": "다음 페이지에서 행 반복"
 "url": "/ko/net/programming-with-tables/repeat-rows-on-subsequent-pages/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

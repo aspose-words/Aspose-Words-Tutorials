@@ -5,6 +5,8 @@ second_title: API de gestion de documents Python Aspose.Words
 description: Découvrez comment créer des graphiques de documents dynamiques à l'aide d'Aspose.Words pour Python. Améliorez la visualisation des données dans vos documents avec des graphiques interactifs.
 weight: 10
 url: /fr/python-net/data-visualization-and-formatting/visualize-data-document-charts/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

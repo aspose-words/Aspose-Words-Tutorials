@@ -5,6 +5,8 @@
 "title": "언어에 대한 하이픈 사전 로드"
 "url": "/ko/net/working-with-hyphenation/load-hyphenation-dictionary-for-language/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

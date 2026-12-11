@@ -3,6 +3,8 @@
 "title": "Aspose.Words Java：圖像和形狀教學 |掌握你的文檔"
 "url": "/zh-hant/java/images-shapes/"
 "weight": 6
+date: 2025-04-30
+lastmod: 2026-12-03
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

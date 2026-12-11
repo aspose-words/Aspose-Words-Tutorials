@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn Words Processing with PDF loading options in Aspose.Words for .NET. Learn how to load and manipulate Word documents in PDF format with step-by-step tutorials and sample code.
 weight: 1620
 url: /net/programming-with-pdfloadoptions/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

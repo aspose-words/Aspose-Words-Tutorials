@@ -3,6 +3,8 @@
 "title": "تعيين علامة التأكيد في مستند Word باستخدام Aspose.Words لـ .NET"
 "url": "/ar/net/font-styling/set-font-emphasis-mark/"
 "weight": 7700
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

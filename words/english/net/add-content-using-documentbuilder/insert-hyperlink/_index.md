@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to insert hyperlinks into Word documents using Aspose.Words for .NET with our step-by-step guide. Perfect for automating your document creation tasks.
 weight: 10
 url: /net/add-content-using-documentbuilder/insert-hyperlink/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

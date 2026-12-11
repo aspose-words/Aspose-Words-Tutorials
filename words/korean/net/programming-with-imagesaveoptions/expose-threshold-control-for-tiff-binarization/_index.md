@@ -5,6 +5,8 @@
 "title": "TIFF 이진화를 위한 임계값 제어 노출"
 "url": "/ko/net/programming-with-imagesaveoptions/expose-threshold-control-for-tiff-binarization/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

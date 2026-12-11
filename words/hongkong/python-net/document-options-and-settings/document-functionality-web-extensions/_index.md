@@ -5,6 +5,8 @@
 "title": "使用 Web 擴充功能來擴充文件功能"
 "url": "/zh-hant/python-net/document-options-and-settings/document-functionality-web-extensions/"
 "weight": 13
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@
 "title": "Viết tất cả các quy tắc Css trong một tệp duy nhất"
 "url": "/vi/net/programming-with-htmlfixedsaveoptions/write-all-css-rules-in-single-file/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

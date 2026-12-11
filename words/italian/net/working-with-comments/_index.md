@@ -5,6 +5,8 @@
 "title": "Elaborazione di testi con commenti"
 "url": "/it/net/working-with-comments/"
 "weight": 50
+date: 2025-03-10
+lastmod: 2026-10-14
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

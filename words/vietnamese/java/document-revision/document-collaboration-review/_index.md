@@ -5,6 +5,8 @@
 "title": "Hợp tác và Đánh giá Tài liệu"
 "url": "/vi/java/document-revision/document-collaboration-review/"
 "weight": 14
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

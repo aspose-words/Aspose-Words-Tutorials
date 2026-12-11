@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to remove personal information from documents using Aspose.Words for .NET with this step-by-step guide. Simplify document management.
 weight: 10
 url: /net/programming-with-document-properties/remove-personal-information/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

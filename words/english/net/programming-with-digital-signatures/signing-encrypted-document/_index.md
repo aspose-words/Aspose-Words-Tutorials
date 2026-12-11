@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to sign encrypted Word documents using Aspose.Words for .NET with this detailed, step-by-step guide. Perfect for developers.
 weight: 10
 url: /net/programming-with-digital-signatures/signing-encrypted-document/
+date: 2025-03-10
+lastmod: 2026-11-21
 ---
 
 

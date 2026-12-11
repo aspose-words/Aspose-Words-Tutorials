@@ -4,6 +4,8 @@
 "title": "Crie estilos de documentos otimizados para SEO em Python com Aspose.Words"
 "url": "/pt/python-net/formatting-styles/create-seo-rich-document-styles-aspose-python/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

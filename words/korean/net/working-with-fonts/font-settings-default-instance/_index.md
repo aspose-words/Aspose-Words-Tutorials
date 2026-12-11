@@ -5,6 +5,8 @@
 "title": "글꼴 설정 기본 인스턴스"
 "url": "/ko/net/working-with-fonts/font-settings-default-instance/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

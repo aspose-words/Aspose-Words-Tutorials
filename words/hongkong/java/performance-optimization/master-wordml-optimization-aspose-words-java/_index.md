@@ -4,6 +4,8 @@
 "title": "在 Aspose.Words for Java 中最佳化 WordML 輸出&#58;漂亮的格式和記憶體管理"
 "url": "/zh-hant/java/performance-optimization/master-wordml-optimization-aspose-words-java/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

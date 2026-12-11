@@ -4,6 +4,8 @@
 "title": "Anleitung zum Laden und Überprüfen digitaler Signaturen in Python mit Aspose.Words"
 "url": "/de/python-net/security-protection/python-aspose-words-digital-signatures-guide/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

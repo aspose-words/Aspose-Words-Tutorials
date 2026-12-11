@@ -3,6 +3,8 @@
 "title": "Aspose.Words Python-net&#58; Учебники по работе с изображениями и фигурами"
 "url": "/ru/python-net/images-shapes/"
 "weight": 6
+date: 2025-04-30
+lastmod: 2026-12-02
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

@@ -5,6 +5,8 @@
 "title": "Конвертировать Docx-файл в Markdown"
 "url": "/ru/net/basic-conversions/docx-to-markdown/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

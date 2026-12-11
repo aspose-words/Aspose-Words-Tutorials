@@ -5,6 +5,8 @@
 "title": "Śledzenie i przeglądanie wersji dokumentów"
 "url": "/pl/python-net/document-structure-and-content-manipulation/document-revisions/"
 "weight": 23
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

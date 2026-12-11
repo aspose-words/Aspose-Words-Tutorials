@@ -4,6 +4,8 @@
 "title": "Aspose.Words for Java を使用して HTML と画像を使用した差し込み印刷をマスターする"
 "url": "/ja/java/mail-merge-reporting/master-mail-merge-html-images-aspose-words-java/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -4,6 +4,8 @@
 "title": "Оптимизируйте обработку HTML-документов с помощью Aspose.Words Java&#58; Полное руководство"
 "url": "/ru/java/performance-optimization/aspose-words-java-html-optimization-guide/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

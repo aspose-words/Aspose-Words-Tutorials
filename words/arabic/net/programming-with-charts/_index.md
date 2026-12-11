@@ -5,6 +5,8 @@
 "title": "استخدام واجهة برمجة تطبيقات Word Chart"
 "url": "/ar/net/programming-with-charts/"
 "weight": 1540
+date: 2025-03-10
+lastmod: 2026-11-25
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

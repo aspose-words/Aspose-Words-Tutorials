@@ -5,6 +5,8 @@
 "title": "차트의 데이터 레이블에 대한 기본 옵션 설정"
 "url": "/ko/net/programming-with-charts/default-options-for-data-labels/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

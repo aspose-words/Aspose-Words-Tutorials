@@ -5,6 +5,8 @@
 "title": "Bouw een tabel met randen"
 "url": "/nl/net/programming-with-table-styles-and-formatting/build-table-with-borders/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

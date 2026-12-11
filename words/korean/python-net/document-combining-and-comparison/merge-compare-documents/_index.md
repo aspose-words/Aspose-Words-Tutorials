@@ -5,6 +5,8 @@
 "title": "Word에서 문서 병합 및 비교"
 "url": "/ko/python-net/document-combining-and-comparison/merge-compare-documents/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

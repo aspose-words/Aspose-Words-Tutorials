@@ -3,6 +3,8 @@
 "title": "Añadir y anteponer contenido en documentos de Word con Aspose.Words"
 "url": "/es/net/document-sections/append-section-content/"
 "weight": 7700
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

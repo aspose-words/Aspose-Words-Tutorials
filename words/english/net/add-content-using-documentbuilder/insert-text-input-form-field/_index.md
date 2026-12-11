@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to insert a text input form field in a Word document using Aspose.Words for .NET with this step-by-step tutorial. Perfect for creating interactive forms.
 weight: 10
 url: /net/add-content-using-documentbuilder/insert-text-input-form-field/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

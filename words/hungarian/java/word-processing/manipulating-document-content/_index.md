@@ -5,6 +5,8 @@
 "title": "Dokumentumtartalom kezelése tisztítással, mezőkkel és XML-adatokkal"
 "url": "/hu/java/word-processing/manipulating-document-content/"
 "weight": 14
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

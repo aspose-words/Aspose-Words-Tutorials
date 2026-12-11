@@ -4,6 +4,8 @@
 "title": "Optimiser la sortie WordML dans Aspose.Words pour Java &#58; mise en forme soignée et gestion de la mémoire"
 "url": "/fr/java/performance-optimization/master-wordml-optimization-aspose-words-java/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -4,6 +4,8 @@
 "title": "Padroneggiare la formattazione dei documenti con Aspose.Words per Python&#58; migliorare la leggibilità XML e l'efficienza della memoria"
 "url": "/it/python-net/formatting-styles/master-document-formatting-aspose-words-python/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Effortlessly compare Word documents using Aspose.Words for .NET with this detailed, step-by-step guide. Save time and enhance accuracy in document comparison.
 weight: 10
 url: /net/compare-documents/comparison-target/
+date: 2025-03-10
+lastmod: 2026-11-21
 ---
 
 

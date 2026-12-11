@@ -5,6 +5,8 @@
 "title": "SDT를 사용자 정의 XML 부분에 바인딩"
 "url": "/ko/net/programming-with-sdt/bind-sdt-to-custom-xml-part/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

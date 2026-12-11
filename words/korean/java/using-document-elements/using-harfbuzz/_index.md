@@ -5,6 +5,8 @@
 "title": "Java용 Aspose.Words에서 HarfBuzz 사용하기"
 "url": "/ko/java/using-document-elements/using-harfbuzz/"
 "weight": 15
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

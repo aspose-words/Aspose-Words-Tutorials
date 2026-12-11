@@ -5,6 +5,8 @@ second_title: Aspose.Words Python Document Management API
 description: Utforska hur du effektivt använder fotnoter och slutnoter i Word-dokument med Aspose.Words för Python. Lär dig att lägga till, anpassa och hantera dessa element programmatiskt.
 weight: 14
 url: /sv/python-net/document-structure-and-content-manipulation/document-footnotes-endnotes/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

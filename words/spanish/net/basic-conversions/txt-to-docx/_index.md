@@ -5,6 +5,8 @@
 "title": "Convertir archivo de texto a documento de Word"
 "url": "/es/net/basic-conversions/txt-to-docx/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

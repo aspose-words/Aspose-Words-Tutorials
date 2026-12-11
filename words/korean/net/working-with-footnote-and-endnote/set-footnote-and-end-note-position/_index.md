@@ -5,6 +5,8 @@
 "title": "각주 및 미주 위치 설정"
 "url": "/ko/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

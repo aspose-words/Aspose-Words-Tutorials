@@ -5,6 +5,8 @@
 "title": "使用 AI 模型"
 "url": "/zh-hant/net/ai-powered-document-processing/working-with-ai-model/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

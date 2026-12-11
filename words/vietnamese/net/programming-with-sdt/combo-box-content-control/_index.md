@@ -5,6 +5,8 @@
 "title": "Kiểm soát nội dung hộp kết hợp"
 "url": "/vi/net/programming-with-sdt/combo-box-content-control/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

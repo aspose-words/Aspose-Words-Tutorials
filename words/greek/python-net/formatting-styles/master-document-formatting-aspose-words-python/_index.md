@@ -4,6 +4,8 @@
 "title": "Εξοικείωση με τη μορφοποίηση εγγράφων με το Aspose.Words για Python - Βελτίωση της αναγνωσιμότητας XML και της αποδοτικότητας μνήμης"
 "url": "/el/python-net/formatting-styles/master-document-formatting-aspose-words-python/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

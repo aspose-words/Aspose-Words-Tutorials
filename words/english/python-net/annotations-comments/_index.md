@@ -3,6 +3,8 @@ title: "Master Annotations & Comments in Aspose.Words with Python-net"
 description: "Explore our comprehensive Aspose.Words tutorial on annotations and comments using Python-net. Enhance your document processing skills with practical examples."
 weight: 11
 url: "/python-net/annotations-comments/"
+date: 2025-04-04
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

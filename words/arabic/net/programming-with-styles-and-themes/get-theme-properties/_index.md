@@ -5,6 +5,8 @@
 "title": "الحصول على خصائص سمة المستند في Word"
 "url": "/ar/net/programming-with-styles-and-themes/get-theme-properties/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

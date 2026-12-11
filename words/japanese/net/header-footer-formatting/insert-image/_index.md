@@ -3,6 +3,8 @@
 "title": "Word 文書のヘッダーに画像を挿入する | Aspose.Words for .NET"
 "url": "/ja/net/header-footer-formatting/insert-image/"
 "weight": 7700
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

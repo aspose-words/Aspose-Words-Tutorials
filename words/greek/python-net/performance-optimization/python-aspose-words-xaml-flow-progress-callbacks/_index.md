@@ -4,6 +4,8 @@
 "title": "Βελτιστοποίηση αποθήκευσης εγγράφων σε Python - Aspose.Words - Επιστροφές ροής και προόδου XAML"
 "url": "/el/python-net/performance-optimization/python-aspose-words-xaml-flow-progress-callbacks/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

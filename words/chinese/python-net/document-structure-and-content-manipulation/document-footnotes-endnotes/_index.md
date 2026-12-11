@@ -5,6 +5,8 @@ second_title: Aspose.Words Python 文档管理 API
 description: 探索如何使用 Aspose.Words for Python 在 Word 文档中有效使用脚注和尾注。学习以编程方式添加、自定义和管理这些元素。
 weight: 14
 url: /zh/python-net/document-structure-and-content-manipulation/document-footnotes-endnotes/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

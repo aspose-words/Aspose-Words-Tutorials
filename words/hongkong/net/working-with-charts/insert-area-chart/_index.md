@@ -3,6 +3,8 @@
 "title": "在 Word 文件中插入面積圖 | Aspose.Words for .NET"
 "url": "/zh-hant/net/working-with-charts/insert-area-chart/"
 "weight": 7700
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

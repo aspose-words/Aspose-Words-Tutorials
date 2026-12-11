@@ -5,6 +5,8 @@ second_title: API обработки документов Aspose.Words
 description: Узнайте, как динамически отображать или скрывать закладки в документе Word с помощью Aspose.Words для .NET, с помощью нашего пошагового руководства. Идеально подходит для разработчиков.
 weight: 10
 url: /ru/net/programming-with-bookmarks/show-hide-bookmarks/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

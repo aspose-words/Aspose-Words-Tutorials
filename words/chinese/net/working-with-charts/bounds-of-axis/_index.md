@@ -3,6 +3,8 @@
 "title": "使用 Aspose.Words for .NET 创建包含图表的文档"
 "url": "/zh/net/working-with-charts/bounds-of-axis/"
 "weight": 7700
+date: 2025-02-25
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

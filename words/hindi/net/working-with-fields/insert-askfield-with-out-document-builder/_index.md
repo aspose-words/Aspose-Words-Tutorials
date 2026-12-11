@@ -5,6 +5,8 @@
 "title": "डॉक्यूमेंट बिल्डर के बिना ASKField डालें"
 "url": "/hi/net/working-with-fields/insert-askfield-with-out-document-builder/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

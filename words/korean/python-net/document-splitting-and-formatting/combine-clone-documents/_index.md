@@ -5,6 +5,8 @@
 "title": "복잡한 워크플로를 위한 문서 결합 및 복제"
 "url": "/ko/python-net/document-splitting-and-formatting/combine-clone-documents/"
 "weight": 12
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

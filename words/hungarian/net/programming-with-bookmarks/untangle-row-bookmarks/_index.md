@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Az Aspose.Words for .NET segítségével könnyedén feloldhatja a kusza soros könyvjelzőket Word-dokumentumaiban. Ez az útmutató végigvezeti Önt a tisztább és biztonságosabb könyvjelzőkezelés folyamatán.
 weight: 10
 url: /hu/net/programming-with-bookmarks/untangle-row-bookmarks/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

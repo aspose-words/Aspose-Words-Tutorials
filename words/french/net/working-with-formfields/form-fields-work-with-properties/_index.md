@@ -5,6 +5,8 @@
 "title": "Les champs de formulaire fonctionnent avec les propriétés"
 "url": "/fr/net/working-with-formfields/form-fields-work-with-properties/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

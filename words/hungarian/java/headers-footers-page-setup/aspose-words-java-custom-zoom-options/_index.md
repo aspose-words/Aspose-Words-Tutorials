@@ -4,6 +4,8 @@
 "title": "Aspose.Words Java egyéni nagyítási és nézetbeállítási útmutató a továbbfejlesztett dokumentumbemutatáshoz"
 "url": "/hu/java/headers-footers-page-setup/aspose-words-java-custom-zoom-options/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

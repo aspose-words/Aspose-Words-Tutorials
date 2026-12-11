@@ -4,6 +4,8 @@
 "title": "Aspose.Words Java के साथ HTML दस्तावेज़ हैंडलिंग को अनुकूलित करें एक संपूर्ण गाइड"
 "url": "/hi/java/performance-optimization/aspose-words-java-html-optimization-guide/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

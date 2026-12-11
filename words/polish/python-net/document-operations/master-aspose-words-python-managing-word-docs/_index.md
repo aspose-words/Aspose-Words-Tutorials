@@ -4,6 +4,8 @@
 "title": "Opanuj Aspose.Words for Python i skutecznie zarządzaj dokumentami Word i automatyzuj je"
 "url": "/pl/python-net/document-operations/master-aspose-words-python-managing-word-docs/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

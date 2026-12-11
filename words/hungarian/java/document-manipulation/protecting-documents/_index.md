@@ -5,6 +5,8 @@
 "title": "Dokumentumok védelme az Aspose.Words for Java programban"
 "url": "/hu/java/document-manipulation/protecting-documents/"
 "weight": 22
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

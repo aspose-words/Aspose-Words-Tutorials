@@ -5,6 +5,8 @@ second_title: Aspose.Words Python Document Management API
 description: Discover the world of content extraction and manipulation with Aspose.Words tutorials. Learn how to efficiently extract and manipulate content using Python and .NET, enhancing your document processing capabilities.
 weight: 11
 url: /python-net/content-extraction-and-manipulation/
+date: 2025-03-10
+lastmod: 2026-10-19
 ---
 
 

@@ -5,6 +5,8 @@ limit:
 description: Apprenez à ajouter un champ de formulaire combo box avec des éléments prédéfinis à un document Word en utilisant Aspose.Words for .NET.
 keywords: [combo box form field, Aspose.Words for .NET, documentbuilder combo box, add combo box word, word document form field]
 url: /net/add-content-using-documentbuilder/insert-combo-box/
+date: 2026-09-22
+lastmod: 2026-09-22
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

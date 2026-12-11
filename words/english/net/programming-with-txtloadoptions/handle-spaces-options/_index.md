@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to handle leading and trailing spaces in text documents with Aspose.Words for .NET. This tutorial provides a guide to clean up text formatting.
 weight: 10
 url: /net/programming-with-txtloadoptions/handle-spaces-options/
+date: 2025-03-10
+lastmod: 2026-11-26
 ---
 
 

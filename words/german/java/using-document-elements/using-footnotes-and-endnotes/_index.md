@@ -5,6 +5,8 @@
 "title": "Verwenden von Fußnoten und Endnoten in Aspose.Words für Java"
 "url": "/de/java/using-document-elements/using-footnotes-and-endnotes/"
 "weight": 13
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

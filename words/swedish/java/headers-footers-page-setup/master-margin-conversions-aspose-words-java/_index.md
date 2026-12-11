@@ -4,6 +4,8 @@
 "title": "Behärska marginalkonverteringar i Aspose.Words för Java &#50; En komplett guide till sidinställningar"
 "url": "/sv/java/headers-footers-page-setup/master-margin-conversions-aspose-words-java/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

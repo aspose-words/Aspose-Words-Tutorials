@@ -3,6 +3,8 @@
 "title": "使用 Python-net 中的 Aspose.Words 掌握文件比較和追蹤"
 "url": "/zh-hant/python-net/document-comparison-tracking/"
 "weight": 13
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

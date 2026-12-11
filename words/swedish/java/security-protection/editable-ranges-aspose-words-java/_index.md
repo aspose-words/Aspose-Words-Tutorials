@@ -4,6 +4,8 @@
 "title": "Hur man skapar redigerbara områden i skrivskyddade dokument med hjälp av Aspose.Words för Java"
 "url": "/sv/java/security-protection/editable-ranges-aspose-words-java/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

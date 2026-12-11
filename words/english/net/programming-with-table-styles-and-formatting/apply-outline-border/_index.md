@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to apply an outline border to a table in Word using Aspose.Words for .NET. Follow our step-by-step guide for perfect table formatting.
 weight: 10
 url: /net/programming-with-table-styles-and-formatting/apply-outline-border/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

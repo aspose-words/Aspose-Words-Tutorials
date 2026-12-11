@@ -5,6 +5,8 @@
 "title": "نطاق علامات المستند المنظم - بدء تعيين XML"
 "url": "/ar/net/programming-with-sdt/structured-document-tag-range-start-xml-mapping/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

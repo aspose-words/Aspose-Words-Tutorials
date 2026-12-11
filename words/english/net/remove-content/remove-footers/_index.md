@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to remove footers from Word documents using Aspose.Words for .NET with this comprehensive step-by-step guide.
 weight: 10
 url: /net/remove-content/remove-footers/
+date: 2025-03-10
+lastmod: 2026-11-27
 ---
 
 

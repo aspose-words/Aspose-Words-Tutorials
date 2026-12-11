@@ -5,6 +5,8 @@
 "title": "Обработка слов с помощью текстовых полей"
 "url": "/ru/net/working-with-textboxes/"
 "weight": 1320
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

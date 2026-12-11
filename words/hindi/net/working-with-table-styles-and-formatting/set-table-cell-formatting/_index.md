@@ -3,6 +3,8 @@
 "title": "Aspose.Words के साथ Word दस्तावेज़ में तालिका बनाएँ और फ़ॉर्मेट करें"
 "url": "/hi/net/working-with-table-styles-and-formatting/set-table-cell-formatting/"
 "weight": 7700
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

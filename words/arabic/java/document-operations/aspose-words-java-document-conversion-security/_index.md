@@ -4,6 +4,8 @@
 "title": "Aspose.Words - تحويل مستندات Java وأمانها لملفات ODT"
 "url": "/ar/java/document-operations/aspose-words-java-document-conversion-security/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

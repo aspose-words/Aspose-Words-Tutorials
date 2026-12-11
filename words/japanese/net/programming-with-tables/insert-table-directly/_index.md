@@ -5,6 +5,8 @@
 "title": "表を直接挿入する"
 "url": "/ja/net/programming-with-tables/insert-table-directly/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

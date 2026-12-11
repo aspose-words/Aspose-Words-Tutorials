@@ -3,6 +3,8 @@
 "title": "Aspose.Words를 사용하여 Word에서 표에 윤곽선 테두리 적용"
 "url": "/ko/net/working-with-table-styles-and-formatting/apply-outline-border/"
 "weight": 7700
+date: 2025-02-28
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

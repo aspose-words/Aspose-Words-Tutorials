@@ -5,6 +5,8 @@
 "title": "시각적 효과를 위한 문서 서식 기술 마스터하기"
 "url": "/ko/python-net/document-splitting-and-formatting/document-formatting-techniques/"
 "weight": 14
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

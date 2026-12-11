@@ -5,6 +5,8 @@
 "title": "文書編集とデータ保護"
 "url": "/ja/java/document-security/document-redaction-data-protection/"
 "weight": 14
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

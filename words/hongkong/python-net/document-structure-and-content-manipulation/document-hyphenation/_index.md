@@ -5,6 +5,8 @@
 "title": "管理 Word 文件中的連字符和文字流"
 "url": "/zh-hant/python-net/document-structure-and-content-manipulation/document-hyphenation/"
 "weight": 17
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

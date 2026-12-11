@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to insert an author field in a Word document using Aspose.Words for .NET with our step-by-step guide. Perfect for automating document creation.
 weight: 10
 url: /net/working-with-fields/insert-author-field/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

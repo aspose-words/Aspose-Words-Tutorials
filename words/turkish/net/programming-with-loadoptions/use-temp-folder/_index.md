@@ -5,6 +5,8 @@
 "title": "Word Belgesinde Temp Klasörünü Kullanın"
 "url": "/tr/net/programming-with-loadoptions/use-temp-folder/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

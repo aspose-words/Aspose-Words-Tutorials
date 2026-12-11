@@ -5,6 +5,8 @@
 "title": "Exportar marcadores de encabezado y pie de página de un documento de Word a un documento PDF"
 "url": "/es/net/programming-with-pdfsaveoptions/export-header-footer-bookmarks/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

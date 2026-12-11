@@ -5,6 +5,8 @@
 "title": "在 Word 文档中插入组合框表单域"
 "url": "/zh/net/add-content-using-documentbuilder/insert-combo-box-form-field/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

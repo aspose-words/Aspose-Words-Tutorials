@@ -5,6 +5,8 @@
 "title": "Word 파일에서 Active XControl 속성 읽기"
 "url": "/ko/net/working-with-oleobjects-and-activex/read-active-xcontrol-properties/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

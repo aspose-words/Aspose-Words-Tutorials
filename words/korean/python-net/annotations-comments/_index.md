@@ -3,6 +3,8 @@
 "title": "Python-net을 사용하여 Aspose.Words에서 주석 및 코멘트 마스터하기"
 "url": "/ko/python-net/annotations-comments/"
 "weight": 11
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

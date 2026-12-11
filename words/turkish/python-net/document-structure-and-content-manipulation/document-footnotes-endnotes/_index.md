@@ -5,6 +5,8 @@ second_title: Aspose.Words Python Belge Yönetim API'si
 description: Python için Aspose.Words'ü kullanarak Word belgelerinde dipnot ve son notları etkili bir şekilde nasıl kullanacağınızı keşfedin. Bu öğeleri programatik olarak eklemeyi, özelleştirmeyi ve yönetmeyi öğrenin.
 weight: 14
 url: /tr/python-net/document-structure-and-content-manipulation/document-footnotes-endnotes/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

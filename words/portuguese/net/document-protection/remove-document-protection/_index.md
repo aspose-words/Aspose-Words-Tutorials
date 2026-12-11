@@ -5,6 +5,8 @@
 "title": "Remover a proteção do documento no documento do Word"
 "url": "/pt/net/document-protection/remove-document-protection/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

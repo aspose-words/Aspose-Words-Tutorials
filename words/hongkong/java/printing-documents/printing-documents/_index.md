@@ -5,6 +5,8 @@
 "title": "在 Aspose.Words for Java 中列印文檔"
 "url": "/zh-hant/java/printing-documents/printing-documents/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

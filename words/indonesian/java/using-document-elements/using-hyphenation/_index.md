@@ -5,6 +5,8 @@
 "title": "Menggunakan Hyphenation di Aspose.Words untuk Java"
 "url": "/id/java/using-document-elements/using-hyphenation/"
 "weight": 17
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

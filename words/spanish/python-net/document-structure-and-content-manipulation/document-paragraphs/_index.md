@@ -5,6 +5,8 @@
 "title": "Cómo dar formato a párrafos y texto en documentos de Word"
 "url": "/es/python-net/document-structure-and-content-manipulation/document-paragraphs/"
 "weight": 22
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@
 "title": "接收字體通知"
 "url": "/zh-hant/net/working-with-fonts/receive-notifications-of-fonts/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

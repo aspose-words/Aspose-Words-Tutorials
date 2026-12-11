@@ -5,6 +5,8 @@
 "title": "Verklein de PDF-bestandsgrootte door geen kernlettertypen in te sluiten"
 "url": "/nl/net/programming-with-pdfsaveoptions/avoid-embedding-core-fonts/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

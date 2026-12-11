@@ -5,6 +5,8 @@
 "title": "Insertar campo Incluir texto sin el generador de documentos"
 "url": "/es/net/working-with-fields/insert-field-include-text-without-document-builder/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

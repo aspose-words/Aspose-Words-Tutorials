@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to evaluate IF conditions in Word documents using Aspose.Words for .NET. This step-by-step guide covers insertion, evaluation, and result display.
 weight: 10
 url: /net/working-with-fields/evaluate-ifcondition/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

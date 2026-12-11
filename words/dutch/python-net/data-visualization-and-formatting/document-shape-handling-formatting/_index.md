@@ -5,6 +5,8 @@ second_title: Aspose.Words Python-API voor documentbeheer
 description: Maak visueel verbluffende documentlay-outs met Aspose.Words voor Python. Leer hoe u vormen toevoegt, stijlen aanpast, afbeeldingen invoegt, tekststroom beheert en de aantrekkingskracht vergroot.
 weight: 13
 url: /nl/python-net/data-visualization-and-formatting/document-shape-handling-formatting/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@ second_title: Aspose.Words - واجهة برمجة تطبيقات إدارة ا�
 description: اكتشف دروس Aspose.Words حول تصور البيانات وتنسيقها في Python و.NET. تعلم كيفية تقديم البيانات بشكل فعال وإنشاء تقارير مذهلة وتنسيق المستندات برمجيًا.
 weight: 15
 url: /ar/python-net/data-visualization-and-formatting/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

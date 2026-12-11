@@ -5,6 +5,8 @@
 "title": "使用 DOC、HTML 和图像选项高效保存文档"
 "url": "/zh/java/word-processing/efficient-document-saving-options/"
 "weight": 12
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

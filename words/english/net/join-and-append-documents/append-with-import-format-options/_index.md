@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Effortlessly append Word documents using Aspose.Words for .NET, maintaining formatting with detailed step-by-step guidance.
 weight: 10
 url: /net/join-and-append-documents/append-with-import-format-options/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

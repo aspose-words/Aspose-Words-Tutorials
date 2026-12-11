@@ -5,6 +5,8 @@
 "title": "Textverarbeitung mit Ooxmlsaveoptions"
 "url": "/de/net/programming-with-ooxmlsaveoptions/"
 "weight": 1660
+date: 2025-03-10
+lastmod: 2026-11-25
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

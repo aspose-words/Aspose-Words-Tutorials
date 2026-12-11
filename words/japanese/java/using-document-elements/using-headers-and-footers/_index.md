@@ -5,6 +5,8 @@
 "title": "Aspose.Words for Java でヘッダーとフッターを使用する"
 "url": "/ja/java/using-document-elements/using-headers-and-footers/"
 "weight": 16
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

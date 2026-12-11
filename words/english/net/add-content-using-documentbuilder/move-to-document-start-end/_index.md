@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to move the cursor to the start and end of a Word document using Aspose.Words for .NET. A comprehensive guide with step-by-step instructions and examples.
 weight: 10
 url: /net/add-content-using-documentbuilder/move-to-document-start-end/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

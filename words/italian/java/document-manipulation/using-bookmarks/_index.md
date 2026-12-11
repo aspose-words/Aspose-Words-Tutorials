@@ -5,6 +5,8 @@
 "title": "Utilizzo dei segnalibri in Aspose.Words per Java"
 "url": "/it/java/document-manipulation/using-bookmarks/"
 "weight": 17
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

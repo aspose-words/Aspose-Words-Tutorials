@@ -5,6 +5,8 @@
 "title": "모든 CSS 규칙을 단일 파일에 작성하세요"
 "url": "/ko/net/programming-with-htmlfixedsaveoptions/write-all-css-rules-in-single-file/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -3,6 +3,8 @@
 "title": "Skapa en formaterad tabell i ett Word-dokument med Aspose.Words för .NET"
 "url": "/sv/net/working-with-table-styles-and-formatting/create-table-style/"
 "weight": 7700
+date: 2025-02-26
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@
 "title": "메일 병합 필드 이름 가져오기"
 "url": "/ko/net/working-with-fields/get-mail-merge-field-names/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

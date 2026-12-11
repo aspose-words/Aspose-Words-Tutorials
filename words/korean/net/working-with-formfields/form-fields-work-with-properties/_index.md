@@ -5,6 +5,8 @@
 "title": "속성과 함께 작동하는 양식 필드"
 "url": "/ko/net/working-with-formfields/form-fields-work-with-properties/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

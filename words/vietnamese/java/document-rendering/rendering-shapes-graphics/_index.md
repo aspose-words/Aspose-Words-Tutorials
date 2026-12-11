@@ -5,6 +5,8 @@
 "title": "Kết xuất hình dạng và đồ họa trong tài liệu"
 "url": "/vi/java/document-rendering/rendering-shapes-graphics/"
 "weight": 12
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

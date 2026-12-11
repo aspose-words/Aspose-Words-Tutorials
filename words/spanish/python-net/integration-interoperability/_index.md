@@ -3,6 +3,8 @@
 "title": "Tutoriales de integración e interoperabilidad de Aspose.Words con Python y NET"
 "url": "/es/python-net/integration-interoperability/"
 "weight": 15
+date: 2025-04-30
+lastmod: 2026-10-20
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

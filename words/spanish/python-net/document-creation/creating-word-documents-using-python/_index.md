@@ -5,6 +5,8 @@
 "title": "Guía completa&#58; creación de documentos de Word con Python"
 "url": "/es/python-net/document-creation/creating-word-documents-using-python/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

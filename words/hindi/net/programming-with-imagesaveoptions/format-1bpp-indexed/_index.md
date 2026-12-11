@@ -5,6 +5,8 @@
 "title": "प्रारूप 1Bpp अनुक्रमित"
 "url": "/hi/net/programming-with-imagesaveoptions/format-1bpp-indexed/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Extract text from Word documents effortlessly using Aspose.Words for .NET. Follow our detailed guide to get started with ease.
 weight: 10
 url: /net/programming-with-ranges/ranges-get-text/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

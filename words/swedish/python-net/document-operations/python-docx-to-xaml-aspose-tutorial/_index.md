@@ -4,6 +4,8 @@
 "title": "Konvertera DOCX till XAML i fast form i Python med hjälp av Aspose.Words – en omfattande guide"
 "url": "/sv/python-net/document-operations/python-docx-to-xaml-aspose-tutorial/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

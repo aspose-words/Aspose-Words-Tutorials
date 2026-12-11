@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Master vertical merging in Word tables using Aspose.Words for .NET with this detailed guide. Learn step-by-step instructions for professional document formatting.
 weight: 10
 url: /net/programming-with-tables/vertical-merge/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

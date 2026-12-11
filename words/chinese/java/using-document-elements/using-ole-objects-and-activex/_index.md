@@ -5,6 +5,8 @@
 "title": "在 Aspose.Words for Java 中使用 OLE 对象和 ActiveX 控件"
 "url": "/zh/java/using-document-elements/using-ole-objects-and-activex/"
 "weight": 21
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

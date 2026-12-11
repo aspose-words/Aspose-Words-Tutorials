@@ -4,6 +4,8 @@
 "title": "Aspose.Words Java&#58;自定义缩放和视图选项指南，增强文档演示"
 "url": "/zh/java/headers-footers-page-setup/aspose-words-java-custom-zoom-options/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -4,6 +4,8 @@
 "title": "在 Aspose.Words Java 中自訂主題顏色和字體&#58;綜合指南"
 "url": "/zh-hant/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

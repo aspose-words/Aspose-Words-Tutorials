@@ -5,6 +5,8 @@
 "title": "वर्ड डॉक्यूमेंट में एशियाई पैराग्राफ स्पेसिंग और इंडेंट बदलें"
 "url": "/hi/net/document-formatting/change-asian-paragraph-spacing-and-indents/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

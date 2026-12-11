@@ -3,6 +3,8 @@
 "title": "使用 Aspose.Words 在 Word 文档中插入内嵌图像"
 "url": "/zh/net/add-content-using-document-builder/insert-inline-image/"
 "weight": 7700
+date: 2025-02-25
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

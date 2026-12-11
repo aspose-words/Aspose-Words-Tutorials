@@ -5,6 +5,8 @@
 "title": "Pemrosesan Kata dengan Markdownsaveoptions"
 "url": "/id/net/programming-with-markdownsaveoptions/"
 "weight": 1640
+date: 2025-03-10
+lastmod: 2026-11-26
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

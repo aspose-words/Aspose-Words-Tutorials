@@ -5,6 +5,8 @@
 "title": "Ignorer l'en-tête et le pied de page"
 "url": "/fr/net/join-and-append-documents/ignore-header-footer/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@ second_title: Aspose.Words Python Document Management API
 description: Dive into Aspose.Words tutorials on tables and formatting in Python and .NET applications. Learn to create, customize, and style tables for visually compelling documents. 
 weight: 16
 url: /python-net/tables-and-formatting/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

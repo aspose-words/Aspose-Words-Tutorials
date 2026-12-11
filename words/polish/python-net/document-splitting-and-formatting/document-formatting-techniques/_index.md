@@ -5,6 +5,8 @@
 "title": "Opanowanie technik formatowania dokumentów w celu uzyskania efektu wizualnego"
 "url": "/pl/python-net/document-splitting-and-formatting/document-formatting-techniques/"
 "weight": 14
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

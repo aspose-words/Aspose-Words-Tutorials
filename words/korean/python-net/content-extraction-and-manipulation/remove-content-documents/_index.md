@@ -5,6 +5,8 @@
 "title": "Word 문서에서 콘텐츠 제거 및 정제"
 "url": "/ko/python-net/content-extraction-and-manipulation/remove-content-documents/"
 "weight": 13
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@
 "title": "PDF文書内の画像を補間する"
 "url": "/ja/net/programming-with-pdfsaveoptions/interpolate-images/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

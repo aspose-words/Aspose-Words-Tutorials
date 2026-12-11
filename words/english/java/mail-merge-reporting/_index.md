@@ -3,6 +3,8 @@ title: "Automate Mail Merge & Reporting with Aspose.Words for Java API – Tutor
 description: "Explore Aspose.Words for Java tutorials on Mail Merge and Reporting, learn how to automate document generation, enhance reporting features, and streamline business processes."
 weight: 7
 url: "/java/mail-merge-reporting/"
+date: 2025-03-29
+lastmod: 2026-10-26
 ---
 
 

@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to update the last saved time property in Word documents using Aspose.Words for .NET. Follow our detailed, step-by-step guide.
 weight: 10
 url: /net/programming-with-ooxmlsaveoptions/update-last-saved-time-property/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

@@ -4,6 +4,8 @@
 "title": "Domine Aspose.Words para la fusión de documentos en Python&#58; mantenga la numeración de origen e inserte en marcadores"
 "url": "/es/python-net/mail-merge-reporting/mastering-aspose-words-document-merging-python/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

@@ -5,6 +5,8 @@
 "title": "Обработка слов с помощью OleObjects и ActiveX"
 "url": "/ru/net/working-with-oleobjects-and-activex/"
 "weight": 1080
+date: 2025-03-10
+lastmod: 2026-12-03
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@
 "title": "Xử lý văn bản với Macro VBA của Word"
 "url": "/vi/net/working-with-vba-macros/"
 "weight": 1350
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

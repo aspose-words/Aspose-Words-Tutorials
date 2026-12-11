@@ -4,6 +4,8 @@
 "title": "Python에서 Aspose.Words를 효율적으로 문서 사용 추적하기 위한 계량형 라이선스 가이드"
 "url": "/ko/python-net/getting-started/aspose-words-python-metered-licensing-guide/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

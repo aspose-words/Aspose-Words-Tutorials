@@ -5,6 +5,8 @@
 "title": "使用 Officemath 進行文字處理"
 "url": "/zh-hant/net/programming-with-officemath/"
 "weight": 1550
+date: 2025-03-10
+lastmod: 2026-11-24
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

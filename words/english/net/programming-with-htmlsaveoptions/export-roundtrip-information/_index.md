@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to export roundtrip information using Aspose.Words for .NET. Preserve your document's integrity and formatting during conversions.
 weight: 10
 url: /net/programming-with-htmlsaveoptions/export-roundtrip-information/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to set cell padding in Word documents using Aspose.Words for .NET with our step-by-step guide. Improve your document's table formatting easily.
 weight: 10
 url: /net/programming-with-table-styles-and-formatting/set-cell-padding/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

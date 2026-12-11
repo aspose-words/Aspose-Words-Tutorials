@@ -5,6 +5,8 @@
 "title": "自訂圖表中的單一圖表資料點"
 "url": "/zh-hant/net/programming-with-charts/single-chart-data-point/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

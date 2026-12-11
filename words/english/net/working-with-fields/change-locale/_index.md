@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to change the locale in Word documents using Aspose.Words for .NET with this guide. Perfect for handling international clients and projects.
 weight: 10
 url: /net/working-with-fields/change-locale/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

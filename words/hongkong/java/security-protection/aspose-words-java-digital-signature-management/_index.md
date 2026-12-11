@@ -4,6 +4,8 @@
 "title": "Aspose.Words for Java&#58;管理數位簽章 - 綜合指南"
 "url": "/zh-hant/java/security-protection/aspose-words-java-digital-signature-management/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

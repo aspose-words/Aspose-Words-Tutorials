@@ -3,6 +3,8 @@
 "title": "Aspose.Words Java-zelfstudies&#58; beheersing van kopteksten, voetteksten en pagina-instellingen"
 "url": "/nl/java/headers-footers-page-setup/"
 "weight": 8
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

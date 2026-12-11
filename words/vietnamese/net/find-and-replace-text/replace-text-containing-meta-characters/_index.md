@@ -5,6 +5,8 @@
 "title": "Từ Thay thế Văn bản Có chứa Ký tự Meta"
 "url": "/vi/net/find-and-replace-text/replace-text-containing-meta-characters/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

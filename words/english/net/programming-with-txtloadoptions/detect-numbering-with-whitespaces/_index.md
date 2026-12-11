@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Discover how to use Aspose.Words for .NET to detect numbering with whitespaces in plaintext documents and ensure your lists are correctly recognized.
 weight: 10
 url: /net/programming-with-txtloadoptions/detect-numbering-with-whitespaces/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

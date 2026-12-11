@@ -4,6 +4,8 @@
 "title": "使用 Aspose.Words for Python 优化 PDF 书签"
 "url": "/zh/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

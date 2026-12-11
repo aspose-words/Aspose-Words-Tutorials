@@ -5,6 +5,8 @@ limit:
 description: Learn how to create a multilevel list in a Word document using Aspose.Words for .NET in this simple example.
 keywords: [Aspose.Words, .NET, multilevel list, Word document, document formatting, C#]
 url: /net/document-styling/multilevel-list-formatting/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

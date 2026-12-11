@@ -5,6 +5,8 @@
 "title": "페이지별로 문서 콘텐츠 추출"
 "url": "/ko/java/document-splitting/extracting-document-content-pages/"
 "weight": 13
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

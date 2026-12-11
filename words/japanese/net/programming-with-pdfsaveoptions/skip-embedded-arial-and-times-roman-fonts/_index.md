@@ -5,6 +5,8 @@
 "title": "埋め込まれたArialとTimes RomanフォントをスキップしてPDFサイズを最適化"
 "url": "/ja/net/programming-with-pdfsaveoptions/skip-embedded-arial-and-times-roman-fonts/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

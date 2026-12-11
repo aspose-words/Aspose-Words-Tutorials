@@ -3,6 +3,8 @@
 "title": "Aspose.Words Python-net&#58; 헤더, 푸터 및 페이지 설정 튜토리얼"
 "url": "/ko/python-net/headers-footers-page-setup/"
 "weight": 8
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

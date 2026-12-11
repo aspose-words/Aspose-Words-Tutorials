@@ -3,6 +3,8 @@
 "title": "Chèn trường biểu mẫu hộp kết hợp vào tài liệu Word"
 "url": "/vi/net/working-with-form-fields/insert-form-fields/"
 "weight": 7700
+date: 2025-02-28
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

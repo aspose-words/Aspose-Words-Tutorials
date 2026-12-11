@@ -4,6 +4,8 @@
 "title": "Ottimizza il caricamento dei PDF in Python&#58; salta le immagini con Aspose.Words per un'elaborazione più rapida"
 "url": "/it/python-net/performance-optimization/optimize-pdf-loading-python-aspose-words-skip-images/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

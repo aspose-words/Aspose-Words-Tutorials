@@ -5,6 +5,8 @@
 "title": "DOC, HTML 및 이미지 옵션을 통한 효율적인 문서 저장"
 "url": "/ko/java/word-processing/efficient-document-saving-options/"
 "weight": 12
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

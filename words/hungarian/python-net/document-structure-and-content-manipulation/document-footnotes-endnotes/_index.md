@@ -5,6 +5,8 @@ second_title: Aspose.Words Python Document Management API
 description: Fedezze fel, hogyan lehet hatékonyan használni lábjegyzeteket és végjegyzeteket Word dokumentumokban az Aspose.Words for Python segítségével. Ismerje meg ezen elemek programozott hozzáadását, testreszabását és kezelését.
 weight: 14
 url: /hu/python-net/document-structure-and-content-manipulation/document-footnotes-endnotes/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

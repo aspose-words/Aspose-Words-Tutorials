@@ -3,6 +3,8 @@
 "title": "Aspose.Words for .NET에서 문서 작성기를 사용하여 콘텐츠 추가"
 "url": "/ko/net/add-content-using-document-builder/"
 "weight": 10
+date: 2025-02-28
+lastmod: 2026-11-16
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

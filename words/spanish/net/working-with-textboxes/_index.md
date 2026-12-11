@@ -5,6 +5,8 @@
 "title": "Procesamiento de palabras con cuadros de texto"
 "url": "/es/net/working-with-textboxes/"
 "weight": 1320
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

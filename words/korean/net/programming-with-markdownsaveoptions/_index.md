@@ -5,6 +5,8 @@
 "title": "마크다운 저장 옵션을 사용한 단어 처리"
 "url": "/ko/net/programming-with-markdownsaveoptions/"
 "weight": 1640
+date: 2025-03-10
+lastmod: 2026-11-26
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

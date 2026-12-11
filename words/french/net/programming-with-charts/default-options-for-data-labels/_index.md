@@ -5,6 +5,8 @@
 "title": "Définir les options par défaut pour les étiquettes de données dans un graphique"
 "url": "/fr/net/programming-with-charts/default-options-for-data-labels/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to auto fit tables to content in Word documents using Aspose.Words for .NET with this guide. Perfect for dynamic and neat document formatting.
 weight: 10
 url: /net/programming-with-tables/auto-fit-table-to-contents/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

@@ -5,6 +5,8 @@ second_title: API de traitement de documents Aspose.Words
 description: Découvrez comment afficher ou masquer dynamiquement des signets dans un document Word à l'aide d'Aspose.Words for .NET avec notre guide étape par étape. Parfait pour les développeurs.
 weight: 10
 url: /fr/net/programming-with-bookmarks/show-hide-bookmarks/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

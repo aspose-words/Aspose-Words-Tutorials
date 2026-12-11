@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to set multiple font folders in your Word documents using Aspose.Words for .NET. This step-by-step guide ensures your documents use the exact fonts you need.
 weight: 10
 url: /net/working-with-fonts/set-fonts-folders-multiple-folders/
+date: 2025-03-10
+lastmod: 2026-11-27
 ---
 
 

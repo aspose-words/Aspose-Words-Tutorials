@@ -4,6 +4,8 @@
 "title": "Optymalizacja stylów programu Word w Javie przy użyciu Aspose.Words&#58; Usuwanie nieużywanych i duplikowanych stylów"
 "url": "/pl/java/formatting-styles/optimize-word-styles-aspose-java/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

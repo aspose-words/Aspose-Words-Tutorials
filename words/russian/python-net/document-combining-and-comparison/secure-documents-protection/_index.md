@@ -5,6 +5,8 @@
 "title": "Обеспечение безопасности документов с помощью современных методов защиты"
 "url": "/ru/python-net/document-combining-and-comparison/secure-documents-protection/"
 "weight": 16
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

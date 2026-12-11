@@ -4,6 +4,8 @@
 "title": "Maîtrisez la césure avec Aspose.Words pour Java – Votre guide ultime pour la mise en forme de documents"
 "url": "/fr/java/formatting-styles/aspose-words-java-hyphenation-guide/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

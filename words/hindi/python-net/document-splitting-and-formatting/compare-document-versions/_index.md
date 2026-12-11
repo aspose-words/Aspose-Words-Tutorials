@@ -5,6 +5,8 @@
 "title": "प्रभावी संशोधन नियंत्रण के लिए दस्तावेज़ संस्करणों की तुलना करना"
 "url": "/hi/python-net/document-splitting-and-formatting/compare-document-versions/"
 "weight": 13
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

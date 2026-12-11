@@ -3,6 +3,8 @@
 "title": "Tutorial Java Aspose.Words&#58; Penguasaan Header, Footer & Pengaturan Halaman"
 "url": "/id/java/headers-footers-page-setup/"
 "weight": 8
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

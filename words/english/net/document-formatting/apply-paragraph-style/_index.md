@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to apply paragraph styles in a Word document using Aspose.Words for .NET. Follow our step-by-step guide for a polished, professional document.
 weight: 10
 url: /net/document-formatting/apply-paragraph-style/
+date: 2025-01-31
+lastmod: 2025-04-30
 ---
 
 

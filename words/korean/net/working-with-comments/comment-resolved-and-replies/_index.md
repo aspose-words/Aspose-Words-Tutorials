@@ -5,6 +5,8 @@
 "title": "댓글이 해결되고 답변이 달렸습니다."
 "url": "/ko/net/working-with-comments/comment-resolved-and-replies/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

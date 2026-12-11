@@ -3,6 +3,8 @@
 "title": "Aspose.Words Java&#58; Εκπαιδευτικά σεμινάρια για την ασφάλεια και την προστασία"
 "url": "/el/java/security-protection/"
 "weight": 10
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

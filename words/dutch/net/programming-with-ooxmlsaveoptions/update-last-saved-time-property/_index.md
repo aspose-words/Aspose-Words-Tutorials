@@ -5,6 +5,8 @@
 "title": "Laatst opgeslagen tijd eigenschap bijwerken"
 "url": "/nl/net/programming-with-ooxmlsaveoptions/update-last-saved-time-property/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

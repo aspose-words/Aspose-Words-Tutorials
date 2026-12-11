@@ -3,6 +3,8 @@
 "title": ".NET के लिए Aspose.Words में फ़ॉर्म फ़ील्ड के साथ कार्य करना"
 "url": "/hi/net/working-with-form-fields/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2026-11-27
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

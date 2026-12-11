@@ -5,6 +5,8 @@
 "title": "Yazı Tipi Biçimlendirme"
 "url": "/tr/net/working-with-fonts/font-formatting/"
 "weight": 10
+date: 2025-02-26
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

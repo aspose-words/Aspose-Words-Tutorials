@@ -5,6 +5,8 @@
 "title": "Webextension을 사용한 단어 처리"
 "url": "/ko/net/programming-with-webextension/"
 "weight": 1530
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

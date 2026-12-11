@@ -4,6 +4,8 @@
 "title": "使用 Aspose.Words 掌握 Java 文件中的邊框自訂"
 "url": "/zh-hant/java/formatting-styles/master-border-customization-aspose-words-java/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

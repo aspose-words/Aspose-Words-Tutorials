@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Effortlessly update dirty fields in your Word documents using Aspose.Words for .NET with this comprehensive, step-by-step guide.
 weight: 10
 url: /net/programming-with-loadoptions/update-dirty-fields/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

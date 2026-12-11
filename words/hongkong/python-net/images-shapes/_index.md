@@ -3,6 +3,8 @@
 "title": "Aspose.Words Python-net：掌握圖像和形狀教程"
 "url": "/zh-hant/python-net/images-shapes/"
 "weight": 6
+date: 2025-04-30
+lastmod: 2026-12-02
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

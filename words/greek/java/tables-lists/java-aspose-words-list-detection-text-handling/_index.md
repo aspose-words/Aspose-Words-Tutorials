@@ -4,6 +4,8 @@
 "title": "Ανίχνευση Κύριας Λίστας και Χειρισμός Κειμένου σε Java με Aspose.Words Ένας Πλήρης Οδηγός"
 "url": "/el/java/tables-lists/java-aspose-words-list-detection-text-handling/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

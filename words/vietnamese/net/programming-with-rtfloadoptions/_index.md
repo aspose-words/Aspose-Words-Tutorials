@@ -5,6 +5,8 @@
 "title": "Xử lý từ ngữ với Rtfloadoptions"
 "url": "/vi/net/programming-with-rtfloadoptions/"
 "weight": 1630
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

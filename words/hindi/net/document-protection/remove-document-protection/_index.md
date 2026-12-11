@@ -5,6 +5,8 @@
 "title": "Word दस्तावेज़ में दस्तावेज़ सुरक्षा हटाएँ"
 "url": "/hi/net/document-protection/remove-document-protection/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@
 "title": "Word 문서에서 정방향 링크 끊기"
 "url": "/ko/net/working-with-textboxes/break-a-link/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -3,6 +3,8 @@
 "title": "สร้างเอกสาร Word ที่มีเส้นแนวนอนใน .NET"
 "url": "/th/net/add-content-using-document-builder/insert-horizontal-rule/"
 "weight": 7700
+date: 2025-02-28
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

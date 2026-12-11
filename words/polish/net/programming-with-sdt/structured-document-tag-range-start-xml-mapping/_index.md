@@ -5,6 +5,8 @@
 "title": "Ustrukturyzowany zakres znaczników dokumentu początkowego mapowania XML"
 "url": "/pl/net/programming-with-sdt/structured-document-tag-range-start-xml-mapping/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

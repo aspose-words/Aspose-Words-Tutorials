@@ -4,6 +4,8 @@
 "title": "掌握 Aspose.Words 在 Python 中的文档合并功能——保留源编号并插入书签"
 "url": "/zh/python-net/mail-merge-reporting/mastering-aspose-words-document-merging-python/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

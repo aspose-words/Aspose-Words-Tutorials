@@ -5,6 +5,8 @@
 "title": "문서의 문단 및 텍스트 스타일 지정"
 "url": "/ko/java/document-styling/styling-paragraphs-text/"
 "weight": 11
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

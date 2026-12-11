@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to insert a TC field in a Word document using Aspose.Words for .NET. Follow our step-by-step guide for seamless document automation.
 weight: 10
 url: /net/add-content-using-documentbuilder/insert-tcfield/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

@@ -4,6 +4,8 @@
 "title": "Aspose.Words を使用した Java でのマスターリスト検出とテキスト処理の完全ガイド"
 "url": "/ja/java/tables-lists/java-aspose-words-list-detection-text-handling/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

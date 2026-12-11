@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to convert measurement units in Aspose.Words for .NET. Follow our step-by-step guide to set document margins, headers, and footers in inches and points.
 weight: 10
 url: /net/programming-with-document-properties/convert-between-measurement-units/
+date: 2025-03-10
+lastmod: 2026-11-21
 ---
 
 

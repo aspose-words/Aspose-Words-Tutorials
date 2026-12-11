@@ -4,6 +4,8 @@
 "title": "Opanuj manipulację projektem VBA w Javie, korzystając z interfejsu API Aspose.Words"
 "url": "/pl/java/integration-interoperability/master-vba-project-manipulation-aspose-java/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

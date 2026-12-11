@@ -5,6 +5,8 @@ second_title: Aspose.Words Java Document Processing API
 description: Learn how to use Structured Document Tags (SDT) in Aspose.Words for Java with this comprehensive guide. Create, modify, and bind SDTs to custom XML data.
 weight: 19
 url: /java/document-manipulation/using-structured-document-tags/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

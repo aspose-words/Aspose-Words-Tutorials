@@ -5,6 +5,8 @@
 "title": "IF条件を評価する"
 "url": "/ja/net/working-with-fields/evaluate-ifcondition/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

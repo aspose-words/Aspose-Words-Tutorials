@@ -5,6 +5,8 @@
 "title": "Χειρισμός περιεχομένου εγγράφου με εκκαθάριση, πεδία και δεδομένα XML"
 "url": "/el/java/word-processing/manipulating-document-content/"
 "weight": 14
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

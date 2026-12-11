@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to bind Structured Document Tags (SDTs) to Custom XML Parts in Word documents using Aspose.Words for .NET with this step-by-step tutorial.
 weight: 10
 url: /net/programming-with-sdt/bind-sdt-to-custom-xml-part/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

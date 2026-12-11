@@ -5,6 +5,8 @@
 "title": "Kontroll av innehåll i RTF-rutor"
 "url": "/sv/net/programming-with-sdt/rich-text-box-content-control/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

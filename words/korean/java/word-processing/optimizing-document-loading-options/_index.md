@@ -5,6 +5,8 @@
 "title": "HTML, RTF 및 TXT 옵션을 사용하여 문서 로딩 최적화"
 "url": "/ko/java/word-processing/optimizing-document-loading-options/"
 "weight": 11
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

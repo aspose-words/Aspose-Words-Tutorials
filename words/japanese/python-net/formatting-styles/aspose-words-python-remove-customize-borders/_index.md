@@ -4,6 +4,8 @@
 "title": "Aspose.Words を使って Python で段落の境界線を設定する方法 - 完全ガイド"
 "url": "/ja/python-net/formatting-styles/aspose-words-python-remove-customize-borders/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

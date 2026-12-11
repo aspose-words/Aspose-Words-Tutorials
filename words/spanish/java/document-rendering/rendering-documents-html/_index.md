@@ -5,6 +5,8 @@
 "title": "Representación de documentos en HTML"
 "url": "/es/java/document-rendering/rendering-documents-html/"
 "weight": 14
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

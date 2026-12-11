@@ -5,6 +5,8 @@
 "title": "डिजिटल हस्ताक्षर के साथ शब्द प्रसंस्करण"
 "url": "/hi/net/programming-with-digital-signatures/"
 "weight": 1440
+date: 2025-03-10
+lastmod: 2026-11-21
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

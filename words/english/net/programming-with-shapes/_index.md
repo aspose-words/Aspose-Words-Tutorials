@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Explore shape programming in Aspose.Words for .NET. Learn how to manipulate and customize shapes in your Word documents with step-by-step tutorials and sample code in C#.
 weight: 1560
 url: /net/programming-with-shapes/
+date: 2025-03-10
+lastmod: 2026-12-03
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

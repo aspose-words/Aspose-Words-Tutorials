@@ -5,6 +5,8 @@
 "title": "將俄語設定為預設編輯語言"
 "url": "/zh-hant/net/programming-with-document-options-and-settings/set-russian-as-default-editing-language/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

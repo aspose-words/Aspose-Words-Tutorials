@@ -5,6 +5,8 @@
 "title": "Supprimer les sauts de page dans un document Word"
 "url": "/fr/net/remove-content/remove-page-breaks/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

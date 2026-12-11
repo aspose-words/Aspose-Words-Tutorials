@@ -5,6 +5,8 @@
 "title": "PDF 문서에서 마지막으로 인쇄된 속성 업데이트"
 "url": "/ko/net/programming-with-pdfsaveoptions/update-last-printed-property/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

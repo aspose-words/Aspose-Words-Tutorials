@@ -5,6 +5,8 @@ limit:
 description: تعلم كيفية إضافة حقل نموذج مربع اختيار إلى مستند Word جديد برمجيًا باستخدام Aspose.Words for .NET وحفظ الملف.
 keywords: [Aspose.Words for .NET, insert check box, check box form field, .NET DocumentBuilder, Word document automation, add form field programmatically]
 url: /net/add-content-using-documentbuilder/insert-check-box/
+date: 2026-09-22
+lastmod: 2026-09-22
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

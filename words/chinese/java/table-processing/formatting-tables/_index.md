@@ -5,6 +5,8 @@
 "title": "格式化文档中的表格"
 "url": "/zh/java/table-processing/formatting-tables/"
 "weight": 13
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

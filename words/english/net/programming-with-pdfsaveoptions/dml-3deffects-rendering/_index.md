@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to render stunning 3D DML effects in PDF documents using Aspose.Words for .NET with this comprehensive step-by-step guide.
 weight: 10
 url: /net/programming-with-pdfsaveoptions/dml-3deffects-rendering/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

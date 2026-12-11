@@ -5,6 +5,8 @@
 "title": "Zabezpieczanie dokumentów za pomocą zaawansowanych technik ochrony"
 "url": "/pl/python-net/document-combining-and-comparison/secure-documents-protection/"
 "weight": 16
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

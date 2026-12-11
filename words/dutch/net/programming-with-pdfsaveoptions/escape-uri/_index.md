@@ -5,6 +5,8 @@
 "title": "Escape URI in PDF-document"
 "url": "/nl/net/programming-with-pdfsaveoptions/escape-uri/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -3,6 +3,8 @@
 "title": "Aspose.Words를 사용하여 Word에서 다단계 목록 만들기"
 "url": "/ko/net/document-styling/multilevel-list-formatting/"
 "weight": 7700
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@
 "title": "वर्ड दस्तावेज़ में पसंदीदा नियंत्रण प्रकार"
 "url": "/hi/net/programming-with-htmlloadoptions/preferred-control-type/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

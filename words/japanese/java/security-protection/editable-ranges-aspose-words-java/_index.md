@@ -4,6 +4,8 @@
 "title": "Aspose.Words for Java を使用して読み取り専用ドキュメントに編集可能な範囲を作成する方法"
 "url": "/ja/java/security-protection/editable-ranges-aspose-words-java/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

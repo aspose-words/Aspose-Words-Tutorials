@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Discover how to check the sequence of text boxes in Word documents using Aspose.Words for .NET. Follow our detailed guide to master document flow!
 weight: 10
 url: /net/working-with-textboxes/check-sequence/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

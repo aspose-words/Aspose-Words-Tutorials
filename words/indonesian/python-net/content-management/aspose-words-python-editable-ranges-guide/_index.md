@@ -4,6 +4,8 @@
 "title": "Menguasai Rentang yang Dapat Diedit di Aspose.Words untuk Python&#58; Panduan Lengkap"
 "url": "/id/python-net/content-management/aspose-words-python-editable-ranges-guide/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

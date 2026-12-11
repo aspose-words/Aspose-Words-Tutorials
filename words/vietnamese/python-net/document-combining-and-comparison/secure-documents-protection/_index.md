@@ -5,6 +5,8 @@
 "title": "Bảo vệ tài liệu bằng các kỹ thuật bảo vệ tiên tiến"
 "url": "/vi/python-net/document-combining-and-comparison/secure-documents-protection/"
 "weight": 16
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@
 "title": "Popraw pozycjonowanie tekstu PDF dzięki dodatkowemu pozycjonowaniu tekstu"
 "url": "/pl/net/programming-with-pdfsaveoptions/additional-text-positioning/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

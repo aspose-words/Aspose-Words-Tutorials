@@ -4,6 +4,8 @@
 "title": "Guide pour charger et vérifier les signatures numériques en Python avec Aspose.Words"
 "url": "/fr/python-net/security-protection/python-aspose-words-digital-signatures-guide/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

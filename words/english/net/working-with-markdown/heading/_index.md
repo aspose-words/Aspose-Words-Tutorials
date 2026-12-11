@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to master document formatting using Aspose.Words for .NET. This guide provides a tutorial on adding headings and customizing your Word documents.
 weight: 10
 url: /net/working-with-markdown/heading/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

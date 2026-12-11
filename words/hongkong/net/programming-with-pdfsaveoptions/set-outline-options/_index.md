@@ -5,6 +5,8 @@
 "title": "在 PDF 文件中設定大綱選項"
 "url": "/zh-hant/net/programming-with-pdfsaveoptions/set-outline-options/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

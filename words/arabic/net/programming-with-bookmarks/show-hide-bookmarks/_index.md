@@ -5,6 +5,8 @@ second_title: Aspose.Words واجهة برمجة تطبيقات معالجة ا�
 description: تعرف على كيفية إظهار الإشارات المرجعية أو إخفائها ديناميكيًا في مستند Word باستخدام Aspose.Words لـ .NET من خلال دليلنا خطوة بخطوة. مثالية للمطورين.
 weight: 10
 url: /ar/net/programming-with-bookmarks/show-hide-bookmarks/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

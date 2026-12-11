@@ -5,6 +5,8 @@
 "title": "추가 텍스트 위치 지정으로 PDF 텍스트 위치 지정 개선"
 "url": "/ko/net/programming-with-pdfsaveoptions/additional-text-positioning/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

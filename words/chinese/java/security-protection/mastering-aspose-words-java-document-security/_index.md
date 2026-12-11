@@ -4,6 +4,8 @@
 "title": "掌握 Aspose.Words Java™ 增强文档安全性和性能"
 "url": "/zh/java/security-protection/mastering-aspose-words-java-document-security/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -4,6 +4,8 @@
 "title": "Erweiterte PDF-Manipulation mit Aspose.Words für Python – Ein umfassender Leitfaden"
 "url": "/de/python-net/document-operations/aspose-words-python-pdf-manipulation/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

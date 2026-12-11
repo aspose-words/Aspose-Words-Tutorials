@@ -5,6 +5,8 @@
 "title": "Especificar nível de lista"
 "url": "/pt/net/working-with-list/specify-list-level/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@
 "title": "문서 변경 사항 수락 및 거부"
 "url": "/ko/java/document-revision/accepting-rejecting-document-changes/"
 "weight": 12
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

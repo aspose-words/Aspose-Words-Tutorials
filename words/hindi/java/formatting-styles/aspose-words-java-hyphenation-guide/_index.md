@@ -4,6 +4,8 @@
 "title": "Aspose.Words for Java के साथ हाइफ़नेशन में महारत हासिल करें&#58; दस्तावेज़ स्वरूपण के लिए आपका अंतिम गाइड"
 "url": "/hi/java/formatting-styles/aspose-words-java-hyphenation-guide/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

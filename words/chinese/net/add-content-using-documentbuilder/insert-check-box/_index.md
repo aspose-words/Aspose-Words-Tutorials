@@ -5,6 +5,8 @@ limit:
 description: 了解如何使用 Aspose.Words for .NET 以编程方式向新建的 Word 文档添加复选框表单字段并保存文件。
 keywords: [Aspose.Words for .NET, insert check box, check box form field, .NET DocumentBuilder, Word document automation, add form field programmatically]
 url: /net/add-content-using-documentbuilder/insert-check-box/
+date: 2026-09-22
+lastmod: 2026-09-22
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

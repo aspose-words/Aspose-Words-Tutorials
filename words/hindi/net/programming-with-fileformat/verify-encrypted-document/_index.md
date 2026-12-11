@@ -5,6 +5,8 @@
 "title": "एन्क्रिप्टेड वर्ड दस्तावेज़ सत्यापित करें"
 "url": "/hi/net/programming-with-fileformat/verify-encrypted-document/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

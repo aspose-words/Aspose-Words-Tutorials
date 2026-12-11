@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Enhance your Word documents with professional table cell formatting using Aspose.Words for .NET. This step-by-step guide simplifies the process for you.
 weight: 10
 url: /net/programming-with-table-styles-and-formatting/set-table-cell-formatting/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

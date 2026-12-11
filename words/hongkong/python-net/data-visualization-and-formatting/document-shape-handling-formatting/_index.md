@@ -5,6 +5,8 @@ second_title: Aspose.Words Python 文件管理 API
 description: 使用 Aspose.Words for Python 創建視覺上令人驚嘆的文件佈局。了解如何新增形狀、自訂樣式、插入圖像、管理文字流以及增強吸引力。
 weight: 13
 url: /zh-hant/python-net/data-visualization-and-formatting/document-shape-handling-formatting/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

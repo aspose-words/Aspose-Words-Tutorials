@@ -5,6 +5,8 @@
 "title": "Procesamiento de palabras con estilos y formato de tabla"
 "url": "/es/net/programming-with-table-styles-and-formatting/"
 "weight": 1580
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

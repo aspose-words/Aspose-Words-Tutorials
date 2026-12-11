@@ -5,6 +5,8 @@
 "title": "वर्ड दस्तावेज़ में बुकमार्क किया गया टेक्स्ट जोड़ें"
 "url": "/hi/net/programming-with-bookmarks/append-bookmarked-text/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

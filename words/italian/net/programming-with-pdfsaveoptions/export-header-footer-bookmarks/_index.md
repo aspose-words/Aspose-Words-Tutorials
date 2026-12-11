@@ -5,6 +5,8 @@
 "title": "Esporta intestazione, piè di pagina, segnalibri del documento Word in un documento PDF"
 "url": "/it/net/programming-with-pdfsaveoptions/export-header-footer-bookmarks/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -4,6 +4,8 @@
 "title": "Optimalizace stylů slov v Javě pomocí Aspose.Words – odstranění nepoužívaných a duplicitních stylů"
 "url": "/cs/java/formatting-styles/optimize-word-styles-aspose-java/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

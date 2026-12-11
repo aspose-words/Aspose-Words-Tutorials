@@ -3,6 +3,8 @@
 "title": "Výukové programy Aspose.Words v Javě&#58; Zvládnutí tabulek a seznamů"
 "url": "/cs/java/tables-lists/"
 "weight": 5
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

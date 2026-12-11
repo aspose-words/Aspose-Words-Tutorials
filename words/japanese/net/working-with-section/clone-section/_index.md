@@ -5,6 +5,8 @@
 "title": "Word文書のセクションを複製する"
 "url": "/ja/net/working-with-section/clone-section/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

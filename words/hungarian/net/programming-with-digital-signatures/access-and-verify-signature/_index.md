@@ -5,6 +5,8 @@
 "title": "Hozzáférés és aláírás ellenőrzése Word-dokumentumban"
 "url": "/hu/net/programming-with-digital-signatures/access-and-verify-signature/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

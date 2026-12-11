@@ -5,6 +5,8 @@
 "title": "使用密碼保護文檔"
 "url": "/zh-hant/java/document-security/securing-documents-passwords/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

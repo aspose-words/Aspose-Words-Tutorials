@@ -5,6 +5,8 @@
 "title": "Клонировать модуль Vba из документа Word"
 "url": "/ru/net/working-with-vba-macros/clone-vba-module/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@ second_title: Aspose.Words Python Document Management API
 description: Learn how to manage Word documents efficiently using Aspose.Words for Python. This step-by-step guide covers document structure, text manipulation, formatting, images, tables, and more. 
 weight: 10
 url: /python-net/document-structure-and-content-manipulation/document-structure-content/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

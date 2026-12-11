@@ -5,6 +5,8 @@
 "title": "Mettre à jour Smart Art Drawing"
 "url": "/fr/net/programming-with-shapes/update-smart-art-drawing/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

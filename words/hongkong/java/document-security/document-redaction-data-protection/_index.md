@@ -5,6 +5,8 @@
 "title": "文檔編輯和資料保護"
 "url": "/zh-hant/java/document-security/document-redaction-data-protection/"
 "weight": 14
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

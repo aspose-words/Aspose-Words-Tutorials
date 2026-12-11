@@ -5,6 +5,8 @@
 "title": "文書の分割と抽出技術"
 "url": "/ja/java/document-splitting/document-splitting-extraction-techniques/"
 "weight": 14
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

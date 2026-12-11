@@ -3,6 +3,8 @@
 "title": "Créer une mise en forme de police dans Word avec Aspose.Words pour .NET"
 "url": "/fr/net/font-styling/font-formatting/"
 "weight": 7700
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@ second_title: Aspose.Words Java Document Processing API
 description: Learn how to efficiently manipulate documents using Aspose.Words for Java with our comprehensive tutorials. Boost your Java document processing skills today!
 weight: 21
 url: /java/document-manipulation/
+date: 2025-03-10
+lastmod: 2026-11-16
 ---
 
 

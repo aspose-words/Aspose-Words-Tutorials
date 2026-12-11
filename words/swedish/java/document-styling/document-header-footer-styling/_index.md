@@ -5,6 +5,8 @@
 "title": "Formatering av dokumentsidhuvud och sidfot"
 "url": "/sv/java/document-styling/document-header-footer-styling/"
 "weight": 14
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

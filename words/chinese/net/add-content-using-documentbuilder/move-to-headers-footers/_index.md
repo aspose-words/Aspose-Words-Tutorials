@@ -5,6 +5,8 @@
 "title": "移至 Word 文档中的页眉页脚"
 "url": "/zh/net/add-content-using-documentbuilder/move-to-headers-footers/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@
 "title": "चार्ट के अक्ष पर लेबल के बीच अंतराल इकाई"
 "url": "/hi/net/programming-with-charts/interval-unit-between-labels-on-axis/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

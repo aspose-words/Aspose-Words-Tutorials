@@ -5,6 +5,8 @@
 "title": "将 Docx 转换为字节"
 "url": "/zh/net/basic-conversions/docx-to-byte/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

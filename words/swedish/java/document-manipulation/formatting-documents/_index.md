@@ -5,6 +5,8 @@
 "title": "Formatera dokument i Aspose.Words för Java"
 "url": "/sv/java/document-manipulation/formatting-documents/"
 "weight": 29
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

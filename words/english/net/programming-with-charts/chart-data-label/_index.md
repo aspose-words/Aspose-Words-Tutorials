@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to customize chart data labels using Aspose.Words for .NET in a step-by-step guide. Perfect for .NET developers.
 weight: 10
 url: /net/programming-with-charts/chart-data-label/
+date: 2025-03-10
+lastmod: 2026-11-21
 ---
 
 

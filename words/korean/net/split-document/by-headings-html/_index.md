@@ -5,6 +5,8 @@
 "title": "Word 문서를 제목별로 HTML로 분할"
 "url": "/ko/net/split-document/by-headings-html/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

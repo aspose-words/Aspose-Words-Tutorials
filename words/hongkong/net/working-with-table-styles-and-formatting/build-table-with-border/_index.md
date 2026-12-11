@@ -3,6 +3,8 @@
 "title": "使用 Aspose.Words for .NET 修改 Word 中的表格邊框"
 "url": "/zh-hant/net/working-with-table-styles-and-formatting/build-table-with-border/"
 "weight": 7700
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

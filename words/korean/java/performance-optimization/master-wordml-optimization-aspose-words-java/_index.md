@@ -4,6 +4,8 @@
 "title": "Java의 깔끔한 포맷팅 및 메모리 관리를 위해 Aspose.Words에서 WordML 출력 최적화"
 "url": "/ko/java/performance-optimization/master-wordml-optimization-aspose-words-java/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

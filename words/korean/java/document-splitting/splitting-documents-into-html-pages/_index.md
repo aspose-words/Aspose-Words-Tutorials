@@ -5,6 +5,8 @@
 "title": "문서를 HTML 페이지로 분할"
 "url": "/ko/java/document-splitting/splitting-documents-into-html-pages/"
 "weight": 11
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

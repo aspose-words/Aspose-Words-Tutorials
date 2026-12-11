@@ -5,6 +5,8 @@ limit:
 description: Learn how to manipulate table borders in Word documents with Aspose.Words for .NET. Step-by-step example for applying custom table styles and formatting.
 keywords: [Aspose.Words for .NET, table borders Word, Word document table formatting, modify Word table, .NET Word processing, Aspose.Words tutorial]
 url: /net/working-with-table-styles-and-formatting/build-table-with-border/
+date: 2025-01-31
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

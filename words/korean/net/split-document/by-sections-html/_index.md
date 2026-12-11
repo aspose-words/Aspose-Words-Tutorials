@@ -5,6 +5,8 @@
 "title": "Word 문서를 섹션별로 분할하기 HTML"
 "url": "/ko/net/split-document/by-sections-html/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@
 "title": "ファイルからライセンスを適用"
 "url": "/ja/net/apply-license/apply-license-from-file/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@ limit:
 description: Learn to create a Word document with a formatted table using Aspose.Words for .NET with this step-by-step example.
 keywords: [Aspose.Words, .NET, Word document, formatted table, DocumentBuilder, table formatting, C# example]
 url: /net/working-with-table-styles-and-formatting/set-table-row-formatting/
+date: 2025-01-31
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

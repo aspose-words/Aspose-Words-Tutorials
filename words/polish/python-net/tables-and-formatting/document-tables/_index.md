@@ -5,6 +5,8 @@
 "title": "Optymalizacja tabel do prezentacji danych w dokumentach Word"
 "url": "/pl/python-net/tables-and-formatting/document-tables/"
 "weight": 11
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

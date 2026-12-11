@@ -4,6 +4,8 @@
 "title": "使用 Aspose.Words for Java 實作 HTML 和圖片的郵件合併"
 "url": "/zh-hant/java/mail-merge-reporting/master-mail-merge-html-images-aspose-words-java/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

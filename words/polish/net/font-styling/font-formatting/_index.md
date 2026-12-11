@@ -3,6 +3,8 @@
 "title": "Tworzenie formatowania czcionki w programie Word przy użyciu Aspose.Words dla platformy .NET"
 "url": "/pl/net/font-styling/font-formatting/"
 "weight": 7700
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

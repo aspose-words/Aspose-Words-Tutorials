@@ -5,6 +5,8 @@
 "title": "Przetwarzanie słów za pomocą pól formularza"
 "url": "/pl/net/working-with-formfields/"
 "weight": 690
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

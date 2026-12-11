@@ -5,6 +5,8 @@
 "title": "Mail Merge-adresblokveld invoegen met behulp van DOM"
 "url": "/nl/net/working-with-fields/insert-mail-merge-address-block-field-using-dom/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

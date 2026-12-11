@@ -5,6 +5,8 @@
 "title": "जावा के लिए Aspose.Words में OLE ऑब्जेक्ट्स और ActiveX नियंत्रणों का उपयोग करना"
 "url": "/hi/java/using-document-elements/using-ole-objects-and-activex/"
 "weight": 21
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

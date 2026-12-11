@@ -5,6 +5,8 @@
 "title": "रेगेक्स से प्रतिस्थापित करें"
 "url": "/hi/net/find-and-replace-text/replace-with-regex/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

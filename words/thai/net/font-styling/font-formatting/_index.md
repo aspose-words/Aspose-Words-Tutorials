@@ -3,6 +3,8 @@
 "title": "สร้างการจัดรูปแบบแบบอักษรใน Word โดยใช้ Aspose.Words สำหรับ .NET"
 "url": "/th/net/font-styling/font-formatting/"
 "weight": 7700
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

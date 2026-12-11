@@ -5,6 +5,8 @@
 "title": "Word 문서 스타일 복사"
 "url": "/ko/net/programming-with-styles-and-themes/copy-styles/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

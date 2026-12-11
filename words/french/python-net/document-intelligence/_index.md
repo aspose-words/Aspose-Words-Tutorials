@@ -5,6 +5,8 @@ second_title: API de gestion de documents Python Aspose.Words
 description: Exploitez des informations précieuses à partir de vos documents avec Document Intelligence d'Aspose.Words pour Python. Automatisez l'analyse, l'extraction de texte et la classification.
 weight: 12
 url: /fr/python-net/document-intelligence/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

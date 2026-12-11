@@ -5,6 +5,8 @@
 "title": "Použití možností a nastavení dokumentu v Aspose.Words pro Javu"
 "url": "/cs/java/document-manipulation/using-document-options-and-settings/"
 "weight": 31
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

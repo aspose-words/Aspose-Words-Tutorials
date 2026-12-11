@@ -5,6 +5,8 @@
 "title": "वर्ड दस्तावेज़ों में उन्नत खोज और प्रतिस्थापन तकनीकें"
 "url": "/hi/python-net/content-extraction-and-manipulation/find-replace-documents/"
 "weight": 12
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

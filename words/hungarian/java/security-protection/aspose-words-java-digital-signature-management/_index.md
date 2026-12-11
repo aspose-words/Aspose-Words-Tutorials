@@ -4,6 +4,8 @@
 "title": "Aspose.Words Java-hoz&#58; Digitális aláírások kezelése - Átfogó útmutató"
 "url": "/hu/java/security-protection/aspose-words-java-digital-signature-management/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@ second_title: Aspose.Words Python Document Management API
 description: Learn how to navigate and edit document ranges with precision using Aspose.Words for Python. Step-by-step guide with source code for efficient content manipulation.
 weight: 12
 url: /python-net/document-combining-and-comparison/document-ranges/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

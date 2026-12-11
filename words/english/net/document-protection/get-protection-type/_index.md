@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to check the protection type of Word documents using Aspose.Words for .NET. Step-by-step guide, code examples, and FAQs included.
 weight: 10
 url: /net/document-protection/get-protection-type/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

@@ -5,6 +5,8 @@
 "title": "將文檔拆分為多個文件"
 "url": "/zh-hant/java/document-splitting/splitting-documents-into-multiple-files/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

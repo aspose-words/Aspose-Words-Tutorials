@@ -5,6 +5,8 @@
 "title": "प्रमाणपत्र धारक का उपयोग करके पीडीएफ में डिजिटल हस्ताक्षर जोड़ें"
 "url": "/hi/net/programming-with-pdfsaveoptions/digitally-signed-pdf-using-certificate-holder/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

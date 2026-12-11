@@ -5,6 +5,8 @@ second_title: Aspose.Words Python Document Management API
 description: Learn how to create and format watermarks in documents using Aspose.Words for Python. Step-by-step guide with source code for adding text and image watermarks. Enhance your document aesthetics with this tutorial.
 weight: 10
 url: /python-net/tables-and-formatting/manage-document-watermarks/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

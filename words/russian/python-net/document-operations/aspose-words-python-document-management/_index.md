@@ -4,6 +4,8 @@
 "title": "Мастер управления документами с помощью Aspose.Words в Python&#58; ограничение заголовков и подписание документов XPS"
 "url": "/ru/python-net/document-operations/aspose-words-python-document-management/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

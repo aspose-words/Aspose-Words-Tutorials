@@ -5,6 +5,8 @@ second_title: Aspose.Words Java Document Processing API
 description: Master document revision with Aspose.Words for Java! Efficiently manage changes, accept/reject revisions, and collaborate seamlessly. Get started now!
 weight: 10
 url: /java/document-revision/guide-document-revision/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

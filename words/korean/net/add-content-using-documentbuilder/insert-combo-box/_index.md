@@ -5,6 +5,8 @@ limit:
 description: Aspose.Words for .NET을 사용하여 미리 정의된 항목이 있는 콤보 박스 폼 필드를 Word 문서에 추가하는 방법을 배웁니다.
 keywords: [combo box form field, Aspose.Words for .NET, documentbuilder combo box, add combo box word, word document form field]
 url: /net/add-content-using-documentbuilder/insert-combo-box/
+date: 2026-09-22
+lastmod: 2026-09-22
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

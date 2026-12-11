@@ -4,6 +4,8 @@
 "title": "تحسين مستندات Word باستخدام Aspose.Words لـ Python - دليل كامل لإعدادات التوافق"
 "url": "/ar/python-net/performance-optimization/optimize-word-docs-aspose-words-python/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

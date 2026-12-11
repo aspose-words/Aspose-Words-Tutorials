@@ -5,6 +5,8 @@ limit:
 description: Learn how to create a Word document with a styled table using Aspose.Words for .NET. Custom table styling, borders, and padding included.
 keywords: [Aspose.Words for .NET, styled table, Word document, table style, table formatting, document creation, borders, padding, .NET tutorial]
 url: /net/working-with-table-styles-and-formatting/create-table-style/
+date: 2025-01-31
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

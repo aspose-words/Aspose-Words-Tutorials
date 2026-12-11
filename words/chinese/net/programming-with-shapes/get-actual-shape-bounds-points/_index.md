@@ -5,6 +5,8 @@
 "title": "获取实际形状边界点"
 "url": "/zh/net/programming-with-shapes/get-actual-shape-bounds-points/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

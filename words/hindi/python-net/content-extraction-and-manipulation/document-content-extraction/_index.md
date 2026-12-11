@@ -5,6 +5,8 @@
 "title": "वर्ड दस्तावेज़ों में कुशल सामग्री निष्कर्षण"
 "url": "/hi/python-net/content-extraction-and-manipulation/document-content-extraction/"
 "weight": 11
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

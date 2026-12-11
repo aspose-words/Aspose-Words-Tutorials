@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to work with footnotes and endnotes in your Word documents with Aspose.Words for .NET. Detailed tutorials and practical examples.
 weight: 660
 url: /net/working-with-footnote-and-endnote/
+date: 2025-03-10
+lastmod: 2026-11-27
 ---
 
 

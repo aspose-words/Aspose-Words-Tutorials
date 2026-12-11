@@ -5,6 +5,8 @@ second_title: Aspose.Words Java Document Processing API
 description: Explore Aspose.Words for Java; A comprehensive guide on using sections. Add, delete, append, clone sections with code examples.
 weight: 23
 url: /java/using-document-elements/using-sections/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

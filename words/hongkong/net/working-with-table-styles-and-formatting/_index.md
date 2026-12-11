@@ -3,6 +3,8 @@
 "title": "在 Aspose.Words for .NET 中使用表格樣式和格式"
 "url": "/zh-hant/net/working-with-table-styles-and-formatting/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

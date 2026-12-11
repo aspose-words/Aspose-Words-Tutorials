@@ -4,6 +4,8 @@
 "title": "Aspose.Words for Java를 활용한 하이픈 넣기 마스터하기&#58; 문서 서식 지정을 위한 완벽한 가이드"
 "url": "/ko/java/formatting-styles/aspose-words-java-hyphenation-guide/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

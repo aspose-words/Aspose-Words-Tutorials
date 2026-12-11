@@ -5,6 +5,8 @@ second_title: Aspose.Words 파이썬 문서 관리 API
 description: 콘텐츠를 구성하기 위한 구조화된 문서 태그(SDT)의 힘을 활용하세요. Aspose.Words for Python을 사용하여 SDT를 구현하는 방법을 알아보세요.
 weight: 13
 url: /ko/python-net/document-combining-and-comparison/document-sdts/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

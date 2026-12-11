@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Master moving to different sections in Word documents using Aspose.Words for .NET with our detailed, step-by-step guide.
 weight: 10
 url: /net/add-content-using-documentbuilder/move-to-section/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

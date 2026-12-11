@@ -5,6 +5,8 @@
 "title": "言語の単語をハイフンでつなぐ"
 "url": "/ja/net/working-with-hyphenation/hyphenate-words-of-languages/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

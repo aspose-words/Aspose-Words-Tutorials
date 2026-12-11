@@ -5,6 +5,8 @@
 "title": "Извлечение содержимого документа по страницам"
 "url": "/ru/java/document-splitting/extracting-document-content-pages/"
 "weight": 13
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

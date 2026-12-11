@@ -5,6 +5,8 @@
 "title": "다른 테두리로 표와 셀 서식 지정"
 "url": "/ko/net/programming-with-table-styles-and-formatting/format-table-and-cell-with-different-borders/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

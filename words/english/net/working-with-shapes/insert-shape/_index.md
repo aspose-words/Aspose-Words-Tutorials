@@ -5,6 +5,8 @@ limit:
 description: Learn how to insert and rotate shapes, including text boxes, in Word documents using Aspose.Words for .NET. Save files with ISO-compliant DOCX options.
 keywords: [Aspose.Words for .NET, insert shapes, text box, Word documents, DOCX, ISO compliance, OoxmlSaveOptions, .NET example, shape rotation]
 url: /net/working-with-shapes/insert-shape/
+date: 2025-01-31
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

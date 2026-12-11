@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Secure your Word documents by encrypting them with a password using Aspose.Words for .NET. Follow our step-by-step guide to protect your sensitive information.
 weight: 10
 url: /net/programming-with-ooxmlsaveoptions/encrypt-docx-with-password/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

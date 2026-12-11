@@ -5,6 +5,8 @@
 "title": "Chuyển đổi tài liệu Word sang PDF 1.7"
 "url": "/vi/net/programming-with-pdfsaveoptions/conversion-to-pdf-17/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

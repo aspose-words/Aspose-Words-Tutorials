@@ -5,6 +5,8 @@
 "title": "Belgeyi Parola ile Şifrele"
 "url": "/tr/net/programming-with-docsaveoptions/encrypt-document-with-password/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

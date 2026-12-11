@@ -5,6 +5,8 @@
 "title": "복제 완료 테이블"
 "url": "/ko/net/programming-with-tables/clone-complete-table/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

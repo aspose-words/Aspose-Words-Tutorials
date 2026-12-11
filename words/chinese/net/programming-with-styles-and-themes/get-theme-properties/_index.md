@@ -5,6 +5,8 @@
 "title": "在 Word 中获取文档主题属性"
 "url": "/zh/net/programming-with-styles-and-themes/get-theme-properties/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

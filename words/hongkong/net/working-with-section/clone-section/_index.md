@@ -5,6 +5,8 @@
 "title": "Word 文件中的克隆部分"
 "url": "/zh-hant/net/working-with-section/clone-section/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

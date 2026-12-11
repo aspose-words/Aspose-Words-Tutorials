@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to apply inline code styles in Word documents using Aspose.Words for .NET. This tutorial covers single and multiple backticks for code formatting.
 weight: 10
 url: /net/working-with-markdown/inline-code/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

@@ -5,6 +5,8 @@ second_title: API de traitement de documents Aspose.Words
 description: Démêlez facilement les signets de lignes emmêlés dans vos documents Word à l'aide d'Aspose.Words pour .NET. Ce guide vous guide tout au long du processus pour une gestion plus propre et plus sûre des favoris.
 weight: 10
 url: /fr/net/programming-with-bookmarks/untangle-row-bookmarks/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

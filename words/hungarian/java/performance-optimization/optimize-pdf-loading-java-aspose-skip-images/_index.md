@@ -4,6 +4,8 @@
 "title": "PDF betöltésének optimalizálása Java-ban az Aspose.Words használatával – Képek kihagyása a jobb teljesítmény érdekében"
 "url": "/hu/java/performance-optimization/optimize-pdf-loading-java-aspose-skip-images/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

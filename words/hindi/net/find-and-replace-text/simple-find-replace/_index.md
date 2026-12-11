@@ -5,6 +5,8 @@
 "title": "वर्ड में सरल टेक्स्ट खोजें और बदलें"
 "url": "/hi/net/find-and-replace-text/simple-find-replace/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

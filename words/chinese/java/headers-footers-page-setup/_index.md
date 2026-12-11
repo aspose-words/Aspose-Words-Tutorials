@@ -3,6 +3,8 @@
 "title": "Aspose.Words Java 教程：页眉、页脚和页面设置精通"
 "url": "/zh/java/headers-footers-page-setup/"
 "weight": 8
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

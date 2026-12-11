@@ -5,6 +5,8 @@
 "title": "Word文書の段落に罫線と網掛けを適用する"
 "url": "/ja/net/document-formatting/apply-borders-and-shading-to-paragraph/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

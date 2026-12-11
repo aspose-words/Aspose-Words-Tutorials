@@ -5,6 +5,8 @@
 "title": "Dokumentum fejléc és lábléc formázása"
 "url": "/hu/java/document-styling/document-header-footer-styling/"
 "weight": 14
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

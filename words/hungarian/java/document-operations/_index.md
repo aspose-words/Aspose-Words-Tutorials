@@ -3,6 +3,8 @@
 "title": "Aspose.Words Java mesterképzés&#58; Dokumentumműveletek oktatóanyagok"
 "url": "/hu/java/document-operations/"
 "weight": 2
+date: 2025-04-30
+lastmod: 2026-10-18
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

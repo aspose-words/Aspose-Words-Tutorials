@@ -4,6 +4,8 @@
 "title": "Otimize o carregamento de PDF em Java usando Aspose.Words - Pular imagens para melhor desempenho"
 "url": "/pt/java/performance-optimization/optimize-pdf-loading-java-aspose-skip-images/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@
 "title": "Word Belgesinde Üstbilgiler Altbilgilere Taşı"
 "url": "/tr/net/add-content-using-documentbuilder/move-to-headers-footers/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

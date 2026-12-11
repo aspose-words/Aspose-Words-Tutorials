@@ -5,6 +5,8 @@
 "title": "Szövegszerkesztés az Ooxmlsaveoptions segítségével"
 "url": "/hu/net/programming-with-ooxmlsaveoptions/"
 "weight": 1660
+date: 2025-03-10
+lastmod: 2026-11-25
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@ second_title: Aspose.Words Python Document Management API
 description: Learn how to handle fields and data in Word documents using Aspose.Words for Python. Step-by-step guide with code examples for dynamic content, automation, and more. 
 weight: 12
 url: /python-net/document-structure-and-content-manipulation/document-fields/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

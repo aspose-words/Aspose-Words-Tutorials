@@ -5,6 +5,8 @@
 "title": "표 내용 정렬을 사용하여 마크다운으로 내보내기"
 "url": "/ko/net/programming-with-markdownsaveoptions/export-into-markdown-with-table-content-alignment/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

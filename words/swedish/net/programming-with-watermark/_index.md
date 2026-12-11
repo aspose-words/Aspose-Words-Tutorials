@@ -5,6 +5,8 @@
 "title": "Ordbehandling med vattenstämpel"
 "url": "/sv/net/programming-with-watermark/"
 "weight": 1570
+date: 2025-03-10
+lastmod: 2026-10-22
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

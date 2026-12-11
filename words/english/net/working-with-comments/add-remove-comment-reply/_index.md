@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to add and remove comment replies in Word documents using Aspose.Words for .NET. Enhance your document collaboration with this step-by-step guide.
 weight: 10
 url: /net/working-with-comments/add-remove-comment-reply/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

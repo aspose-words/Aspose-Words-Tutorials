@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to modify row formatting in Word documents using Aspose.Words for .NET with our detailed step-by-step guide. Perfect for developers of all levels.
 weight: 10
 url: /net/programming-with-table-styles-and-formatting/modify-row-formatting/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

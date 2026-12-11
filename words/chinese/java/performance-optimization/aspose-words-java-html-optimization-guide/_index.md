@@ -4,6 +4,8 @@
 "title": "使用 Aspose.Words Java 优化 HTML 文档处理——完整指南"
 "url": "/zh/java/performance-optimization/aspose-words-java-html-optimization-guide/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

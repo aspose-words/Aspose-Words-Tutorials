@@ -4,6 +4,8 @@
 "title": "Aspose.Words の Skip Images を使用して Java での PDF 読み込みを最適化し、パフォーマンスを向上"
 "url": "/ja/java/performance-optimization/optimize-pdf-loading-java-aspose-skip-images/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

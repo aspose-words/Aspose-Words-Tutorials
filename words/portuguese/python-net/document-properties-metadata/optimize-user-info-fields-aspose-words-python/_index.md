@@ -4,6 +4,8 @@
 "title": "Otimize campos de informações do usuário em documentos do Word usando Aspose.Words para Python"
 "url": "/pt/python-net/document-properties-metadata/optimize-user-info-fields-aspose-words-python/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

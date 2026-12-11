@@ -5,6 +5,8 @@
 "title": "使用 Odtsaveoptions 进行文字处理"
 "url": "/zh/net/programming-with-odtsaveoptions/"
 "weight": 1650
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

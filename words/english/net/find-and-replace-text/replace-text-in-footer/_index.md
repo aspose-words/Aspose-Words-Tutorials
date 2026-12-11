@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to replace text in the footer of a Word document using Aspose.Words for .NET. Follow this guide to master text replacement with detailed examples.
 weight: 10
 url: /net/find-and-replace-text/replace-text-in-footer/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

@@ -5,6 +5,8 @@
 "title": "Správa struktury a obsahu v dokumentech Wordu"
 "url": "/cs/python-net/document-structure-and-content-manipulation/document-structure-content/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

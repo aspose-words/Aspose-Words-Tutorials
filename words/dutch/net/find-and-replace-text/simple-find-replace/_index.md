@@ -5,6 +5,8 @@
 "title": "Eenvoudig tekst zoeken en vervangen in Word"
 "url": "/nl/net/find-and-replace-text/simple-find-replace/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

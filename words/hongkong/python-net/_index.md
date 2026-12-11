@@ -4,6 +4,8 @@
 "title": "文件管理 | Aspose.Words Python文件處理API"
 "url": "/zh-hant/python-net/"
 "weight": 12
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

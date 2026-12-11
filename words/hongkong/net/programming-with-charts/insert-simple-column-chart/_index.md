@@ -5,6 +5,8 @@
 "title": "在Word文件中插入簡單長條圖"
 "url": "/zh-hant/net/programming-with-charts/insert-simple-column-chart/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

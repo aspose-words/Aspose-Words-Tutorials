@@ -3,6 +3,8 @@
 "title": "Aspose.Words を使用して Word の表にアウトライン罫線を適用する"
 "url": "/ja/net/working-with-table-styles-and-formatting/apply-outline-border/"
 "weight": 7700
+date: 2025-02-26
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

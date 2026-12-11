@@ -4,6 +4,8 @@
 "title": "In tùy chỉnh với Aspose.Words trong Python&#58; Hướng dẫn dành cho nhà phát triển về Quản lý tài liệu nâng cao"
 "url": "/vi/python-net/performance-optimization/custom-printing-aspose-words-python-guide/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

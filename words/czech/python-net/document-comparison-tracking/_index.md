@@ -3,6 +3,8 @@
 "title": "Porovnání a sledování hlavních dokumentů pomocí Aspose.Words v Pythonu-net"
 "url": "/cs/python-net/document-comparison-tracking/"
 "weight": 13
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

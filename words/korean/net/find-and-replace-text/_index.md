@@ -5,6 +5,8 @@
 "title": "Word 문서 - 텍스트 찾기 및 바꾸기"
 "url": "/ko/net/find-and-replace-text/"
 "weight": 1360
+date: 2025-03-10
+lastmod: 2026-11-21
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

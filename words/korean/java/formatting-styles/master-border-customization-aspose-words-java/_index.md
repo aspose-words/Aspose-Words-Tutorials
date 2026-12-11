@@ -4,6 +4,8 @@
 "title": "Aspose.Words를 사용하여 Java 문서의 테두리 사용자 정의 마스터하기"
 "url": "/ko/java/formatting-styles/master-border-customization-aspose-words-java/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

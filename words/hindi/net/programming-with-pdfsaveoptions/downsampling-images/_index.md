@@ -5,6 +5,8 @@
 "title": "डाउनसैंपलिंग छवियों के साथ पीडीएफ दस्तावेज़ का आकार कम करें"
 "url": "/hi/net/programming-with-pdfsaveoptions/downsampling-images/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

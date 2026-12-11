@@ -5,6 +5,8 @@ second_title: API xử lý tài liệu Java Aspose.Words
 description: Tìm hiểu cách tách và trích xuất tài liệu dễ dàng bằng Aspose.Words for Java. Đơn giản hóa các tác vụ xử lý tài liệu của bạn với hướng dẫn từng bước.
 weight: 14
 url: /vi/java/document-merging/document-splitting-extraction/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

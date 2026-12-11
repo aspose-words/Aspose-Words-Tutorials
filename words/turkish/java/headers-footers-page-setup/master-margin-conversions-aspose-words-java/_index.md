@@ -4,6 +4,8 @@
 "title": "Aspose.Words for Java'da Ana Marj Dönüşümleri&#58; Sayfa Kurulumuna İlişkin Tam Kılavuz"
 "url": "/tr/java/headers-footers-page-setup/master-margin-conversions-aspose-words-java/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

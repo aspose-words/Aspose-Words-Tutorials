@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to insert inline images into Word documents using Aspose.Words for .NET. Step-by-step guide with code examples and FAQs included.
 weight: 10
 url: /net/add-content-using-documentbuilder/insert-inline-image/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

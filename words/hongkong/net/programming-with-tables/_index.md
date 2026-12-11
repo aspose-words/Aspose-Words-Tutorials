@@ -5,6 +5,8 @@
 "title": "使用表格進行文字處理"
 "url": "/zh-hant/net/programming-with-tables/"
 "weight": 1590
+date: 2025-03-10
+lastmod: 2026-02-22
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

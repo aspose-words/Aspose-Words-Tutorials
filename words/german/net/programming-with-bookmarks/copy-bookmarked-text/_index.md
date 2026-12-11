@@ -5,6 +5,8 @@
 "title": "Mit Lesezeichen versehenen Text im Word-Dokument kopieren"
 "url": "/de/net/programming-with-bookmarks/copy-bookmarked-text/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

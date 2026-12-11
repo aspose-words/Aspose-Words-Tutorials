@@ -5,6 +5,8 @@ second_title: Aspose.Words Python-API voor documentbeheer
 description: Leer hoe u Office Math kunt gebruiken voor geavanceerde wiskundige expressies met Aspose.Words voor Python. Maak, formatteer en voeg stap voor stap vergelijkingen in.
 weight: 12
 url: /nl/python-net/data-visualization-and-formatting/office-math-documents/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

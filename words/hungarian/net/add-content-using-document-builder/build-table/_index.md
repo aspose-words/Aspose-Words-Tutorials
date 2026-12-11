@@ -3,6 +3,8 @@
 "title": "Hozz létre egy Word dokumentumot táblázattal az Aspose.Words használatával"
 "url": "/hu/net/add-content-using-document-builder/build-table/"
 "weight": 7700
+date: 2025-02-26
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

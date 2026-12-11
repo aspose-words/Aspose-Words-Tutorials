@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to set footnote columns in Word documents using Aspose.Words for .NET. Customize your footnote layout easily with our step-by-step guide.
 weight: 10
 url: /net/working-with-footnote-and-endnote/set-foot-note-columns/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

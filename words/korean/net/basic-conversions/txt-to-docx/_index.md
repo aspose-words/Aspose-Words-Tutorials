@@ -5,6 +5,8 @@
 "title": "텍스트 파일을 Word 문서로 변환"
 "url": "/ko/net/basic-conversions/txt-to-docx/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

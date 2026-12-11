@@ -4,6 +4,8 @@
 "title": "Stampa unione in Java con dati personalizzati utilizzando Aspose.Words&#58; una guida completa"
 "url": "/it/java/mail-merge-reporting/aspose-words-java-custom-mail-merge/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@
 "title": "更改字段更新文化源"
 "url": "/zh/net/working-with-fields/change-field-update-culture-source/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

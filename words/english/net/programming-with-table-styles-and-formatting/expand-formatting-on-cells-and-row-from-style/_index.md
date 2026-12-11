@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to expand formatting on cells and rows from styles in Word documents using Aspose.Words for .NET. Step-by-step guide included.
 weight: 10
 url: /net/programming-with-table-styles-and-formatting/expand-formatting-on-cells-and-row-from-style/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

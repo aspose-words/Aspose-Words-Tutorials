@@ -5,6 +5,8 @@
 "title": "Spasi Antara Teks Asia dan Latin Dalam Dokumen Word"
 "url": "/id/net/document-formatting/space-between-asian-and-latin-text/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

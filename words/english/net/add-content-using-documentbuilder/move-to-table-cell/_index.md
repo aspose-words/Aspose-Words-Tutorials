@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to move to a table cell in a Word document using Aspose.Words for .NET with this comprehensive step-by-step guide. Perfect for developers.
 weight: 10
 url: /net/add-content-using-documentbuilder/move-to-table-cell/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

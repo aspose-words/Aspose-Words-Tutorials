@@ -4,6 +4,8 @@
 "title": "Υλοποίηση προσαρμοσμένων επανακλήσεων αποθήκευσης σελίδας HTML σε Python με Aspose.Words"
 "url": "/el/python-net/document-operations/aspose-words-python-html-page-callbacks/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

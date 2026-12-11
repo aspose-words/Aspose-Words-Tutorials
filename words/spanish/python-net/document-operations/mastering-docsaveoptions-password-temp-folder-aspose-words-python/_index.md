@@ -4,6 +4,8 @@
 "title": "Dominando DocSaveOptions&#58; Contraseña y carpeta temporal en Aspose.Words"
 "url": "/es/python-net/document-operations/mastering-docsaveoptions-password-temp-folder-aspose-words-python/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

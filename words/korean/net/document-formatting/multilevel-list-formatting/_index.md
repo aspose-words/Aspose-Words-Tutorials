@@ -5,6 +5,8 @@
 "title": "Word 문서의 다단계 목록 서식"
 "url": "/ko/net/document-formatting/multilevel-list-formatting/"
 "weight": 10
+date: 2025-02-28
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

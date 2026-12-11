@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to remove section breaks in Word documents using Aspose.Words for .NET. This detailed, step-by-step guide ensures smooth document management and editing.
 weight: 10
 url: /net/remove-content/remove-section-breaks/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

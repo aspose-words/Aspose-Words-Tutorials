@@ -5,6 +5,8 @@
 "title": "將 PDF 儲存為 Word 格式 (Docx)"
 "url": "/zh-hant/net/basic-conversions/pdf-to-docx/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

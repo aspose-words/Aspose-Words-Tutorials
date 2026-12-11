@@ -5,6 +5,8 @@ limit:
 description: 学习使用 Aspose.Words for .NET 的 Document 和 DocumentBuilder 向 Word 文件添加分页符。
 keywords: [Aspose.Words for .NET, insert page break, documentbuilder page break, c# add page break, word document pagination]
 url: /net/add-content-using-documentbuilder/insert-page-break/
+date: 2026-09-22
+lastmod: 2026-09-22
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

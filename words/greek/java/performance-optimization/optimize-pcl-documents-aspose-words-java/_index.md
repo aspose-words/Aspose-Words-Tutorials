@@ -4,6 +4,8 @@
 "title": "Βελτιστοποίηση εγγράφων PCL χρησιμοποιώντας το Aspose.Words για Java - Ένας πλήρης οδηγός"
 "url": "/el/java/performance-optimization/optimize-pcl-documents-aspose-words-java/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

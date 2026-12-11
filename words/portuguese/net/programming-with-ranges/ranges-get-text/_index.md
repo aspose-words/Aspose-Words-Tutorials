@@ -5,6 +5,8 @@
 "title": "Intervalos obtêm texto em documento do Word"
 "url": "/pt/net/programming-with-ranges/ranges-get-text/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

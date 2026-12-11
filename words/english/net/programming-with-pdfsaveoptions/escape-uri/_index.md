@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to escape URIs in PDFs using Aspose.Words for .NET. This detailed guide walks you through the process step-by-step.
 weight: 10
 url: /net/programming-with-pdfsaveoptions/escape-uri/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

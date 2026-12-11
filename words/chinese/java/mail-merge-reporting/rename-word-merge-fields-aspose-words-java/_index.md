@@ -4,6 +4,8 @@
 "title": "使用 Aspose.Words for Java 重命名 Word 合并字段"
 "url": "/zh/java/mail-merge-reporting/rename-word-merge-fields-aspose-words-java/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

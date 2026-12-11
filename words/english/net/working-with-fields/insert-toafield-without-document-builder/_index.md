@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to insert a TOA field without using a document builder in Aspose.Words for .NET. Follow our step-by-step guide to efficiently manage legal citations.
 weight: 10
 url: /net/working-with-fields/insert-toafield-without-document-builder/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

@@ -5,6 +5,8 @@
 "title": "Sử dụng ký tự khoảng trắng cho mỗi cấp độ để thụt lề danh sách"
 "url": "/vi/net/programming-with-txtsaveoptions/use-space-character-per-level-for-list-indentation/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

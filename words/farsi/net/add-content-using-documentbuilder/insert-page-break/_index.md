@@ -5,6 +5,8 @@ limit:
 description: یاد بگیرید چگونه با استفاده از Document و DocumentBuilder، شکست صفحه را به یک فایل Word با Aspose.Words برای .NET اضافه کنید.
 keywords: [Aspose.Words for .NET, insert page break, documentbuilder page break, c# add page break, word document pagination]
 url: /net/add-content-using-documentbuilder/insert-page-break/
+date: 2026-09-22
+lastmod: 2026-09-22
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

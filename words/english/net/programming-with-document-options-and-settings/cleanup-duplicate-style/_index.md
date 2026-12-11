@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to clean up duplicate styles in your Word documents using Aspose.Words for .NET with our comprehensive step-by-step guide.
 weight: 10
 url: /net/programming-with-document-options-and-settings/cleanup-duplicate-style/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

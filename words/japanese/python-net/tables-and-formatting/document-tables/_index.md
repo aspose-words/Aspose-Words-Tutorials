@@ -5,6 +5,8 @@
 "title": "Word文書でのデータ表示のための表の最適化"
 "url": "/ja/python-net/tables-and-formatting/document-tables/"
 "weight": 11
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

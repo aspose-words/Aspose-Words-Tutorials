@@ -5,6 +5,8 @@
 "title": "Hatékony dokumentummentés DOC, HTML és képbeállításokkal"
 "url": "/hu/java/word-processing/efficient-document-saving-options/"
 "weight": 12
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

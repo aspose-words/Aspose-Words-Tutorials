@@ -3,6 +3,8 @@
 "title": "Μετασχηματισμός περιεχομένου AI με το Aspose.Words Python-net"
 "url": "/el/python-net/ai-content-transformation/"
 "weight": 18
+date: 2025-04-30
+lastmod: 2026-10-19
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

@@ -4,6 +4,8 @@
 "title": "Beheers afbrekingen met Aspose.Words voor Java&#58; uw ultieme gids voor documentopmaak"
 "url": "/nl/java/formatting-styles/aspose-words-java-hyphenation-guide/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

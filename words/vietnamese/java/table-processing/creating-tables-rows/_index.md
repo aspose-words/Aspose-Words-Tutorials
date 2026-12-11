@@ -5,6 +5,8 @@
 "title": "Tạo Bảng và Hàng trong Tài liệu"
 "url": "/vi/java/table-processing/creating-tables-rows/"
 "weight": 12
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

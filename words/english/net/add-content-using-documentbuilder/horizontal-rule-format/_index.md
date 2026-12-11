@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to insert customizable horizontal rules in Word documents using Aspose.Words for .NET. Enhance your document automation. 
 weight: 10
 url: /net/add-content-using-documentbuilder/horizontal-rule-format/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

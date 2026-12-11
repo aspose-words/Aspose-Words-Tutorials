@@ -4,6 +4,8 @@
 "title": "Обнаружение главного списка и обработка текста в Java с помощью Aspose.Words&#58; Полное руководство"
 "url": "/ru/java/tables-lists/java-aspose-words-list-detection-text-handling/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

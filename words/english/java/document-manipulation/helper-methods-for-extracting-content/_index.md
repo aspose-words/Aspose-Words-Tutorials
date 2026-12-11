@@ -5,6 +5,8 @@ second_title: Aspose.Words Java Document Processing API
 description: Learn how to extract content efficiently from Word documents using Aspose.Words for Java. Explore helper methods, custom formatting, and more in this comprehensive guide.
 weight: 14
 url: /java/document-manipulation/helper-methods-for-extracting-content/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

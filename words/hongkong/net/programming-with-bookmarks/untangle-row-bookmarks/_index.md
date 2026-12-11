@@ -5,6 +5,8 @@ second_title: Aspose.Words 文件處理 API
 description: 使用 Aspose.Words for .NET 輕鬆理清 Word 文件中纏結的行書籤。本指南將引導您完成更乾淨、更安全的書籤管理流程。
 weight: 10
 url: /zh-hant/net/programming-with-bookmarks/untangle-row-bookmarks/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@
 "title": "सूची इंडेंटेशन के लिए प्रति स्तर स्पेस वर्ण का उपयोग करें"
 "url": "/hi/net/programming-with-txtsaveoptions/use-space-character-per-level-for-list-indentation/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

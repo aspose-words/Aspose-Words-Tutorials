@@ -3,6 +3,8 @@
 "title": "Đặt Dấu Nhấn Mạnh trong Tài Liệu Word Sử Dụng Aspose.Words cho .NET"
 "url": "/vi/net/font-styling/set-font-emphasis-mark/"
 "weight": 7700
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

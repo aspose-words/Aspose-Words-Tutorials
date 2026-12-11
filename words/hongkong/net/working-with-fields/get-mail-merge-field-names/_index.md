@@ -5,6 +5,8 @@
 "title": "取得郵件合併欄位名稱"
 "url": "/zh-hant/net/working-with-fields/get-mail-merge-field-names/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

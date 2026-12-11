@@ -5,6 +5,8 @@
 "title": "खोज पैटर्न में मेटा वर्ण"
 "url": "/hi/net/find-and-replace-text/meta-characters-in-search-pattern/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

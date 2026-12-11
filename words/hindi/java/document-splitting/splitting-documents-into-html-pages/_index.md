@@ -5,6 +5,8 @@
 "title": "दस्तावेज़ों को HTML पृष्ठों में विभाजित करना"
 "url": "/hi/java/document-splitting/splitting-documents-into-html-pages/"
 "weight": 11
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

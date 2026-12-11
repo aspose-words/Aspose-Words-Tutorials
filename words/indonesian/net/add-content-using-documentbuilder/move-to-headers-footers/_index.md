@@ -5,6 +5,8 @@
 "title": "Pindah Ke Header dan Footer Di Dokumen Word"
 "url": "/id/net/add-content-using-documentbuilder/move-to-headers-footers/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

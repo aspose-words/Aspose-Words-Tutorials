@@ -5,6 +5,8 @@
 "title": "Générer un tableau à partir d'une table de données"
 "url": "/fr/java/table-processing/generate-table-from-datatable/"
 "weight": 11
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

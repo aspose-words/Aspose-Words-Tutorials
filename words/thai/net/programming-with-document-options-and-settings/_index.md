@@ -5,6 +5,8 @@
 "title": "การประมวลผลคำด้วยตัวเลือกและการตั้งค่าเอกสาร"
 "url": "/th/net/programming-with-document-options-and-settings/"
 "weight": 1510
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

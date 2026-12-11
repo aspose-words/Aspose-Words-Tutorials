@@ -5,6 +5,8 @@
 "title": "Przetwarzanie słów za pomocą Officemath"
 "url": "/pl/net/programming-with-officemath/"
 "weight": 1550
+date: 2025-03-10
+lastmod: 2026-11-24
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

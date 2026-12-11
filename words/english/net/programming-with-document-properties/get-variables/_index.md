@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Master Aspose.Words for .NET. Learn to load and extract variables from Word documents with this step-by-step, guide.
 weight: 10
 url: /net/programming-with-document-properties/get-variables/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

@@ -5,6 +5,8 @@
 "title": "Usando fontes no Aspose.Words para Java"
 "url": "/pt/java/using-document-elements/using-fonts/"
 "weight": 12
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

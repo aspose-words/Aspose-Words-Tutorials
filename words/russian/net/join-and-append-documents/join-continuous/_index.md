@@ -5,6 +5,8 @@
 "title": "Присоединяйтесь к непрерывному"
 "url": "/ru/net/join-and-append-documents/join-continuous/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@
 "title": "Ekspor Penanda Header dan Footer Dokumen Word ke Dokumen PDF"
 "url": "/id/net/programming-with-pdfsaveoptions/export-header-footer-bookmarks/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

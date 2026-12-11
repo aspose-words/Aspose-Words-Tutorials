@@ -4,6 +4,8 @@
 "title": "使用 Aspose.Words 解決 Java 中的清單編號衝突"
 "url": "/zh-hant/java/tables-lists/resolve-list-numbering-clashes-aspose-words-java/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

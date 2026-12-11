@@ -5,6 +5,8 @@
 "title": "Documenten beveiligen met wachtwoorden"
 "url": "/nl/java/document-security/securing-documents-passwords/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

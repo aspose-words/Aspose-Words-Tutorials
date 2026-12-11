@@ -5,6 +5,8 @@
 "title": "Hướng dẫn tối ưu về sửa đổi tài liệu"
 "url": "/vi/java/document-revision/guide-document-revision/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

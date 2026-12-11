@@ -5,6 +5,8 @@
 "title": "Word दस्तावेज़ में केवल फ़ॉर्म फ़ील्ड को सुरक्षित रखने की अनुमति दें"
 "url": "/hi/net/document-protection/allow-only-form-fields-protect/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@
 "title": "Définir les dossiers de polices avec priorité"
 "url": "/fr/net/working-with-fonts/set-fonts-folders-with-priority/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

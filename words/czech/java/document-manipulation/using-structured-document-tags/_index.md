@@ -5,6 +5,8 @@
 "title": "Používání tagů strukturovaných dokumentů (SDT) v Aspose.Words pro Javu"
 "url": "/cs/java/document-manipulation/using-structured-document-tags/"
 "weight": 19
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

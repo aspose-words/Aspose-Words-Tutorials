@@ -5,6 +5,8 @@
 "title": "Impostazione di pagina diversa"
 "url": "/it/net/join-and-append-documents/different-page-setup/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

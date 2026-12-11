@@ -5,6 +5,8 @@
 "title": "वर्ड दस्तावेज़ में बहुस्तरीय सूची स्वरूपण"
 "url": "/hi/net/document-formatting/multilevel-list-formatting/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

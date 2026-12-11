@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to compare two Word documents for equality using Aspose.Words for .NET. Follow this step-by-step guide to ensure your documents are identical.
 weight: 10
 url: /net/compare-documents/compare-for-equal/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

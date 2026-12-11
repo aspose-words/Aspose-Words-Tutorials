@@ -5,6 +5,8 @@
 "title": "Word 문서에서 양식 필드 및 데이터 캡처 마스터하기"
 "url": "/ko/python-net/document-structure-and-content-manipulation/document-form-fields/"
 "weight": 15
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -4,6 +4,8 @@
 "title": "Mengoptimalkan Gaya Kata di Java Menggunakan Aspose.Words&#58; Hapus Gaya yang Tidak Digunakan dan Duplikat"
 "url": "/id/java/formatting-styles/optimize-word-styles-aspose-java/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

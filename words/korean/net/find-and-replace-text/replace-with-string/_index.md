@@ -5,6 +5,8 @@
 "title": "문자열로 바꾸기"
 "url": "/ko/net/find-and-replace-text/replace-with-string/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

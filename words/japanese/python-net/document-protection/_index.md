@@ -5,6 +5,8 @@ second_title: Aspose.Words Python ドキュメント管理 API
 description: Aspose.Words for Python でドキュメントを保護します。パスワード暗号化、ユーザー権限、デジタル署名を実装して、強力なドキュメント保護を実現します。
 weight: 14
 url: /ja/python-net/document-protection/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

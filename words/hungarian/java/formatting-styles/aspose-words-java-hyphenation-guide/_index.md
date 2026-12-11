@@ -4,6 +4,8 @@
 "title": "Elválasztás elsajátítása az Aspose.Words for Java segítségével – A dokumentumformázás végső útmutatója"
 "url": "/hu/java/formatting-styles/aspose-words-java-hyphenation-guide/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

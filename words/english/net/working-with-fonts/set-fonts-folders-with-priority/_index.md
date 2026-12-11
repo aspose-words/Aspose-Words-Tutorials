@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to set font folders with priority in Word documents using Aspose.Words for .NET. Our guide ensures your documents render perfectly every time.
 weight: 10
 url: /net/working-with-fonts/set-fonts-folders-with-priority/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

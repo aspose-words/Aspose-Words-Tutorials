@@ -5,6 +5,8 @@
 "title": "フォントを使ったワードプロセッシング"
 "url": "/ja/net/working-with-fonts/"
 "weight": 420
+date: 2025-02-26
+lastmod: 2026-11-27
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@ second_title: API управления документами Python Aspose.Word
 description: Узнайте, как использовать возможности закладок документов с помощью Aspose.Words для Python. Создавайте, управляйте и перемещайтесь по закладкам с помощью пошаговых руководств и примеров кода.
 weight: 11
 url: /ru/python-net/document-combining-and-comparison/document-bookmarks/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

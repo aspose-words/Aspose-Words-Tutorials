@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to convert Word documents to HTML using Aspose.Words for .NET with all CSS rules in a single file for cleaner code and easier maintenance.
 weight: 10
 url: /net/programming-with-htmlfixedsaveoptions/write-all-css-rules-in-single-file/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

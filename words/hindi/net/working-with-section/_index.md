@@ -5,6 +5,8 @@
 "title": "अनुभाग के साथ शब्द प्रसंस्करण"
 "url": "/hi/net/working-with-section/"
 "weight": 1220
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

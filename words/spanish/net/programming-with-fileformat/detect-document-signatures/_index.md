@@ -5,6 +5,8 @@
 "title": "Detectar firma digital en documento de Word"
 "url": "/es/net/programming-with-fileformat/detect-document-signatures/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

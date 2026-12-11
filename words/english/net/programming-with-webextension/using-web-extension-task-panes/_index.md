@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to add and configure Web Extension Task Panes in Word documents using Aspose.Words for .NET in this detailed, step-by-step tutorial.
 weight: 10
 url: /net/programming-with-webextension/using-web-extension-task-panes/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

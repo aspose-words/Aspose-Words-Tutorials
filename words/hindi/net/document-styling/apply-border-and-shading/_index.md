@@ -3,6 +3,8 @@
 "title": ".NET के लिए Aspose.Words में पैराग्राफ़ पर बॉर्डर और शेडिंग लागू करें"
 "url": "/hi/net/document-styling/apply-border-and-shading/"
 "weight": 7700
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

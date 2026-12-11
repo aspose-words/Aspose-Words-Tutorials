@@ -5,6 +5,8 @@
 "title": "克隆並合併文檔"
 "url": "/zh-hant/net/clone-and-combine-documents/"
 "weight": 1470
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

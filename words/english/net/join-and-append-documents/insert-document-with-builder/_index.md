@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to merge two Word documents using Aspose.Words for .NET. Step-by-step guide to insert a document with DocumentBuilder and preserve formatting.
 weight: 10
 url: /net/join-and-append-documents/insert-document-with-builder/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

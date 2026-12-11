@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Master untangling bookmarks in Word documents using Aspose.Words for .NET with our detailed step-by-step guide. Perfect for .NET developers.
 weight: 10
 url: /net/programming-with-bookmarks/untangle/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

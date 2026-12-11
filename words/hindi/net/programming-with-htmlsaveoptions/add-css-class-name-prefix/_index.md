@@ -5,6 +5,8 @@
 "title": "सीएसएस क्लास नाम उपसर्ग जोड़ें"
 "url": "/hi/net/programming-with-htmlsaveoptions/add-css-class-name-prefix/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

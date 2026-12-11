@@ -4,6 +4,8 @@
 "title": "掌握 Aspose.Words Java 中的智能标签创建完整指南"
 "url": "/zh/java/formatting-styles/aspose-words-java-smart-tag-management/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

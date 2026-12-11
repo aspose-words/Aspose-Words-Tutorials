@@ -5,6 +5,8 @@ second_title: API de gerenciamento de documentos Python Aspose.Words
 description: Crie layouts de documentos visualmente impressionantes usando Aspose.Words para Python. Aprenda a adicionar formas, personalizar estilos, inserir imagens, gerenciar o fluxo de texto e aumentar o apelo.
 weight: 13
 url: /pt/python-net/data-visualization-and-formatting/document-shape-handling-formatting/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

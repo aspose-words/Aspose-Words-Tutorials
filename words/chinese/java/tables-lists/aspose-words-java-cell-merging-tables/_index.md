@@ -4,6 +4,8 @@
 "title": "使用 Aspose.Words Java 的垂直和水平技术掌握表格中的单元格合并"
 "url": "/zh/java/tables-lists/aspose-words-java-cell-merging-tables/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

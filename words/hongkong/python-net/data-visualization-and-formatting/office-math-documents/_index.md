@@ -5,6 +5,8 @@ second_title: Aspose.Words Python 文件管理 API
 description: 了解如何使用 Aspose.Words for Python 利用 Office Math 進行進階數學運算式。逐步建立、格式化和插入方程式。
 weight: 12
 url: /zh-hant/python-net/data-visualization-and-formatting/office-math-documents/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

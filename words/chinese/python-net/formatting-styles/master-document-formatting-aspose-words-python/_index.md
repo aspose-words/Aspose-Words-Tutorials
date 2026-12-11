@@ -4,6 +4,8 @@
 "title": "使用 Aspose.Words for Python 掌握文档格式 — 增强 XML 可读性和内存效率"
 "url": "/zh/python-net/formatting-styles/master-document-formatting-aspose-words-python/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

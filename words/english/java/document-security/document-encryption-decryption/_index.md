@@ -5,6 +5,8 @@ second_title: Aspose.Words Java Document Processing API
 description: Learn how to encrypt and decrypt documents with Aspose.Words for Java. Secure your data efficiently with step-by-step guidance and source code examples.
 weight: 12
 url: /java/document-security/document-encryption-decryption/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

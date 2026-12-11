@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to update Smart Art drawings in Word documents using Aspose.Words for .NET with this step-by-step guide. Ensure your visuals are always accurate.
 weight: 10
 url: /net/programming-with-shapes/update-smart-art-drawing/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

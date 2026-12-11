@@ -3,6 +3,8 @@
 "title": "Thêm một phần mới vào tài liệu Word | Aspose.Words cho .NET"
 "url": "/vi/net/document-sections/add-section/"
 "weight": 7700
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

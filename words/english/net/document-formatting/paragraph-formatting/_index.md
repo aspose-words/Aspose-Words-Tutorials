@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to effortlessly format paragraphs in Word documents using Aspose.Words for .NET with our step-by-step guide.
 weight: 10
 url: /net/document-formatting/paragraph-formatting/
+date: 2025-01-31
+lastmod: 2026-11-21
 ---
 
 

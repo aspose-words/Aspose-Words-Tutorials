@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to prevent tables from breaking across pages using Aspose.Words for .NET with this step-by-step guide. Ensure neat, professional-looking Word documents
 weight: 10
 url: /net/join-and-append-documents/keep-source-together/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

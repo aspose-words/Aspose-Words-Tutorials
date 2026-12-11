@@ -5,6 +5,8 @@ limit:
 description: 了解如何使用 Aspose.Words for .NET 向 Word 文档添加带预定义项目的组合框表单字段。
 keywords: [combo box form field, Aspose.Words for .NET, documentbuilder combo box, add combo box word, word document form field]
 url: /net/add-content-using-documentbuilder/insert-combo-box/
+date: 2026-09-22
+lastmod: 2026-09-22
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

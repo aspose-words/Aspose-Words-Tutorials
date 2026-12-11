@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to add Japanese as an editing language in your documents using Aspose.Words for .NET with this detailed, step-by-step guide.
 weight: 10
 url: /net/programming-with-document-options-and-settings/add-japanese-as-editing-languages/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

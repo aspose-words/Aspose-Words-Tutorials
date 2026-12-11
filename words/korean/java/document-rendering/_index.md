@@ -5,6 +5,8 @@
 "title": "문서 렌더링"
 "url": "/ko/java/document-rendering/"
 "weight": 16
+date: 2025-03-10
+lastmod: 2026-10-21
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

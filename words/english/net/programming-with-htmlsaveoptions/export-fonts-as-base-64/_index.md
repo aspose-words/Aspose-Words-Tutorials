@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to export fonts as Base64 using Aspose.Words for .NET in this detailed tutorial. Ensure fonts are embedded and displayed correctly in HTML files.
 weight: 10
 url: /net/programming-with-htmlsaveoptions/export-fonts-as-base-64/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

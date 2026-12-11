@@ -4,6 +4,8 @@
 "title": "जावा के लिए Aspose.Words का उपयोग करके Word दस्तावेज़ों में मास्टर टैब स्टॉप"
 "url": "/hi/java/formatting-styles/aspose-words-java-optimize-tab-stops/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

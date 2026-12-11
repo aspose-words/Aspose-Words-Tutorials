@@ -5,6 +5,8 @@
 "title": "Processamento de texto com Htmlfixedsaveoptions"
 "url": "/pt/net/programming-with-htmlfixedsaveoptions/"
 "weight": 1610
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

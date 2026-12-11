@@ -5,6 +5,8 @@
 "title": "मेल मर्ज फ़ील्ड नाम प्राप्त करें"
 "url": "/hi/net/working-with-fields/get-mail-merge-field-names/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

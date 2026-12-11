@@ -5,6 +5,8 @@
 "title": "수출 자원"
 "url": "/ko/net/programming-with-htmlsaveoptions/export-resources/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

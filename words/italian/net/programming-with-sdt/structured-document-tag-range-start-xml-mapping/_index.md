@@ -5,6 +5,8 @@
 "title": "Intervallo di tag del documento strutturato Avvia la mappatura XML"
 "url": "/it/net/programming-with-sdt/structured-document-tag-range-start-xml-mapping/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

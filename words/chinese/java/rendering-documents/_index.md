@@ -5,6 +5,8 @@
 "title": "使用 Aspose.Words Java 渲染文档"
 "url": "/zh/java/rendering-documents/"
 "weight": 26
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

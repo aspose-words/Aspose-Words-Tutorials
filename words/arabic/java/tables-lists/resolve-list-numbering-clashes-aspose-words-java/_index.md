@@ -4,6 +4,8 @@
 "title": "حل تعارضات ترقيم القائمة في Java باستخدام Aspose.Words"
 "url": "/ar/java/tables-lists/resolve-list-numbering-clashes-aspose-words-java/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

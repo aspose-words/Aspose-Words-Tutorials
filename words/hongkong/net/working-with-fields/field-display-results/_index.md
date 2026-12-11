@@ -5,6 +5,8 @@
 "title": "現場顯示結果"
 "url": "/zh-hant/net/working-with-fields/field-display-results/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

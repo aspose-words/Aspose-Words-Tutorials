@@ -4,6 +4,8 @@
 "title": "Domine a hifenização com Aspose.Words para Java - Seu guia definitivo para formatação de documentos"
 "url": "/pt/java/formatting-styles/aspose-words-java-hyphenation-guide/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

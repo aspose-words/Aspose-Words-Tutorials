@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to make text bold in Word documents using Aspose.Words for .NET with our step-by-step guide. Perfect for automating your document formatting.
 weight: 10
 url: /net/working-with-markdown/bold-text/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

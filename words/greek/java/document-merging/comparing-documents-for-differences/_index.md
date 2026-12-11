@@ -5,6 +5,8 @@
 "title": "Σύγκριση εγγράφων για διαφορές"
 "url": "/el/java/document-merging/comparing-documents-for-differences/"
 "weight": 12
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

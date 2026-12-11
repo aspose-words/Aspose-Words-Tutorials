@@ -4,6 +4,8 @@
 "title": "使用 Aspose.Words 回调在 Java 中保存自定义页面和图像"
 "url": "/zh/java/images-shapes/aspose-words-java-callback-custom-savings/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

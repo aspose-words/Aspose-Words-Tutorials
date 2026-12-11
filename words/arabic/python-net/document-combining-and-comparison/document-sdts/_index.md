@@ -5,6 +5,8 @@ second_title: Aspose.Words - واجهة برمجة تطبيقات إدارة ا�
 description: اكتشف قوة علامات المستندات المنظمة (SDTs) لتنظيم المحتوى. تعرف على كيفية استخدام Aspose.Words في Python لتنفيذ علامات المستندات المنظمة (SDTs).
 weight: 13
 url: /ar/python-net/document-combining-and-comparison/document-sdts/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

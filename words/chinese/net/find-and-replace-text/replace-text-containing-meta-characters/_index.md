@@ -5,6 +5,8 @@
 "title": "Word 替换包含元字符的文本"
 "url": "/zh/net/find-and-replace-text/replace-text-containing-meta-characters/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -4,6 +4,8 @@
 "title": "Aspose.Words를 사용하여 Python에서 사용자 정의 HTML 페이지 저장 콜백 구현"
 "url": "/ko/python-net/document-operations/aspose-words-python-html-page-callbacks/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

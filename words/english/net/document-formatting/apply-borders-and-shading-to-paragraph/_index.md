@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Apply borders and shading to paragraphs in Word documents using Aspose.Words for .NET. Follow our step-by-step guide to enhance your document formatting.
 weight: 10
 url: /net/document-formatting/apply-borders-and-shading-to-paragraph/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

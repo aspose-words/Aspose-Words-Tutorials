@@ -5,6 +5,8 @@
 "title": "Drucken und Rendern von Dokumenten"
 "url": "/de/java/document-rendering/document-printing-rendering/"
 "weight": 13
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

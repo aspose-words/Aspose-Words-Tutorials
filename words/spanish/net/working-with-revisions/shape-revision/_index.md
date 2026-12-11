@@ -5,6 +5,8 @@
 "title": "Revisión de la forma"
 "url": "/es/net/working-with-revisions/shape-revision/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

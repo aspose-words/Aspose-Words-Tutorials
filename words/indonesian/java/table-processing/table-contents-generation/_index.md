@@ -5,6 +5,8 @@
 "title": "Daftar Isi Generasi"
 "url": "/id/java/table-processing/table-contents-generation/"
 "weight": 14
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

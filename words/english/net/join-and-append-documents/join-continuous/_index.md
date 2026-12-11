@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to seamlessly join two Word documents using Aspose.Words for .NET. Follow our step-by-step guide for a smooth and efficient document merge.
 weight: 10
 url: /net/join-and-append-documents/join-continuous/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

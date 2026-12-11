@@ -5,6 +5,8 @@
 "title": "Extrakce a úprava obsahu v dokumentech Wordu"
 "url": "/cs/python-net/content-extraction-and-manipulation/extract-modify-document-content/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

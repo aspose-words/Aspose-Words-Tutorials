@@ -5,6 +5,8 @@
 "title": "在 Word 文档中格式化段落和文本"
 "url": "/zh/python-net/document-structure-and-content-manipulation/document-paragraphs/"
 "weight": 22
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

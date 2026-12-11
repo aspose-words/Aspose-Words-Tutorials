@@ -4,6 +4,8 @@
 "title": "Aspose.Words Java에서 테마 색상 및 글꼴 사용자 지정하기 - 포괄적인 가이드"
 "url": "/ko/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

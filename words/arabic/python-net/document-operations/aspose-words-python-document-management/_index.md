@@ -4,6 +4,8 @@
 "title": "إتقان إدارة المستندات باستخدام Aspose.Words في Python - تحديد العناوين وتوقيع مستندات XPS"
 "url": "/ar/python-net/document-operations/aspose-words-python-document-management/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

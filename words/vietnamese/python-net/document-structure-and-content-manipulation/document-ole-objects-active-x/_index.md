@@ -5,6 +5,8 @@
 "title": "Nhúng các đối tượng OLE và điều khiển ActiveX vào tài liệu Word"
 "url": "/vi/python-net/document-structure-and-content-manipulation/document-ole-objects-active-x/"
 "weight": 21
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

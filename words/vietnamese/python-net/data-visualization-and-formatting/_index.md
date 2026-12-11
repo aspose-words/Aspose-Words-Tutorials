@@ -5,6 +5,8 @@ second_title: API quản lý tài liệu Python Aspose.Words
 description: Khám phá hướng dẫn Aspose.Words về trực quan hóa và định dạng dữ liệu trong Python và .NET. Học cách trình bày dữ liệu hiệu quả, tạo báo cáo ấn tượng và định dạng tài liệu theo chương trình.
 weight: 15
 url: /vi/python-net/data-visualization-and-formatting/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

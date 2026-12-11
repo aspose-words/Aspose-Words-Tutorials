@@ -5,6 +5,8 @@
 "title": "操作 Word 文件中的頁首和頁尾"
 "url": "/zh-hant/python-net/document-structure-and-content-manipulation/document-headers-footers/"
 "weight": 16
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

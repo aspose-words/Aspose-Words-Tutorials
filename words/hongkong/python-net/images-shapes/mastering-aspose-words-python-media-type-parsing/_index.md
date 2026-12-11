@@ -4,6 +4,8 @@
 "title": "掌握 Aspose.Words for Python 中的媒體類型解析&#58;綜合指南"
 "url": "/zh-hant/python-net/images-shapes/mastering-aspose-words-python-media-type-parsing/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

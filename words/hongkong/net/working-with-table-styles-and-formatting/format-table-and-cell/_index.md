@@ -3,6 +3,8 @@
 "title": "建立具有自訂表格邊框和底紋的 Word 文檔"
 "url": "/zh-hant/net/working-with-table-styles-and-formatting/format-table-and-cell/"
 "weight": 7700
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

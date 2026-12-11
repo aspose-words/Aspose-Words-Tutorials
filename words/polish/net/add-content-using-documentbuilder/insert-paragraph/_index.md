@@ -5,6 +5,8 @@
 "title": "Wstaw akapit do dokumentu Word"
 "url": "/pl/net/add-content-using-documentbuilder/insert-paragraph/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

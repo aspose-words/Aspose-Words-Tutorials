@@ -5,6 +5,8 @@ second_title: Aspose.Words Python-API voor documentbeheer
 description: Verbeter de impact van uw document met rich media-afbeeldingen met Aspose.Words voor Python. Leer stap voor stap hoe u afbeeldingen invoegt, opmaakt en optimaliseert.
 weight: 11
 url: /nl/python-net/data-visualization-and-formatting/document-images/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

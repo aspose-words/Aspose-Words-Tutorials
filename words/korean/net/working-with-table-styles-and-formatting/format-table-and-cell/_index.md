@@ -3,6 +3,8 @@
 "title": "사용자 정의 표 테두리 및 음영을 사용하여 Word 문서 만들기"
 "url": "/ko/net/working-with-table-styles-and-formatting/format-table-and-cell/"
 "weight": 7700
+date: 2025-02-28
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

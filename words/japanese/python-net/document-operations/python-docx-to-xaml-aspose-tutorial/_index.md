@@ -4,6 +4,8 @@
 "title": "Aspose.Words を使用して Python で DOCX を固定形式 XAML に変換する包括的なガイド"
 "url": "/ja/python-net/document-operations/python-docx-to-xaml-aspose-tutorial/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

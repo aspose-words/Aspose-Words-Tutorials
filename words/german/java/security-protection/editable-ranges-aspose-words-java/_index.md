@@ -4,6 +4,8 @@
 "title": "So erstellen Sie bearbeitbare Bereiche in schreibgeschützten Dokumenten mit Aspose.Words für Java"
 "url": "/de/java/security-protection/editable-ranges-aspose-words-java/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

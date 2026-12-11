@@ -4,6 +4,8 @@
 "title": "Aspose.Words for Java を使用して Word 文書のタブ ストップをマスターする"
 "url": "/ja/java/formatting-styles/aspose-words-java-optimize-tab-stops/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

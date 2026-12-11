@@ -4,6 +4,8 @@
 "title": "使用 Python 中的 Aspose.Words 掌握 ODT 模式和單元"
 "url": "/zh-hant/python-net/integration-interoperability/master-odt-schema-units-aspose-words-python/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

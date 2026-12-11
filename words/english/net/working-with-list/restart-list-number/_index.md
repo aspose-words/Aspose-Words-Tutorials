@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to restart list numbers in Word documents using Aspose.Words for .NET. This detailed, 2000-word guide covers everything you need to know, from setup to advanced customization.
 weight: 10
 url: /net/working-with-list/restart-list-number/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

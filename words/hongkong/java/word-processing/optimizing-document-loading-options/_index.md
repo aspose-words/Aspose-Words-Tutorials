@@ -5,6 +5,8 @@
 "title": "使用 HTML、RTF 和 TXT 選項優化文件加載"
 "url": "/zh-hant/java/word-processing/optimizing-document-loading-options/"
 "weight": 11
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

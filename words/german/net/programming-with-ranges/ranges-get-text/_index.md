@@ -5,6 +5,8 @@
 "title": "Bereiche erhalten Text im Word-Dokument"
 "url": "/de/net/programming-with-ranges/ranges-get-text/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

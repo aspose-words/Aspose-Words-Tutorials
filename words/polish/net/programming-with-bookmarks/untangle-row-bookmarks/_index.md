@@ -5,6 +5,8 @@ second_title: Aspose.Words API do przetwarzania dokumentów
 description: Z łatwością rozwiąż splątane zakładki w dokumentach Word, korzystając z Aspose.Words dla .NET. Ten przewodnik przeprowadzi Cię przez proces przejrzystego i bezpieczniejszego zarządzania zakładkami.
 weight: 10
 url: /pl/net/programming-with-bookmarks/untangle-row-bookmarks/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

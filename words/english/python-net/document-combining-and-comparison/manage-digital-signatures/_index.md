@@ -5,6 +5,8 @@ second_title: Aspose.Words Python Document Management API
 description: Learn how to manage digital signatures and ensure document authenticity using Aspose.Words for Python. Step-by-step guide with source code.
 weight: 17
 url: /python-net/document-combining-and-comparison/manage-digital-signatures/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

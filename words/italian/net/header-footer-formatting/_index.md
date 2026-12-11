@@ -3,6 +3,8 @@
 "title": "Lavorare con intestazioni e piè di pagina in Aspose.Words per .NET"
 "url": "/it/net/header-footer-formatting/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

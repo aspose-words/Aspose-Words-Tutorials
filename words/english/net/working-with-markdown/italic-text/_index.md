@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to apply italic formatting to text in Word documents using Aspose.Words for .NET. Step-by-step guide with code examples included.
 weight: 10
 url: /net/working-with-markdown/italic-text/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

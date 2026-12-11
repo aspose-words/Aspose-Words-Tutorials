@@ -4,6 +4,8 @@
 "title": "Aspose.Words for Python에서 테이블 병합 마스터하기 - 종합 가이드"
 "url": "/ko/python-net/tables-lists/aspose-words-python-table-merges/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

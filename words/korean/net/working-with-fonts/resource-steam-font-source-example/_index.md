@@ -5,6 +5,8 @@
 "title": "리소스 Steam 글꼴 소스 예시"
 "url": "/ko/net/working-with-fonts/resource-steam-font-source-example/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

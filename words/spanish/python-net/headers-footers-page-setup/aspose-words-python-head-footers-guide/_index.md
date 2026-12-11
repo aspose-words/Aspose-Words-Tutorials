@@ -4,6 +4,8 @@
 "title": "Guía completa de encabezados y pies de página de Aspose.Words para Python"
 "url": "/es/python-net/headers-footers-page-setup/aspose-words-python-head-footers-guide/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

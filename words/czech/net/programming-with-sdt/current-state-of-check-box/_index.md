@@ -5,6 +5,8 @@
 "title": "Aktuální stav zaškrtávacího políčka"
 "url": "/cs/net/programming-with-sdt/current-state-of-check-box/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

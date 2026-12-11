@@ -3,6 +3,8 @@
 "title": "Word 문서에서 글꼴 줄 간격 가져오기 | Aspose.Words for .NET"
 "url": "/ko/net/font-styling/get-font-line-spacing/"
 "weight": 7700
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

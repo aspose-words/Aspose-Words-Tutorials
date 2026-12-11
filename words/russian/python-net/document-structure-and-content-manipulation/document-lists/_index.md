@@ -5,6 +5,8 @@
 "title": "Создание и управление списками в документах Word"
 "url": "/ru/python-net/document-structure-and-content-manipulation/document-lists/"
 "weight": 18
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

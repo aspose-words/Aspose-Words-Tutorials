@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to program with text file loading options in Aspose.Words for .NET. Learn how to specify encoding, ignore unknown characters, handle line breaks, and more with step-by-step tutorials and sample code in C#.
 weight: 1640
 url: /net/programming-with-txtloadoptions/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

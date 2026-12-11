@@ -5,6 +5,8 @@
 "title": "Použití licence pro Aspose.Words pro Javu"
 "url": "/cs/java/licensing-and-configuration/applying-licensing/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

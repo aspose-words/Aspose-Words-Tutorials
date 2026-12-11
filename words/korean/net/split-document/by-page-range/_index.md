@@ -5,6 +5,8 @@
 "title": "페이지 범위별로 Word 문서 분할"
 "url": "/ko/net/split-document/by-page-range/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -3,6 +3,8 @@
 "title": "पायथन-नेट के लिए Aspose.Words के साथ आरंभ करना&#58; आवश्यक ट्यूटोरियल"
 "url": "/hi/python-net/getting-started/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2026-10-20
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

@@ -3,6 +3,8 @@
 "title": "Lägg till titel och beskrivning till tabell i Word med Aspose.Words"
 "url": "/sv/net/working-with-table-styles-and-formatting/table-tittle-and-description/"
 "weight": 7700
+date: 2025-02-26
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

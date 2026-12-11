@@ -4,6 +4,8 @@
 "title": "Aspose.Words를 사용하여 Java에서 PDF 로딩 최적화; 더 나은 성능을 위한 이미지 건너뛰기"
 "url": "/ko/java/performance-optimization/optimize-pdf-loading-java-aspose-skip-images/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

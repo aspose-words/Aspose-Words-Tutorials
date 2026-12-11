@@ -5,6 +5,8 @@
 "title": "Word 문서의 글꼴 및 텍스트 스타일 이해"
 "url": "/ko/python-net/document-structure-and-content-manipulation/document-fonts/"
 "weight": 13
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

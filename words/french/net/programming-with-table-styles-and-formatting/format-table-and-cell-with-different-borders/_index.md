@@ -5,6 +5,8 @@
 "title": "Formater un tableau et une cellule avec des bordures différentes"
 "url": "/fr/net/programming-with-table-styles-and-formatting/format-table-and-cell-with-different-borders/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -4,6 +4,8 @@
 "title": "Padroneggiare Aspose.Words in Python&#58; inserire, rimuovere e gestire in modo efficiente segnalibri e colonne di tabelle"
 "url": "/it/python-net/tables-lists/master-aspose-words-python-bookmarks-table-columns/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

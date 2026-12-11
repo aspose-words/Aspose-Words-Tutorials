@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to remove protection from Word documents using Aspose.Words for .NET. Follow our step-by-step guide to easily unprotect your documents.
 weight: 10
 url: /net/document-protection/remove-document-protection/
+date: 2025-03-10
+lastmod: 2026-11-21
 ---
 
 

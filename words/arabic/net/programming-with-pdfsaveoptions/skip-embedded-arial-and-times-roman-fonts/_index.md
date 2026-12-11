@@ -5,6 +5,8 @@
 "title": "تحسين حجم ملف PDF باستخدام الخطوط المضمنة Arial و Times Roman"
 "url": "/ar/net/programming-with-pdfsaveoptions/skip-embedded-arial-and-times-roman-fonts/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

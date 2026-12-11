@@ -5,6 +5,8 @@ second_title: Aspose.Words Python Document Management API
 description: Learn how to style and format document tables using Aspose.Words for Python. Create, customize, and export tables with step-by-step guides and code examples. Enhance your document presentations today! 
 weight: 12
 url: /python-net/tables-and-formatting/document-table-styles-formatting/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

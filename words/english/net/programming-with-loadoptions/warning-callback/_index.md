@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to catch and handle warnings in Word documents using Aspose.Words for .NET with our step-by-step guide. Ensure robust document processing.
 weight: 10
 url: /net/programming-with-loadoptions/warning-callback/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

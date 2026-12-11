@@ -5,6 +5,8 @@
 "title": "取得不含後綴的替換"
 "url": "/zh-hant/net/working-with-fonts/get-substitution-without-suffixes/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

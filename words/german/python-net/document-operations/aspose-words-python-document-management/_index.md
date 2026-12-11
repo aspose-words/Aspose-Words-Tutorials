@@ -4,6 +4,8 @@
 "title": "Meistern Sie das Dokumentenmanagement mit Aspose.Words in Python&#58; Überschriften begrenzen und XPS-Dokumente signieren"
 "url": "/de/python-net/document-operations/aspose-words-python-document-management/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

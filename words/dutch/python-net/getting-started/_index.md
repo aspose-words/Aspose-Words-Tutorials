@@ -3,6 +3,8 @@
 "title": "Aan de slag met Aspose.Words voor Python-net&#58; essentiële tutorials"
 "url": "/nl/python-net/getting-started/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2026-10-20
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

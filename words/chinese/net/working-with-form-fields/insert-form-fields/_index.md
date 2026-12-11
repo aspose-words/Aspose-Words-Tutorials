@@ -3,6 +3,8 @@
 "title": "在 Word 文档中插入组合框表单域"
 "url": "/zh/net/working-with-form-fields/insert-form-fields/"
 "weight": 7700
+date: 2025-02-25
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

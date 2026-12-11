@@ -5,6 +5,8 @@
 "title": "Masukkan Bidang Penulis"
 "url": "/id/net/working-with-fields/insert-author-field/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to use fonts from the target machine in your Word documents with Aspose.Words for .NET. Follow our step-by-step guide for seamless font integration.
 weight: 10
 url: /net/programming-with-htmlfixedsaveoptions/use-font-from-target-machine/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

@@ -4,6 +4,8 @@
 "title": "增強你的 Python 專案使用 Aspose.Words for Python 掌握表單欄位操作"
 "url": "/zh-hant/python-net/mail-merge-reporting/aspose-words-python-form-fields-manipulation-guide/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

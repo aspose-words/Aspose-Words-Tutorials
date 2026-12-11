@@ -5,6 +5,8 @@ limit:
 description: Impara ad aggiungere una forma di regola orizzontale a un documento Word con Aspose.Words per .NET usando DocumentBuilder.
 keywords: [Aspose.Words for .NET, insert horizontal rule shape, documentbuilder horizontal line, create Word document .NET, horizontal rule shape tutorial]
 url: /net/add-content-using-documentbuilder/insert-horizontal-rule-shape/
+date: 2026-09-22
+lastmod: 2026-09-22
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

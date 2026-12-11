@@ -5,6 +5,8 @@
 "title": "Chỉ cho phép bảo vệ các trường biểu mẫu trong tài liệu Word"
 "url": "/vi/net/document-protection/allow-only-form-fields-protect/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

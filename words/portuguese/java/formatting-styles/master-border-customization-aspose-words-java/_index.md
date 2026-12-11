@@ -4,6 +4,8 @@
 "title": "Domine a personalização de bordas em documentos Java usando Aspose.Words"
 "url": "/pt/java/formatting-styles/master-border-customization-aspose-words-java/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

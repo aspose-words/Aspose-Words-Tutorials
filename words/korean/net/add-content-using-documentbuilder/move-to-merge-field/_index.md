@@ -5,6 +5,8 @@
 "title": "Word 문서에서 병합 필드로 이동"
 "url": "/ko/net/add-content-using-documentbuilder/move-to-merge-field/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

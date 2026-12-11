@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Discover how to master the NodeType property in Aspose.Words for .NET with our detailed, guide. Perfect for developers looking to enhance their document processing skills.
 weight: 10
 url: /net/working-with-node/use-node-type/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

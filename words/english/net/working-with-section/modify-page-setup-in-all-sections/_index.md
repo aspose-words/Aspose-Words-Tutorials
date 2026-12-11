@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn to modify page setups in all sections of a Word document using Aspose.Words for .NET with this comprehensive, step-by-step guide.
 weight: 10
 url: /net/working-with-section/modify-page-setup-in-all-sections/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

@@ -4,6 +4,8 @@
 "title": "Menguasai Penggabungan Sel dalam Tabel dengan Teknik Vertikal dan Horizontal Aspose.Words Java"
 "url": "/id/java/tables-lists/aspose-words-java-cell-merging-tables/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

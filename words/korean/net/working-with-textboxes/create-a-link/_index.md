@@ -5,6 +5,8 @@
 "title": "Aspose.Words를 사용하여 Word에서 텍스트 상자 연결하기"
 "url": "/ko/net/working-with-textboxes/create-a-link/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

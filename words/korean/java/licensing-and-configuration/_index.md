@@ -5,6 +5,8 @@
 "title": "라이센싱 및 구성"
 "url": "/ko/java/licensing-and-configuration/"
 "weight": 23
+date: 2025-03-10
+lastmod: 2026-10-20
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

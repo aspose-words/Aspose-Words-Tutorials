@@ -5,6 +5,8 @@
 "title": "차트에서 XY 축 속성 정의"
 "url": "/ko/net/programming-with-charts/define-xyaxis-properties/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

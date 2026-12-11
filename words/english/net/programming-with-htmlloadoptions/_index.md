@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to program with HTML loading options in Aspose.Words for .NET. The tutorials guide you through the different features for loading HTML documents.
 weight: 1600
 url: /net/programming-with-htmlloadoptions/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

@@ -3,6 +3,8 @@
 "title": "Aspose.Words Java の書式設定とスタイル設定チュートリアル - ドキュメントの強化"
 "url": "/ja/java/formatting-styles/"
 "weight": 4
+date: 2025-04-30
+lastmod: 2026-11-16
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

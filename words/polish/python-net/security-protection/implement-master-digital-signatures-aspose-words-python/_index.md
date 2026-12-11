@@ -4,6 +4,8 @@
 "title": "Opanuj podpisy cyfrowe z Aspose.Words dla Pythona"
 "url": "/pl/python-net/security-protection/implement-master-digital-signatures-aspose-words-python/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

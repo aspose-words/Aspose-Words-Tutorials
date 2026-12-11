@@ -5,6 +5,8 @@
 "title": "Ajustar automaticamente à janela"
 "url": "/pt/net/programming-with-tables/auto-fit-to-page-width/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to merge Word documents while ignoring headers and footers using Aspose.Words for .NET with this step-by-step guide.
 weight: 10
 url: /net/join-and-append-documents/ignore-header-footer/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

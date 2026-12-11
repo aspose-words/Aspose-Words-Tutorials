@@ -3,6 +3,8 @@
 "title": "Fügen Sie mit Aspose.Words einer Tabelle in Word Titel und Beschreibung hinzu"
 "url": "/de/net/working-with-table-styles-and-formatting/table-tittle-and-description/"
 "weight": 7700
+date: 2025-02-26
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

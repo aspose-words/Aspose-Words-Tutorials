@@ -5,6 +5,8 @@ limit:
 description: Learn how to create a Word document with a styled table using Aspose.Words for .NET, including cell formatting and text orientation.
 keywords: [Aspose.Words, .NET, Word document, table, document builder, cell formatting, text orientation, code example]
 url: /net/add-content-using-document-builder/build-table/
+date: 2025-01-31
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

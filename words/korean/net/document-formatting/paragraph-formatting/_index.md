@@ -5,6 +5,8 @@
 "title": "Word 문서의 단락 서식"
 "url": "/ko/net/document-formatting/paragraph-formatting/"
 "weight": 10
+date: 2025-02-28
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

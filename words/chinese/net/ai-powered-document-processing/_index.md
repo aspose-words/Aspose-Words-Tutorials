@@ -5,6 +5,8 @@
 "title": "使用 Aspose.Words 进行 AI 文档处理"
 "url": "/zh/net/ai-powered-document-processing/"
 "weight": 1461
+date: 2025-03-10
+lastmod: 2026-12-03
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

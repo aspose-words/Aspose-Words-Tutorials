@@ -3,6 +3,8 @@
 "title": "Aspose.Words Java Eğitimleri&#58; Başlıklar, Altbilgiler ve Sayfa Kurulumunda Ustalık"
 "url": "/tr/java/headers-footers-page-setup/"
 "weight": 8
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

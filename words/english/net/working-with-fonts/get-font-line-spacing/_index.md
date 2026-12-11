@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to get font line spacing using Aspose.Words for .NET with this step-by-step tutorial. Perfect for developers.
 weight: 10
 url: /net/working-with-fonts/get-font-line-spacing/
+date: 2025-01-31
+lastmod: 2025-04-30
 ---
 
 

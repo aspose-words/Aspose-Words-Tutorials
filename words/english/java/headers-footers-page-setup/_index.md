@@ -3,6 +3,8 @@ title: "Aspose.Words Java Tutorials: Headers, Footers & Page Setup Mastery"
 description: "Master Aspose.Words for Java with our tutorials on headers, footers, and page setup. Boost your document manipulation skills with step-by-step guidance."
 weight: 8
 url: "/java/headers-footers-page-setup/"
+date: 2025-03-29
+lastmod: 2025-04-30
 ---
 
 

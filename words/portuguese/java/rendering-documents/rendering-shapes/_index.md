@@ -5,6 +5,8 @@
 "title": "Renderizando Formas no Aspose.Words para Java"
 "url": "/pt/java/rendering-documents/rendering-shapes/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

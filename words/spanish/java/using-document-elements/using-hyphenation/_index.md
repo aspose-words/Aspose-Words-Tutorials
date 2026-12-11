@@ -5,6 +5,8 @@
 "title": "Uso de separación de palabras en Aspose.Words para Java"
 "url": "/es/java/using-document-elements/using-hyphenation/"
 "weight": 17
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

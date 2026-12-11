@@ -5,6 +5,8 @@ limit:
 description: Learn how to create, modify, and format headers and footers in Word documents using Aspose.Words for .NET. Step-by-step guide for seamless customization.
 keywords:
 url: /net/header-footer-formatting/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

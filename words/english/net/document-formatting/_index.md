@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to format and format Word documents with Aspose.Words for .NET. The tutorials will guide you through the various layout techniques, styling, numbering, paragraphing, fonts and more.
 weight: 1490
 url: /net/document-formatting/
+date: 2025-01-31
+lastmod: 2025-04-30
 ---
 
 

@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Clone VBA modules in Word documents effortlessly with Aspose.Words for .NET. Follow our step-by-step guide for seamless document manipulation!
 weight: 10
 url: /net/working-with-vba-macros/clone-vba-module/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

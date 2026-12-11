@@ -5,6 +5,8 @@
 "title": "Maîtriser les techniques de mise en forme des documents pour un impact visuel"
 "url": "/fr/python-net/document-splitting-and-formatting/document-formatting-techniques/"
 "weight": 14
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

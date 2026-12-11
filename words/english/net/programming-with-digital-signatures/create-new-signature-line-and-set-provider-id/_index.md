@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to create a new signature line and set the provider ID in Word documents using Aspose.Words for .NET. Step-by-step guide.
 weight: 10
 url: /net/programming-with-digital-signatures/create-new-signature-line-and-set-provider-id/
+date: 2025-03-10
+lastmod: 2026-11-21
 ---
 
 

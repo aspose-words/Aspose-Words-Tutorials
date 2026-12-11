@@ -4,6 +4,8 @@
 "title": "Aspose.Words Java-documentconversie en beveiliging voor ODT-bestanden"
 "url": "/nl/java/document-operations/aspose-words-java-document-conversion-security/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

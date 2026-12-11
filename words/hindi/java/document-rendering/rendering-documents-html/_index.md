@@ -5,6 +5,8 @@
 "title": "दस्तावेज़ों को HTML में प्रस्तुत करना"
 "url": "/hi/java/document-rendering/rendering-documents-html/"
 "weight": 14
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

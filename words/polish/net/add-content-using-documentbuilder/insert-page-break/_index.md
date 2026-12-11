@@ -5,6 +5,8 @@ limit:
 description: Naucz się dodawać podziały stron do pliku Word przy użyciu Aspose.Words for .NET, korzystając z Document i DocumentBuilder.
 keywords: [Aspose.Words for .NET, insert page break, documentbuilder page break, c# add page break, word document pagination]
 url: /net/add-content-using-documentbuilder/insert-page-break/
+date: 2026-09-22
+lastmod: 2026-09-22
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

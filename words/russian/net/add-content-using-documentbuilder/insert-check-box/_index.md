@@ -5,6 +5,8 @@ limit:
 description: Узнайте, как программно добавить поле формы с флажком в новый документ Word с помощью Aspose.Words for .NET и сохранить файл.
 keywords: [Aspose.Words for .NET, insert check box, check box form field, .NET DocumentBuilder, Word document automation, add form field programmatically]
 url: /net/add-content-using-documentbuilder/insert-check-box/
+date: 2026-09-22
+lastmod: 2026-09-22
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

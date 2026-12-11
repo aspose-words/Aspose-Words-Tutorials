@@ -3,6 +3,8 @@
 "title": "Создание линейной диаграммы в Word с помощью Aspose.Words для .NET"
 "url": "/ru/net/working-with-charts/create-chart-using-shape/"
 "weight": 7700
+date: 2025-02-26
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

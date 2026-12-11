@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to convert DOCX to MHTML and send emails using Aspose.Words for .NET in this step-by-step guide. Boost your productivity with easy automation.
 weight: 10
 url: /net/basic-conversions/docx-to-mhtml-and-sending-email/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

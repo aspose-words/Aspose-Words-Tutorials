@@ -5,6 +5,8 @@ limit:
 description: Learn how to apply borders and shading to a paragraph in Word documents using Aspose.Words for .NET. Step-by-step guide with code example included.
 keywords: [Aspose.Words for .NET, paragraph formatting, borders, shading, Word documents, C# tutorial, document formatting]
 url: /net/document-styling/apply-border-and-shading/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

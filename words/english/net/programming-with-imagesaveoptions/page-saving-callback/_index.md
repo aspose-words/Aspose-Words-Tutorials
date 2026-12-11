@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn to save each page of a Word document as a separate PNG image using Aspose.Words for .NET with our detailed, step-by-step guide.
 weight: 10
 url: /net/programming-with-imagesaveoptions/page-saving-callback/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

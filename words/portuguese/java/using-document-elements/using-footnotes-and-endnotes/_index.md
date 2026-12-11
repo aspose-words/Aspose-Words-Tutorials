@@ -5,6 +5,8 @@
 "title": "Usando notas de rodapé e notas finais no Aspose.Words para Java"
 "url": "/pt/java/using-document-elements/using-footnotes-and-endnotes/"
 "weight": 13
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

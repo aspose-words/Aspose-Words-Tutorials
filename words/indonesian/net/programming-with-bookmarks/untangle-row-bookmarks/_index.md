@@ -5,6 +5,8 @@ second_title: API Pemrosesan Dokumen Aspose.Words
 description: Uraikan penanda baris yang kusut di dokumen Word Anda dengan mudah menggunakan Aspose.Words untuk .NET. Panduan ini memandu Anda melalui proses pengelolaan bookmark yang lebih bersih dan aman.
 weight: 10
 url: /id/net/programming-with-bookmarks/untangle-row-bookmarks/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

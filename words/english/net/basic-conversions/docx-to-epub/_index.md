@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Convert DOCX to EPUB easily with Aspose.Words for .NET. Follow our tutorial for seamless integration into your .NET applications.
 weight: 10
 url: /net/basic-conversions/docx-to-epub/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

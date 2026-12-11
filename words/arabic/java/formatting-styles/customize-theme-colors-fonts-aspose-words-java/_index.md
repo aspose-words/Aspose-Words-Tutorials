@@ -4,6 +4,8 @@
 "title": "تخصيص ألوان وخطوط السمات في Aspose.Words Java - دليل شامل"
 "url": "/ar/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

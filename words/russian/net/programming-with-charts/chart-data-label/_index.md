@@ -5,6 +5,8 @@
 "title": "Настроить метку данных диаграммы"
 "url": "/ru/net/programming-with-charts/chart-data-label/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

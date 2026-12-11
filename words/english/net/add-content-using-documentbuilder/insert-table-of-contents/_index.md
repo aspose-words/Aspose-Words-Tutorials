@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to insert a Table of Contents in Word using Aspose.Words for .NET. Follow our step-by-step guide for seamless document navigation.
 weight: 10
 url: /net/add-content-using-documentbuilder/insert-table-of-contents/
+date: 2025-03-10
+lastmod: 2026-11-19
 ---
 
 

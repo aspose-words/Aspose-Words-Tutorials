@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to replace text containing meta characters in Word documents using Aspose.Words for .NET. Follow our detailed, engaging tutorial for seamless text manipulation.
 weight: 10
 url: /net/find-and-replace-text/replace-text-containing-meta-characters/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

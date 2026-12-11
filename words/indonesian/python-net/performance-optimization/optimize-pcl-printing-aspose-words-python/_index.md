@@ -4,6 +4,8 @@
 "title": "Kuasai Optimasi Pencetakan PCL dengan Aspose.Words dalam Python; Panduan Lengkap"
 "url": "/id/python-net/performance-optimization/optimize-pcl-printing-aspose-words-python/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

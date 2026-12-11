@@ -3,6 +3,8 @@
 "title": "Kuasai Format & Gaya Aspose.Words dengan Tutorial Python-net"
 "url": "/id/python-net/formatting-styles/"
 "weight": 4
+date: 2025-04-30
+lastmod: 2026-10-20
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

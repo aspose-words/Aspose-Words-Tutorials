@@ -4,6 +4,8 @@
 "title": "Dominando o Aspose.Words em Python - Inserir, remover e gerenciar marcadores e colunas de tabela com eficiência"
 "url": "/pt/python-net/tables-lists/master-aspose-words-python-bookmarks-table-columns/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

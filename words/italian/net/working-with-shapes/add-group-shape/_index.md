@@ -3,6 +3,8 @@
 "title": "Crea una forma di gruppo in un documento Word utilizzando Aspose.Words per .NET"
 "url": "/it/net/working-with-shapes/add-group-shape/"
 "weight": 7700
+date: 2025-02-26
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

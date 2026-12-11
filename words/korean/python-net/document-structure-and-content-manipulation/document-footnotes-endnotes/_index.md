@@ -5,6 +5,8 @@ second_title: Aspose.Words 파이썬 문서 관리 API
 description: Aspose.Words for Python을 사용하여 Word 문서에서 각주와 미주를 효과적으로 사용하는 방법을 알아보세요. 이러한 요소를 프로그래밍 방식으로 추가, 사용자 지정 및 관리하는 방법을 알아보세요.
 weight: 14
 url: /ko/python-net/document-structure-and-content-manipulation/document-footnotes-endnotes/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

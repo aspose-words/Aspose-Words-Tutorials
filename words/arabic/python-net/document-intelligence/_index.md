@@ -5,6 +5,8 @@ second_title: Aspose.Words - واجهة برمجة تطبيقات إدارة ا�
 description: احصل على رؤى قيمة من مستنداتك باستخدام Aspose.Words for Python Document Intelligence. قم بأتمتة التحليل واستخراج النص والتصنيف.
 weight: 12
 url: /ar/python-net/document-intelligence/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

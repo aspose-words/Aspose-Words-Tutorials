@@ -4,6 +4,8 @@
 "title": "Hogyan optimalizálhatjuk az Excel fájlokat az Aspose.Words for Java használatával? Munkafüzetek hatékony tömörítése és felosztása"
 "url": "/hu/java/performance-optimization/optimize-xlsx-aspose-words-java/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

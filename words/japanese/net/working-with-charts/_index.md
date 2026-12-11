@@ -3,6 +3,8 @@
 "title": "Aspose.Words for .NET でのグラフの操作"
 "url": "/ja/net/working-with-charts/"
 "weight": 10
+date: 2025-02-26
+lastmod: 2026-11-27
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

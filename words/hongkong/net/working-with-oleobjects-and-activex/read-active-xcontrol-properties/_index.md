@@ -5,6 +5,8 @@
 "title": "從 Word 檔案讀取 Active XControl 屬性"
 "url": "/zh-hant/net/working-with-oleobjects-and-activex/read-active-xcontrol-properties/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

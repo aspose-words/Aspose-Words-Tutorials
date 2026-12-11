@@ -5,6 +5,8 @@ limit:
 description: Aspose.Words for .NET을 사용하여 새 Word 문서에 프로그래밍 방식으로 체크 박스 양식 필드를 추가하고 파일을 저장하는 방법을 배웁니다.
 keywords: [Aspose.Words for .NET, insert check box, check box form field, .NET DocumentBuilder, Word document automation, add form field programmatically]
 url: /net/add-content-using-documentbuilder/insert-check-box/
+date: 2026-09-22
+lastmod: 2026-09-22
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

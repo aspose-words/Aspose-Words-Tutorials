@@ -5,6 +5,8 @@
 "title": "Mengelola Pemenggalan Kata dan Aliran Teks dalam Dokumen Word"
 "url": "/id/python-net/document-structure-and-content-manipulation/document-hyphenation/"
 "weight": 17
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

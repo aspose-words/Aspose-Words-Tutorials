@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to restart lists at each section in Word documents using Aspose.Words for .NET. Follow our detailed step-by-step guide to manage lists effectively.
 weight: 10
 url: /net/working-with-list/restart-list-at-each-section/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

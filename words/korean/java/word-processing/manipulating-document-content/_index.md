@@ -5,6 +5,8 @@
 "title": "정리, 필드 및 XML 데이터를 사용하여 문서 콘텐츠 조작"
 "url": "/ko/java/word-processing/manipulating-document-content/"
 "weight": 14
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

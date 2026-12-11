@@ -5,6 +5,8 @@
 "title": "Generering av innehållsförteckning"
 "url": "/sv/java/table-processing/table-contents-generation/"
 "weight": 14
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

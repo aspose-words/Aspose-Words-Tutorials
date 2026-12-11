@@ -3,6 +3,8 @@ title: "Aspose.Words Python-net: Mail Merge & Reporting Tutorials"
 description: "Master Aspose.Words for Python-net with our tutorials on Mail Merge and Reporting. Enhance document automation skills and streamline your data reporting processes."
 weight: 7
 url: "/python-net/mail-merge-reporting/"
+date: 2025-04-04
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

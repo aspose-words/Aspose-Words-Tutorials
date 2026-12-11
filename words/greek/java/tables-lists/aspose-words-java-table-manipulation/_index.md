@@ -4,6 +4,8 @@
 "title": "Χειρισμός Κύριου Πίνακα σε Έγγραφα Word Χρησιμοποιώντας το Aspose.Words για Java - Ένας Πλήρης Οδηγός"
 "url": "/el/java/tables-lists/aspose-words-java-table-manipulation/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

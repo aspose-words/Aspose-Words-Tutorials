@@ -5,6 +5,8 @@
 "title": "스마트 아트 모양 감지"
 "url": "/ko/net/programming-with-shapes/detect-smart-art-shape/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

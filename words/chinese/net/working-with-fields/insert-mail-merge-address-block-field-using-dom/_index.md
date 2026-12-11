@@ -5,6 +5,8 @@
 "title": "使用 DOM 插入邮件合并地址块字段"
 "url": "/zh/net/working-with-fields/insert-mail-merge-address-block-field-using-dom/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

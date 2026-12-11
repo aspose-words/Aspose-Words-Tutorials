@@ -3,6 +3,8 @@
 "title": "Tutorial Java di Aspose.Words&#58; Padroneggiare Tabelle ed Elenchi"
 "url": "/it/java/tables-lists/"
 "weight": 5
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

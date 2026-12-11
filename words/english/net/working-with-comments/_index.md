@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Explore comment management features in Word documents with Aspose.Words for .NET. Learn how to add, delete, search, and format comments using step-by-step tutorials.
 weight: 50
 url: /net/working-with-comments/
+date: 2025-03-10
+lastmod: 2026-10-14
 ---
 
 

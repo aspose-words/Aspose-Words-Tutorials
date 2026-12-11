@@ -5,6 +5,8 @@
 "title": "Obter tipo de proteção em documento do Word"
 "url": "/pt/net/document-protection/get-protection-type/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

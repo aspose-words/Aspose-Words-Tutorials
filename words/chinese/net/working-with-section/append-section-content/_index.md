@@ -5,6 +5,8 @@
 "title": "附加节 Word 内容"
 "url": "/zh/net/working-with-section/append-section-content/"
 "weight": 10
+date: 2025-02-25
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

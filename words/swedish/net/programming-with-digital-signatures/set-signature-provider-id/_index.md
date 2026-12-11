@@ -5,6 +5,8 @@
 "title": "Ange signaturleverantörs-ID i Word-dokument"
 "url": "/sv/net/programming-with-digital-signatures/set-signature-provider-id/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

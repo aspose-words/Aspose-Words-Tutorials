@@ -3,6 +3,8 @@
 "title": "Utilisation des styles et du formatage des tableaux dans Aspose.Words pour .NET"
 "url": "/fr/net/working-with-table-styles-and-formatting/"
 "weight": 10
+date: 2025-02-26
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

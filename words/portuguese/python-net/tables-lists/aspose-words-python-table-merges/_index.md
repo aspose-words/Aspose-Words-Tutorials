@@ -4,6 +4,8 @@
 "title": "Dominando a Mesclagem de Tabelas no Aspose.Words para Python - Um Guia Completo"
 "url": "/pt/python-net/tables-lists/aspose-words-python-table-merges/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

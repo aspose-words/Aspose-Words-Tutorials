@@ -4,6 +4,8 @@
 "title": "Aspose.Words를 사용하여 Python에서 Word 문서를 PostScript로 저장하는 포괄적인 가이드"
 "url": "/ko/python-net/document-operations/save-docs-as-postscript-using-aspose-words-python/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

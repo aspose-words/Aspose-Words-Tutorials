@@ -4,6 +4,8 @@
 "title": "Comment limiter les niveaux de titre dans les fichiers XPS à l'aide d'Aspose.Words pour Java – Un guide complet"
 "url": "/fr/java/formatting-styles/limit-heading-levels-xps-aspose-words-java/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

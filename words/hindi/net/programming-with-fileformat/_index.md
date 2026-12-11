@@ -5,6 +5,8 @@
 "title": "फ़ाइलफ़ॉर्मेट के साथ शब्द प्रसंस्करण"
 "url": "/hi/net/programming-with-fileformat/"
 "weight": 1610
+date: 2025-03-10
+lastmod: 2026-11-22
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

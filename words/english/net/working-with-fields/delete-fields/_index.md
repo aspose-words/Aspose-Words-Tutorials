@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to remove fields from Word documents programmatically using Aspose.Words for .NET. Clear, step-by-step guide with code examples.
 weight: 10
 url: /net/working-with-fields/delete-fields/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

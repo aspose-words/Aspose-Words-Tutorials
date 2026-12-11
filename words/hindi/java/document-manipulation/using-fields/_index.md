@@ -5,6 +5,8 @@
 "title": "जावा के लिए Aspose.Words में फ़ील्ड का उपयोग करना"
 "url": "/hi/java/document-manipulation/using-fields/"
 "weight": 11
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@
 "title": "การแก้ไขพื้นที่ในเอกสาร Word ได้อย่างไม่จำกัด"
 "url": "/th/net/document-protection/unrestricted-editable-regions/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

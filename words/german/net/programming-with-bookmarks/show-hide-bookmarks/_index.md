@@ -5,6 +5,8 @@ second_title: Aspose.Words Dokumentverarbeitungs-API
 description: Erfahren Sie in unserer Schritt-für-Schritt-Anleitung, wie Sie mit Aspose.Words für .NET Lesezeichen in einem Word-Dokument dynamisch ein- oder ausblenden. Perfekt für Entwickler.
 weight: 10
 url: /de/net/programming-with-bookmarks/show-hide-bookmarks/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

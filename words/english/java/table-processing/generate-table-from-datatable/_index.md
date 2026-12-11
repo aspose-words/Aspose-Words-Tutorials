@@ -5,6 +5,8 @@ second_title: Aspose.Words Java Document Processing API
 description: Learn how to generate a table from a DataTable using Aspose.Words for Java. Create professional Word documents with formatted tables effortlessly. 
 weight: 11
 url: /java/table-processing/generate-table-from-datatable/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

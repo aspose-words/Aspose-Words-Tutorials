@@ -5,6 +5,8 @@
 "title": "Word 문서에서 단락 스타일 구분 기호 가져오기"
 "url": "/ko/net/document-formatting/get-paragraph-style-separator/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@
 "title": "Formato del número de etiqueta de datos en un gráfico"
 "url": "/es/net/programming-with-charts/format-number-of-data-label/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

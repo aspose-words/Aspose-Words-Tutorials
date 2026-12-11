@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to work with multi-section structured document tags in Aspose.Words for .NET with this step-by-step tutorial. Ideal for dynamic document manipulation.
 weight: 10
 url: /net/programming-with-sdt/multi-section/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

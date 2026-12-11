@@ -5,6 +5,8 @@ second_title: API quản lý tài liệu Python Aspose.Words
 description: Tạo bố cục tài liệu trực quan tuyệt đẹp bằng Aspose.Words for Python. Tìm hiểu cách thêm hình dạng, tùy chỉnh kiểu, chèn hình ảnh, quản lý luồng văn bản và tăng cường sức hấp dẫn.
 weight: 13
 url: /vi/python-net/data-visualization-and-formatting/document-shape-handling-formatting/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

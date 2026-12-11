@@ -5,6 +5,8 @@ second_title: Aspose.Words Java Document Processing API
 description: Learn how to join and append documents effortlessly using Aspose.Words for Java. Preserve formatting, manage headers footers, and more.
 weight: 30
 url: /java/document-manipulation/joining-and-appending-documents/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

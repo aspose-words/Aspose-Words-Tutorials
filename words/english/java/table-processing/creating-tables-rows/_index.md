@@ -5,6 +5,8 @@ second_title: Aspose.Words Java Document Processing API
 description: Learn how to create tables and rows in documents using Aspose.Words for Java. Follow this comprehensive guide with source code and FAQs.
 weight: 12
 url: /java/table-processing/creating-tables-rows/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

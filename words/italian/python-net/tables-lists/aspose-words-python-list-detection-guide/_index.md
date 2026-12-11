@@ -4,6 +4,8 @@
 "title": "Guida all'implementazione del rilevamento degli elenchi nel testo utilizzando Aspose.Words per Python"
 "url": "/it/python-net/tables-lists/aspose-words-python-list-detection-guide/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

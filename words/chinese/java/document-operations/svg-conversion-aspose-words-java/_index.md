@@ -4,6 +4,8 @@
 "title": "使用 Aspose.Words for Java 进行 SVG 转换的综合指南&#58;资源管理和高级选项"
 "url": "/zh/java/document-operations/svg-conversion-aspose-words-java/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

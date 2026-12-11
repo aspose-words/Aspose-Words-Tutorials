@@ -5,6 +5,8 @@
 "title": "Xử lý từ ngữ bằng phông chữ"
 "url": "/vi/net/working-with-fonts/"
 "weight": 420
+date: 2025-02-28
+lastmod: 2026-11-27
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@
 "title": "Zpracování textu pomocí DocSaveOptions"
 "url": "/cs/net/programming-with-docsaveoptions/"
 "weight": 1600
+date: 2025-03-10
+lastmod: 2026-11-21
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

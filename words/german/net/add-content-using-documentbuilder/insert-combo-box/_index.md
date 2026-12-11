@@ -5,6 +5,8 @@ limit:
 description: Erfahren Sie, wie Sie mithilfe von Aspose.Words für .NET ein Kombinationsfeld‑Formularfeld mit vordefinierten Elementen zu einem Word‑Dokument hinzufügen.
 keywords: [combo box form field, Aspose.Words for .NET, documentbuilder combo box, add combo box word, word document form field]
 url: /net/add-content-using-documentbuilder/insert-combo-box/
+date: 2026-09-22
+lastmod: 2026-09-22
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

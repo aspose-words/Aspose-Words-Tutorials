@@ -4,6 +4,8 @@
 "title": "Numerazione delle pagine e analisi del layout con Aspose.Words per Python"
 "url": "/it/python-net/headers-footers-page-setup/aspose-words-python-page-numbering-layout-analysis/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

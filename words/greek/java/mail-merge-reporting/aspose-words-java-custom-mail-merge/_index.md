@@ -4,6 +4,8 @@
 "title": "Συγχώνευση αλληλογραφίας σε Java με προσαρμοσμένα δεδομένα χρησιμοποιώντας το Aspose.Words® Ένας πλήρης οδηγός"
 "url": "/el/java/mail-merge-reporting/aspose-words-java-custom-mail-merge/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

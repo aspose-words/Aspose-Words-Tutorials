@@ -5,6 +5,8 @@
 "title": "Son Not Seçeneklerini Ayarla"
 "url": "/tr/net/working-with-footnote-and-endnote/set-endnote-options/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

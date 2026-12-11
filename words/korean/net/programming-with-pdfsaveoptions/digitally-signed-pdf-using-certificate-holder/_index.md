@@ -5,6 +5,8 @@
 "title": "인증서 보유자를 사용하여 PDF에 디지털 서명 추가"
 "url": "/ko/net/programming-with-pdfsaveoptions/digitally-signed-pdf-using-certificate-holder/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

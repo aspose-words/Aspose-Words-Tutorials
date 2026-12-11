@@ -3,6 +3,8 @@
 "title": "Imposta il segno di enfasi in un documento Word utilizzando Aspose.Words per .NET"
 "url": "/it/net/font-styling/set-font-emphasis-mark/"
 "weight": 7700
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to work with sections in Word documents using Aspose.Words for .NET. Step-by-step tutorials with sample code for creating, editing, and formatting sections efficiently.
 weight: 1220
 url: /net/working-with-section/
+date: 2025-01-31
+lastmod: 2025-04-30
 ---
 
 

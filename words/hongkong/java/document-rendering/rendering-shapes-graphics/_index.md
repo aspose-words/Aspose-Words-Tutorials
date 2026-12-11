@@ -5,6 +5,8 @@
 "title": "在文件中渲染形狀和圖形"
 "url": "/zh-hant/java/document-rendering/rendering-shapes-graphics/"
 "weight": 12
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

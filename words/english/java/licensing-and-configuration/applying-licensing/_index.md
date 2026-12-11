@@ -5,6 +5,8 @@ second_title: Aspose.Words Java Document Processing API
 description: Learn how to apply licensing to Aspose.Words for Java step by step. Get access now and unlock its full potential.
 weight: 10
 url: /java/licensing-and-configuration/applying-licensing/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

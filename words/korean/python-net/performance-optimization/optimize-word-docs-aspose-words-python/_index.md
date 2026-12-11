@@ -4,6 +4,8 @@
 "title": "Aspose.Words for Python을 사용하여 Word 문서 최적화하기&#58; 호환성 설정에 대한 완벽한 가이드"
 "url": "/ko/python-net/performance-optimization/optimize-word-docs-aspose-words-python/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

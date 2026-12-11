@@ -4,6 +4,8 @@
 "title": "使用 Aspose.Words 掌握 Markdown 轉換錶格和圖片指南"
 "url": "/zh-hant/java/tables-lists/mastering-markdown-conversion-aspose-words-tables-images/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

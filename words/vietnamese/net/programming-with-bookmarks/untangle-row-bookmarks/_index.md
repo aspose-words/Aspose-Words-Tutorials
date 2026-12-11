@@ -5,6 +5,8 @@ second_title: API xử lý tài liệu Aspose.Words
 description: Gỡ rối các dấu trang hàng rối rắm trong tài liệu Word của bạn một cách dễ dàng bằng cách sử dụng Aspose.Words for .NET. Hướng dẫn này sẽ hướng dẫn bạn quy trình quản lý dấu trang sạch hơn và an toàn hơn.
 weight: 10
 url: /vi/net/programming-with-bookmarks/untangle-row-bookmarks/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

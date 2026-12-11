@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to set system and custom font folders in Word documents using Aspose.Words for .NET, ensuring your documents display correctly across different environments.
 weight: 10
 url: /net/working-with-fonts/set-fonts-folders-system-and-custom-folder/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

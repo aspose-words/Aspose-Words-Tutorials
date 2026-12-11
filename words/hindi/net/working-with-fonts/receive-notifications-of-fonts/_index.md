@@ -5,6 +5,8 @@
 "title": "फ़ॉन्ट्स की सूचनाएं प्राप्त करें"
 "url": "/hi/net/working-with-fonts/receive-notifications-of-fonts/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -4,6 +4,8 @@
 "title": "Aspose.Words를 사용하여 Python에서 탭 정지를 마스터하여 문서 서식 지정"
 "url": "/ko/python-net/formatting-styles/master-tab-stops-python-aspose-words/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

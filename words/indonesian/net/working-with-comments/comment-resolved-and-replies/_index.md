@@ -5,6 +5,8 @@
 "title": "Komentar Terselesaikan dan Balasan"
 "url": "/id/net/working-with-comments/comment-resolved-and-replies/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

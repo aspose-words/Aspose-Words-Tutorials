@@ -5,6 +5,8 @@ second_title: Aspose.Words Java Document Processing API
 description: Learn how to generate document thumbnails using Aspose.Words for Java. Enhance user experiences with visual previews.
 weight: 11
 url: /java/document-rendering/document-thumbnail-generation/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

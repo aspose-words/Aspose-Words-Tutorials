@@ -5,6 +5,8 @@ second_title: Aspose.Words 파이썬 문서 관리 API
 description: Aspose.Words for Python으로 문서를 보호하세요! 강력한 문서 보호를 위해 비밀번호 암호화, 사용자 권한 및 디지털 서명을 구현하세요.
 weight: 14
 url: /ko/python-net/document-protection/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

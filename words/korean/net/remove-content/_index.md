@@ -5,6 +5,8 @@
 "title": "Word 문서 - 콘텐츠 제거 방법"
 "url": "/ko/net/remove-content/"
 "weight": 1370
+date: 2025-03-10
+lastmod: 2026-01-13
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

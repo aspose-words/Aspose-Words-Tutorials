@@ -5,6 +5,8 @@
 "title": "تصدير حقل نموذج إدخال النص كنص"
 "url": "/ar/net/programming-with-htmlsaveoptions/export-text-input-form-field-as-text/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

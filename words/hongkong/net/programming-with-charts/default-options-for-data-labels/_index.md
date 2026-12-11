@@ -5,6 +5,8 @@
 "title": "設定圖表中資料標籤的預設選項"
 "url": "/zh-hant/net/programming-with-charts/default-options-for-data-labels/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -3,6 +3,8 @@
 "title": "Aspose.Words Java oktatóanyagok&#58; Táblázatok és listák elsajátítása"
 "url": "/hu/java/tables-lists/"
 "weight": 5
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

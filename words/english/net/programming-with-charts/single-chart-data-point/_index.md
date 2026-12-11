@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to customize single chart data points using Aspose.Words for .NET in a detailed step-by-step guide. Enhance your charts with unique markers and sizes.
 weight: 10
 url: /net/programming-with-charts/single-chart-data-point/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

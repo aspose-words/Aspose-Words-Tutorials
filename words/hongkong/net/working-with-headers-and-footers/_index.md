@@ -5,6 +5,8 @@
 "title": "使用頁首和頁尾進行文字處理"
 "url": "/zh-hant/net/working-with-headers-and-footers/"
 "weight": 730
+date: 2025-03-10
+lastmod: 2026-09-22
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

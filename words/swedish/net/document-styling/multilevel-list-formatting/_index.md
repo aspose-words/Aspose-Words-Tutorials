@@ -3,6 +3,8 @@
 "title": "Skapa listor på flera nivåer i Word med Aspose.Words"
 "url": "/sv/net/document-styling/multilevel-list-formatting/"
 "weight": 7700
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -3,6 +3,8 @@
 "title": "Aspose.Words Java oktatóanyagok&#58; Fejlécek, láblécek és oldalbeállítás elsajátítása"
 "url": "/hu/java/headers-footers-page-setup/"
 "weight": 8
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@
 "title": "Управление содержимым поля со списком"
 "url": "/ru/net/programming-with-sdt/combo-box-content-control/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

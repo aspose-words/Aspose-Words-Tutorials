@@ -3,6 +3,8 @@ title: "Aspose.Words Java Integration & Interoperability Tutorials"
 description: "Master Aspose.Words for Java with our comprehensive integration and interoperability tutorials. Enhance document processing in your applications."
 weight: 15
 url: "/java/integration-interoperability/"
+date: 2025-03-29
+lastmod: 2026-10-20
 ---
 
 

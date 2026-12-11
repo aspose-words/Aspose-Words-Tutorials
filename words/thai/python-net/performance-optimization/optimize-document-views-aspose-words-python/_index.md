@@ -4,6 +4,8 @@
 "title": "เพิ่มประสิทธิภาพมุมมองเอกสารด้วย Aspose.Words ใน Python และปรับปรุงประสบการณ์ผู้ใช้โดยปรับแต่งการตั้งค่ามุมมอง"
 "url": "/th/python-net/performance-optimization/optimize-document-views-aspose-words-python/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

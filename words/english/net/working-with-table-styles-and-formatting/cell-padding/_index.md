@@ -5,6 +5,8 @@ limit:
 description: Learn how to create a Word document with a formatted table cell including custom padding using Aspose.Words for .NET. Follow easy installation steps.
 keywords: [Aspose.Words for .NET, table cell padding, formatted cell, Word document, .NET Word API, create Word table, table formatting, document builder, .NET example]
 url: /net/working-with-table-styles-and-formatting/cell-padding/
+date: 2025-01-31
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

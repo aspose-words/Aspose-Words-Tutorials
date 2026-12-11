@@ -5,6 +5,8 @@
 "title": "Omgaan met velden en gegevens in Word-documenten"
 "url": "/nl/python-net/document-structure-and-content-manipulation/document-fields/"
 "weight": 12
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

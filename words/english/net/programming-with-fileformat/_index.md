@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to work with file formats in Aspose.Words for .NET. The tutorials walk you through the various features such as detecting file format, converting between formats.
 weight: 1610
 url: /net/programming-with-fileformat/
+date: 2025-03-10
+lastmod: 2026-11-22
 ---
 
 

@@ -5,6 +5,8 @@
 "title": "TIFF二値化のしきい値コントロールを公開"
 "url": "/ja/net/programming-with-imagesaveoptions/expose-threshold-control-for-tiff-binarization/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

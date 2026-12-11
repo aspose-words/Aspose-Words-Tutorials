@@ -5,6 +5,8 @@
 "title": "Elaboración de un índice completo para documentos de Word"
 "url": "/es/python-net/document-combining-and-comparison/generate-table-contents/"
 "weight": 15
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

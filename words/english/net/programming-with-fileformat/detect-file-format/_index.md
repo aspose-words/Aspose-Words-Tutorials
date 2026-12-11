@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to detect document file formats using Aspose.Words for .NET with this comprehensive, step-by-step guide.
 weight: 10
 url: /net/programming-with-fileformat/detect-file-format/
+date: 2025-03-10
+lastmod: 2026-11-21
 ---
 
 

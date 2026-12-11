@@ -5,6 +5,8 @@
 "title": "在替換處插入文檔"
 "url": "/zh-hant/net/clone-and-combine-documents/insert-document-at-replace/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

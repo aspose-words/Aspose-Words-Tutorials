@@ -4,6 +4,8 @@
 "title": "Đánh số trang và phân tích bố cục với Aspose.Words cho Python"
 "url": "/vi/python-net/headers-footers-page-setup/aspose-words-python-page-numbering-layout-analysis/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

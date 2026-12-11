@@ -5,6 +5,8 @@
 "title": "Définir le titre et la description de la table"
 "url": "/fr/net/programming-with-table-styles-and-formatting/set-table-title-and-description/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

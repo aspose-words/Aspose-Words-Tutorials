@@ -5,6 +5,8 @@
 "title": "使用 Webextension 進行文字處理"
 "url": "/zh-hant/net/programming-with-webextension/"
 "weight": 1530
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

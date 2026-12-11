@@ -5,6 +5,8 @@
 "title": "更新上次保存时间属性"
 "url": "/zh/net/programming-with-ooxmlsaveoptions/update-last-saved-time-property/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

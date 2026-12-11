@@ -4,6 +4,8 @@
 "title": "Tùy chỉnh màu sắc và phông chữ chủ đề trong Aspose.Words Java&#58; Hướng dẫn toàn diện"
 "url": "/vi/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

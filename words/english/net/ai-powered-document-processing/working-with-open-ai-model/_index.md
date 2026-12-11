@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Unlock efficient document summarization using Aspose.Words for .NET with OpenAI's powerful models. Dive into this comprehensive guide now.
 weight: 10
 url: /net/ai-powered-document-processing/working-with-open-ai-model/
+date: 2025-03-10
+lastmod: 2026-11-19
 ---
 
 

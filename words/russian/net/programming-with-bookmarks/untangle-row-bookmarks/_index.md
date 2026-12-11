@@ -5,6 +5,8 @@ second_title: API обработки документов Aspose.Words
 description: С легкостью распутывайте запутанные закладки строк в документах Word с помощью Aspose.Words для .NET. Это руководство проведет вас через процесс более чистого и безопасного управления закладками.
 weight: 10
 url: /ru/net/programming-with-bookmarks/untangle-row-bookmarks/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to show revisions in balloons using Aspose.Words for .NET. This detailed guide walks you through each step, ensuring your document changes are clear and organized.
 weight: 10
 url: /net/working-with-revisions/show-revisions-in-balloons/
+date: 2025-03-10
+lastmod: 2026-11-30
 ---
 
 

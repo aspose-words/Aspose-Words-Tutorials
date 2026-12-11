@@ -5,6 +5,8 @@
 "title": "グループ図形を追加"
 "url": "/ja/net/programming-with-shapes/add-group-shape/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

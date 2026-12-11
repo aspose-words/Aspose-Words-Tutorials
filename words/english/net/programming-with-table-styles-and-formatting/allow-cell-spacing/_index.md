@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to allow cell spacing in a table using Aspose.Words for .NET with our detailed, guide. Perfect for developers looking to enhance their Word document formatting.
 weight: 10
 url: /net/programming-with-table-styles-and-formatting/allow-cell-spacing/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

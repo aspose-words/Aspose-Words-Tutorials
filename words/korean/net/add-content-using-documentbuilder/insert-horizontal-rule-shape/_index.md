@@ -5,6 +5,8 @@ limit:
 description: Aspose.Words for .NET과 DocumentBuilder를 사용하여 Word 문서에 가로 구분선 형태를 추가하는 방법을 배웁니다.
 keywords: [Aspose.Words for .NET, insert horizontal rule shape, documentbuilder horizontal line, create Word document .NET, horizontal rule shape tutorial]
 url: /net/add-content-using-documentbuilder/insert-horizontal-rule-shape/
+date: 2026-09-22
+lastmod: 2026-09-22
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

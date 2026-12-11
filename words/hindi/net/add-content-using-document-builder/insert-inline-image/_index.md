@@ -3,6 +3,8 @@
 "title": "Aspose.Words का उपयोग करके Word दस्तावेज़ में इनलाइन छवि डालें"
 "url": "/hi/net/add-content-using-document-builder/insert-inline-image/"
 "weight": 7700
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

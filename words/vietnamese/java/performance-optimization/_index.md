@@ -3,6 +3,8 @@
 "title": "Aspose.Words Java&#58; Hướng dẫn về hiệu suất và tối ưu hóa"
 "url": "/vi/java/performance-optimization/"
 "weight": 14
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

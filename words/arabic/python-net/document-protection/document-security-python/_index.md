@@ -5,6 +5,8 @@ second_title: Aspose.Words - واجهة برمجة تطبيقات إدارة ا�
 description: قم بتأمين مستنداتك الحساسة باستخدام Aspose.Words for Python! قم بتشفير ملفات Word وحمايتها والتحكم في الوصول إليها برمجيًا.
 weight: 10
 url: /ar/python-net/document-protection/document-security-python/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

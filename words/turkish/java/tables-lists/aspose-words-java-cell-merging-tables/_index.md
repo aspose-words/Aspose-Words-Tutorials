@@ -4,6 +4,8 @@
 "title": "Aspose.Words ile Tablolarda Hücre Birleştirmeyi Ustalaştırma Java&#58; Dikey ve Yatay Teknikler"
 "url": "/tr/java/tables-lists/aspose-words-java-cell-merging-tables/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

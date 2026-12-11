@@ -5,6 +5,8 @@
 "title": "处理空格选项"
 "url": "/zh/net/programming-with-txtloadoptions/handle-spaces-options/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

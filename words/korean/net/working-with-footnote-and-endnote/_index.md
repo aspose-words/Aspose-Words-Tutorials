@@ -5,6 +5,8 @@
 "title": "각주와 미주를 사용한 단어 처리"
 "url": "/ko/net/working-with-footnote-and-endnote/"
 "weight": 660
+date: 2025-03-10
+lastmod: 2026-11-27
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

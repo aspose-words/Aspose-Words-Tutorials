@@ -5,6 +5,8 @@
 "title": "सामग्री नियंत्रण रंग सेट करें"
 "url": "/hi/net/programming-with-sdt/set-content-control-color/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

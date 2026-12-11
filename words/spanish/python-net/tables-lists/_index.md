@@ -3,6 +3,8 @@
 "title": "Tutoriales de Python-net&#58; Tablas y listas maestras de Aspose.Words"
 "url": "/es/python-net/tables-lists/"
 "weight": 5
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

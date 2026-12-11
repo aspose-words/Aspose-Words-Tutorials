@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to insert bookmarks in Word documents using Aspose.Words for .NET with this detailed, step-by-step guide. Perfect for document automation.
 weight: 10
 url: /net/add-content-using-documentbuilder/document-builder-insert-bookmark/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

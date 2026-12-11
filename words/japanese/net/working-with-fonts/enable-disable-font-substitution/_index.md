@@ -5,6 +5,8 @@
 "title": "フォント置換を有効/無効にする"
 "url": "/ja/net/working-with-fonts/enable-disable-font-substitution/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

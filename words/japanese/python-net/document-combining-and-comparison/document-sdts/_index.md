@@ -5,6 +5,8 @@ second_title: Aspose.Words Python ドキュメント管理 API
 description: コンテンツを整理するための構造化ドキュメント タグ (SDT) のパワーを活用します。Aspose.Words for Python を使用して SDT を実装する方法を学びます。
 weight: 13
 url: /ja/python-net/document-combining-and-comparison/document-sdts/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

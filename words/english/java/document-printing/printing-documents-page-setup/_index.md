@@ -5,6 +5,8 @@ second_title: Aspose.Words Java Document Processing API
 description: Learn how to print documents with precise page setup using Aspose.Words for Java. Customize layouts, paper size, and more.
 weight: 11
 url: /java/document-printing/printing-documents-page-setup/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

@@ -5,6 +5,8 @@
 "title": "跟踪和管理文档修订"
 "url": "/zh/java/document-revision/tracking-managing-document-revisions/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -3,6 +3,8 @@
 "title": "Tutorial Java su Aspose.Words&#58; padronanza di intestazioni, piè di pagina e impostazione della pagina"
 "url": "/it/java/headers-footers-page-setup/"
 "weight": 8
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

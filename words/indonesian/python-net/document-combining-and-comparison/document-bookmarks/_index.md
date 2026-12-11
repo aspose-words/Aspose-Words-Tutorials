@@ -5,6 +5,8 @@ second_title: API Manajemen Dokumen Python Aspose.Words
 description: Pelajari cara memanfaatkan kekuatan penanda dokumen menggunakan Aspose.Words untuk Python. Buat, kelola, dan navigasikan melalui penanda dengan panduan langkah demi langkah dan contoh kode.
 weight: 11
 url: /id/python-net/document-combining-and-comparison/document-bookmarks/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

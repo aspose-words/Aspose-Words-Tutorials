@@ -5,6 +5,8 @@
 "title": "使用连字符的文字处理"
 "url": "/zh/net/working-with-hyphenation/"
 "weight": 750
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

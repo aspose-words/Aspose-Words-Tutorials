@@ -5,6 +5,8 @@
 "title": "移動到 Word 文件中的書籤結尾"
 "url": "/zh-hant/net/add-content-using-documentbuilder/move-to-bookmark-end/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -4,6 +4,8 @@
 "title": "Aspose.Words के पेज रंग, नोड आयात और पृष्ठभूमि का उपयोग करके पायथन में मास्टर दस्तावेज़ अनुकूलन"
 "url": "/hi/python-net/integration-interoperability/master-document-customization-aspose-words-python/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

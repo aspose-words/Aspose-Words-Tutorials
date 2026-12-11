@@ -4,6 +4,8 @@
 "title": "पायथन के लिए Aspose.Words का उपयोग करके पाठ में सूची पहचान को क्रियान्वित करने के लिए मार्गदर्शिका"
 "url": "/hi/python-net/tables-lists/aspose-words-python-list-detection-guide/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

@@ -5,6 +5,8 @@ second_title: Aspose.Words Java Document Processing API
 description: Learn how to print specific pages from Word documents using Aspose.Words for Java. Step-by-step guide for Java developers.
 weight: 13
 url: /java/document-printing/printing-specific-document-pages/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

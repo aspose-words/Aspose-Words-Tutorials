@@ -4,6 +4,8 @@
 "title": "Aspose.Words for Java를 사용하여 PCL 문서 최적화하기&#58; 종합 가이드"
 "url": "/ko/java/performance-optimization/optimize-pcl-documents-aspose-words-java/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@
 "title": "Manipuleren van documentinhoud met opschonen, velden en XML-gegevens"
 "url": "/nl/java/word-processing/manipulating-document-content/"
 "weight": 14
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

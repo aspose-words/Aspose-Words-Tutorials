@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to manage and customize font settings in Aspose.Words for .NET with our step-by-step guide. Perfect for developers looking to enhance document rendering.
 weight: 10
 url: /net/working-with-fonts/font-settings-default-instance/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

@@ -5,6 +5,8 @@ limit:
 description: Learn how to apply row formatting in a Word document using Aspose.Words for .NET. Step-by-step guide with code example and detailed instructions.
 keywords: [Aspose.Words for .NET, row formatting Word, apply row format, Word document table styling, .NET Word document example, Aspose.Words tutorial, table row padding, Word document programming]
 url: /net/working-with-table-styles-and-formatting/apply-row-formatting/
+date: 2025-01-31
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

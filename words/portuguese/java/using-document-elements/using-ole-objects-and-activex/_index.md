@@ -5,6 +5,8 @@
 "title": "Usando objetos OLE e controles ActiveX no Aspose.Words para Java"
 "url": "/pt/java/using-document-elements/using-ole-objects-and-activex/"
 "weight": 21
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

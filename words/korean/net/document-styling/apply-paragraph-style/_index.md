@@ -3,6 +3,8 @@
 "title": "Aspose.Words for .NET에서 Word 문서 만들기 및 스타일 지정"
 "url": "/ko/net/document-styling/apply-paragraph-style/"
 "weight": 7700
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

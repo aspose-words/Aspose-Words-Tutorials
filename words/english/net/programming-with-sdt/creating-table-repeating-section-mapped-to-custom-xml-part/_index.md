@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to create a table with a repeating section mapped to a CustomXmlPart in a Word document using Aspose.Words for .NET.
 weight: 10
 url: /net/programming-with-sdt/creating-table-repeating-section-mapped-to-custom-xml-part/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

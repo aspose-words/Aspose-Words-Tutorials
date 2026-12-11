@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to get and manipulate form fields in Word documents using Aspose.Words for .NET with our comprehensive step-by-step guide.
 weight: 10
 url: /net/working-with-formfields/form-fields-get-form-fields-collection/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

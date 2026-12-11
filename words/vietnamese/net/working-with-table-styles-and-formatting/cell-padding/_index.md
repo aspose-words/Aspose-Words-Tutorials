@@ -3,6 +3,8 @@
 "title": "Tạo ô bảng Word có phần đệm trong Aspose.Words cho .NET"
 "url": "/vi/net/working-with-table-styles-and-formatting/cell-padding/"
 "weight": 7700
+date: 2025-02-28
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

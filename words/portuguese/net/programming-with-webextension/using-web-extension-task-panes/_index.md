@@ -5,6 +5,8 @@
 "title": "Usando painéis de tarefas de extensão da Web"
 "url": "/pt/net/programming-with-webextension/using-web-extension-task-panes/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

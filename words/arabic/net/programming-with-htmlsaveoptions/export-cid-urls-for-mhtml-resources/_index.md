@@ -5,6 +5,8 @@
 "title": "تصدير عناوين URL الخاصة بـ CID لموارد MHTML"
 "url": "/ar/net/programming-with-htmlsaveoptions/export-cid-urls-for-mhtml-resources/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

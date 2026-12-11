@@ -5,6 +5,8 @@
 "title": "Documenten opsplitsen in HTML-pagina's"
 "url": "/nl/java/document-splitting/splitting-documents-into-html-pages/"
 "weight": 11
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

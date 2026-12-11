@@ -5,6 +5,8 @@
 "title": "콘텐츠 빌더를 사용하여 문서 분할을 정밀하게"
 "url": "/ko/python-net/document-splitting-and-formatting/divide-documents-content-builder/"
 "weight": 11
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

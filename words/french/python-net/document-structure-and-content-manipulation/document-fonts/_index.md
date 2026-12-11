@@ -5,6 +5,8 @@
 "title": "Comprendre les polices et le style de texte dans les documents Word"
 "url": "/fr/python-net/document-structure-and-content-manipulation/document-fonts/"
 "weight": 13
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

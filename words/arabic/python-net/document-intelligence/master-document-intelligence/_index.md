@@ -5,6 +5,8 @@ second_title: Aspose.Words - واجهة برمجة تطبيقات إدارة ا�
 description: أتقن التعامل مع المستندات باستخدام Aspose.Words for Python. قم بأتمتة سير العمل وتحليل البيانات ومعالجة المستندات بكفاءة. ابدأ الآن!
 weight: 10
 url: /ar/python-net/document-intelligence/master-document-intelligence/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

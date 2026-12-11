@@ -3,6 +3,8 @@
 "title": "Word-dokumentum létrehozása egyéni táblázatszegélyekkel és árnyékolással"
 "url": "/hu/net/working-with-table-styles-and-formatting/format-table-and-cell/"
 "weight": 7700
+date: 2025-02-26
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

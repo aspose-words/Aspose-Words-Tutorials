@@ -3,6 +3,8 @@
 "title": "Az Aspose.Words Python-nethez való használatának első lépései&#58; Alapvető oktatóanyagok"
 "url": "/hu/python-net/getting-started/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2026-10-20
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

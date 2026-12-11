@@ -5,6 +5,8 @@
 "title": "एम्बेडेड फ़ॉन्ट्स को अक्षम करके PDF का आकार कम करें"
 "url": "/hi/net/programming-with-pdfsaveoptions/disable-embed-windows-fonts/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

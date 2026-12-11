@@ -3,6 +3,8 @@ title: "Aspose.Words Java Tutorials: Mastering Tables & Lists"
 description: "Explore our comprehensive Aspose.Words Java tutorials on tables and lists, designed to enhance your document manipulation skills. Perfect for developers seeking advanced techniques."
 weight: 5
 url: "/java/tables-lists/"
+date: 2025-03-29
+lastmod: 2025-04-30
 ---
 
 

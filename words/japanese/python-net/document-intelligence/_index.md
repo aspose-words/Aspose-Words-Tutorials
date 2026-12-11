@@ -5,6 +5,8 @@ second_title: Aspose.Words Python ドキュメント管理 API
 description: Aspose.Words for Python のドキュメント インテリジェンスを使用して、ドキュメントから貴重な洞察を引き出します。分析、テキスト抽出、分類を自動化します。
 weight: 12
 url: /ja/python-net/document-intelligence/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

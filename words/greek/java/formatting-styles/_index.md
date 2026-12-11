@@ -3,6 +3,8 @@
 "title": "Εκπαιδευτικά σεμινάρια για τη μορφοποίηση και τα στυλ Java στο Aspose.Words - Βελτιώστε τα έγγραφά σας"
 "url": "/el/java/formatting-styles/"
 "weight": 4
+date: 2025-04-30
+lastmod: 2026-11-16
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

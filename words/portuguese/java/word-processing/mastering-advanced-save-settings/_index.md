@@ -5,6 +5,8 @@
 "title": "Dominando configurações avançadas de salvamento para documentos"
 "url": "/pt/java/word-processing/mastering-advanced-save-settings/"
 "weight": 13
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

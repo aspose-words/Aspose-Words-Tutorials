@@ -5,6 +5,8 @@ limit:
 description: Learn how to create a group shape in a Word document using Aspose.Words for .NET. Add multiple shapes, customize dimensions, and save your document effortlessly.
 keywords: [Aspose.Words for .NET, group shape in Word, add shapes to document, .NET Word library, create shapes in Word, Word group shapes, shape customization, .NET example]
 url: /net/working-with-shapes/add-group-shape/
+date: 2025-01-31
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

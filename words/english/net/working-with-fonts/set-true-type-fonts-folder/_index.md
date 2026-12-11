@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to set a True Type Fonts folder in Word documents using Aspose.Words for .NET. Follow our detailed, step-by-step guide to ensure consistent font management.
 weight: 10
 url: /net/working-with-fonts/set-true-type-fonts-folder/
+date: 2025-03-10
+lastmod: 2026-11-27
 ---
 
 

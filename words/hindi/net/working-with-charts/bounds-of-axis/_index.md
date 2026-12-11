@@ -3,6 +3,8 @@
 "title": ".NET के लिए Aspose.Words का उपयोग करके चार्ट के साथ एक दस्तावेज़ बनाएँ"
 "url": "/hi/net/working-with-charts/bounds-of-axis/"
 "weight": 7700
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

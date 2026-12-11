@@ -5,6 +5,8 @@ limit:
 description: Learn how to add a new section to a Word document using Aspose.Words for .NET. Step-by-step guide with code example to streamline your Word automation tasks.
 keywords: [Aspose.Words for .NET, add section to Word document, .NET Word automation, create new section, Word document manipulation, Aspose.Words tutorial, .NET examples]
 url: /net/document-sections/add-section/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

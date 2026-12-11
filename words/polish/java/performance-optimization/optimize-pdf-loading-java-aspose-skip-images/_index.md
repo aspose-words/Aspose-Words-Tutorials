@@ -4,6 +4,8 @@
 "title": "Optymalizacja ładowania plików PDF w Javie przy użyciu funkcji Aspose.Words&#58; Pomiń obrazy, aby uzyskać lepszą wydajność"
 "url": "/pl/java/performance-optimization/optimize-pdf-loading-java-aspose-skip-images/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@
 "title": "Csak űrlapmezők védelme engedélyezése Word-dokumentumban"
 "url": "/hu/net/document-protection/allow-only-form-fields-protect/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

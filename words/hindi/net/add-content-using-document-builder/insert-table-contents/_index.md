@@ -3,6 +3,8 @@
 "title": ".NET में विषय-सूची के साथ एक वर्ड दस्तावेज़ बनाएँ"
 "url": "/hi/net/add-content-using-document-builder/insert-table-contents/"
 "weight": 7700
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

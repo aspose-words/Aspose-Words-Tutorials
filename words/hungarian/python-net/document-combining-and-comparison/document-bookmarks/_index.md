@@ -5,6 +5,8 @@ second_title: Aspose.Words Python Document Management API
 description: Ismerje meg, hogyan használhatja ki a dokumentumkönyvjelzők erejét az Aspose.Words for Python használatával. Könyvjelzők létrehozása, kezelése és navigálása lépésenkénti útmutatókkal és kódpéldákkal.
 weight: 11
 url: /hu/python-net/document-combining-and-comparison/document-bookmarks/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

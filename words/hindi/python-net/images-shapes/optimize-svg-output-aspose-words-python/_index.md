@@ -4,6 +4,8 @@
 "title": "पायथन में Aspose.Words के साथ SVG आउटपुट को अनुकूलित करें एक व्यापक गाइड"
 "url": "/hi/python-net/images-shapes/optimize-svg-output-aspose-words-python/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

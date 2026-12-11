@@ -5,6 +5,8 @@
 "title": "Word दस्तावेज़ में टेक्स्ट हटाएँ"
 "url": "/hi/net/programming-with-ranges/ranges-delete-text/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

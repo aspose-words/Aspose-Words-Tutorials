@@ -4,6 +4,8 @@
 "title": "Meistern Sie den RTF-Export in Java mit dem Aspose.Words-Handbuch zur Bild- und Formatsteuerung"
 "url": "/de/java/document-operations/master-rtf-export-aspose-words-java-image-format-control/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

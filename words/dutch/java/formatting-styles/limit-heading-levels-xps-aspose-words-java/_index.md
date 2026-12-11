@@ -4,6 +4,8 @@
 "title": "Hoe u kopniveaus in XPS-bestanden kunt beperken met Aspose.Words voor Java&#58; een uitgebreide handleiding"
 "url": "/nl/java/formatting-styles/limit-heading-levels-xps-aspose-words-java/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

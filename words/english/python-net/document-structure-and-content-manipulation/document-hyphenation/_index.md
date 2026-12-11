@@ -5,6 +5,8 @@ second_title: Aspose.Words Python Document Management API
 description: Learn how to manage hyphenation and text flow in Word documents using Aspose.Words for Python. Create polished, reader-friendly documents with step-by-step examples and source code. 
 weight: 17
 url: /python-net/document-structure-and-content-manipulation/document-hyphenation/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

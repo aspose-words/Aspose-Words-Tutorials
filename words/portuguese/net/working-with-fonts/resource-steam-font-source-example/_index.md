@@ -5,6 +5,8 @@
 "title": "Exemplo de fonte de fonte do Resource Steam"
 "url": "/pt/net/working-with-fonts/resource-steam-font-source-example/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@
 "title": "Manipulación del contenido del documento con limpieza, campos y datos XML"
 "url": "/es/java/word-processing/manipulating-document-content/"
 "weight": 14
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

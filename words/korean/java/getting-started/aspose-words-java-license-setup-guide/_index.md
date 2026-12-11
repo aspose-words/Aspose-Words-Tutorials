@@ -4,6 +4,8 @@
 "title": "Aspose.Words Java 라이선스 설정&#58; 파일 및 스트림 방법"
 "url": "/ko/java/getting-started/aspose-words-java-license-setup-guide/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

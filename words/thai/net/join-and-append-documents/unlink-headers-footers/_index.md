@@ -5,6 +5,8 @@
 "title": "ยกเลิกการเชื่อมโยงส่วนหัวส่วนท้าย"
 "url": "/th/net/join-and-append-documents/unlink-headers-footers/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

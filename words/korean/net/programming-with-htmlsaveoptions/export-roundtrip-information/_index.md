@@ -5,6 +5,8 @@
 "title": "왕복 정보 내보내기"
 "url": "/ko/net/programming-with-htmlsaveoptions/export-roundtrip-information/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

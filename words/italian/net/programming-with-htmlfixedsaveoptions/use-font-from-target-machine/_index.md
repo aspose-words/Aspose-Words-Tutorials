@@ -5,6 +5,8 @@
 "title": "Usa il font dal computer di destinazione"
 "url": "/it/net/programming-with-htmlfixedsaveoptions/use-font-from-target-machine/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

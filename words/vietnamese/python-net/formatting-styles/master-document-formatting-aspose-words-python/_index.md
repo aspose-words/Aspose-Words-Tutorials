@@ -4,6 +4,8 @@
 "title": "Làm chủ định dạng tài liệu với Aspose.Words for Python&#58; Nâng cao khả năng đọc XML và hiệu quả bộ nhớ"
 "url": "/vi/python-net/formatting-styles/master-document-formatting-aspose-words-python/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

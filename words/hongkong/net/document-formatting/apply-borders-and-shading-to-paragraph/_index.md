@@ -5,6 +5,8 @@
 "title": "在 Word 文件中對段落套用邊框和底紋"
 "url": "/zh-hant/net/document-formatting/apply-borders-and-shading-to-paragraph/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

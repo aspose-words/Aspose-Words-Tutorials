@@ -3,6 +3,8 @@
 "title": ".NET के लिए Aspose.Words के साथ Word में स्टाइल्ड टेबल बनाएं"
 "url": "/hi/net/working-with-table-styles-and-formatting/buildtable-with-style/"
 "weight": 7700
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

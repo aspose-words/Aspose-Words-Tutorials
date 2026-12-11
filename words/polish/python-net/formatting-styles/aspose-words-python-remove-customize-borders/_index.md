@@ -4,6 +4,8 @@
 "title": "Opanowanie obramowań akapitów w Pythonie za pomocą Aspose.Words&#58; Kompletny przewodnik"
 "url": "/pl/python-net/formatting-styles/aspose-words-python-remove-customize-borders/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

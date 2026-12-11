@@ -5,6 +5,8 @@
 "title": "Pengolahan Kata dengan Daftar"
 "url": "/id/net/working-with-list/"
 "weight": 780
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

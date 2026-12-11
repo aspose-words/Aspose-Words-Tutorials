@@ -5,6 +5,8 @@
 "title": "设置字体文件夹默认实例"
 "url": "/zh/net/working-with-fonts/set-fonts-folders-default-instance/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -3,6 +3,8 @@
 "title": "Crear un documento de Word con imagen flotante en .NET"
 "url": "/es/net/add-content-using-document-builder/insert-floating-image/"
 "weight": 7700
+date: 2025-02-26
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

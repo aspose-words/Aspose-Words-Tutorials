@@ -5,6 +5,8 @@
 "title": "在Word文档中插入目录"
 "url": "/zh/net/add-content-using-documentbuilder/insert-table-of-contents/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

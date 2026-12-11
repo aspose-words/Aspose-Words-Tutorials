@@ -3,6 +3,8 @@
 "title": "Aspose.Words Java&#58; Tutoriais de mala direta e relatórios para desenvolvedores"
 "url": "/pt/java/mail-merge-reporting/"
 "weight": 7
+date: 2025-04-30
+lastmod: 2026-10-21
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

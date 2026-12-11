@@ -3,6 +3,8 @@
 "title": "Adicionar título e descrição à tabela no Word usando Aspose.Words"
 "url": "/pt/net/working-with-table-styles-and-formatting/table-tittle-and-description/"
 "weight": 7700
+date: 2025-02-26
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@ second_title: Aspose.Words - واجهة برمجة تطبيقات إدارة ا�
 description: تعرف على كيفية الاستفادة من قوة إشارات مرجعية المستندات باستخدام Aspose.Words for Python. قم بإنشاء إشارات مرجعية وإدارتها والتنقل خلالها باستخدام أدلة خطوة بخطوة وأمثلة التعليمات البرمجية.
 weight: 11
 url: /ar/python-net/document-combining-and-comparison/document-bookmarks/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

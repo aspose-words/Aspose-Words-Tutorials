@@ -5,6 +5,8 @@
 "title": "टिफ़ बिनराइज़ेशन के लिए थ्रेशोल्ड नियंत्रण को उजागर करें"
 "url": "/hi/net/programming-with-imagesaveoptions/expose-threshold-control-for-tiff-binarization/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

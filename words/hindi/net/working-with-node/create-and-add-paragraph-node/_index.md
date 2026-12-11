@@ -5,6 +5,8 @@
 "title": "पैराग्राफ नोड बनाएं और जोड़ें"
 "url": "/hi/net/working-with-node/create-and-add-paragraph-node/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to define conditional formatting in Word documents using Aspose.Words for .NET. Enhance your document's visual appeal and readability with our guide.
 weight: 10
 url: /net/programming-with-table-styles-and-formatting/define-conditional-formatting/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

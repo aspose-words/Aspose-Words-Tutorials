@@ -5,6 +5,8 @@
 "title": "管理文档中的表格和布局"
 "url": "/zh/java/table-processing/managing-tables-layouts/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

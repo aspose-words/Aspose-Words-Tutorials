@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to interpolate images in a PDF document using Aspose.Words for .NET with our step-by-step guide. Improve your PDF's image quality easily.
 weight: 10
 url: /net/programming-with-pdfsaveoptions/interpolate-images/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

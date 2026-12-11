@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to work with text boxes in Word documents using Aspose.Words for .NET. Step-by-step tutorials with sample code for creating, manipulating, and formatting text boxes efficiently.
 weight: 1320
 url: /net/working-with-textboxes/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

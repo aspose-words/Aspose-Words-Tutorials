@@ -5,6 +5,8 @@ second_title: Aspose.Words Java Document Processing API
 description: Optimize document loading with Aspose.Words for Java. Improve speed and efficiency for HTML, RTF, and TXT files. Boost user experience today!
 weight: 11
 url: /java/word-processing/optimizing-document-loading-options/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

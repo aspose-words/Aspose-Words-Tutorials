@@ -5,6 +5,8 @@
 "title": "استخراج المحتوى بكفاءة في مستندات Word"
 "url": "/ar/python-net/content-extraction-and-manipulation/document-content-extraction/"
 "weight": 11
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

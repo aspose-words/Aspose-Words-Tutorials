@@ -5,6 +5,8 @@
 "title": "Korzystanie z rewizji w Aspose.Words dla Java"
 "url": "/pl/java/using-document-elements/using-revisions/"
 "weight": 22
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@
 "title": "Esporta i caratteri come Base 64"
 "url": "/it/net/programming-with-htmlsaveoptions/export-fonts-as-base-64/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

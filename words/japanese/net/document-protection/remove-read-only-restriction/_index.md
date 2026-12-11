@@ -5,6 +5,8 @@
 "title": "読み取り専用制限を解除"
 "url": "/ja/net/document-protection/remove-read-only-restriction/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

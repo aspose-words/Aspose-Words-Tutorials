@@ -4,6 +4,8 @@
 "title": "Python 中 Aspose.Words 的计量许可指南及其高效文档使用情况跟踪"
 "url": "/zh/python-net/getting-started/aspose-words-python-metered-licensing-guide/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

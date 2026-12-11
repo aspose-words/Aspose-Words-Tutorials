@@ -5,6 +5,8 @@
 "title": "Κατεύθυνση κειμένου εγγράφου"
 "url": "/el/net/programming-with-txtloadoptions/document-text-direction/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

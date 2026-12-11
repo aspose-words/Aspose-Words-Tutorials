@@ -4,6 +4,8 @@
 "title": "Aspose.Words를 사용하여 사용자 정의 데이터를 포함한 Java 메일 병합 - 포괄적인 가이드"
 "url": "/ko/java/mail-merge-reporting/aspose-words-java-custom-mail-merge/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

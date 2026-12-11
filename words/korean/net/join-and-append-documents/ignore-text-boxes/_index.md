@@ -5,6 +5,8 @@
 "title": "텍스트 상자 무시"
 "url": "/ko/net/join-and-append-documents/ignore-text-boxes/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

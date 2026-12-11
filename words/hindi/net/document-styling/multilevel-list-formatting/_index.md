@@ -3,6 +3,8 @@
 "title": "Aspose.Words के साथ Word में बहुस्तरीय सूचियाँ बनाएँ"
 "url": "/hi/net/document-styling/multilevel-list-formatting/"
 "weight": 7700
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

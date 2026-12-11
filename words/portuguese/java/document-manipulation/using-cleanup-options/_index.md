@@ -5,6 +5,8 @@
 "title": "Usando opções de limpeza no Aspose.Words para Java"
 "url": "/pt/java/document-manipulation/using-cleanup-options/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

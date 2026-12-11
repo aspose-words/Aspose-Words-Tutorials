@@ -5,6 +5,8 @@
 "title": "HTML, RTF ve TXT Seçenekleriyle Belge Yüklemeyi Optimize Etme"
 "url": "/tr/java/word-processing/optimizing-document-loading-options/"
 "weight": 11
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

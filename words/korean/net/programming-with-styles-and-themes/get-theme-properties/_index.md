@@ -5,6 +5,8 @@
 "title": "Word에서 문서 테마 속성 가져오기"
 "url": "/ko/net/programming-with-styles-and-themes/get-theme-properties/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

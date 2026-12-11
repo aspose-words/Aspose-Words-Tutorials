@@ -5,6 +5,8 @@
 "title": "개정 그룹 세부 정보 가져오기"
 "url": "/ko/net/working-with-revisions/get-revision-group-details/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

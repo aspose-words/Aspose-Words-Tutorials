@@ -5,6 +5,8 @@
 "title": "列印特定文件頁面"
 "url": "/zh-hant/java/document-printing/printing-specific-document-pages/"
 "weight": 13
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

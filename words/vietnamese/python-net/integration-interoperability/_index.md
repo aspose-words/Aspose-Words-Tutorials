@@ -3,6 +3,8 @@
 "title": "Hướng dẫn tích hợp và khả năng tương tác của Aspose.Words Python-net"
 "url": "/vi/python-net/integration-interoperability/"
 "weight": 15
+date: 2025-04-30
+lastmod: 2026-10-20
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

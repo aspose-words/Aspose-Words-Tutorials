@@ -3,6 +3,8 @@
 "title": "Aspose.Words पायथन-नेट&#58; मास्टर टेबल्स और सूचियाँ ट्यूटोरियल"
 "url": "/hi/python-net/tables-lists/"
 "weight": 5
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

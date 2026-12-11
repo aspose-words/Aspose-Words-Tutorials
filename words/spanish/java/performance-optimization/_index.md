@@ -3,6 +3,8 @@
 "title": "Aspose.Words Java&#58; Tutoriales de rendimiento y optimización"
 "url": "/es/java/performance-optimization/"
 "weight": 14
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

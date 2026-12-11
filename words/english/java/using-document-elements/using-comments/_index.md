@@ -5,6 +5,8 @@ second_title: Aspose.Words Java Document Processing API
 description: Learn how to use comments in Aspose.Words for Java. Step-by-step tutorial for adding and customizing comments in your documents.
 weight: 10
 url: /java/using-document-elements/using-comments/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

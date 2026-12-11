@@ -5,6 +5,8 @@ limit:
 description: Aspose.Words for .NET을 사용하여 특정 정렬이 적용된 HTML을 Word 문서에 삽입하는 방법을 배웁니다.
 keywords: [insert aligned html, Aspose.Words for .NET, documentbuilder html insertion, html alignment in word, c# insert html word]
 url: /net/add-content-using-documentbuilder/insert-aligned-html/
+date: 2026-09-22
+lastmod: 2026-09-22
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

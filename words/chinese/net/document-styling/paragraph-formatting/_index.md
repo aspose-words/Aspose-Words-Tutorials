@@ -3,6 +3,8 @@
 "title": "使用 Aspose.Words for .NET 设置段落格式"
 "url": "/zh/net/document-styling/paragraph-formatting/"
 "weight": 7700
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

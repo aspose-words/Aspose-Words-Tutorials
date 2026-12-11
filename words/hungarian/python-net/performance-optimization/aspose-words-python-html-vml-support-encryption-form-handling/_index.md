@@ -4,6 +4,8 @@
 "title": "Aspose.Words Pythonhoz&#58; HTML optimalizálás mesterfokon VML-lel, titkosítással és űrlapkezeléssel"
 "url": "/hu/python-net/performance-optimization/aspose-words-python-html-vml-support-encryption-form-handling/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

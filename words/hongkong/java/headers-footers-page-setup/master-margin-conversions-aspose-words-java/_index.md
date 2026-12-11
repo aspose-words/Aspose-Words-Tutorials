@@ -4,6 +4,8 @@
 "title": "掌握 Aspose.Words for Java 中的邊距轉換&#58;頁面設定完整指南"
 "url": "/zh-hant/java/headers-footers-page-setup/master-margin-conversions-aspose-words-java/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

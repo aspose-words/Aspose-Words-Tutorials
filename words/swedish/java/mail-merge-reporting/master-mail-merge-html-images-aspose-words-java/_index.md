@@ -4,6 +4,8 @@
 "title": "Behärska dokumentkoppling med HTML och bilder med Aspose.Words för Java"
 "url": "/sv/java/mail-merge-reporting/master-mail-merge-html-images-aspose-words-java/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

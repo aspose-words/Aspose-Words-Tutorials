@@ -5,6 +5,8 @@ second_title: Aspose.Words Python Document Management API
 description: Biztosítsa dokumentumait az Aspose.Words for Python segítségével! Jelszavas titkosítás, felhasználói engedélyek és digitális aláírások alkalmazása a robusztus dokumentumvédelem érdekében.
 weight: 14
 url: /hu/python-net/document-protection/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

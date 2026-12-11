@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Master Asian typography line breaks in Word documents using Aspose.Words for .NET. This guide provides a step-by-step tutorial for precise formatting.
 weight: 10
 url: /net/document-formatting/asian-typography-line-break-group/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

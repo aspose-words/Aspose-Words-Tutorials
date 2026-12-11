@@ -5,6 +5,8 @@
 "title": "接受和拒绝文档更改"
 "url": "/zh/java/document-revision/accepting-rejecting-document-changes/"
 "weight": 12
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

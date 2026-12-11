@@ -5,6 +5,8 @@
 "title": "Korzystanie z zakresów dokumentów w Aspose.Words dla Java"
 "url": "/pl/java/document-manipulation/using-document-ranges/"
 "weight": 18
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

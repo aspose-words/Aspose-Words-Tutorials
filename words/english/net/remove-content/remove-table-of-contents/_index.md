@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to remove a Table of Contents (TOC) in Word documents using Aspose.Words for .NET with this easy-to-follow tutorial.
 weight: 10
 url: /net/remove-content/remove-table-of-contents/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

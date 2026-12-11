@@ -5,6 +5,8 @@
 "title": "Divisez les documents facilement et efficacement"
 "url": "/fr/java/document-splitting/split-documents-easily-efficiently/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

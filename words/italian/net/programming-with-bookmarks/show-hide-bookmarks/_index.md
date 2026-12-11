@@ -5,6 +5,8 @@ second_title: API di elaborazione dei documenti Aspose.Words
 description: Scopri come mostrare o nascondere dinamicamente i segnalibri in un documento Word utilizzando Aspose.Words per .NET con la nostra guida passo passo. Perfetto per gli sviluppatori.
 weight: 10
 url: /it/net/programming-with-bookmarks/show-hide-bookmarks/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

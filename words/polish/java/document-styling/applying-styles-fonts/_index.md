@@ -5,6 +5,8 @@
 "title": "Stosowanie stylów i czcionek w dokumentach"
 "url": "/pl/java/document-styling/applying-styles-fonts/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

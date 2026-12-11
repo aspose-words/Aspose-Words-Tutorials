@@ -3,6 +3,8 @@
 "title": "คุณสมบัติเอกสารหลักและข้อมูลเมตาด้วย Aspose.Words บทช่วยสอน Python-net"
 "url": "/th/python-net/document-properties-metadata/"
 "weight": 9
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

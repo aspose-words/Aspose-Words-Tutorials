@@ -5,6 +5,8 @@ second_title: Aspose.Words Java Document Processing API
 description: Learn how to use hyphenation effectively in Aspose.Words for Java with this comprehensive tutorial. Enhance document readability today!
 weight: 17
 url: /java/using-document-elements/using-hyphenation/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

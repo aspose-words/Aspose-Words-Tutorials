@@ -5,6 +5,8 @@
 "title": "Lier des zones de texte dans Word avec Aspose.Words"
 "url": "/fr/net/working-with-textboxes/create-a-link/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

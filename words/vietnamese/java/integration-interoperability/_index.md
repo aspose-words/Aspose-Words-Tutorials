@@ -3,6 +3,8 @@
 "title": "Hướng dẫn tích hợp và tương tác Java của Aspose.Words"
 "url": "/vi/java/integration-interoperability/"
 "weight": 15
+date: 2025-04-30
+lastmod: 2026-10-20
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

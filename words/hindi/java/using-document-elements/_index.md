@@ -5,6 +5,8 @@
 "title": "दस्तावेज़ तत्वों का उपयोग करना"
 "url": "/hi/java/using-document-elements/"
 "weight": 24
+date: 2025-03-10
+lastmod: 2026-12-03
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

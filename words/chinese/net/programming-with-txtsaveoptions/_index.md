@@ -5,6 +5,8 @@
 "title": "使用 Txtsaveoptions 进行文字处理"
 "url": "/zh/net/programming-with-txtsaveoptions/"
 "weight": 1700
+date: 2025-03-10
+lastmod: 2026-11-26
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

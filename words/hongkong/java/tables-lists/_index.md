@@ -3,6 +3,8 @@
 "title": "Aspose.Words Java教學：掌握表格和列表"
 "url": "/zh-hant/java/tables-lists/"
 "weight": 5
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

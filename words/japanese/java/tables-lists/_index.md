@@ -3,6 +3,8 @@
 "title": "Aspose.Words Java チュートリアル&#58; テーブルとリストの習得"
 "url": "/ja/java/tables-lists/"
 "weight": 5
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@
 "title": "Word文書の保護タイプを取得する"
 "url": "/ja/net/document-protection/get-protection-type/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

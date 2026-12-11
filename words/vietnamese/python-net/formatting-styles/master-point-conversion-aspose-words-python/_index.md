@@ -4,6 +4,8 @@
 "title": "Hướng dẫn toàn diện về chuyển đổi điểm trong Aspose.Words cho Python&#58; Inch, Milimet và Pixel"
 "url": "/vi/python-net/formatting-styles/master-point-conversion-aspose-words-python/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

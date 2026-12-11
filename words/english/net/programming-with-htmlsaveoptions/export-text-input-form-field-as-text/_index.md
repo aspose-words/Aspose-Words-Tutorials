@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to export text input form fields as plain text using Aspose.Words for .NET with this comprehensive, step-by-step guide.
 weight: 10
 url: /net/programming-with-htmlsaveoptions/export-text-input-form-field-as-text/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

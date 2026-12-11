@@ -4,6 +4,8 @@
 "title": "使用 Aspose.Words 在 Python 中实现自定义 HTML 页面保存回调"
 "url": "/zh/python-net/document-operations/aspose-words-python-html-page-callbacks/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

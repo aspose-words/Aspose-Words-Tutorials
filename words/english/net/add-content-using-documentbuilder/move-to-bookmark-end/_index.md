@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to move to a bookmark end in a Word document using Aspose.Words for .NET. Follow our detailed, step-by-step guide for precise document manipulation.
 weight: 10
 url: /net/add-content-using-documentbuilder/move-to-bookmark-end/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

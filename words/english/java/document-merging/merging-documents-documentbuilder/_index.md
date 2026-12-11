@@ -5,6 +5,8 @@ second_title: Aspose.Words Java Document Processing API
 description: Learn how to manipulate Word documents with Aspose.Words for Java. Create, edit, merge, and convert documents programmatically in Java.
 weight: 13
 url: /java/document-merging/merging-documents-documentbuilder/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

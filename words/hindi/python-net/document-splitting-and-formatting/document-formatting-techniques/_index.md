@@ -5,6 +5,8 @@
 "title": "दृश्य प्रभाव के लिए दस्तावेज़ स्वरूपण तकनीकों में निपुणता प्राप्त करना"
 "url": "/hi/python-net/document-splitting-and-formatting/document-formatting-techniques/"
 "weight": 14
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

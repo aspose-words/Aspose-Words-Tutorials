@@ -5,6 +5,8 @@
 "title": "문서에서 테이블 및 레이아웃 관리"
 "url": "/ko/java/table-processing/managing-tables-layouts/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

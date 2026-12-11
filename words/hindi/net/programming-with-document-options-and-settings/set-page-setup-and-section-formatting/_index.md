@@ -5,6 +5,8 @@
 "title": "पेज सेटअप और अनुभाग स्वरूपण सेट करें"
 "url": "/hi/net/programming-with-document-options-and-settings/set-page-setup-and-section-formatting/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

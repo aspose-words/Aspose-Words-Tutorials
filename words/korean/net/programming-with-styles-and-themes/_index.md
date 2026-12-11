@@ -5,6 +5,8 @@
 "title": "Word 문서에서 테마 및 스타일 사용"
 "url": "/ko/net/programming-with-styles-and-themes/"
 "weight": 1410
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

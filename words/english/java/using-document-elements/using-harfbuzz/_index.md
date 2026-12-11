@@ -5,6 +5,8 @@ second_title: Aspose.Words Java Document Processing API
 description: Learn to use HarfBuzz for advanced text shaping in Aspose.Words for Java. Enhance text rendering in complex scripts with this step-by-step guide.
 weight: 15
 url: /java/using-document-elements/using-harfbuzz/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

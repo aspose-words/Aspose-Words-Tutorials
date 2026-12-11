@@ -4,6 +4,8 @@
 "title": "使用 Aspose.Words for Python 掌握 VBA 自动化——创建、克隆和管理项目的完整指南"
 "url": "/zh/python-net/integration-interoperability/master-vba-automation-aspose-words-python/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

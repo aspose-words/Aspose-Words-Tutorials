@@ -5,6 +5,8 @@
 "title": "使用 Word 文档中的文本框增强视觉内容"
 "url": "/zh/python-net/document-structure-and-content-manipulation/document-textboxes/"
 "weight": 25
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

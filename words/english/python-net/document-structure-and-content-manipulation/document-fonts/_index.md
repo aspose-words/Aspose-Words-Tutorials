@@ -5,6 +5,8 @@ second_title: Aspose.Words Python Document Management API
 description: Explore the world of fonts and text styling in Word documents. Learn how to enhance readability and visual appeal using Aspose.Words for Python. Comprehensive guide with step-by-step examples.
 weight: 13
 url: /python-net/document-structure-and-content-manipulation/document-fonts/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

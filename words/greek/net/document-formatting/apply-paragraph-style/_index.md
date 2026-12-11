@@ -5,6 +5,8 @@
 "title": "Εφαρμογή στυλ παραγράφου σε έγγραφο του Word"
 "url": "/el/net/document-formatting/apply-paragraph-style/"
 "weight": 10
+date: 2025-02-26
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to insert fields into Word documents using Aspose.Words for .NET with our detailed, step-by-step guide. Perfect for document automation.
 weight: 10
 url: /net/working-with-fields/insert-field/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

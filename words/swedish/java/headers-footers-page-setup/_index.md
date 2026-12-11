@@ -3,6 +3,8 @@
 "title": "Aspose.Words Java-handledningar&#58; Sidhuvuden, sidfot och sidinställningar"
 "url": "/sv/java/headers-footers-page-setup/"
 "weight": 8
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

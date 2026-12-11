@@ -5,6 +5,8 @@
 "title": "语言单词连字符"
 "url": "/zh/net/working-with-hyphenation/hyphenate-words-of-languages/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

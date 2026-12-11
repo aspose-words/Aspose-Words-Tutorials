@@ -5,6 +5,8 @@
 "title": "Dokumenttabellstilar och formatering med Aspose.Words Python"
 "url": "/sv/python-net/tables-and-formatting/document-table-styles-formatting/"
 "weight": 12
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

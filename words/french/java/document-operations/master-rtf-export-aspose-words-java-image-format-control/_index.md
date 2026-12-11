@@ -4,6 +4,8 @@
 "title": "Maîtriser l'exportation RTF en Java grâce au guide de contrôle des images et des formats d'Aspose.Words"
 "url": "/fr/java/document-operations/master-rtf-export-aspose-words-java-image-format-control/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@
 "title": "Word 문서에서 하이픈 넣기 및 텍스트 흐름 관리"
 "url": "/ko/python-net/document-structure-and-content-manipulation/document-hyphenation/"
 "weight": 17
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

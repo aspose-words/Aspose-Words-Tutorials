@@ -5,6 +5,8 @@
 "title": "Carregar com codificação em documento do Word"
 "url": "/pt/net/programming-with-loadoptions/load-with-encoding/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

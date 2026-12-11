@@ -5,6 +5,8 @@
 "title": "Dokumentumok mentése OOXML formátumban az Aspose.Words for Java programban"
 "url": "/hu/java/document-loading-and-saving/saving-documents-as-ooxml-format/"
 "weight": 20
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

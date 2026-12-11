@@ -5,6 +5,8 @@ limit:
 description: เรียนรู้วิธีเพิ่มฟิลด์ฟอร์มแบบคอมโบบ็อกซ์ที่มีรายการที่กำหนดไว้ล่วงหน้าในเอกสาร Word ด้วย Aspose.Words for .NET
 keywords: [combo box form field, Aspose.Words for .NET, documentbuilder combo box, add combo box word, word document form field]
 url: /net/add-content-using-documentbuilder/insert-combo-box/
+date: 2026-09-22
+lastmod: 2026-09-22
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

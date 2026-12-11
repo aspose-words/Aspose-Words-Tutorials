@@ -5,6 +5,8 @@
 "title": "在 Aspose.Words for Java 中拆分文档"
 "url": "/zh/java/document-manipulation/splitting-documents/"
 "weight": 24
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

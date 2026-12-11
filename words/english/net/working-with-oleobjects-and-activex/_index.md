@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to work with OLE and ActiveX objects in Word documents with Aspose.Words for .NET. Detailed tutorials with code examples.
 weight: 1080
 url: /net/working-with-oleobjects-and-activex/
+date: 2025-03-10
+lastmod: 2026-12-03
 ---
 
 

@@ -5,6 +5,8 @@
 "title": "تمكين ميزات OpenType"
 "url": "/ar/net/enable-opentype-features/"
 "weight": 40
+date: 2025-03-10
+lastmod: 2026-11-25
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

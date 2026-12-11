@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to process fonts in Word documents using the Aspose.Words API for .NET, including formatting, substitution, and notification features to enhance document rendering. This tutorial also shows how to load custom font folders, configure font substitution rules, and handle missing‑font notifications so your documents render consistently across platforms.
 weight: 420
 url: /net/working-with-fonts/
+date: 2025-01-31
+lastmod: 2026-11-27
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

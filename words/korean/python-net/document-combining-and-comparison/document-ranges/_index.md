@@ -5,6 +5,8 @@
 "title": "정밀 편집을 위한 문서 범위 탐색"
 "url": "/ko/python-net/document-combining-and-comparison/document-ranges/"
 "weight": 12
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

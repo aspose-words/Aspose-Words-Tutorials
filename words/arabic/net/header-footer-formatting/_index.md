@@ -3,6 +3,8 @@
 "title": "العمل مع الرؤوس والتذييلات في Aspose.Words لـ .NET"
 "url": "/ar/net/header-footer-formatting/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

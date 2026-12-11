@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to change TOC tab stops in Word documents using Aspose.Words for .NET. This step-by-step guide will help you create a professional-looking Table of Contents.
 weight: 10
 url: /net/programming-with-table-of-content/change-toc-tab-stops/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

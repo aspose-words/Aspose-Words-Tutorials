@@ -5,6 +5,8 @@
 "title": "การจัดการเนื้อหาเอกสารด้วยการล้างข้อมูล ฟิลด์ และข้อมูล XML"
 "url": "/th/java/word-processing/manipulating-document-content/"
 "weight": 14
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

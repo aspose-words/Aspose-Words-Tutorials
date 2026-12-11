@@ -5,6 +5,8 @@
 "title": "फ़ील्ड बदलें संस्कृति स्रोत अपडेट करें"
 "url": "/hi/net/working-with-fields/change-field-update-culture-source/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

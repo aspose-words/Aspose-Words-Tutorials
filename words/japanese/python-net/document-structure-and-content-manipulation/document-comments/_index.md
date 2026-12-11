@@ -5,6 +5,8 @@
 "title": "Word文書のコメント機能の活用"
 "url": "/ja/python-net/document-structure-and-content-manipulation/document-comments/"
 "weight": 11
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

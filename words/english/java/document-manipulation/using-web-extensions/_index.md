@@ -5,6 +5,8 @@ second_title: Aspose.Words Java Document Processing API
 description: Enhance Documents with Web Extensions in Aspose.Words for Java. Learn to integrate web-based content seamlessly. 
 weight: 33
 url: /java/document-manipulation/using-web-extensions/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

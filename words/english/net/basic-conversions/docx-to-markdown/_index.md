@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to convert DOCX files to Markdown using Aspose.Words for .NET. Follow our detailed guide for seamless integration in your .NET applications.
 weight: 10
 url: /net/basic-conversions/docx-to-markdown/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

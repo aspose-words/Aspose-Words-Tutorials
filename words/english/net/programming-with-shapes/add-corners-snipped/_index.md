@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to add a corners snipped shape to your Word documents using Aspose.Words for .NET. This step-by-step guide ensures you can enhance your documents easily.
 weight: 10
 url: /net/programming-with-shapes/add-corners-snipped/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

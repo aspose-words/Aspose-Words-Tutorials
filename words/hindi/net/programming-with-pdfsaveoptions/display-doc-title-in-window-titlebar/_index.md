@@ -5,6 +5,8 @@
 "title": "विंडो टाइटलबार में दस्तावेज़ का शीर्षक प्रदर्शित करें"
 "url": "/hi/net/programming-with-pdfsaveoptions/display-doc-title-in-window-titlebar/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@ second_title: Aspose.Words Python Document Management API
 description: Vytvářejte vizuálně ohromující rozvržení dokumentů pomocí Aspose.Words pro Python. Naučte se přidávat tvary, přizpůsobovat styly, vkládat obrázky, spravovat tok textu a zvyšovat přitažlivost.
 weight: 13
 url: /cs/python-net/data-visualization-and-formatting/document-shape-handling-formatting/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

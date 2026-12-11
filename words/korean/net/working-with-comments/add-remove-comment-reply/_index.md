@@ -5,6 +5,8 @@
 "title": "추가 삭제 댓글 답글"
 "url": "/ko/net/working-with-comments/add-remove-comment-reply/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

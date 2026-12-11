@@ -5,6 +5,8 @@
 "title": "Schwebende Tischposition"
 "url": "/de/net/programming-with-tables/floating-table-position/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@
 "title": "Tạo Header Footer"
 "url": "/vi/net/working-with-headers-and-footers/create-header-footer/"
 "weight": 10
+date: 2025-02-28
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

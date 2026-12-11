@@ -4,6 +4,8 @@
 "title": "使用 Aspose.Words for Java 掌握連字符文件格式終極指南"
 "url": "/zh-hant/java/formatting-styles/aspose-words-java-hyphenation-guide/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

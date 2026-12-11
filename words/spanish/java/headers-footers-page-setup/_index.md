@@ -3,6 +3,8 @@
 "title": "Tutoriales de Java de Aspose.Words&#58; Encabezados, pies de página y dominio de la configuración de página"
 "url": "/es/java/headers-footers-page-setup/"
 "weight": 8
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

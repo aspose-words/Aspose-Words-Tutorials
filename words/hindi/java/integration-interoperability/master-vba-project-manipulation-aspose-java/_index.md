@@ -4,6 +4,8 @@
 "title": "Aspose.Words API का उपयोग करके जावा में VBA प्रोजेक्ट मैनिपुलेशन में महारत हासिल करें"
 "url": "/hi/java/integration-interoperability/master-vba-project-manipulation-aspose-java/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

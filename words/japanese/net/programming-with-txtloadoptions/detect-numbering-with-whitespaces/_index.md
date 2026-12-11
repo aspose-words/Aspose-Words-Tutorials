@@ -5,6 +5,8 @@
 "title": "空白を含む番号の検出"
 "url": "/ja/net/programming-with-txtloadoptions/detect-numbering-with-whitespaces/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

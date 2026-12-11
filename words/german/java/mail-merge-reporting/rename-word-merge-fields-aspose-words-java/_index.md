@@ -4,6 +4,8 @@
 "title": "Benennen Sie Word Merge-Felder mit Aspose.Words für Java um"
 "url": "/de/java/mail-merge-reporting/rename-word-merge-fields-aspose-words-java/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

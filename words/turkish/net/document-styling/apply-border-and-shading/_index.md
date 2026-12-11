@@ -3,6 +3,8 @@
 "title": "Aspose.Words for .NET'te Paragraflara Kenarlıklar ve Gölgelendirme Uygulama"
 "url": "/tr/net/document-styling/apply-border-and-shading/"
 "weight": 7700
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

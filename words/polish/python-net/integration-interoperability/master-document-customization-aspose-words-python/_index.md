@@ -4,6 +4,8 @@
 "title": "Dostosowywanie głównego dokumentu w Pythonie przy użyciu kolorów stron, importowania węzłów i tła Aspose.Words"
 "url": "/pl/python-net/integration-interoperability/master-document-customization-aspose-words-python/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

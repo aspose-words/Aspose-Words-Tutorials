@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Reduce PDF size by disabling embedded fonts using Aspose.Words for .NET. Follow our step-by-step guide to optimize your documents for efficient storage and sharing.
 weight: 10
 url: /net/programming-with-pdfsaveoptions/disable-embed-windows-fonts/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

@@ -4,6 +4,8 @@
 "title": "Come creare intervalli modificabili in documenti di sola lettura utilizzando Aspose.Words per Java"
 "url": "/it/java/security-protection/editable-ranges-aspose-words-java/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

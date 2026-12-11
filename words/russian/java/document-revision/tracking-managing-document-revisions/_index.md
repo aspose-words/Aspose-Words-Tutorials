@@ -5,6 +5,8 @@
 "title": "Отслеживание и управление изменениями документов"
 "url": "/ru/java/document-revision/tracking-managing-document-revisions/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

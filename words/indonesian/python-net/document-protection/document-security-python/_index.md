@@ -5,6 +5,8 @@ second_title: API Manajemen Dokumen Python Aspose.Words
 description: Amankan dokumen sensitif Anda dengan Aspose.Words untuk Python! Enkripsikan, lindungi, dan kendalikan akses ke file Word Anda secara terprogram.
 weight: 10
 url: /id/python-net/document-protection/document-security-python/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

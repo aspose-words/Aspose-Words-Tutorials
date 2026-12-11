@@ -3,6 +3,8 @@
 "title": "Definir marca de ênfase em documento do Word usando Aspose.Words para .NET"
 "url": "/pt/net/font-styling/set-font-emphasis-mark/"
 "weight": 7700
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

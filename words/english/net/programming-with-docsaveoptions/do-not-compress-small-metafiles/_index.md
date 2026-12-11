@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to use Aspose.Words for .NET to ensure small metafiles in Word documents are not compressed, preserving their quality and integrity. Step-by-step guide included.
 weight: 10
 url: /net/programming-with-docsaveoptions/do-not-compress-small-metafiles/
+date: 2025-03-10
+lastmod: 2026-11-25
 ---
 
 

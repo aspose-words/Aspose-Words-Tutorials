@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to convert DOCX to RTF using Aspose.Words for .NET with our step-by-step guide. Easy conversion for seamless document processing.
 weight: 10
 url: /net/basic-conversions/docx-to-rtf/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

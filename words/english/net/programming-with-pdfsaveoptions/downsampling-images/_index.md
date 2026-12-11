@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Reduce PDF document size by downsampling images using Aspose.Words for .NET. Optimize your PDFs for faster upload and download times.
 weight: 10
 url: /net/programming-with-pdfsaveoptions/downsampling-images/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

@@ -3,6 +3,8 @@ title: "Aspose.Words Python-net: Headers, Footers & Page Setup Tutorials"
 description: "Explore our Aspose.Words tutorials on Headers, Footers & Page Setup with Python-net. Learn to enhance document formatting effortlessly."
 weight: 8
 url: "/python-net/headers-footers-page-setup/"
+date: 2025-04-04
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

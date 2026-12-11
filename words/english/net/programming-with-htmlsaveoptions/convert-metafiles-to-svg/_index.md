@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Convert metafiles to SVG in Word documents using Aspose.Words for .NET with this detailed, step-by-step guide. Perfect for developers of all levels.
 weight: 10
 url: /net/programming-with-htmlsaveoptions/convert-metafiles-to-svg/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

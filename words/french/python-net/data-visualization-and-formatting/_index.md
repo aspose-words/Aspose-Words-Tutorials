@@ -5,6 +5,8 @@ second_title: API de gestion de documents Python Aspose.Words
 description: Découvrez les tutoriels Aspose.Words sur la visualisation et la mise en forme des données en Python et .NET. Apprenez à présenter efficacement vos données, à créer des rapports époustouflants et à formater des documents par programmation.
 weight: 15
 url: /fr/python-net/data-visualization-and-formatting/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

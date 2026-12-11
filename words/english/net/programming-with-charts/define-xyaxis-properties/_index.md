@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to define XY axis properties in a chart using Aspose.Words for .NET with this step-by-step guide. Perfect for .NET developers.
 weight: 10
 url: /net/programming-with-charts/define-xyaxis-properties/
+date: 2025-03-10
+lastmod: 2026-11-21
 ---
 
 

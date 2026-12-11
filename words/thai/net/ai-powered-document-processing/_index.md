@@ -5,6 +5,8 @@
 "title": "การประมวลผลเอกสารที่ขับเคลื่อนด้วย AI ด้วย Aspose.Words"
 "url": "/th/net/ai-powered-document-processing/"
 "weight": 1461
+date: 2025-03-10
+lastmod: 2026-12-03
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

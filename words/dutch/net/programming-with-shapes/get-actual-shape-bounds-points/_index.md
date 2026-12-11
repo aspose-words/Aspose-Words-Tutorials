@@ -5,6 +5,8 @@
 "title": "Ontvang werkelijke vormgrenspunten"
 "url": "/nl/net/programming-with-shapes/get-actual-shape-bounds-points/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

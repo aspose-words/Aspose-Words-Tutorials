@@ -4,6 +4,8 @@
 "title": "Python에서 문서 병합을 위한 Aspose.Words 마스터하기&#58; 소스 번호 매기기 및 북마크에 삽입"
 "url": "/ko/python-net/mail-merge-reporting/mastering-aspose-words-document-merging-python/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

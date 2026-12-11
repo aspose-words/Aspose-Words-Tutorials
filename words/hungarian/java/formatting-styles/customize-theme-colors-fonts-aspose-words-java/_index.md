@@ -4,6 +4,8 @@
 "title": "Témaszínek és betűtípusok testreszabása az Aspose.Words Java-ban&#58; Átfogó útmutató"
 "url": "/hu/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

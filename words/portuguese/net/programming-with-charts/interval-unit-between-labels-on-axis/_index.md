@@ -5,6 +5,8 @@
 "title": "Unidade de intervalo entre rótulos no eixo de um gráfico"
 "url": "/pt/net/programming-with-charts/interval-unit-between-labels-on-axis/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

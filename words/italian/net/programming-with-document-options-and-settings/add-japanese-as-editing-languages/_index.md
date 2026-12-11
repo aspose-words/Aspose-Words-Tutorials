@@ -5,6 +5,8 @@
 "title": "Aggiungi il giapponese come lingue di modifica"
 "url": "/it/net/programming-with-document-options-and-settings/add-japanese-as-editing-languages/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

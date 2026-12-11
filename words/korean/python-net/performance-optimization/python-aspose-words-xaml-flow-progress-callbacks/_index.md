@@ -4,6 +4,8 @@
 "title": "Python에서 문서 저장 최적화하기&#58; Aspose.Words XAML 흐름 및 진행 콜백"
 "url": "/ko/python-net/performance-optimization/python-aspose-words-xaml-flow-progress-callbacks/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

@@ -4,6 +4,8 @@
 "title": "Tối ưu hóa đầu ra WordML trong Aspose.Words cho Java - Định dạng đẹp và Quản lý bộ nhớ"
 "url": "/vi/java/performance-optimization/master-wordml-optimization-aspose-words-java/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

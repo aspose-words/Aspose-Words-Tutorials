@@ -5,6 +5,8 @@ second_title: API de procesamiento de documentos Aspose.Words
 description: Desenrede los marcadores de filas enredados en sus documentos de Word con facilidad usando Aspose.Words para .NET. Esta guía lo guía a través del proceso para lograr una gestión de marcadores más limpia y segura.
 weight: 10
 url: /es/net/programming-with-bookmarks/untangle-row-bookmarks/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

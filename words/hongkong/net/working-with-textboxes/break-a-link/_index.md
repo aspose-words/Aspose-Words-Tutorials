@@ -5,6 +5,8 @@
 "title": "斷開 Word 文件中的前向鏈接"
 "url": "/zh-hant/net/working-with-textboxes/break-a-link/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@
 "title": "페이지 번호 매기기 다시 시작"
 "url": "/ko/net/join-and-append-documents/restart-page-numbering/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

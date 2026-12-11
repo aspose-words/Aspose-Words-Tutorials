@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to create multi-level lists with tabbed indentation using Aspose.Words for .NET. Follow this guide for precise list formatting in your documents.
 weight: 10
 url: /net/programming-with-txtsaveoptions/use-tab-character-per-level-for-list-indentation/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

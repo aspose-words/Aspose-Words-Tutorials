@@ -5,6 +5,8 @@ second_title: Aspose.Words Python Document Management API
 description: Efficiently extract content from Word documents using Aspose.Words for Python. Learn step-by-step with code examples.
 weight: 11
 url: /python-net/content-extraction-and-manipulation/document-content-extraction/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

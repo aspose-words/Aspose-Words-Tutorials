@@ -5,6 +5,8 @@
 "title": "建立和格式化浮水印以提昇文件美觀度"
 "url": "/zh-hant/python-net/tables-and-formatting/manage-document-watermarks/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

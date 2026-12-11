@@ -5,6 +5,8 @@
 "title": "वर्ड दस्तावेज़ पर डिजिटल हस्ताक्षर का पता लगाएं"
 "url": "/hi/net/programming-with-fileformat/detect-document-signatures/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

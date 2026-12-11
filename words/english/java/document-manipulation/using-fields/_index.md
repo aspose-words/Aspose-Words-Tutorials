@@ -5,6 +5,8 @@ second_title: Aspose.Words Java Document Processing API
 description: Unlock Document Automation with Aspose.Words for Java. Learn how to merge, format, and insert images in Java documents. Comprehensive guide and code examples for efficient document processing.
 weight: 11
 url: /java/document-manipulation/using-fields/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

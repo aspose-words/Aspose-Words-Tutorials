@@ -3,6 +3,8 @@
 "title": "Utilisation des en-têtes et des pieds de page dans Aspose.Words pour .NET"
 "url": "/fr/net/header-footer-formatting/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

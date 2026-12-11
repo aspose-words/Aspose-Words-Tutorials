@@ -3,6 +3,8 @@
 "title": "Word 문서에 새 섹션 추가 | Aspose.Words for .NET"
 "url": "/ko/net/document-sections/add-section/"
 "weight": 7700
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

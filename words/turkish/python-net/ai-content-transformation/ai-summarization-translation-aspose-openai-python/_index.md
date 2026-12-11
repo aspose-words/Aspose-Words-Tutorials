@@ -4,6 +4,8 @@
 "title": "Python&#58; Aspose.Words ve OpenAI Kılavuzunda AI Özetleme ve Çeviri"
 "url": "/tr/python-net/ai-content-transformation/ai-summarization-translation-aspose-openai-python/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

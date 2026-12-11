@@ -5,6 +5,8 @@
 "title": "Sectie-einden verwijderen in een Word-document"
 "url": "/nl/net/remove-content/remove-section-breaks/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

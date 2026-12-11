@@ -5,6 +5,8 @@
 "title": "Ooxml megfelelőség ISO 29500_2008_Strict"
 "url": "/hu/net/programming-with-ooxmlsaveoptions/ooxml-compliance-iso-29500_2008_strict/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

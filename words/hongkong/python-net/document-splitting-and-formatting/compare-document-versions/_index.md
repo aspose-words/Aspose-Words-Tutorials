@@ -5,6 +5,8 @@
 "title": "比較文件版本以實現有效的修訂控制"
 "url": "/zh-hant/python-net/document-splitting-and-formatting/compare-document-versions/"
 "weight": 13
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

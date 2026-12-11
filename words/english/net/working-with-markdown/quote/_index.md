@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to add quotes and nested blockquotes to your Word documents using Aspose.Words for .NET. Follow this step-by-step guide to master document creation.
 weight: 10
 url: /net/working-with-markdown/quote/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

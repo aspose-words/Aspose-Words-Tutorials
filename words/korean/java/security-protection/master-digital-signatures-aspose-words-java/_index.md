@@ -4,6 +4,8 @@
 "title": "Aspose.Words를 활용한 Java 디지털 서명 마스터하기&#58; 종합 가이드"
 "url": "/ko/java/security-protection/master-digital-signatures-aspose-words-java/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

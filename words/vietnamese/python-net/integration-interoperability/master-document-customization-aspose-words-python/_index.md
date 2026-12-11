@@ -4,6 +4,8 @@
 "title": "Tùy chỉnh tài liệu chính trong Python bằng cách sử dụng Aspose.Words&#58; Màu trang, Nhập nút & Nền"
 "url": "/vi/python-net/integration-interoperability/master-document-customization-aspose-words-python/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

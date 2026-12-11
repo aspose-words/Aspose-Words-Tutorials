@@ -5,6 +5,8 @@
 "title": "उपलब्ध फ़ॉन्ट्स की सूची प्राप्त करें"
 "url": "/hi/net/working-with-fonts/get-list-of-available-fonts/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

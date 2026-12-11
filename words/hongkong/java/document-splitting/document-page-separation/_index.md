@@ -5,6 +5,8 @@
 "title": "文檔頁面分離"
 "url": "/zh-hant/java/document-splitting/document-page-separation/"
 "weight": 12
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

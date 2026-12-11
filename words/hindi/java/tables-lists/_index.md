@@ -3,6 +3,8 @@
 "title": "Aspose.Words जावा ट्यूटोरियल&#58; तालिकाओं और सूचियों में महारत हासिल करना"
 "url": "/hi/java/tables-lists/"
 "weight": 5
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

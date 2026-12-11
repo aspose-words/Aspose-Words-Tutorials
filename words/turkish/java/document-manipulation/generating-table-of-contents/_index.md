@@ -5,6 +5,8 @@
 "title": "Java için Aspose.Words'de İçindekiler Tablosu Oluşturma"
 "url": "/tr/java/document-manipulation/generating-table-of-contents/"
 "weight": 21
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

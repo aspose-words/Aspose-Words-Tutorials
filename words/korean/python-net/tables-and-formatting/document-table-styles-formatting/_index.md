@@ -5,6 +5,8 @@
 "title": "Aspose.Words Python을 사용한 문서 테이블 스타일 및 서식"
 "url": "/ko/python-net/tables-and-formatting/document-table-styles-formatting/"
 "weight": 12
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

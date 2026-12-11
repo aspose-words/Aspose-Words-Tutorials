@@ -4,6 +4,8 @@
 "title": "Aspose.Words ile Java'da Ana Liste Algılama ve Metin İşleme&#58; Tam Bir Kılavuz"
 "url": "/tr/java/tables-lists/java-aspose-words-list-detection-text-handling/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

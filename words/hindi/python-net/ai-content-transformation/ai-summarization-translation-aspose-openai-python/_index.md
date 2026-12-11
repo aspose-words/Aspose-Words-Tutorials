@@ -4,6 +4,8 @@
 "title": "पायथन में एआई संक्षेपण और अनुवाद&#58; Aspose.Words और OpenAI गाइड"
 "url": "/hi/python-net/ai-content-transformation/ai-summarization-translation-aspose-openai-python/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

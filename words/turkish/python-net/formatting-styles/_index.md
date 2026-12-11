@@ -3,6 +3,8 @@
 "title": "Python-net Eğitimleriyle Aspose.Words Biçimlendirme ve Stilleri'nde Ustalaşın"
 "url": "/tr/python-net/formatting-styles/"
 "weight": 4
+date: 2025-04-30
+lastmod: 2026-10-20
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

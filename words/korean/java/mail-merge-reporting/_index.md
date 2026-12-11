@@ -3,6 +3,8 @@
 "title": "Aspose.Words Java&#58; 개발자를 위한 메일 병합 및 보고 튜토리얼"
 "url": "/ko/java/mail-merge-reporting/"
 "weight": 7
+date: 2025-04-30
+lastmod: 2026-10-21
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -3,6 +3,8 @@
 "title": "إنشاء مستند Word مع حدود الجدول المخصصة والتظليل"
 "url": "/ar/net/working-with-table-styles-and-formatting/format-table-and-cell/"
 "weight": 7700
+date: 2025-02-26
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

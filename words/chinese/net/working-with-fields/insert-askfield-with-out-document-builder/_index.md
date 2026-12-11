@@ -5,6 +5,8 @@
 "title": "不使用文档生成器插入 ASKField"
 "url": "/zh/net/working-with-fields/insert-askfield-with-out-document-builder/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -4,6 +4,8 @@
 "title": "Optimalizace výstupu WordML v Aspose.Words pro Javu – formátování a správa paměti"
 "url": "/cs/java/performance-optimization/master-wordml-optimization-aspose-words-java/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

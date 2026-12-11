@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to set the interval unit between labels on the axis of a chart using Aspose.Words for .NET.
 weight: 10
 url: /net/programming-with-charts/interval-unit-between-labels-on-axis/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

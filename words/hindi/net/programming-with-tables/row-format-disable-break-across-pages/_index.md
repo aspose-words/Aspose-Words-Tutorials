@@ -5,6 +5,8 @@
 "title": "पंक्ति प्रारूप पृष्ठों में विराम अक्षम करें"
 "url": "/hi/net/programming-with-tables/row-format-disable-break-across-pages/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

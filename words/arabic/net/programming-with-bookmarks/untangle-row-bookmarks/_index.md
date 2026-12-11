@@ -5,6 +5,8 @@ second_title: Aspose.Words واجهة برمجة تطبيقات معالجة ا�
 description: قم بفك تشابك الإشارات المرجعية للصفوف المتشابكة في مستندات Word الخاصة بك بسهولة باستخدام Aspose.Words for .NET. يرشدك هذا الدليل خلال عملية إدارة الإشارات المرجعية بشكل أكثر نظافة وأمانًا.
 weight: 10
 url: /ar/net/programming-with-bookmarks/untangle-row-bookmarks/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

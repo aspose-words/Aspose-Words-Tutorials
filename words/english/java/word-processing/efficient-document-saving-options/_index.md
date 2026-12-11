@@ -5,6 +5,8 @@ second_title: Aspose.Words Java Document Processing API
 description: Learn efficient document saving with Aspose.Words for Java. This step-by-step guide covers DOC, HTML, and image options, enhancing your document management skills.
 weight: 12
 url: /java/word-processing/efficient-document-saving-options/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

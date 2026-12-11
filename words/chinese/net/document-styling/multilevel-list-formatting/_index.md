@@ -3,6 +3,8 @@
 "title": "使用 Aspose.Words 在 Word 中创建多级列表"
 "url": "/zh/net/document-styling/multilevel-list-formatting/"
 "weight": 7700
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

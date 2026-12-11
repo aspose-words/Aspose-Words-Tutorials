@@ -5,6 +5,8 @@ limit:
 description: เรียนรู้วิธีเพิ่มการแบ่งหน้าในไฟล์ Word ด้วย Aspose.Words for .NET โดยใช้ Document และ DocumentBuilder.
 keywords: [Aspose.Words for .NET, insert page break, documentbuilder page break, c# add page break, word document pagination]
 url: /net/add-content-using-documentbuilder/insert-page-break/
+date: 2026-09-22
+lastmod: 2026-09-22
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

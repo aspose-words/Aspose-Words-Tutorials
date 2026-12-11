@@ -5,6 +5,8 @@
 "title": "글꼴을 Base 64로 내보내기"
 "url": "/ko/net/programming-with-htmlsaveoptions/export-fonts-as-base-64/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@ second_title: Aspose.Words Python Document Management API
 description: Learn how to efficiently remove and refine content in Word documents using Aspose.Words for Python. Step-by-step guide with source code examples.
 weight: 13
 url: /python-net/content-extraction-and-manipulation/remove-content-documents/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

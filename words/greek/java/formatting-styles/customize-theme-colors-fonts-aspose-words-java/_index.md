@@ -4,6 +4,8 @@
 "title": "Προσαρμόστε τα χρώματα και τις γραμματοσειρές θέματος στο Aspose.Words Java® Ένας ολοκληρωμένος οδηγός"
 "url": "/el/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

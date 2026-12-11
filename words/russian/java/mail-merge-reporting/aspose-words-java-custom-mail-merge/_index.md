@@ -4,6 +4,8 @@
 "title": "Слияние писем в Java с пользовательскими данными с использованием Aspose.Words&#58; Полное руководство"
 "url": "/ru/java/mail-merge-reporting/aspose-words-java-custom-mail-merge/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

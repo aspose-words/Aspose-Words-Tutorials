@@ -5,6 +5,8 @@
 "title": "综合指南 - 使用 Python 创建 Word 文档"
 "url": "/zh/python-net/document-creation/creating-word-documents-using-python/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

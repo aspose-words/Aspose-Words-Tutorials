@@ -3,6 +3,8 @@
 "title": "Aspose.Words का उपयोग करके Word में तालिका में शीर्षक और विवरण जोड़ें"
 "url": "/hi/net/working-with-table-styles-and-formatting/table-tittle-and-description/"
 "weight": 7700
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

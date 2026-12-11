@@ -5,6 +5,8 @@
 "title": "在 Word 中添加章节"
 "url": "/zh/net/working-with-section/add-section/"
 "weight": 10
+date: 2025-02-25
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

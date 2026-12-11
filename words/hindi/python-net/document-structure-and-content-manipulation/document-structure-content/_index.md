@@ -5,6 +5,8 @@
 "title": "वर्ड दस्तावेज़ों में संरचना और सामग्री का प्रबंधन"
 "url": "/hi/python-net/document-structure-and-content-manipulation/document-structure-content/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

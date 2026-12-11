@@ -5,6 +5,8 @@
 "title": "पीडीएफ दस्तावेज़ में छवियों को प्रक्षेपित करें"
 "url": "/hi/net/programming-with-pdfsaveoptions/interpolate-images/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

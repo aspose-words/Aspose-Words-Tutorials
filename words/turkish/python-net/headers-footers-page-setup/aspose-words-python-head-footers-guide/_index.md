@@ -4,6 +4,8 @@
 "title": "Master Aspose.Words for Python&#58; Kapsamlı Başlıklar ve Altbilgiler Kılavuzu"
 "url": "/tr/python-net/headers-footers-page-setup/aspose-words-python-head-footers-guide/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

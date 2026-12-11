@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Easily convert metafiles to PNG in Word documents using Aspose.Words for .NET with this step-by-step tutorial. Simplify your document management.
 weight: 10
 url: /net/programming-with-loadoptions/convert-metafiles-to-png/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

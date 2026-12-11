@@ -5,6 +5,8 @@
 "title": "Word 문서에서 책갈피로 행 삭제"
 "url": "/ko/net/programming-with-bookmarks/delete-row-by-bookmark/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

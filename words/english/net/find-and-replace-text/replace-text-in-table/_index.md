@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Effortlessly replace text in Word table using Aspose.Words for .NET with this detailed, step-by-step guide.
 weight: 10
 url: /net/find-and-replace-text/replace-text-in-table/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

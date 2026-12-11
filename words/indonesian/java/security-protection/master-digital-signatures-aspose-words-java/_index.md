@@ -4,6 +4,8 @@
 "title": "Kuasai Tanda Tangan Digital di Java dengan Aspose.Words&#58; Panduan Lengkap"
 "url": "/id/java/security-protection/master-digital-signatures-aspose-words-java/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

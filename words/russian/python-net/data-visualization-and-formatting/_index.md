@@ -5,6 +5,8 @@ second_title: API управления документами Python Aspose.Word
 description: Откройте для себя учебные пособия Aspose.Words по визуализации и форматированию данных в Python и .NET. Научитесь эффективно представлять данные, создавать потрясающие отчеты и программно форматировать документы.
 weight: 15
 url: /ru/python-net/data-visualization-and-formatting/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

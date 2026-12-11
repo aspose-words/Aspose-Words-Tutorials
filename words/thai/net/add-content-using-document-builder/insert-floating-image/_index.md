@@ -3,6 +3,8 @@
 "title": "สร้างเอกสาร Word ด้วยภาพลอยใน .NET"
 "url": "/th/net/add-content-using-document-builder/insert-floating-image/"
 "weight": 7700
+date: 2025-02-28
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -4,6 +4,8 @@
 "title": "Мастер создания смарт-тегов в Aspose.Words Java&#58; Полное руководство"
 "url": "/ru/java/formatting-styles/aspose-words-java-smart-tag-management/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

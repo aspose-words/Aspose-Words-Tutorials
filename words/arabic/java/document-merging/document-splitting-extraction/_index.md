@@ -5,6 +5,8 @@ second_title: واجهة برمجة تطبيقات معالجة المستندا
 description: تعرف على كيفية تقسيم المستندات واستخراجها بسهولة باستخدام Aspose.Words for Java. قم بتبسيط مهام معالجة المستندات لديك من خلال الإرشادات خطوة بخطوة.
 weight: 14
 url: /ar/java/document-merging/document-splitting-extraction/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

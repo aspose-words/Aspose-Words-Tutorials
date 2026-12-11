@@ -5,6 +5,8 @@ second_title: Aspose.Words Java Document Processing API
 description: Learn step-by-step how to use headers and footers in Aspose.Words for Java. Create professional documents effortlessly.
 weight: 16
 url: /java/using-document-elements/using-headers-and-footers/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

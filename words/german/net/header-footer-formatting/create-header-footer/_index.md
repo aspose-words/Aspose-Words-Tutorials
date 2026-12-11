@@ -3,6 +3,8 @@
 "title": "Erstellen Sie ein Word-Dokument mit Kopf- und Fußzeile mit Aspose.Words"
 "url": "/de/net/header-footer-formatting/create-header-footer/"
 "weight": 7700
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

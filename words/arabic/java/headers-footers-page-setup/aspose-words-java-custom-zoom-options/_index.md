@@ -4,6 +4,8 @@
 "title": "دليل خيارات التكبير/التصغير والعرض المخصصة في Aspose.Words Java لتحسين عرض المستندات"
 "url": "/ar/java/headers-footers-page-setup/aspose-words-java-custom-zoom-options/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

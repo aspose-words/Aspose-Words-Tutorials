@@ -5,6 +5,8 @@
 "title": "Elaborazione di testi con macro VBA di Word"
 "url": "/it/net/working-with-vba-macros/"
 "weight": 1350
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

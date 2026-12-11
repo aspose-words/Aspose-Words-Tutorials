@@ -4,6 +4,8 @@
 "title": "Opanowanie scalania tabel w Aspose.Words dla Pythona – kompleksowy przewodnik"
 "url": "/pl/python-net/tables-lists/aspose-words-python-table-merges/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

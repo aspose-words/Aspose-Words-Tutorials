@@ -4,6 +4,8 @@
 "title": "Python용 Aspose.Words를 사용하여 CHM 파일의 깨진 링크를 수정하는 방법"
 "url": "/ko/python-net/document-operations/fix-broken-links-chm-files-aspose-words-python/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

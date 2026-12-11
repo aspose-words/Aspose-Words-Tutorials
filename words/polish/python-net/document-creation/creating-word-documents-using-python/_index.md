@@ -5,6 +5,8 @@
 "title": "Kompleksowy przewodnik — Tworzenie dokumentów Word za pomocą Pythona"
 "url": "/pl/python-net/document-creation/creating-word-documents-using-python/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

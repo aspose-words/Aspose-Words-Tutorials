@@ -5,6 +5,8 @@
 "title": "Combinazione e clonazione di documenti per flussi di lavoro complessi"
 "url": "/it/python-net/document-splitting-and-formatting/combine-clone-documents/"
 "weight": 12
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

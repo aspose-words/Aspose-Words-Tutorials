@@ -3,6 +3,8 @@
 "title": "Aspose.Words Java&#58; samouczki dotyczące obrazów i kształtów | Opanuj swoje dokumenty"
 "url": "/pl/java/images-shapes/"
 "weight": 6
+date: 2025-04-30
+lastmod: 2026-12-03
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

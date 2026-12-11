@@ -5,6 +5,8 @@
 "title": "रिक्त स्थानों के साथ क्रमांकन का पता लगाना"
 "url": "/hi/net/programming-with-txtloadoptions/detect-numbering-with-whitespaces/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

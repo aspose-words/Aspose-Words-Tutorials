@@ -5,6 +5,8 @@ second_title: API di gestione dei documenti Python Aspose.Words
 description: Scopri come sfruttare la potenza dei segnalibri dei documenti usando Aspose.Words per Python. Crea, gestisci e naviga tra i segnalibri con guide dettagliate ed esempi di codice.
 weight: 11
 url: /it/python-net/document-combining-and-comparison/document-bookmarks/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

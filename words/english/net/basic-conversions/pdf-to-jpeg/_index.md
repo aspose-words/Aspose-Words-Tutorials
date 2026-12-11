@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Effortlessly convert PDFs to JPEGs using Aspose.Words for .NET. Follow our detailed guide with examples and FAQs. Perfect for developers and enthusiasts.
 weight: 10
 url: /net/basic-conversions/pdf-to-jpeg/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

@@ -4,6 +4,8 @@
 "title": "Мастер Aspose.Words для слияния документов в Python&#58; Сохранение исходной нумерации и вставка в закладки"
 "url": "/ru/python-net/mail-merge-reporting/mastering-aspose-words-document-merging-python/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

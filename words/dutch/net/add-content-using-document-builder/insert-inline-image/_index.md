@@ -3,6 +3,8 @@
 "title": "Inline-afbeelding invoegen in Word-document met Aspose.Words"
 "url": "/nl/net/add-content-using-document-builder/insert-inline-image/"
 "weight": 7700
+date: 2025-02-26
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

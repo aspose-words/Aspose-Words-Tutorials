@@ -5,6 +5,8 @@ second_title: API управления документами Python Aspose.Word
 description: Создавайте визуально ошеломляющие макеты документов с помощью Aspose.Words для Python. Узнайте, как добавлять фигуры, настраивать стили, вставлять изображения, управлять потоком текста и повышать привлекательность.
 weight: 13
 url: /ru/python-net/data-visualization-and-formatting/document-shape-handling-formatting/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

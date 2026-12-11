@@ -3,6 +3,8 @@
 "title": "Aspose.Words Java&#58; Erste Schritte-Tutorials für Entwickler"
 "url": "/de/java/getting-started/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2026-12-03
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

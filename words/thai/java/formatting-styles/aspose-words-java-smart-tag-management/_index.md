@@ -4,6 +4,8 @@
 "title": "เรียนรู้การสร้างสมาร์ทแท็กใน Aspose.Words Java พร้อมคำแนะนำฉบับสมบูรณ์"
 "url": "/th/java/formatting-styles/aspose-words-java-smart-tag-management/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

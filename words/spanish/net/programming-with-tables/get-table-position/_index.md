@@ -5,6 +5,8 @@
 "title": "Obtener la posición de la mesa"
 "url": "/es/net/programming-with-tables/get-table-position/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

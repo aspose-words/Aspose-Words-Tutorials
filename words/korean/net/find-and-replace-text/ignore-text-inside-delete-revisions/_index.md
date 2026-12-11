@@ -5,6 +5,8 @@
 "title": "내부 텍스트 무시, 수정 사항 삭제"
 "url": "/ko/net/find-and-replace-text/ignore-text-inside-delete-revisions/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

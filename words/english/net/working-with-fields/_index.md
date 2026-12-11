@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: A comprehensive resource for Words Processing with fields in Word documents using Aspose.Words for .NET. Tutorials, examples and detailed explanations.
 weight: 140
 url: /net/working-with-fields/
+date: 2025-03-10
+lastmod: 2026-11-27
 ---
 
 

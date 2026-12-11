@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to add a text watermark with specific options to your Word documents using Aspose.Words for .NET. Customize font, size, color, and layout easily.
 weight: 10
 url: /net/programming-with-watermark/add-text-watermark-with-specific-options/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

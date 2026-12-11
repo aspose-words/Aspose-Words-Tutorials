@@ -4,6 +4,8 @@
 "title": "إتقان دمج الخلايا في الجداول باستخدام تقنيات Aspose.Words Java العمودية والأفقية"
 "url": "/ar/java/tables-lists/aspose-words-java-cell-merging-tables/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

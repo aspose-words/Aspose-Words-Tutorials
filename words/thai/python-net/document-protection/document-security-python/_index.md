@@ -5,6 +5,8 @@ second_title: API การจัดการเอกสาร Aspose.Words Pyt
 description: รักษาความปลอดภัยเอกสารสำคัญของคุณด้วย Aspose.Words สำหรับ Python! เข้ารหัส ปกป้อง และควบคุมการเข้าถึงไฟล์ Word ของคุณด้วยโปรแกรม
 weight: 10
 url: /th/python-net/document-protection/document-security-python/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

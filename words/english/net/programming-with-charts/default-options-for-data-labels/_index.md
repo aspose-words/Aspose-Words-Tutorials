@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to set default options for data labels in a chart using Aspose.Words for .NET. Follow our step-by-step guide to create and customize charts effortlessly.
 weight: 10
 url: /net/programming-with-charts/default-options-for-data-labels/
+date: 2025-03-10
+lastmod: 2026-11-21
 ---
 
 

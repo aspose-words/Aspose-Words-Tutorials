@@ -5,6 +5,8 @@ second_title: Aspose.Words Python Document Management API
 description: Explore Aspose.Words tutorials for Python and .NET, focusing on document structure and content manipulation. Learn how to navigate, extract, and modify document elements efficiently. Source code examples provided.
 weight: 10
 url: /python-net/document-structure-and-content-manipulation/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

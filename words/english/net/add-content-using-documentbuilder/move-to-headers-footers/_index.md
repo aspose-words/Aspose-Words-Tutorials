@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to move to headers and footers in a Word document using Aspose.Words for .NET with our step-by-step guide. Enhance your document creation skills.
 weight: 10
 url: /net/add-content-using-documentbuilder/move-to-headers-footers/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

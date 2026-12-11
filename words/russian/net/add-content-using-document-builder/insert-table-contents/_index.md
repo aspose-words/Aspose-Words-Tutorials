@@ -3,6 +3,8 @@
 "title": "Создание документа Word с оглавлением в .NET"
 "url": "/ru/net/add-content-using-document-builder/insert-table-contents/"
 "weight": 7700
+date: 2025-02-26
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@
 "title": "在 Word 文件中取得段落樣式分隔符"
 "url": "/zh-hant/net/document-formatting/get-paragraph-style-separator/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

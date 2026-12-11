@@ -4,6 +4,8 @@
 "title": "Aspose.Words의 페이지 색상, 노드 가져오기 및 배경을 사용하여 Python에서 문서 사용자 지정 마스터하기"
 "url": "/ko/python-net/integration-interoperability/master-document-customization-aspose-words-python/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

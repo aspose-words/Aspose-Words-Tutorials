@@ -4,6 +4,8 @@
 "title": "Оптимизация сохранения документа в Python&#58; XAML-поток Aspose.Words и обратные вызовы хода выполнения"
 "url": "/ru/python-net/performance-optimization/python-aspose-words-xaml-flow-progress-callbacks/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

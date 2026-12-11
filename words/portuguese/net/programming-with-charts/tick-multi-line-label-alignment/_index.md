@@ -5,6 +5,8 @@
 "title": "Marque a opção Alinhamento de rótulos de várias linhas em um gráfico"
 "url": "/pt/net/programming-with-charts/tick-multi-line-label-alignment/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

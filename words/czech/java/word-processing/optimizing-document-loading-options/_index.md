@@ -5,6 +5,8 @@
 "title": "Optimalizace načítání dokumentů pomocí možností HTML, RTF a TXT"
 "url": "/cs/java/word-processing/optimizing-document-loading-options/"
 "weight": 11
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

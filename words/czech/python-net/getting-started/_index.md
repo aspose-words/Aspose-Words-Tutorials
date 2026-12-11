@@ -3,6 +3,8 @@
 "title": "Začínáme s Aspose.Words pro Python-net&#58; Základní tutoriály"
 "url": "/cs/python-net/getting-started/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2026-10-20
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

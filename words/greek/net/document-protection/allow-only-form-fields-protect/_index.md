@@ -5,6 +5,8 @@
 "title": "Να επιτρέπονται μόνο πεδία φόρμας Προστασία σε έγγραφο του Word"
 "url": "/el/net/document-protection/allow-only-form-fields-protect/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

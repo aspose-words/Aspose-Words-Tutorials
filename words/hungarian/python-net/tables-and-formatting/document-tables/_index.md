@@ -5,6 +5,8 @@
 "title": "Táblázatok optimalizálása az adatok Word-dokumentumokban való megjelenítéséhez"
 "url": "/hu/python-net/tables-and-formatting/document-tables/"
 "weight": 11
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

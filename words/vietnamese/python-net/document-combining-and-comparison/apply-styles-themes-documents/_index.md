@@ -5,6 +5,8 @@
 "title": "Áp dụng Styles và Themes để chuyển đổi tài liệu"
 "url": "/vi/python-net/document-combining-and-comparison/apply-styles-themes-documents/"
 "weight": 14
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -3,6 +3,8 @@
 "title": "Добавить текстовый водяной знак в документ Word с помощью Aspose.Words для .NET"
 "url": "/ru/net/working-with-watermark/add-text-watermark/"
 "weight": 7700
+date: 2025-02-26
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to add and customize headers and footers in Word documents using Aspose.Words for .NET. This step-by-step guide ensures professional document formatting.
 weight: 10
 url: /net/working-with-headers-and-footers/create-header-footer/
+date: 2025-01-31
+lastmod: 2025-04-30
 ---
 
 

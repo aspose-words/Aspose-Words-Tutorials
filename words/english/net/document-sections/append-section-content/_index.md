@@ -5,6 +5,8 @@ limit:
 description: Learn how to append and prepend content between sections in Word documents using Aspose.Words for .NET. Step-by-step guide with clear code examples.
 keywords: [Aspose.Words for .NET, append content, prepend content, Word document sections, manipulate sections, .NET Word library]
 url: /net/document-sections/append-section-content/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

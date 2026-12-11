@@ -4,6 +4,8 @@
 "title": "Hur man begränsar rubriknivåer i XPS-filer med hjälp av Aspose.Words för Java – en omfattande guide"
 "url": "/sv/java/formatting-styles/limit-heading-levels-xps-aspose-words-java/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

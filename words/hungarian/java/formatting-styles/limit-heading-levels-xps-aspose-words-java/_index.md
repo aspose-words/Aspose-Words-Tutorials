@@ -4,6 +4,8 @@
 "title": "Hogyan korlátozhatjuk a címsorszinteket XPS fájlokban az Aspose.Words for Java használatával? Átfogó útmutató"
 "url": "/hu/java/formatting-styles/limit-heading-levels-xps-aspose-words-java/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

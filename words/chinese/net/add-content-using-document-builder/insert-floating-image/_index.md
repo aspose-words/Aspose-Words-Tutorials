@@ -3,6 +3,8 @@
 "title": "在.NET中创建带有浮动图像的Word文档"
 "url": "/zh/net/add-content-using-document-builder/insert-floating-image/"
 "weight": 7700
+date: 2025-02-25
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

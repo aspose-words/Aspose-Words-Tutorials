@@ -5,6 +5,8 @@
 "title": "Renderowanie dokumentów za pomocą Aspose.Words Java"
 "url": "/pl/java/rendering-documents/"
 "weight": 26
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

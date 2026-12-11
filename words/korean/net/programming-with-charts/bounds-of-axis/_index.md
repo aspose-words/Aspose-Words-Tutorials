@@ -5,6 +5,8 @@
 "title": "차트의 축 경계"
 "url": "/ko/net/programming-with-charts/bounds-of-axis/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

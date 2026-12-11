@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to append Word documents using Aspose.Words for .NET with this comprehensive step-by-step guide. Perfect for automating your document workflow.
 weight: 10
 url: /net/join-and-append-documents/append-document/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

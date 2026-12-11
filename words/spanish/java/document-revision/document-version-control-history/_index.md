@@ -5,6 +5,8 @@
 "title": "Control de versiones e historial de documentos"
 "url": "/es/java/document-revision/document-version-control-history/"
 "weight": 13
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

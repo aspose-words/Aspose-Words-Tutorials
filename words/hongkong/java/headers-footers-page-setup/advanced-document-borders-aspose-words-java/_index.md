@@ -4,6 +4,8 @@
 "title": "使用 Aspose.Words for Java 的高級文件邊框&#58;綜合指南"
 "url": "/zh-hant/java/headers-footers-page-setup/advanced-document-borders-aspose-words-java/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

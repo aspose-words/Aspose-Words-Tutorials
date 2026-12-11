@@ -5,6 +5,8 @@
 "title": "Perlindungan Hanya Baca Dalam Dokumen Word"
 "url": "/id/net/document-protection/read-only-protection/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

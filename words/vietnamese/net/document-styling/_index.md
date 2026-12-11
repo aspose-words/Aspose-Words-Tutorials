@@ -3,6 +3,8 @@
 "title": "Định dạng tài liệu với Aspose.Words cho .NET"
 "url": "/vi/net/document-styling/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

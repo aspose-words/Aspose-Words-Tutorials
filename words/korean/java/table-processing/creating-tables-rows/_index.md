@@ -5,6 +5,8 @@
 "title": "문서에서 표와 행 만들기"
 "url": "/ko/java/table-processing/creating-tables-rows/"
 "weight": 12
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

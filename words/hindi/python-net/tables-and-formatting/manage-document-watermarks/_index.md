@@ -5,6 +5,8 @@
 "title": "दस्तावेज़ सौंदर्य के लिए वॉटरमार्क बनाना और प्रारूपित करना"
 "url": "/hi/python-net/tables-and-formatting/manage-document-watermarks/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

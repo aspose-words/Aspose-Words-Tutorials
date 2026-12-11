@@ -3,6 +3,8 @@
 "title": "Aspose.Words for .NET Kullanarak Word Belgelerine Şekiller Ekleme"
 "url": "/tr/net/working-with-shapes/insert-shape/"
 "weight": 7700
+date: 2025-02-26
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

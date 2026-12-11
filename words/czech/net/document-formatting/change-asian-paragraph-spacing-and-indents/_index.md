@@ -5,6 +5,8 @@
 "title": "Změna mezer a odsazení odstavců v asijských jazycích v dokumentu Word"
 "url": "/cs/net/document-formatting/change-asian-paragraph-spacing-and-indents/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

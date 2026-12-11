@@ -5,6 +5,8 @@
 "title": "在 Word 中取得文件主題屬性"
 "url": "/zh-hant/net/programming-with-styles-and-themes/get-theme-properties/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

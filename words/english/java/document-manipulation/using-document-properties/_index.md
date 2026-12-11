@@ -5,6 +5,8 @@ second_title: Aspose.Words Java Document Processing API
 description: Optimize document management with Aspose.Words for Java. Learn to work with document properties, add custom metadata, and more in this comprehensive tutorial.
 weight: 32
 url: /java/document-manipulation/using-document-properties/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

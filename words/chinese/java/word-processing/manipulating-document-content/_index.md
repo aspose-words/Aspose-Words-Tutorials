@@ -5,6 +5,8 @@
 "title": "使用清理、字段和 XML 数据操作文档内容"
 "url": "/zh/java/word-processing/manipulating-document-content/"
 "weight": 14
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

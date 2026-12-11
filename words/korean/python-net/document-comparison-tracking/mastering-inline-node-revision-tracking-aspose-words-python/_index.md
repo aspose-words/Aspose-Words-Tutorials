@@ -4,6 +4,8 @@
 "title": "Aspose.Words를 사용하여 Python에서 인라인 노드 수정 추적 마스터하기"
 "url": "/ko/python-net/document-comparison-tracking/mastering-inline-node-revision-tracking-aspose-words-python/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

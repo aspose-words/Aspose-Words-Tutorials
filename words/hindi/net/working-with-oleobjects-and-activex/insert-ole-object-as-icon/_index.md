@@ -5,6 +5,8 @@
 "title": "वर्ड डॉक्यूमेंट में पुराने ऑब्जेक्ट को आइकन के रूप में डालें"
 "url": "/hi/net/working-with-oleobjects-and-activex/insert-ole-object-as-icon/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

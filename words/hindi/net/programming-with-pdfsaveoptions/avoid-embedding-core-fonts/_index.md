@@ -5,6 +5,8 @@
 "title": "कोर फ़ॉन्ट्स को एम्बेड न करके PDF फ़ाइल का आकार कम करें"
 "url": "/hi/net/programming-with-pdfsaveoptions/avoid-embedding-core-fonts/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

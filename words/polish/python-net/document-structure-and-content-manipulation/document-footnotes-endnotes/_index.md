@@ -5,6 +5,8 @@ second_title: Aspose.Words API zarządzania dokumentami Python
 description: Poznaj skuteczne sposoby korzystania z przypisów dolnych i końcowych w dokumentach Worda przy użyciu Aspose.Words for Python. Naucz się dodawać, dostosowywać i zarządzać tymi elementami programowo.
 weight: 14
 url: /pl/python-net/document-structure-and-content-manipulation/document-footnotes-endnotes/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@
 "title": "Menggunakan Elemen Dokumen"
 "url": "/id/java/using-document-elements/"
 "weight": 24
+date: 2025-03-10
+lastmod: 2026-12-03
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -4,6 +4,8 @@
 "title": "Podsumowanie i tłumaczenie AI w Pythonie&#58; Aspose.Words i przewodnik OpenAI"
 "url": "/pl/python-net/ai-content-transformation/ai-summarization-translation-aspose-openai-python/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

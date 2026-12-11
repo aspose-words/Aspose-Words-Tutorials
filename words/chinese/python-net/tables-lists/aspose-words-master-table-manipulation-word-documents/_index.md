@@ -4,6 +4,8 @@
 "title": "使用 Aspose.Words for Python 掌握 Word 文档中的表格操作"
 "url": "/zh/python-net/tables-lists/aspose-words-master-table-manipulation-word-documents/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

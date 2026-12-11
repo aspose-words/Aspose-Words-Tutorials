@@ -3,6 +3,8 @@
 "title": "Master-Dokumentenvergleich und -verfolgung mit Aspose.Words in Python-net"
 "url": "/de/python-net/document-comparison-tracking/"
 "weight": 13
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

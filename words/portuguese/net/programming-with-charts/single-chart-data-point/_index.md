@@ -5,6 +5,8 @@
 "title": "Personalize um único ponto de dados do gráfico em um gráfico"
 "url": "/pt/net/programming-with-charts/single-chart-data-point/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

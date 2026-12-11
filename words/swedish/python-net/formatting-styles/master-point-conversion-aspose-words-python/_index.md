@@ -4,6 +4,8 @@
 "title": "Omfattande guide till punktkonvertering i Aspose.Words för Python-tum, millimeter och pixlar"
 "url": "/sv/python-net/formatting-styles/master-point-conversion-aspose-words-python/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

@@ -5,6 +5,8 @@ second_title: Aspose.Words Python Document Management API
 description: Learn how to manage document sections and layouts with Aspose.Words for Python. Create, modify sections, customize layouts, and more. Get started now! 
 weight: 24
 url: /python-net/document-structure-and-content-manipulation/document-sections/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

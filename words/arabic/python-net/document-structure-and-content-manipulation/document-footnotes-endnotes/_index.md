@@ -5,6 +5,8 @@ second_title: Aspose.Words - واجهة برمجة تطبيقات إدارة ا�
 description: اكتشف كيفية استخدام الحواشي السفلية والختامية بفعالية في مستندات Word باستخدام Aspose.Words for Python. تعلم كيفية إضافة هذه العناصر وتخصيصها وإدارتها برمجيًا.
 weight: 14
 url: /ar/python-net/document-structure-and-content-manipulation/document-footnotes-endnotes/
+date: 2025-03-10
+lastmod: 2025-03-10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

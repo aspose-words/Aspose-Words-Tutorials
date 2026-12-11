@@ -4,6 +4,8 @@
 "title": "Сохранение пользовательских страниц и изображений в Java с помощью обратных вызовов Aspose.Words"
 "url": "/ru/java/images-shapes/aspose-words-java-callback-custom-savings/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

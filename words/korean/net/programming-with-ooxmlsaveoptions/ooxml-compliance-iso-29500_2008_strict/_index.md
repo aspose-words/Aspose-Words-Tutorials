@@ -5,6 +5,8 @@
 "title": "Ooxml 규정 준수 Iso 29500_2008_Strict"
 "url": "/ko/net/programming-with-ooxmlsaveoptions/ooxml-compliance-iso-29500_2008_strict/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

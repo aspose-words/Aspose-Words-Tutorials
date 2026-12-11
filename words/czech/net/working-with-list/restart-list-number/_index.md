@@ -5,6 +5,8 @@
 "title": "Číslo seznamu pro restart"
 "url": "/cs/net/working-with-list/restart-list-number/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

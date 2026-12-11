@@ -5,6 +5,8 @@
 "title": "दस्तावेज़ सहयोग और समीक्षा"
 "url": "/hi/java/document-revision/document-collaboration-review/"
 "weight": 14
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -4,6 +4,8 @@
 "title": "Hiperhivatkozás-manipuláció mestere az Aspose.Words Pythonhoz segítségével"
 "url": "/hu/python-net/content-management/aspose-words-python-manipulate-hyperlinks/"
 "weight": 1
+date: 2025-04-30
+lastmod: 2025-12-03
 ---
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}

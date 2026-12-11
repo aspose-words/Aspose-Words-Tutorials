@@ -5,6 +5,8 @@ limit:
 description: Learn how to apply an outline border to a table in Word using Aspose.Words for .NET. Center the table, add a green border, and fill cells with a light green background.
 keywords: [Aspose.Words for .NET, Word table formatting, outline border, apply table border, table shading, .NET Word library]
 url: /net/working-with-table-styles-and-formatting/apply-outline-border/
+date: 2025-01-31
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

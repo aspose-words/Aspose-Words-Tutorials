@@ -5,6 +5,8 @@
 "title": "将面积图插入Word文档"
 "url": "/zh/net/programming-with-charts/insert-area-chart/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -5,6 +5,8 @@
 "title": "Modificare l'impostazione di pagina di Word in tutte le sezioni"
 "url": "/it/net/working-with-section/modify-page-setup-in-all-sections/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

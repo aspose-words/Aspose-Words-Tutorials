@@ -5,6 +5,8 @@
 "title": "Odstranění zalomení stránek v dokumentu Word"
 "url": "/cs/net/remove-content/remove-page-breaks/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

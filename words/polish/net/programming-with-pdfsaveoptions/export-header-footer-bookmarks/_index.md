@@ -5,6 +5,8 @@
 "title": "Eksportuj nagłówek, stopkę i zakładki dokumentu Word do dokumentu PDF"
 "url": "/pl/net/programming-with-pdfsaveoptions/export-header-footer-bookmarks/"
 "weight": 10
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

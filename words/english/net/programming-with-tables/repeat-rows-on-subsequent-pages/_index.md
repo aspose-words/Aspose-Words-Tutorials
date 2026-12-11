@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Learn how to create Word documents with repeating table header rows using Aspose.Words for .NET. Follow this guide to ensure professional and polished documents.
 weight: 10
 url: /net/programming-with-tables/repeat-rows-on-subsequent-pages/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

@@ -5,6 +5,8 @@ second_title: Aspose.Words Document Processing API
 description: Effortlessly move to a specific paragraph in Word documents using Aspose.Words for .NET with this comprehensive guide. Perfect for developers looking to streamline their document workflows.
 weight: 10
 url: /net/add-content-using-documentbuilder/move-to-paragraph/
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 

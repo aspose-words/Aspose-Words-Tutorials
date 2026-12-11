@@ -3,6 +3,8 @@
 "title": "Inserire un grafico a colonne in Word utilizzando Aspose.Words per .NET"
 "url": "/it/net/working-with-charts/insert-column-chart/"
 "weight": 7700
+date: 2025-02-26
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

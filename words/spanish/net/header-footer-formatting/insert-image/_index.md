@@ -3,6 +3,8 @@
 "title": "Insertar una imagen en el encabezado de un documento de Word | Aspose.Words para .NET"
 "url": "/es/net/header-footer-formatting/insert-image/"
 "weight": 7700
+date: 2025-03-10
+lastmod: 2025-04-30
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}
