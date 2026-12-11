@@ -213,9 +213,9 @@ We hebben het volledige proces doorlopen van **DOCX naar PDF** converteren terwi
 
 Nu kun je dit fragment integreren in grotere workflows—batch‑verwerking, web‑API’s of Azure Functions—wetende dat de PDF’s die je produceert zowel visueel getrouw als toegankelijk zijn voor alle gebruikers. Als je nieuwsgierig bent naar de volgende stappen, overweeg dan:
 
-- Het toevoegen van digitale handtekeningen met `PdfSignatureOptions`.  
+- Het toevoegen van digitale handtekeningen met `PdfSaveOptions.DigitalSignatureDetails`.  
 - Meerdere DOCX‑bestanden samenvoegen tot één PDF/UA‑document.  
-- Het automatiseren van de validatiestap met `verap
+- Het automatiseren van de validatiestap met `veraPDF` in je CI‑pipeline.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

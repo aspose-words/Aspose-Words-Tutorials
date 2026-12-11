@@ -213,9 +213,9 @@ Hemos recorrido todo el proceso de cómo **convertir DOCX a PDF** mientras **gen
 
 Ahora puedes integrar este fragmento en flujos de trabajo más grandes—procesamiento por lotes, APIs web o Azure Functions—sabiendo que los PDFs que produces son tanto visualmente fieles como accesibles para todos los usuarios. Si tienes curiosidad por los siguientes pasos, considera:
 
-- Añadir firmas digitales con `PdfSignatureOptions`.  
+- Añadir firmas digitales con `PdfSaveOptions.DigitalSignatureDetails`.  
 - Fusionar varios archivos DOCX en un único documento PDF/UA.  
-- Automatizar el paso de validación usando `verap
+- Automatizar el paso de validación usando `veraPDF` en tu pipeline de CI.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

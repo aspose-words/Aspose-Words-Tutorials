@@ -213,9 +213,9 @@ Chúng ta đã đi qua toàn bộ quy trình **convert DOCX to PDF** đồng th�
 
 Bây giờ bạn có thể tích hợp đoạn mã này vào các quy trình lớn hơn—xử lý hàng loạt, API web, hoặc Azure Functions—biết rằng các PDF bạn tạo ra vừa trung thực về mặt hình ảnh vừa có khả năng truy cập cho mọi người dùng. Nếu bạn muốn khám phá các bước tiếp theo, hãy cân nhắc:
 
-- Thêm chữ ký số với `PdfSignatureOptions`.  
+- Thêm chữ ký số với `PdfSaveOptions.DigitalSignatureDetails`.  
 - Gộp nhiều tệp DOCX thành một tài liệu PDF/UA duy nhất.  
-- Tự động hoá bước xác thực bằng `verap
+- Tự động hoá bước xác thực bằng `veraPDF` trong pipeline CI của bạn.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

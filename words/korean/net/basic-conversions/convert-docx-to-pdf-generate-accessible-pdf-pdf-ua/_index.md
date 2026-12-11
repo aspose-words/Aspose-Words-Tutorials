@@ -212,9 +212,9 @@ namespace DocxToPdfDemo
 
 이 스니펫을 배치 처리, 웹 API, Azure Functions 등 더 큰 워크플로에 통합하면, 시각적으로도 정확하고 모든 사용자에게 접근 가능한 PDF를 손쉽게 제공할 수 있습니다. 다음 단계에 관심이 있다면 고려해 보세요:
 
-- `PdfSignatureOptions`를 사용해 디지털 서명 추가  
+- `PdfSaveOptions.DigitalSignatureDetails`를 사용해 디지털 서명 추가  
 - 여러 DOCX 파일을 하나의 PDF/UA 문서로 병합  
-- `verap` 등을 이용해 검증 단계를 자동화  
+- CI 파이프라인에서 `veraPDF`를 사용해 검증 단계를 자동화
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

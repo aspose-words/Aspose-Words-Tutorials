@@ -212,9 +212,9 @@ namespace DocxToPdfDemo
 
 現在，你可以將此程式碼片段整合到更大的工作流程中——批次處理、Web API 或 Azure Functions——確保產生的 PDF 不僅外觀忠實，亦對所有使用者可存取。若你對下一步感到好奇，可考慮：
 
-- 使用 `PdfSignatureOptions` 加入數位簽章。  
+- 使用 `PdfSaveOptions.DigitalSignatureDetails` 加入數位簽章。  
 - 將多個 DOCX 檔合併為單一 PDF/UA 文件。  
-- 使用 `verap` 自動化驗證步驟。
+- 在 CI 流程中使用 `veraPDF` 自動化驗證步驟。
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

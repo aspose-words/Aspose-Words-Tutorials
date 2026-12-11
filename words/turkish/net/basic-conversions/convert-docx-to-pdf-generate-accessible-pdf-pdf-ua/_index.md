@@ -201,9 +201,9 @@ PDF/UA standartlarını karşılayan **generate accessible pdf** dosyaları olu�
 
 Artık bu kod parçacığını daha büyük iş akışlarına—batch işleme, web API'leri veya Azure Functions—entegre edebilirsiniz; ürettiğiniz PDF'lerin hem görsel olarak doğru hem de tüm kullanıcılar için erişilebilir olduğunu bilerek. Bir sonraki adımlarla ilgili merak ediyorsanız, şu seçenekleri değerlendirin:
 
-- `PdfSignatureOptions` ile dijital imzalar eklemek.  
+- `PdfSaveOptions.DigitalSignatureDetails` ile dijital imzalar eklemek.  
 - Birden fazla DOCX dosyasını tek bir PDF/UA belgesinde birleştirmek.  
-- `verap` kullanarak doğrulama adımını otomatikleştirmek
+- CI hattınızda `veraPDF` kullanarak doğrulama adımını otomatikleştirmek.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

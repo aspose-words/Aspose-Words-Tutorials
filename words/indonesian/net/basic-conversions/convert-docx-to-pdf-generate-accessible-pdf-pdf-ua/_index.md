@@ -198,9 +198,9 @@ Kami telah membahas seluruh proses cara **convert DOCX to PDF** sambil **generat
 
 Sekarang Anda dapat mengintegrasikan potongan kode ini ke dalam alur kerja yang lebih besar—pemrosesan batch, API web, atau Azure Functions—dengan keyakinan bahwa PDF yang Anda hasilkan tetap setia secara visual dan dapat diakses oleh semua pengguna. Jika Anda penasaran dengan langkah selanjutnya, pertimbangkan:
 
-- Menambahkan tanda tangan digital dengan `PdfSignatureOptions`.  
+- Menambahkan tanda tangan digital dengan `PdfSaveOptions.DigitalSignatureDetails`.  
 - Menggabungkan beberapa file DOCX menjadi satu dokumen PDF/UA.  
-- Mengotomatiskan langkah validasi menggunakan `verap
+- Mengotomatiskan langkah validasi menggunakan `veraPDF` di pipeline CI Anda.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

@@ -211,9 +211,9 @@ namespace DocxToPdfDemo
 
 このスニペットをバッチ処理、Web API、Azure Functions などの大規模ワークフローに組み込めば、生成される PDF は見た目通りであるだけでなく、すべてのユーザーにとって利用しやすいものになります。次のステップとしては、以下を検討してみてください。
 
-- `PdfSignatureOptions` を使ったデジタル署名の追加。  
+- `PdfSaveOptions.DigitalSignatureDetails` を使ったデジタル署名の追加。  
 - 複数の DOCX を 1 つの PDF/UA ドキュメントに結合。  
-- `verap
+- CI パイプラインで `veraPDF` を使って検証ステップを自動化。
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

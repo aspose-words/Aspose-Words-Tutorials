@@ -196,9 +196,9 @@ namespace DocxToPdfDemo
 
 الآن يمكنك دمج هذا المقتطف في سير عمل أكبر — معالجة دفعات، واجهات برمجة تطبيقات ويب، أو Azure Functions — مع العلم أن ملفات PDF التي تنتجها دقيقة بصريًا وقابلة للوصول لجميع المستخدمين. إذا كنت تتساءل عن الخطوات التالية، فكر في:
 
-- إضافة توقيعات رقمية باستخدام `PdfSignatureOptions`.  
+- إضافة توقيعات رقمية باستخدام `PdfSaveOptions.DigitalSignatureDetails`.  
 - دمج ملفات DOCX متعددة في مستند PDF/UA واحد.  
-- أتمتة خطوة التحقق باستخدام `verap
+- أتمتة خطوة التحقق باستخدام `veraPDF` ضمن مسار CI الخاص بك.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
