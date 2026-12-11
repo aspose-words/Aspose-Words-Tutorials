@@ -1,23 +1,63 @@
 ---
 category: general
-date: 2026-03-19
-description: DOCXファイルからアクセシブルなPDFを迅速に作成します。WordをPDFに変換する方法、DOCXをPDFとして保存する方法、そしてJavaでPDF/UA準拠を確保する方法を学びましょう。
+date: 2026-12-11
+description: Aspose.Words for Java を使用して Word ドキュメントからアクセシブルな PDF を作成する方法を学びます。Word
+  を PDF に変換し、docx を PDF として保存し、フォントを埋め込み、PDF/UA に準拠させることができます。
 draft: false
 keywords:
-- create accessible pdf
+- make accessible pdf
 - convert word to pdf
 - save docx as pdf
-- export docx to pdf
-- how to export pdf
-language: ja
-og_description: DOCXファイルからアクセシブルなPDFをすばやく作成します。このチュートリアルでは、WordをPDFに変換し、DOCXをPDFとして保存し、PDF/UA基準に準拠する方法を示します。
-og_title: WordからアクセシブルPDFを作成する完全ガイド
+- embed fonts pdf
+- pdf ua compliance
+lastmod: 2026-12-11
+og_description: Aspose.Words for Java を使用して Word からアクセシブルな PDF を作成する方法を学びます。変換、フォント埋め込みを行い、数分で
+  PDF/UA に準拠させることができます。
+og_image_alt: Diagram showing DOCX to accessible PDF conversion with Aspose.Words
+og_title: Aspose.Words を使用して Word からアクセシブルな PDF を作成する方法
+schemas:
+- author: Aspose
+  dateModified: '2026-12-11'
+  description: Learn how to make accessible PDF from Word documents using Aspose.Words
+    for Java. Convert word to PDF, save docx as PDF, embed fonts, and achieve PDF/UA
+    compliance.
+  headline: How to make accessible PDF from Word using Aspose.Words
+  type: TechArticle
+- description: Learn how to make accessible PDF from Word documents using Aspose.Words
+    for Java. Convert word to PDF, save docx as PDF, embed fonts, and achieve PDF/UA
+    compliance.
+  name: How to make accessible PDF from Word using Aspose.Words
+  steps:
+  - name: Open the PDF in **Adobe Acrobat Pro DC**.
+    text: Open the PDF in **Adobe Acrobat Pro DC**.
+  - name: Choose **Tools → Accessibility → Full Check**.
+    text: Choose **Tools → Accessibility → Full Check**.
+  - name: Select **PDF/UA – 1 (or 2) compliance** and run the scan.
+    text: Select **PDF/UA – 1 (or 2) compliance** and run the scan.
+  type: HowTo
+- questions:
+  - answer: Yes—wrap the loading and saving logic in a loop that iterates over a directory
+      of DOCX files.
+    question: Can I batch‑process multiple DOCX files?
+  - answer: Starting with Aspose.Words 24.11, PDF/UA‑2 compliance is fully supported
+      via `PdfCompliance.PDF_UA_2`.
+    question: Does the API support PDF/UA‑2 out of the box?
+  - answer: Set `pdfOptions.setEmbedFullFonts(true)`; the library will embed the fonts
+      automatically, ensuring visual fidelity on any device.
+    question: What if my source document uses custom fonts?
+  - answer: Yes—a valid Aspose.Words license removes the evaluation watermark and
+      unlocks full functionality.
+    question: Is a license required for commercial use?
+  - answer: Enable image compression (`setImageCompression`) and consider downsampling
+      high‑resolution images with `setJpegQuality`.
+    question: How can I reduce the file size of the generated PDF?
+  type: FAQPage
 tags:
 - PDF
 - Accessibility
 - Aspose.Words
 - Java
-title: WordからアクセシブルPDFを作成する – 完全ガイド
+title: Aspose.Words を使用して Word からアクセシブルな PDF を作成する方法
 url: /ja/java/document-conversion-and-export/create-accessible-pdf-from-word-full-guide/
 ---
 
@@ -25,23 +65,34 @@ url: /ja/java/document-conversion-and-export/create-accessible-pdf-from-word-ful
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Word からアクセシブルな PDF を作成 – 完全ガイド
+# WordからAspose.Wordsを使用してアクセシブルなPDFを作成する方法
 
-Ever needed to **create accessible PDF** from a Word document but weren’t sure where to start? You’re not alone. In many projects—government forms, e‑learning modules, or corporate reports—accessibility isn’t optional, it’s a requirement.  
-
-このチュートリアルでは、Aspose.Words for Java を使用して **create accessible PDF** の具体的なエンドツーエンドソリューションを解説します。最後までで、*convert word to pdf*、*save docx as pdf* の方法と、出力が PDF/UA（PDF/Universal Accessibility）標準を満たしているかを検証する方法が分かります。  
-
-また、いくつかの “what if” シナリオも紹介するので、ソース DOCX に複雑なテーブル、埋め込みフォント、カスタムメタデータが含まれていても驚かないようにできます。  
+Word文書からアクセシブルなPDFを作成することは、政府のフォーム、eラーニングコンテンツ、企業レポートなどで一般的な要件です。このガイドでは、Aspose.Words for Java を使用して **アクセシブルなPDFの作成方法** を学び、**WordをPDFに変換**、**DocxをPDFとして保存**、必要なフォントの埋め込み、そして完全な PDF/UA 準拠を実現する方法をカバーします。
 
 ---
 
-## 前提条件
+## クイック回答
+- **DOCX をロードするためのメインクラスは何ですか？** `Document` は Word ファイルをメモリにロードします。  
+- **PDF/UA 準拠を有効にするオプションはどれですか？** `PdfSaveOptions.setCompliance(PdfCompliance.PDF_UA_1)`（または `PDF_UA_2`）を設定します。  
+- **本番環境でライセンスが必要ですか？** はい、商用ライセンスを使用すると評価用の透かしが削除されます。  
+- **ヘッドレスサーバーで実行できますか？** もちろんです。UI コンポーネントは不要です。  
+- **必要な Java バージョンは何ですか？** Java 17 以上の JDK です。
 
-- **Java 17**（または最近の JDK）をインストールしてください。  
-- **Aspose.Words for Java** ライブラリ（無料トライアルはテストに使用できます；ライセンスを取得すると評価用の透かしが削除されます）。  
-- アクセシブルな PDF に変換したい DOCX ファイル（ここでは `input.docx` と呼びます）。  
+---
 
-Maven で Aspose.Words の依存関係を追加する必要がある場合は、`pom.xml` に以下を貼り付けてください：
+## WordからアクセシブルなPDFを作成する方法
+
+このプロセスは、DOCX を `Document` オブジェクトにロードし、次に `PdfSaveOptions` を設定して PDF/UA 準拠を強制し、必要なすべてのフォントを埋め込み、論理的な読み順を保持することから始まります。最後に、設定したオプションを使用してドキュメントを PDF として保存し、スクリーンリーダーがエラーなくナビゲートできるファイルを生成します。
+
+---
+
+## Document クラスとは？
+
+`Document` クラスは Aspose.Words for Java のコアエントリーポイントです。DOCX、DOC、ODT などの Word ファイルをメモリにロードし、段落、ラン、テーブル、画像、スタイル、メタデータを表す階層オブジェクトモデルを提供します。このモデルにより、開発者はコンテンツをプログラムで読み取り、変更、またはエクスポートできます。
+
+## 手順 1: ソースドキュメントをロードする  
+
+最初に行うことは、Word ファイルを `Document` オブジェクトにロードすることです。これは、ファイルをメモリ上で開き、API がすべての段落、画像、スタイルを検査できるようにすることを意味します。
 
 ```xml
 <dependency>
@@ -51,13 +102,17 @@ Maven で Aspose.Words の依存関係を追加する必要がある場合は、
 </dependency>
 ```
 
-> **Pro tip:** ライブラリは常に最新に保ちましょう。新しいバージョンは PDF UA‑2 のサポートを追加し、アクセシビリティルールを強化します。
+このステップが重要な理由は何ですか？ドキュメントが正しくロードされていないと、後続のアクセシビリティ設定が適用されず、PDF/UA 検証に失敗する普通の PDF になってしまいます。
 
 ---
 
-## ステップ 1: ソースドキュメントの読み込み  
+## PdfSaveOptions とは？
 
-最初に行うのは、Word ファイルを `Document` オブジェクトに読み込むことです。これは、ファイルをメモリ上で開き、API がすべての段落、画像、スタイルを検査できるようにすることと同じです。
+`PdfSaveOptions` は Aspose.Words がドキュメントを PDF としてレンダリングする方法を制御する構成クラスです。`setCompliance` は PDF/UA 準拠レベル（例: `PdfCompliance.PDF_UA_1` または `PDF_UA_2`）を指定します。`setEmbedFullFonts` は使用されたすべてのフォントを出力ファイルに埋め込むよう強制します。`setExportDocumentStructure` は論理的な読み順が保持されることを保証します。これらのプロパティを設定することで、開発者は生成された PDF がアクセシビリティ標準を満たし、元のドキュメント構造を保持していることを保証できます。
+
+## 手順 2: アクセシビリティ用に PDF 保存オプションを構成する  
+
+Aspose.Words は `PdfSaveOptions` クラスを提供し、PDF/UA 準拠の切り替え、フォントの埋め込み、PDF バージョンの設定などが可能です。PDF/UA を有効にすると、スクリーンリーダーに対してファイルがユニバーサルアクセシビリティ仕様に従っていることを示します。
 
 ```java
 import com.aspose.words.*;
@@ -68,13 +123,18 @@ public class AccessiblePdfDemo {
         Document doc = new Document("YOUR_DIRECTORY/input.docx");
 ```
 
-なぜこのステップが重要なのか？ ドキュメントが正しく読み込まれないと、後のアクセシビリティ設定がすべて適用されず、PDF/UA 検証に失敗する普通の PDF が生成されてしまいます。
+**ここで何が起きているのか？**  
+- `setCompliance` は必要なタグツリーと語属性を含めるようライターに強制します。  
+- `setEmbedFullFonts` は元のフォントがないマシンでもすべての文字が正しく表示されることを保証します。  
+- `setExportDocumentStructure` は論理的な読み順を追加し、アクセシブルな方法で *docx を pdf にエクスポートする方法* の重要な要件となります。
+
+新しい PDF UA‑2 標準を対象とする場合は、`PdfCompliance.PDF_UA_1` を `PdfCompliance.PDF_UA_2` に置き換えるだけで、残りのコードは同じままです。
 
 ---
 
-## ステップ 2: アクセシビリティ用の PDF 保存オプションを設定  
+## 手順 3: ドキュメントをアクセシブルな PDF として保存する  
 
-Aspose.Words では `PdfSaveOptions` クラスを使用して、PDF/UA 準拠の切り替え、フォントの埋め込み、PDF バージョンの設定ができます。PDF/UA を有効にすると、スクリーンリーダーに対してファイルがユニバーサルアクセシビリティ仕様に従っていることを示します。
+ここで実際に PDF をディスクに書き込みます。`save` メソッドは出力パスと先ほど設定したオプションを受け取ります。
 
 ```java
         // Create PDF save options and enable PDF/UA compliance
@@ -87,18 +147,35 @@ Aspose.Words では `PdfSaveOptions` クラスを使用して、PDF/UA 準拠の
         pdfOptions.setExportDocumentStructure(true);
 ```
 
-**ここで何が起きているのか？**  
-- `setCompliance` は、必要なタグツリーと language 属性を含めるようライターに強制します。  
-- `setEmbedFullFonts` は、元のフォントが無いマシンでもすべての文字が正しく表示されることを保証します。  
-- `setExportDocumentStructure` は論理的な読み順を追加し、*how to export pdf* をアクセシブルにするための重要な要件です。  
-
-新しい PDF UA‑2 標準を対象とする場合は、`PdfCompliance.PDF_UA_1` を `PdfCompliance.PDF_UA_2` に置き換えるだけで、残りのコードは同じです。
+プログラムが終了すると、同じフォルダーに `ua_compliant.pdf` が作成されます。Adobe Acrobat で開き、**「Accessibility Check」**（*Tools → Action Wizard* の下）を実行します。すべてが緑色であれば、元のレイアウトを保持しながら **アクセシブルな PDF を作成** できたことになります。
 
 ---
 
-## ステップ 3: ドキュメントをアクセシブルな PDF として保存  
+## 手順 4: PDF/UA 準拠を検証する（任意だが推奨）
 
-ここで実際に PDF をディスクに書き出します。`save` メソッドは出力パスと先ほど設定したオプションを受け取ります。
+API が大部分の処理を行うとはいえ、特にコンプライアンス監査のために手動での簡単なチェックを行う価値があります。
+
+1. **Adobe Acrobat Pro DC** で PDF を開く。  
+2. **Tools → Accessibility → Full Check** を選択。  
+3. **PDF/UA – 1（または 2）準拠** を選択し、スキャンを実行。
+
+レポートにエラーが表示されなければ、米国の Section 508 や EU の EN 301 549 などの法的基準を満たす *アクセシブルな PDF を作成した* と自信を持って主張できます。
+
+---
+
+## 一般的なバリエーションとエッジケース  
+
+| 状況 | 調整方法 |
+|-----------|----------------|
+| **複雑なテーブルを含むドキュメント** | 論理的な読み順を保持するために `pdfOptions.setPreserveTableStructure(true);` を使用してください。 |
+| **PDF/UA‑2 が必要** | `PdfCompliance.PDF_UA_1` を `PDF_UA_2` に切り替え、互換性のために `pdfOptions.setPdfVersion(PdfVersion.PDF_1_7);` も設定してください。 |
+| **大きな画像でメモリ問題が発生** | `pdfOptions.setImageCompression(PdfImageCompression.JPEG);` を使用し、適切な品質レベルを設定してください。 |
+| **カスタム PDF タイトルを追加** | `pdfOptions.setCustomDocumentProperties(Map.of("Title", "My Accessible Report"));` |
+| **ヘッドレスサーバーで実行** | UI は不要です。コードは CLI 環境で完全に動作します。 |
+
+---
+
+## 完全な動作例（コピー＆ペースト用）
 
 ```java
         // Save the document as an accessible PDF file
@@ -108,35 +185,57 @@ Aspose.Words では `PdfSaveOptions` クラスを使用して、PDF/UA 準拠の
 }
 ```
 
-プログラムが終了すると、同じフォルダーに `ua_compliant.pdf` が生成されます。Adobe Acrobat で開き、**“Accessibility Check”**（*Tools → Action Wizard* の下）を実行してください。すべてが緑であれば、アクセシビリティを保ったまま *convert word to pdf* に成功したことになります。
+**期待結果:** Adobe Acrobat のアクセシビリティチェッカーで警告なしに開き、NVDA や JAWS などのスクリーンリーダーで読み取れる PDF ファイル（`ua_compliant.pdf`）。
 
 ---
 
-## ステップ 4: PDF/UA 準拠性の検証（任意だが推奨）
+## ビジュアルサマリー  
 
-API が大部分を自動で行ってくれるとはいえ、手動での簡単なチェックは特にコンプライアンス監査の際に価値があります。
+![Aspose.Words を使用して DOCX からアクセシブルな PDF へのフローを示す図](/images/create-accessible-pdf-flow.png "アクセシブルな PDF 作成例")
 
-1. **Adobe Acrobat Pro DC** で PDF を開きます。  
-2. **Tools → Accessibility → Full Check** を選択します。  
-3. **PDF/UA – 1（または 2） compliance** を選び、スキャンを実行します。
+[Aspose.Words を使用して DOCX からアクセシブルな PDF へのフローを示す図](/images/create-accessible-pdf-flow.png "アクセシブルな PDF 作成例")
 
-レポートにエラーが表示されなければ、法的基準（米国の Section 508 や EU の EN 301 549 など）を満たす *created accessible PDF* を作成したと自信を持って主張できます。
+*Alt テキスト:* *Aspose.Words を使用して Word 文書からアクセシブルな PDF を作成する方法を示すフローダイアグラム。*
 
 ---
 
-## 一般的なバリエーションとエッジケース  
+## よくある質問
 
-| Situation | How to Adjust |
-|-----------|----------------|
-| **ドキュメントに複雑なテーブルが含まれる** | `pdfOptions.setPreserveTableStructure(true);` を使用して論理的な読み順を保持してください。 |
-| **PDF/UA‑2 が必要** | `PdfCompliance.PDF_UA_1` を `PDF_UA_2` に切り替え、互換性のために `pdfOptions.setPdfVersion(PdfVersion.PDF_1_7);` も設定してください。 |
-| **大きな画像がメモリ問題を引き起こす** | `pdfOptions.setImageCompression(PdfImageCompression.JPEG);` を使用し、適切な品質レベルを設定してください。 |
-| **カスタム PDF タイトルを追加したい** | `pdfOptions.setCustomDocumentProperties(Map.of("Title", "My Accessible Report"));` |
-| **ヘッドレスサーバーで実行する** | UI は不要で、コードは CLI 環境で完全に動作します。 |
+**Q: 複数の DOCX ファイルをバッチ処理できますか？**  
+A: はい。ロードと保存のロジックをループでラップし、DOCX ファイルが格納されたディレクトリを反復処理します。
+
+**Q: API は PDF/UA‑2 を標準でサポートしていますか？**  
+A: Aspose.Words 24.11 以降、`PdfCompliance.PDF_UA_2` を使用して PDF/UA‑2 準拠が完全にサポートされます。
+
+**Q: ソースドキュメントがカスタムフォントを使用している場合はどうすればよいですか？**  
+A: `pdfOptions.setEmbedFullFonts(true)` を設定してください。ライブラリが自動的にフォントを埋め込み、あらゆるデバイスで視覚的な忠実度を確保します。
+
+**Q: 商用利用にはライセンスが必要ですか？**  
+A: はい。有効な Aspose.Words ライセンスは評価用透かしを除去し、すべての機能を利用可能にします。
+
+**Q: 生成された PDF のファイルサイズを削減するにはどうすればよいですか？**  
+A: 画像圧縮（`setImageCompression`）を有効にし、`setJpegQuality` で高解像度画像のダウンサンプリングを検討してください。
 
 ---
 
-## 完全動作例（コピー＆ペースト可能）
+## 結論  
+
+これで、任意の Word ファイルから **アクセシブルな PDF を作成** するための堅牢で再現可能な手法が手に入りました。*Word を PDF に変換* の基本から PDF/UA 準拠の微調整まで網羅しています。ドキュメントをロードし、`PdfSaveOptions` を構成し、適切なフラグで保存することで、生成された PDF が支援技術でナビゲートでき、正式なアクセシビリティ監査に合格することが保証されます。
+
+次は何をすべきでしょうか？DOCX ファイルのバッチ変換を試したり、カスタムメタデータを追加したり、同じ `PdfSaveOptions` クラスを使用して暗号化で PDF を保護したりしてください。難解な Word コンテンツに直面した場合は、「一般的なバリエーションとエッジケース」表を参照して迅速に対処してください。
+
+コーディングを楽しんで、真にインクルーシブな PDF 作成をお楽しみください！
+
+---
+
+**最終更新日:** 2026-12-11  
+**テスト環境:** Aspose.Words for Java 24.11  
+**作者:** Aspose  
+
+
+
+
+
 
 ```java
 import com.aspose.words.*;
@@ -160,27 +259,16 @@ public class AccessiblePdfDemo {
 }
 ```
 
-**期待される結果:** Adobe Acrobat のアクセシビリティチェッカーで警告なしで開く PDF ファイル（`ua_compliant.pdf`）で、NVDA や JAWS などのスクリーンリーダーで読み上げ可能です。
+## 関連チュートリアル
 
----
+- [Aspose.Words for Java のドキュメント変換 API を使用して Word を PDF に変換する](/words/java/document-converting/)
+- [Aspose Words 完全 Java ガイドで Docx を PDF として保存する](/words/java/document-converting/save-docx-as-pdf-with-aspose-words-complete-java-guide/)
+- [Aspose.Words for Java API を使用して Word ドキュメントを PDF、XPS、HTML にレンダリングする](/words/java/document-rendering/)
 
-## ビジュアルサマリー  
-
-![Aspose.Words を使用して DOCX からアクセシブルな PDF へのフローを示す図](/images/create-accessible-pdf-flow.png "アクセシブルな PDF 作成例")
-
-*代替テキスト:* *Aspose.Words を使用して Word ドキュメントからアクセシブルな PDF を作成する方法を示すフローダイアグラムです。*
-
----
-
-## 結論  
-
-これで、任意の Word ファイルから **create accessible PDF** を作成するための堅牢で再利用可能な手法が手に入りました。*convert word to pdf* の基本から PDF/UA 準拠の微調整まで網羅しています。ドキュメントを読み込み、`PdfSaveOptions` を設定し、適切なフラグで保存することで、生成された PDF が支援技術でナビゲート可能で、正式なアクセシビリティ監査に合格することが保証されます。
-
-次は何をすべきでしょうか？ DOCX ファイルをバッチでループ処理してエクスポートしたり、カスタムメタデータを試したり、より大規模なドキュメント生成パイプラインに組み込んでみてください。また、*how to export pdf* にセキュリティを追加したい場合は、同じ `PdfSaveOptions` クラスで暗号化やデジタル署名を付加できます。
-
-問題が発生した場合や、Word の難しいコンテンツ処理に関する独自のヒントがあれば遠慮なくコメントしてください。コーディングを楽しみ、真にインクルーシブな PDF 作成をお楽しみください！
 
 {{< /blocks/products/pf/tutorial-page-section >}}
+
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
+
 {{< blocks/products/products-backtop-button >}}
