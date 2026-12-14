@@ -45,7 +45,7 @@ tags:
 - C#
 - ActiveX
 - Word automation
-title: Insert a command button into a document using C#
+title: Insert an ActiveX command button into a Word document using Aspose.Words for .NET (C#)
 url: /net/working-with-oleobjects-and-activex/how-to-insert-activex-button-in-a-word-document-c/
 ---
 
@@ -136,7 +136,7 @@ commandButton.Caption = "Click Me!";
 commandButton.Name = "myCmdBtn";
 ```
 
-You can also adjust other visual properties such as `ForeColor`, `BackColor`, or `Font`. Those properties are part of the `Forms2OleControl` class and behave like standard WinForms controls.
+You can also adjust other visual properties such such as `ForeColor`, `BackColor`, or `Font`. Those properties are part of the `Forms2OleControl` class and behave like standard WinForms controls.
 
 ## Step 5: Save the document containing the button
 

@@ -1,5 +1,5 @@
 ---
-title: Generate, Create, and Customize Word Charts with Aspose.Words for .NET API
+title: Generate, Create, and Customize Word Charts Using Aspose.Words for .NET Chart API
 linktitle: Using Charts
 second_title: Aspose.Words Document Processing API
 description: Learn how to create, customize, and manipulate chart graphics in Word documents using the Aspose.Words for .NET API. Step-by-step tutorials and C# code samples show you how to add, format, and update charts.
@@ -99,7 +99,6 @@ doc.Save("Output.docx");
 | [How to add data labels to a Word chart in C# – step‑by‑step guide]({{< relref "./how-to-add-data-labels-to-a-word-chart-in-c-step-by-step-gui/" >}}) | Learn how to add data labels to Word charts using Aspose.Words for .NET with this step-by-step C# guide. |
 | [Customize A Single Chart Data Point In A Chart]({{< relref "./single-chart-data-point/" >}}) | Learn how to customize single chart data points using Aspose.Words for .NET in a detailed step-by-step guide. Enhance your charts with unique markers and sizes. |
 | [Customize Single Chart Series In A Chart]({{< relref "./single-chart-series/" >}}) | Learn how to customize single chart series in a Word document using Aspose.Words for .NET. Follow our step-by-step guide for a seamless experience. |
-
 | [Explode Pie Chart Slice in C# with Aspose.Words – Full Guide]({{< relref "./explode-pie-chart-slice-in-c-with-aspose-words-full-guide/" >}}) | Learn how to explode a pie chart slice in Word using Aspose.Words for .NET with this step-by-step guide. |
 | [How to format series in a Word line chart with C#]({{< relref "./how-to-format-series-in-a-word-line-chart-with-c/" >}}) | Learn how to format series in a line chart in Word using Aspose.Words for .NET with C# in this step-by-step guide. |
 | [How to create pie chart in a Word document with Aspose.Words]({{< relref "./how-to-create-pie-chart-in-a-word-document-with-aspose-words/" >}}) | Learn how to create a pie chart in a Word document using Aspose.Words for .NET. Follow our step-by-step guide to add visual data. |

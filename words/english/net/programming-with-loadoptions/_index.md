@@ -1,6 +1,6 @@
 ---
-title: Load Word Documents with Custom Settings in .NET
-linktitle: Load Word Documents with Custom Settings in .NET
+title: Load Word Documents with Aspose.Words LoadOptions in .NET
+linktitle: Load Word Documents with Aspose.Words LoadOptions in .NET
 second_title: Aspose.Words Document Processing API
 description: Learn how to load Word documents with custom settings using the Aspose.Words LoadOptions API for .NET. Detailed tutorials with sample code for loading, customizing, and optimizing Word document processing, helping developers efficiently manage document workflows.
 weight: 1610
@@ -18,6 +18,8 @@ url: /net/programming-with-loadoptions/
 The Aspose.Words for .NET tutorials offer a valuable resource for developers wishing to master Words Processing with LoadOptions. These tutorials cover in detail the various features and techniques for loading Word documents into .NET applications. Whether you need to specify specific loading options, handle errors when loading documents, or customize font settings, these tutorials will take you step‑by‑step to achieve your goals.
 
 In these tutorials, you will learn how to use LoadOptions to load Word documents with custom settings. You'll explore concepts like handling missing fonts, recovering from loading errors, optimizing performance, and more. Each step is explained in detail with clear and concise code examples to help you understand and apply the concepts quickly.
+
+## Sample LoadOptions Code
 
 Below is a simple example that demonstrates how to load a DOCX file with a custom font directory using **LoadOptions**:
 

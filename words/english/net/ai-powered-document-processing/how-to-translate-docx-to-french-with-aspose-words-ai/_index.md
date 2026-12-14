@@ -20,10 +20,10 @@ schemas:
 - author: Aspose
   dateModified: '2026-11-28'
   description: Translate DOCX to French using Aspose.Words AI API – step‑by‑step guide to translate Word documents, convert English to French, and translate entire documents.
-  headline: How to translate DOCX to French using Aspose.Words AI API
+  headline: How to translate DOCX to French using Aspose.Words AI
   type: TechArticle
 - description: Translate DOCX to French using Aspose.Words AI API – step‑by‑step guide to translate Word documents, convert English to French, and translate entire documents.
-  name: How to translate DOCX to French using Aspose.Words AI API
+  name: How to translate DOCX to French using Aspose.Words AI
   steps:
   - name: Load the source DOCX (English)
     text: First, create a `Document` instance that points to the English source file.
@@ -47,7 +47,7 @@ tags:
 - C#
 - docx
 - AI
-title: Use Aspose.Words AI to translate DOCX to French
+title: How to translate DOCX to French using Aspose.Words AI
 url: /net/ai-powered-document-processing/how-to-translate-docx-to-french-with-aspose-words-ai/
 ---
 
