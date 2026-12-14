@@ -45,6 +45,7 @@ Por fim, não se esqueça de conferir nosso [Trabalhando com opções de resumo]
 | [Como corrigir gramática em arquivos DOCX com C# – Guia completo passo a passo](./how-to-fix-grammar-in-docx-files-with-c-full-step-by-step-gu/) | Aprenda a identificar e corrigir erros gramaticais em documentos DOCX usando C# e Aspose.Words, com instruções detalhadas passo a passo. |
 | [Como Verificar Gramática em C# Usando um LLM Local](./how-to-check-grammar-in-c-using-a-local-llm/) | Aprenda a usar um LLM local em C# para corrigir gramática em documentos Word com Aspose.Words. |
 | [Como resumir documentos Word – Guia completo em C#](./how-to-summarize-word-documents-complete-c-guide/) | Aprenda passo a passo a resumir documentos Word usando Aspose.Words e C#, com exemplos completos e práticas recomendadas. |
+| **[Como resumir um arquivo Word com Aspose.Words.AI em C#](./how-to-summarize-a-word-file-with-aspose-words-ai-in-c/)** | Aprenda a resumir arquivos Word usando Aspose.Words.AI em C#, passo a passo. |
 | [Como Verificar Gramática em Documentos Word – Guia Completo em C#](./how-to-check-grammar-in-word-documents-complete-c-guide/) | Aprenda a usar Aspose.Words para .NET e C# para detectar e corrigir erros gramaticais em documentos Word de forma automatizada. |
 | [Como verificar gramática com um LLM local em C#](./how-to-check-grammar-with-a-local-llm-in-c/) | Aprenda a usar um modelo de linguagem local em C# para corrigir gramática em documentos com Aspose.Words. |
 | [Como verificar gramática e resumir documento Word com IA do Aspose.Words](./how-to-check-grammar-and-summarize-word-document-with-aspose/) | Descubra como usar a IA do Aspose.Words para corrigir gramática e gerar resumos de documentos Word de forma rápida. |
@@ -69,6 +70,7 @@ Por fim, não se esqueça de conferir nosso [Trabalhando com opções de resumo]
 | [Como resumir documento Word com OpenAI em C#](./how-to-summarize-word-document-with-openai-in-c/) | Aprenda a resumir documentos Word usando OpenAI em C# com um guia passo a passo completo. |
 | [Resumir documento Word com API OpenAI usando C#](./summarize-word-document-with-openai-api-using-c/) | Aprenda a resumir documentos Word usando a API OpenAI em C# com um guia passo a passo. |
 | [Como traduzir texto com a API do Google Translate em C# – guia passo a passo](./how-to-translate-text-with-google-translate-api-in-c-step-by/) | Aprenda a usar a API do Google Translate em C# para traduzir textos passo a passo. |
+| [Como carregar docx e traduzi-lo para francês em C#](./how-to-load-docx-and-translate-it-to-french-in-c/) | Aprenda a carregar arquivos DOCX e traduzi-los para francês usando C# e Aspose.Words. |
 | [Como resumir documentos Word com IA usando Aspose.Words](./how-to-ai-summarize-word-document-using-aspose-words/) | Aprenda a usar IA com Aspose.Words para resumir documentos Word de forma automática em C#. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}

@@ -1,0 +1,7 @@
+Title: Create word document with a plain‑text control in C# using Aspose.Words
+Slug: create-word-document-with-a-plain-text-control-in-c-using-as
+Category: programming-with-sdt
+ProcessedDate: 2026-11-28T20:53:55.631219
+SourceRepo: AI Search API
+Keywords: create word document, insert plain text control
+PRNumber: 1217

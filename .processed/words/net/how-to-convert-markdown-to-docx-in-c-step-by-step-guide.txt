@@ -1,0 +1,7 @@
+Title: How to convert markdown to docx in C# – step‑by‑step guide
+Slug: how-to-convert-markdown-to-docx-in-c-step-by-step-guide
+Category: programming-with-loadoptions
+ProcessedDate: 2026-11-28T20:53:59.047287
+SourceRepo: AI Search API
+Keywords: convert markdown to docx, how to save markdown as .docx
+PRNumber: 1217

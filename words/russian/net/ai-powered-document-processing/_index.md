@@ -72,6 +72,8 @@
 | [Как сохранить переведённый документ Word в C# с помощью Google AI](./how-to-save-translated-word-document-in-c-with-google-ai/) | Узнайте, как с помощью Aspose.Words и Google AI сохранять переведённые документы Word в C#. |
 | [Как резюмировать документ Word с OpenAI в C#](./how-to-summarize-word-document-with-openai-in-c/) | Пошаговое руководство по использованию OpenAI для создания резюме Word‑документов в C# с Aspose.Words. |
 | [Резюмирование документа Word с OpenAI API на C#](./summarize-word-document-with-openai-api-using-c/) |  |
+| [Как резюмировать файл Word с помощью Aspose.Words.AI в C#](./how-to-summarize-a-word-file-with-aspose-words-ai-in-c/) | Узнайте, как использовать Aspose.Words.AI в C# для создания резюме Word‑файлов. |
+| [Как загрузить docx и перевести его на французский в C#](./how-to-load-docx-and-translate-it-to-french-in-c/) | Узнайте, как загрузить файл docx и автоматически перевести его на французский язык с помощью C# и Aspose.Words. |
 | [Как использовать ИИ для резюмирования Word‑документа с помощью Aspose.Words](./how-to-ai-summarize-word-document-using-aspose-words/) |  |
 | [Как перевести docx на французский с помощью Aspose.Words AI](./how-to-translate-docx-to-french-with-aspose-words-ai/) | Узнайте, как использовать Aspose.Words AI для автоматического перевода DOCX‑файлов на французский язык в C#. |
 

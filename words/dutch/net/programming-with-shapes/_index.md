@@ -57,13 +57,12 @@ Door Aspose.Words voor .NET te gebruiken en deze tutorials te volgen, krijgt u d
 | [Groepsvormen in Word met C# – volledige programmeergids](./group-shapes-in-word-using-c-complete-programming-guide/) | Leer hoe u groepsvormen in Word maakt en beheert met C# in deze volledige gids. |
 | [Word-document programmatisch maken en vormen groeperen in C#](./create-word-document-programmatically-and-group-shapes-in-c/) | Leer hoe u een Word‑document maakt en vormen groepeert met C#. |
 | [Leeg Word‑document maken en een rechthoekvorm toevoegen](./create-a-blank-word-document-and-add-a-rectangle-shape/) | Maak een leeg Word‑document en voeg een rechthoekvorm toe. |
+| [Programmeer een Word-document met vormen in C#](./programmatically-create-word-document-with-shapes-in-c/) | Leer hoe u met Aspose.Words voor .NET een Word-document maakt en vormen toevoegt via C#. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
-
 
 {{< /blocks/products/pf/main-container >}}
 
 {{< /blocks/products/pf/main-wrap-class >}}
-
 
 {{< blocks/products/products-backtop-button >}}

@@ -57,13 +57,12 @@ Bằng cách sử dụng Aspose.Words cho .NET và làm theo các hướng dẫn
 | [Tạo tài liệu Word bằng chương trình và nhóm các hình dạng trong C#](./create-word-document-programmatically-and-group-shapes-in-c/) | Hướng dẫn tạo tài liệu Word và nhóm các hình dạng bằng C# sử dụng Aspose.Words. |
 | [Chèn hình chữ nhật trong Word bằng C# – hướng dẫn đầy đủ](./insert-rectangle-shape-in-word-with-c-complete-guide/) | Hướng dẫn chi tiết cách chèn hình chữ nhật vào tài liệu Word bằng C# sử dụng Aspose.Words. |
 | [Tạo tài liệu Word trống và thêm hình chữ nhật](./create-a-blank-word-document-and-add-a-rectangle-shape/) | Hướng dẫn tạo tài liệu Word mới và chèn hình chữ nhật vào đó bằng Aspose.Words cho .NET. |
+| [Tạo tài liệu Word bằng lập trình với các hình dạng trong C#](./programmatically-create-word-document-with-shapes-in-c/) | Hướng dẫn tạo tài liệu Word và chèn các hình dạng bằng C# sử dụng Aspose.Words. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
-
 
 {{< /blocks/products/pf/main-container >}}
 
 {{< /blocks/products/pf/main-wrap-class >}}
-
 
 {{< blocks/products/products-backtop-button >}}

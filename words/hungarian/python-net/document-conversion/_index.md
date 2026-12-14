@@ -34,6 +34,9 @@ Az Aspose.Words for Python segítségével történő dokumentumkonvertálás el
 ### [How to export markdown from a DOCX using Aspose.Words for Python](./how-to-export-markdown-from-a-docx-using-aspose-words-for-py/)
 
 
+### [Hogyan mentse a Markdown-et egy DOCX fájlból az Aspose.Words for Python használatával](./how-to-save-markdown-from-a-docx-file-using-aspose-words-for/)
+
+
 ### [Python dokumentumkonverzió - Teljes útmutató](./python-document-conversion/)
 Tanuld meg a Python dokumentumkonvertálást az Aspose.Words for Python segítségével. Konvertálj, szerkeszd és szabd testre a dokumentumokat könnyedén. Növeld a termelékenységedet most!
 ### [Hogyan mentse a Markdown-et a Word-ből – Teljes Python útmutató](./how-to-save-markdown-from-word-complete-python-guide/)
@@ -42,6 +45,8 @@ Ismerje meg, hogyan konvertálhatja a Word dokumentumokat Markdown formátumba P
 Ismerje meg, hogyan menthet Word dokumentumot markdown formátumba táblázatok megőrzésével az Aspose.Words használatával.
 ### [Sérült DOCX helyreállítása és Word konvertálása Markdown formátumba](./recover-corrupted-docx-convert-word-to-markdown/)
 Ismerje meg, hogyan állíthatja helyre a sérült DOCX fájlokat, és konvertálhatja őket Markdown formátumba Python segítségével.
+### [Hogyan exportáljon markdown-et és állítsa helyre a sérült DOCX-et az Aspose.Words segítségével](./how-to-export-markdown-and-recover-a-corrupted-docx-with-asp/)
+Ismerje meg, hogyan exportálhat markdown-et és helyreállíthat sérült DOCX fájlokat az Aspose.Words használatával.
 ### [Hogyan exportáljon LaTeX-et a Word-ből – DOCX konvertálása Markdown formátumba](./how-to-export-latex-from-word-convert-docx-to-markdown/)
 Ismerje meg, hogyan exportálhat LaTeX-et a Word dokumentumokból, és konvertálhatja a DOCX fájlokat Markdown formátumba.
 ### [Hogyan exportáljon LaTeX-et a Word-ből és konvertálja a DOCX-et Markdown formátumba](./how-to-export-latex-from-word-and-convert-docx-to-markdown/)
@@ -93,6 +98,23 @@ Ismerje meg, hogyan konvertálhat DOCX fájlokat Markdown formátumba az Aspose.
 ### [Hogyan mentse a Word dokumentumot PDF‑be és konvertálja a DOCX-et Markdown‑be](./how-to-save-word-as-pdf-and-convert-docx-to-markdown/)
 Ismerje meg, hogyan mentheti a Word dokumentumokat PDF‑be, majd konvertálhatja a DOCX fájlokat Markdown formátumba Python és Aspose.Words segítségével.
 ### [Hogyan konvertálja a docx-et markdown formátumba az Aspose.Words (Python) segítségével](./how-to-convert-docx-to-markdown-with-aspose-words-python/)
+
+### [Hogyan konvertálja a docx-et txt formátumba az Aspose.Words for Python segítségével](./how-to-convert-docx-to-txt-using-aspose-words-for-python/)
+
+### [Hogyan állítsuk helyre a sérült docx-et, és konvertáljuk markdown formátumba](./how-to-recover-corrupted-docx-and-convert-to-markdown/)
+Javítsd ki a sérült docx fájlokat, és konvertáld őket markdown formátumba az Aspose.Words for Python segítségével. Kövesd a lépésről‑lépésre útmutatót, amely megmutatja, hogyan mentheted el a PDF-et beágyazottan.
+
+### [Hogyan menthetünk dokumentumot PDF-ként hozzáférhetőséggel az Aspose.Words segítségével](./how-to-save-document-as-pdf-with-accessibility-using-aspose/)
+Tanulja meg, hogyan mentse el a dokumentumot PDF‑ként, és hogyan generáljon hozzáférhető PDF/UA fájlt Pythonban. Lépésről‑lépésre kód, tippek és ellenőrzés is szerepel.
+
+### [Hogyan menthetünk docx-et pdf-be az Aspose.Words használatával alakzatok exportálása közben](./how-to-save-docx-as-pdf-with-aspose-words-while-exporting-sh/)
+Tanulja meg, hogyan menthet docx-et pdf‑ként az Aspose.Words használatával, konvertálhatja a docx-et pdf‑re, és exportálhatja a lebegő alakzatokat inline címkékként egyetlen lépésben.
+
+### [Hogyan mentheted a docx fájlt egyszerű szövegként, és exportálhatod a képleteket LaTeX-be – lépésről lépésre útmutató](./how-to-save-docx-as-plain-text-and-export-equations-to-latex/)
+Tanulja meg, hogyan menthet docx fájlokat txt formátumba, konvertálhatja a Word egyenleteket LaTeX-be, és exportálhat egyszerű szöveges fájlokat az Aspose.Words segítségével percek alatt.
+
+### [Hogyan menthetünk Word dokumentumot Markdown formátumba LaTeX egyenletekkel az Aspose.Words for Python segítségével](./how-to-save-word-as-markdown-with-latex-equations-using-aspo/)
+Tanulja meg, hogyan mentse a Word dokumentumot Markdown formátumban, és exportálja a Word egyenleteket LaTeX-be. Ez a lépésről‑lépésre útmutató bemutatja a docx Markdown‑ra konvertálását és a matematikai képletek LaTeX‑ben történő kezelését.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -1,0 +1,7 @@
+Title: How to mail merge a document with Aspose.Words
+Slug: how-to-mail-merge-a-document-with-aspose-words
+Category: find-and-replace-text
+ProcessedDate: 2026-11-28T20:54:11.796059
+SourceRepo: AI Search API
+Keywords: how to mail merge, create merged document, how to use aspose, how to split docx, aspose words mail merge
+PRNumber: 1217

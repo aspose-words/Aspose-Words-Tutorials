@@ -1,0 +1,7 @@
+Title: How to translate docx to French with Aspose.Words AI
+Slug: how-to-translate-docx-to-french-with-aspose-words-ai
+Category: ai-powered-document-processing
+ProcessedDate: 2026-11-28T20:54:09.302623
+SourceRepo: AI Search API
+Keywords: translate docx to french, translate word document, translate entire document, convert english to french, how to translate word
+PRNumber: 1217
