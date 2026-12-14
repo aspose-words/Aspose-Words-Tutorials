@@ -45,7 +45,7 @@ tags:
 - C#
 - ActiveX
 - Word automation
-title: How to insert an ActiveX button in a Word document using Aspose.Words (C#)
+title: Insert a command button into a document using C#
 url: /net/working-with-oleobjects-and-activex/how-to-insert-activex-button-in-a-word-document-c/
 ---
 
@@ -96,7 +96,6 @@ The first part of **how to insert ActiveX** is to have a `Document` object to wo
 ```csharp
 using Aspose.Words;
 using Aspose.Words.Drawing;
-using Aspose.Words.Forms;
 using System.Drawing;          // for RectangleF
 
 // Initialize a new empty Word document
@@ -177,7 +176,6 @@ Below is the full, runnable program that demonstrates **how to insert ActiveX**,
 ```csharp
 using Aspose.Words;
 using Aspose.Words.Drawing;
-using Aspose.Words.Forms;
 using System.Drawing;   // Provides RectangleF
 
 namespace WordActiveXDemo
@@ -236,8 +234,8 @@ Now that you know **how to insert ActiveX** and have a working **create word doc
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to add ActiveX button in a Word document with Aspose.Words](/words/english/net/working-with-oleobjects-and-activex/how-to-add-activex-button-in-a-word-document-with-aspose-wor/)
-- [Create Word Document with ActiveX Button – C# Guide](/words/english/net/working-with-oleobjects-and-activex/create-word-document-with-activex-button-c-guide/)
+- [How to add ActiveX button in a Word document with Aspose.Words]({{< relref "how-to-add-activex-button-in-a-word-document-with-aspose-wor" >}})
+- [Create Word Document with ActiveX Button – C# Guide]({{< relref "create-word-document-with-activex-button-c-guide" >}})
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

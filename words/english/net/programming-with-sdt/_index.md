@@ -1,5 +1,5 @@
 ---
-title: Manipulate Structured Content Controls (SDT) with Aspose.Words for .NET
+title: Learn to Manipulate Structured Content Controls (SDT) with Aspose.Words for .NET
 linktitle: Manipulate Structured Content Controls (SDT) with Aspose.Words for .NET
 second_title: Aspose.Words Document Processing API
 description: Learn how to program and manipulate Structured Content Controls (SDT) using the Aspose.Words for .NET API. Follow step‑by‑step tutorials and sample C# code to customize and extract data from SDTs in your Word documents.

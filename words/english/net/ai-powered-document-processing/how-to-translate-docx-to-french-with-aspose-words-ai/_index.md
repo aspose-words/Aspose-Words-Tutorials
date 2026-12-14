@@ -47,7 +47,7 @@ tags:
 - C#
 - docx
 - AI
-title: How to translate DOCX to French using Aspose.Words AI API
+title: Use Aspose.Words AI to translate DOCX to French
 url: /net/ai-powered-document-processing/how-to-translate-docx-to-french-with-aspose-words-ai/
 ---
 

@@ -1,6 +1,6 @@
 ---
-title: Manipulate OLE and ActiveX Objects with Aspose.Words for .NET
-linktitle: Manipulate OLE and ActiveX Objects with Aspose.Words for .NET
+title: Insert, Update, and Delete OLE and ActiveX Objects Using Aspose.Words for .NET
+linktitle: Insert, Update, and Delete OLE and ActiveX Objects Using Aspose.Words for .NET
 second_title: Aspose.Words Document Processing API
 description: Learn how to insert, update, and delete OLE and ActiveX objects in Word documents using the Aspose.Words for .NET API. Detailed tutorials with code examples and best‑practice guidance.
 weight: 1080
@@ -46,8 +46,8 @@ doc.Save("OleObjectExample.docx");
 
 | Title | Description |
 | --- | --- |
-| [Add Command Button to Word Document with Aspose.Words – Complete Guide]({{< relref "add-command-button-to-word-document-with-aspose-words-comple" >}}) | Learn how to add a command button to Word documents using Aspose.Words for .NET in a comprehensive step‑by‑step guide. |
-| [How to add ActiveX button in a Word document with Aspose.Words]({{< relref "how-to-add-activex-button-in-a-word-document-with-aspose-wor" >}}) | Learn how to add an ActiveX button to a Word document using Aspose.Words for .NET in a step-by-step guide. |
+| [Add Command Button to Word Document with Aspose.Words – Complete Guide]({{< relref "add-command-button-to-word-document-with-aspose-words-complete-guide" >}}) | Learn how to add a command button to Word documents using Aspose.Words for .NET in a comprehensive step‑by‑step guide. |
+| [How to add ActiveX button in a Word document with Aspose.Words]({{< relref "how-to-add-activex-button-in-a-word-document-with-aspose-words" >}}) | Learn how to add an ActiveX button to a Word document using Aspose.Words for .NET in a step-by-step guide. |
 | [How to add an ActiveX control word in Word with C#]({{< relref "how-to-add-an-activex-control-word-in-word-with-c" >}}) | Learn how to add an ActiveX control to a Word document using C# and Aspose.Words for .NET in a step-by-step guide. |
 | [Create word document programmatically and add ActiveX button]({{< relref "create-word-document-programmatically-and-add-activex-button" >}}) | Learn how to programmatically create a Word document and add an ActiveX button using Aspose.Words for .NET in a step-by-step guide. |
 | [Insert Ole Object In Word Document]({{< relref "insert-ole-object" >}}) | Learn how to insert OLE objects in Word documents using Aspose.Words for .NET with this step-by-step guide. Enhance your documents with embedded content. |
@@ -56,13 +56,13 @@ doc.Save("OleObjectExample.docx");
 | [Insert Ole Object As Icon Using Stream]({{< relref "insert-ole-object-as-icon-using-stream" >}}) | Learn how to insert an OLE object as an icon using a stream with Aspose.Words for .NET in a detailed, step-by-step tutorial. |
 | [Insert OleControlType.CommandButton example in Word]({{< relref "insert-olecontroltype-commandbutton-example-in-word" >}}) | Learn how to insert an OleControlType.CommandButton in a Word document using Aspose.Words for .NET with a step-by-step guide. |
 | [How to insert OLE command button in a Word document using C#]({{< relref "how-to-insert-ole-command-button-in-a-word-document-using-c" >}}) | Learn how to insert an OLE command button in a Word document using C# with Aspose.Words for .NET in a step-by-step guide. |
-| [How to add a command button programmatically in a Word document]({{< relref "how-to-add-a-command-button-programmatically-in-a-word-docum" >}}) | Learn how to programmatically add a command button to a Word document using Aspose.Words for .NET in a step-by-step guide. |
+| [How to add a command button programmatically in a Word document]({{< relref "how-to-add-a-command-button-programmatically-in-a-word-document" >}}) | Learn how to programmatically add a command button to a Word document using Aspose.Words for .NET in a step-by-step guide. |
 | [Read Active XControl Properties From Word File]({{< relref "read-active-xcontrol-properties" >}}) | Learn how to read ActiveX control properties from Word files using Aspose.Words for .NET in a step-by-step guide. Enhance your document automation skills. |
 | [Create Word Document with ActiveX Button – C# Guide]({{< relref "create-word-document-with-activex-button-c-guide" >}}) | Learn how to create a Word document with an ActiveX button using C# and Aspose.Words for .NET in this step-by-step tutorial. |
-| [create word document button with Aspose.Words – Full Code Example]({{< relref "create-word-document-button-with-aspose-words-full-code-exam" >}}) | Learn how to create a Word document button using Aspose.Words with a full code example. |
-| [how to add activex control in Word with Aspose.Words – step‑by‑step guide]({{< relref "how-to-add-activex-control-in-word-with-aspose-words-step-by" >}}) | Learn how to add an ActiveX control in Word using Aspose.Words for .NET with this step-by-step guide. |
+| [create word document button with Aspose.Words – Full Code Example]({{< relref "create-word-document-button-with-aspose-words-full-code-example" >}}) | Learn how to create a Word document button using Aspose.Words with a full code example. |
+| [how to add activex control in Word with Aspose.Words – step‑by‑step guide]({{< relref "how-to-add-activex-control-in-word-with-aspose-words-step-by-step-guide" >}}) | Learn how to add an ActiveX control in Word using Aspose.Words for .NET with this step-by-step guide. |
 | [How to create ActiveX command button in Word using C#]({{< relref "how-to-create-activex-command-button-in-word-using-c" >}}) | Learn how to create an ActiveX command button in a Word document using C# and Aspose.Words for .NET with a step-by-step guide. |
-| [How to create Word document with an ActiveX command button in C#]({{< relref "how-to-create-word-document-with-an-activex-command-button-i" >}}) | Learn how to create a Word document with an ActiveX command button in C# using Aspose.Words for .NET in a step-by-step guide. |
+| [How to create Word document with an ActiveX command button in C#]({{< relref "how-to-create-word-document-with-an-activex-command-button-in-c" >}}) | Learn how to create a Word document with an ActiveX command button in C# using Aspose.Words for .NET in a step-by-step guide. |
 | [How to create Word document C# with an ActiveX command button]({{< relref "how-to-create-word-document-c-with-an-activex-command-button" >}}) | Learn how to create a Word document in C# with an ActiveX command button using Aspose.Words for .NET in a step‑by‑step guide. |
 | [How to create submit button in C# Word automation]({{< relref "how-to-create-submit-button-in-c-word-automation" >}}) | Learn how to create a submit button in Word documents using C# automation with Aspose.Words for .NET. |
 | [Create blank document, add ActiveX control with AI summary]({{< relref "create-blank-document-add-activex-control-with-ai-summary" >}}) | Learn how to create a blank Word document and insert an ActiveX control that generates an AI summary using Aspose.Words for .NET. |

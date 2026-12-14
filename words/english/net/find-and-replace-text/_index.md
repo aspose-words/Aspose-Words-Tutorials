@@ -1,5 +1,5 @@
 ---
-title: Aspose.Words for .NET – Find and Replace Text in Word Documents
+title: Learn to Find and Replace Text in Word Documents with Aspose.Words for .NET
 linktitle: Find And Replace Text
 second_title: Aspose.Words Document Processing API
 description: Learn how to use the Aspose.Words for .NET API to find and replace text in Word documents. The tutorial shows precise search techniques and advanced options.
