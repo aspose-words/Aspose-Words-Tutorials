@@ -1,8 +1,8 @@
 ---
-title: Using Word Chart API
+title: Create and Customize Word Charts with Aspose.Words API
 linktitle: Using Charts
 second_title: Aspose.Words Document Processing API
-description: Learn how to create, customize, and manipulate graphics in Word documents using Aspose.Words for .NET. The tutorials provide step-by-step explanations and C# source code to help you add charts.
+description: Learn how to create, customize, and manipulate chart graphics in Word documents using the Aspose.Words for .NET API. Step-by-step tutorials and C# code samples show you how to add, format, and update charts.
 weight: 1540
 url: /net/programming-with-charts/
 ---
@@ -22,7 +22,21 @@ In these tutorials, you will learn how to create different types of charts such 
 
 With these tutorials, you will be able to enhance your Word documents by adding visually appealing and informative graphics. You will learn how to take advantage of the advanced graphics features in Aspose.Words for .NET and integrate them effectively into your applications. Explore these tutorials to expand your graphics skills in Aspose.Words.
 
- ## Tutorials
+```csharp
+// Load a Word document
+var doc = new Aspose.Words.Document("Input.docx");
+
+// Access the first chart in the document
+var chart = (Aspose.Words.Drawing.Chart)doc.GetChildNodes(Aspose.Words.NodeType.Shape, true)[0].GetChart();
+
+// Update chart title
+chart.Title.Text = "Sales Overview";
+
+// Save the document
+doc.Save("Output.docx");
+```
+
+## Tutorials
 
 {{< tutorial-card link="./validate-chart-data/" title="Validate Chart Series and Data Points in a Word Document Using Aspose.Words for .NET" imgSrc="./validate-chart-data/images/thumb.png" >}}
 

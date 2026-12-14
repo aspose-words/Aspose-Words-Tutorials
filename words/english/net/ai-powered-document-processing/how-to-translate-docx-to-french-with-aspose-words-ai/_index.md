@@ -1,8 +1,7 @@
 ---
 category: general
 date: 2026-11-28
-description: translate docx to french using Aspose.Words AI – step‑by‑step guide to
-  translate word document, convert english to french, and translate entire document.
+description: Translate DOCX to French using Aspose.Words AI API – step‑by‑step guide to translate Word documents, convert English to French, and translate entire documents programmatically.
 draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
@@ -14,21 +13,17 @@ keywords:
 - how to translate word
 language: en
 lastmod: 2026-11-28
-og_description: translate docx to french quickly. Learn how to translate word document,
-  convert english to french, and translate entire document programmatically.
-og_image_alt: Workflow diagram showing translate docx to french using Aspose.Words
-  AI
-og_title: Translate docx to French with Aspose.Words AI – complete guide
+og_description: Translate DOCX to French quickly with Aspose.Words AI API. Learn how to translate Word documents, convert English to French, and translate entire documents programmatically.
+og_image_alt: Workflow diagram showing translate docx to french using Aspose.Words AI
+og_title: Translate DOCX to French with Aspose.Words AI API – complete guide
 schemas:
 - author: Aspose
   dateModified: '2026-11-28'
-  description: translate docx to french using Aspose.Words AI – step‑by‑step guide
-    to translate word document, convert english to french, and translate entire document.
-  headline: How to translate docx to French with Aspose.Words AI
+  description: Translate DOCX to French using Aspose.Words AI API – step‑by‑step guide to translate Word documents, convert English to French, and translate entire documents.
+  headline: How to translate DOCX to French using Aspose.Words AI API
   type: TechArticle
-- description: translate docx to french using Aspose.Words AI – step‑by‑step guide
-    to translate word document, convert english to french, and translate entire document.
-  name: How to translate docx to French with Aspose.Words AI
+- description: Translate DOCX to French using Aspose.Words AI API – step‑by‑step guide to translate Word documents, convert English to French, and translate entire documents.
+  name: How to translate DOCX to French using Aspose.Words AI API
   steps:
   - name: Load the source DOCX (English)
     text: First, create a `Document` instance that points to the English source file.
@@ -52,7 +47,7 @@ tags:
 - C#
 - docx
 - AI
-title: How to translate docx to French with Aspose.Words AI
+title: How to translate DOCX to French using Aspose.Words AI API
 url: /net/ai-powered-document-processing/how-to-translate-docx-to-french-with-aspose-words-ai/
 ---
 
@@ -199,15 +194,13 @@ You now know how to **translate docx to French** using Aspose.Words AI, from l
 
 Ready to automate multilingual reporting? Start by integrating this snippet into your existing document‑generation service, and you’ll have a reliable **how to translate word** solution that scales. Happy coding!
 
+## What should you learn next?
 
-## What Should You Learn Next?
+The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-
-The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
-
-- [How to translate DOCX to French and automate document translation](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-and-automate-document-transl/)
-- [Create a blank Word document and translate it to French](/words/english/net/ai-powered-document-processing/create-a-blank-word-document-and-translate-it-to-french/)
-- [How to translate docx to French with AI in C#](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)
+{{< relref "how-to-translate-docx-to-french-and-automate-document-transl" >}}
+{{< relref "create-a-blank-word-document-and-translate-it-to-french" >}}
+{{< relref "how-to-translate-docx-to-french-with-ai-in-c" >}}
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
