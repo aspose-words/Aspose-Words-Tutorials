@@ -48,7 +48,6 @@ Learn how to apply shadow effects to Word shapes using Aspose.Words for Python-n
 ### [How to Add Shadow in C# – Complete Programming Guide](./how-to-add-shadow-in-c-complete-programming-guide/)
 Learn how to apply shadow effects to shapes in Word documents using Aspose.Words for C# with step-by-step code examples.
 
-### [Add rectangle to PDF with Aspose.Words – Step‑by‑Step Guide](./add-rectangle-to-pdf-with-aspose-words-step-by-step-guide/)
 Learn how to add a rectangle shape to a PDF document using Aspose.Words with step‑by‑step code examples.
 ### [Create rectangle shape in Python – Full Guide to Adding Shadows & Saving as PDF](./create-rectangle-shape-in-python-full-guide-to-adding-shadow/)
 Learn how to create rectangle shapes, apply shadows, and export documents as PDF using Aspose.Words for Python.
@@ -86,11 +85,13 @@ Learn how to create a blank Word document and add shadow effects to shapes using
 ### [How to create document with a rectangle shape and shadow in Python](./how-to-create-document-with-a-rectangle-shape-and-shadow-in/)
 Learn how to create a Word document with a rectangle shape and shadow using Aspose.Words for Python.
 
-### [How to add shadow to shape in Word using Python](./how-to-add-shadow-to-shape-in-word-using-python/)
-Learn how to add shadow effects to shapes in Word documents using Aspose.Words for Python-net with clear code examples.
+### [Aspose.Words shape shadow example in Python](./aspose-words-shape-shadow-example-in-python/)
 
 ### [How to add shadow to shape in a Word document using Python](./how-to-add-shadow-to-shape-in-a-word-document-using-python/)
-Learn how to add shadow effects to shapes in a Word document using Aspose.Words for Python-net.
+Add shadow to shape in a Word document with Python. Learn how to insert rectangle shape in Word and apply a transparent shadow using Aspose.Words.
+
+### [How to add shadow to shape in Word using Python](./how-to-add-shadow-to-shape-in-word-using-python/)
+Learn how to add shadow to shape in Word with Aspose.Words for Python – step‑by‑step code, explanations, and best practices.
 
 ## Additional Resources
 

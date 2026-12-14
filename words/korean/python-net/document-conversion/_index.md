@@ -37,6 +37,9 @@ Aspose.Words for Python을 사용하여 Python 문서 변환을 배워보세요.
 ### [Word에서 Markdown 저장하기 – 완전 Python 가이드](./how-to-save-markdown-from-word-complete-python-guide/)
 Word 문서를 Markdown으로 저장하는 방법 Python으로 완벽히 안내합니다!
 
+### [DOCX에서 Markdown 저장하기 – Aspose.Words for Python 사용](./how-to-save-markdown-from-a-docx-file-using-aspose-words-for/)
+Aspose.Words for Python을 사용해 DOCX 파일을 Markdown으로 저장하는 방법을 단계별로 안내합니다.
+
 ### [손상된 DOCX 복구 및 Word를 Markdown으로 변환](./recover-corrupted-docx-convert-word-to-markdown/)
 손상된 DOCX 파일을 복구하고 Word 문서를 Markdown 형식으로 변환하는 방법을 단계별로 안내합니다!
 
@@ -52,13 +55,14 @@ DOCX 파일을 텍스트 파일로 변환하고 Word 문서의 수식을 LaTeX �
 ### [DOCX를 TXT로 변환하고 수식을 LaTeX로 내보내기](./how-to-convert-docx-to-txt-and-export-equations-as-latex/)
 DOCX 파일을 텍스트로 변환하고 수식을 LaTeX 형식으로 내보내는 방법을 단계별로 안내합니다.
 
+### [Aspose.Words for Python을 사용하여 docx를 txt로 변환하는 방법](./how-to-convert-docx-to-txt-using-aspose-words-for-python/)
+Aspose.Words for Python을 활용해 DOCX 파일을 텍스트 파일로 변환하는 단계별 가이드.
+
 ### [Word 복구 및 LaTeX와 함께 Markdown으로 변환하는 방법](./how-to-recover-word-and-convert-to-markdown-with-latex/)
 Word 문서를 복구하고 LaTeX를 사용해 Markdown으로 변환하는 단계별 가이드.
 
 ### [손상된 DOCX 복구 및 Aspose.Words로 마크다운, 일반 텍스트 및 PDF 변환 방법](./how-to-recover-corrupted-docx-and-convert-it-to-markdown-pla/)
 손상된 DOCX 파일을 복구하고, Aspose.Words를 사용해 마크다운, 텍스트 및 PDF 형식으로 변환하는 방법을 단계별로 안내합니다.
-
-### [손상된 DOCX 복구 및 마크다운으로 변환하는 방법](./how-to-recover-corrupted-docx-and-convert-to-markdown/)
 
 ### [Word에서 LaTeX 내보내기 – DOCX를 Markdown으로 변환](./how-to-export-latex-from-word-convert-docx-to-markdown/)
 Word 문서를 LaTeX 형식으로 내보내고, DOCX를 Markdown으로 변환하는 방법을 단계별로 안내합니다.
@@ -68,12 +72,11 @@ Word 문서를 LaTeX 형식으로 내보내고 DOCX를 Markdown으로 변환하�
 
 ### [Aspose.Words를 사용해 Word 문서에서 LaTeX 내보내기](./how-to-export-latex-from-word-documents-using-aspose-words/)
 Aspose.Words를 활용해 Word 문서를 LaTeX 형식으로 내보내는 방법을 단계별로 안내합니다.
-
 ### [Aspose.Words를 사용한 docx를 markdown으로 변환하기 - Python](./convert-docx-to-markdown-with-aspose-words-in-python/)
 Aspose.Words와 Python을 활용해 docx 파일을 markdown 형식으로 변환하는 방법을 단계별로 안내합니다.
 
-### [Aspose.Words를 사용하여 LaTeX 수식이 포함된 Word를 Markdown으로 저장하는 방법](./how-to-save-word-as-markdown-with-latex-equations-using-aspo/)
-Aspose.Words를 활용해 LaTeX 수식이 포함된 Word 문서를 Markdown(.md) 파일로 저장하는 단계별 가이드.
+### [Aspose.Words로 마크다운 내보내기 및 손상된 DOCX 복구 방법](./how-to-export-markdown-and-recover-a-corrupted-docx-with-asp/)
+Aspose.Words를 사용하여 마크다운을 내보내고 손상된 DOCX 파일을 복구하는 방법을 단계별로 안내합니다.
 
 ### [Word에서 PDF 만들기 – Aspose.Words와 함께하는 완전 Python 가이드](./create-pdf-from-word-complete-python-guide-with-aspose-words/)
 Aspose.Words를 사용해 Word 문서를 PDF로 변환하는 방법을 단계별로 안내합니다.
@@ -81,9 +84,7 @@ Aspose.Words를 사용해 Word 문서를 PDF로 변환하는 방법을 단계별
 ### [Python에서 Aspose.Words를 사용해 DOCX를 PDF로 변환하는 방법](./how-to-convert-docx-to-pdf-in-python-using-aspose-words/)
 Aspose.Words를 활용해 DOCX 파일을 PDF로 변환하는 방법을 단계별로 안내합니다!
 ### [Aspose.Words for Python으로 Word를 PDF로 저장하는 방법](./how-to-save-word-as-pdf-with-aspose-words-for-python/)
-### [Aspose.Words로 도형을 내보내며 docx를 PDF로 저장하는 방법](./how-to-save-docx-as-pdf-with-aspose-words-while-exporting-sh/)
-
-### [docx를 일반 텍스트로 저장하고 수식을 LaTeX로 내보내는 방법 – 단계별 가이드](./how-to-save-docx-as-plain-text-and-export-equations-to-latex/)
+Aspose.Words for Python을 사용해 Word 문서를 PDF 파일로 저장하는 방법을 단계별로 안내합니다.
 
 ### [Python으로 Word에서 접근성 PDF 만들기 – 단계별 가이드](./create-accessible-pdf-from-word-with-python-step-by-step-gui/)
 Aspose.Words를 활용해 Word 문서를 접근성 PDF로 변환하는 방법을 단계별로 안내합니다.
@@ -121,52 +122,26 @@ Aspose.Words를 활용해 접근성 PDF를 생성하는 방법을 단계별로 �
 ### [Word를 PDF로 저장 – Aspose.Words로 접근성 있는 PDF/A‑2U 생성](./save-word-as-pdf-generate-accessible-pdf-a-2u-with-aspose-wo/)
 Aspose.Words를 사용해 Word 문서를 PDF/A‑2U 형식으로 변환하여 접근성을 보장하는 방법을 단계별로 안내합니다.
 
-### [Python으로 접근성 PDF 만들기 – 완전 단계별 가이드](./generate-accessible-pdf-with-python-complete-step-by-step-gu/)
-Aspose.Words를 활용해 접근성 PDF를 생성하는 방법을 단계별로 안내합니다.
+### [손상된 docx 복구 및 마크다운으로 변환하는 방법](./how-to-recover-corrupted-docx-and-convert-to-markdown/)
+Aspose.Words for Python을 사용하여 손상된 docx 파일을 복구하고 markdown으로 변환합니다. PDF를 인라인으로 저장하는 방법도 포함된 단계별 가이드를 따라보세요.
 
-### [Word를 PDF로 저장 – Aspose.Words로 접근성 있는 PDF/A‑2U 생성](./save-word-as-pdf-generate-accessible-pdf-a-2u-with-aspose-wo/)
-Aspose.Words를 사용해 Word 문서를 PDF/A‑2U 형식으로 변환하여 접근성을 보장하는 방법을 단계별로 안내합니다.
+### [Aspose.Words를 사용하여 접근성을 갖춘 PDF로 문서 저장하는 방법](./how-to-save-document-as-pdf-with-accessibility-using-aspose/)
+Python에서 문서를 PDF로 저장하고 접근 가능한 PDF/UA 파일을 생성하는 방법을 배웁니다. 단계별 코드, 팁 및 검증이 포함됩니다.
 
-### [Python으로 접근성 PDF 만들기 – 완전 단계별 가이드](./generate-accessible-pdf-with-python-complete-step-by-step-gu/)
-Aspose.Words를 활용해 접근성 PDF를 생성하는 방법을 단계별로 안내합니다.
+### [Aspose.Words를 사용하여 도형을 내보내면서 docx를 PDF로 저장하는 방법](./how-to-save-docx-as-pdf-with-aspose-words-while-exporting-sh/)
+Aspose.Words를 사용해 docx를 pdf로 저장하고, docx를 pdf로 변환하며, 부동형 도형을 인라인 태그로 한 번에 내보내는 방법을 배워보세요.
 
-### [Word를 PDF로 저장 – Aspose.Words로 접근성 있는 PDF/A‑2U 생성](./save-word-as-pdf-generate-accessible-pdf-a-2u-with-aspose-wo/)
-Aspose.Words를 사용해 Word 문서를 PDF/A‑2U 형식으로 변환하여 접근성을 보장하는 방법을 단계별로 안내합니다.
+### [docx를 일반 텍스트로 저장하고 수식을 LaTeX로 내보내는 방법 – 단계별 가이드](./how-to-save-docx-as-plain-text-and-export-equations-to-latex/)
+Aspose.Words를 사용해 몇 분 만에 docx를 txt로 저장하고, Word 수식을 LaTeX로 변환하며, 일반 텍스트 파일을 내보내는 방법을 배워보세요.
 
-### [Python으로 접근성 PDF 만들기 – 완전 단계별 가이드](./generate-accessible-pdf-with-python-complete-step-by-step-gu/)
-Aspose.Words를 활용해 접근성 PDF를 생성하는 방법을 단계별로 안내합니다.
-
-### [Word를 PDF로 저장 – Aspose.Words로 접근성 있는 PDF/A‑2U 생성](./save-word-as-pdf-generate-accessible-pdf-a-2u-with-aspose-wo/)
-Aspose.Words를 사용해 Word 문서를 PDF/A‑2U 형식으로 변환하여 접근성을 보장하는 방법을 단계별로 안내합니다.
-
-### [Python으로 접근성 PDF 만들기 – 완전 단계별 가이드](./generate-accessible-pdf-with-python-complete-step-by-step-gu/)
-Aspose.Words를 활용해 접근성 PDF를 생성하는 방법을 단계별로 안내합니다.
-
-### [Word를 PDF로 저장 – Aspose.Words로 접근성 있는 PDF/A‑2U 생성](./save-word-as-pdf-generate-accessible-pdf-a-2u-with-aspose-wo/)
-Aspose.Words를 사용해 Word 문서를 PDF/A‑2U 형식으로 변환하여 접근성을 보장하는 방법을 단계별로 안내합니다.
-
-### [Python으로 접근성 PDF 만들기 – 완전 단계별 가이드](./generate-accessible-pdf-with-python-complete-step-by-step-gu/)
-Aspose.Words를 활용해 접근성 PDF를 생성하는 방법을 단계별로 안내합니다.
-
-### [Word를 PDF로 저장 – Aspose.Words로 접근성 있는 PDF/A‑2U 생성](./save-word-as-pdf-generate-accessible-pdf-a-2u-with-aspose-wo/)
-Aspose.Words를 사용해 Word 문서를 PDF/A‑2U 형식으로 변환하여 접근성을 보장하는 방법을 단계별로 안내합니다.
-
-### [Python으로 접근성 PDF 만들기 – 완전 단계별 가이드](./generate-accessible-pdf-with-python-complete-step-by-step-gu/)
-Aspose.Words를 활용해 접근성 PDF를 생성하는 방법을 단계별로 안내합니다.
-
-### [Word를 PDF로 저장 – Aspose.Words로 접근성 있는 PDF/A‑2U 생성](./save-word-as-pdf-generate-accessible-pdf-a-2u-with-aspose-wo/)
-Aspose.Words를 사용해 Word 문서를 PDF/A‑2U 형식으로 변환하여 접근성을 보장하는 방법을 단계별로 안내합니다.
-
-### [Python으로 접근성 PDF 만들기 – 완전 단계별 가이드](./generate-accessible-pdf-with-python-complete-step-by-step-gu/)
-Aspose.Words를 활용해 접근성 PDF를 생성하는 방법을 단계별로 안내합니다.
-
-### [Aspose.Words를 사용하여 접근성 PDF로 문서 저장하는 방법](./how-to-save-document-as-pdf-with-accessibility-using-aspose/)
-Aspose.Words를 활용해 접근성 PDF로 문서를 저장하는 단계별 가이드.
+### [Aspose.Words for Python을 사용하여 LaTeX 수식이 포함된 Word를 Markdown으로 저장하는 방법](./how-to-save-word-as-markdown-with-latex-equations-using-aspo/)
+Word를 Markdown으로 저장하고 Word 수식을 LaTeX로 내보내는 방법을 배워보세요. 이 단계별 가이드는 docx를 Markdown으로 변환하고 LaTeX로 수학을 처리하는 방법을 다룹니다.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}
 
 {{< /blocks/products/pf/main-wrap-class >}}
+
 
 {{< blocks/products/products-backtop-button >}}

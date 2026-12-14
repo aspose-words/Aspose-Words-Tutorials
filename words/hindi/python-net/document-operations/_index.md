@@ -105,9 +105,10 @@ Aspose.Words का उपयोग करके Python में क्षत�
     Aspose.Words का उपयोग करके भ्रष्ट DOCX फ़ाइलों को पुनर्स्थापित करने की प्रक्रिया सीखें।
 
     ### [दोषपूर्ण DOCX पुनर्प्राप्त करें – पूर्ण पायथन गाइड](./recover-corrupted-docx-complete-python-guide/)
-    पायथन का उपयोग करके क्षतिग्रस्त DOCX फ़ाइल को पुनर्स्थापित करने की पूरी प्रक्रिया सीखें।
+    पायथन का उपयोग करके क्षतिग्रस्त DOCX फ़ाइलों को पुनर्स्थापित करने की पूरी प्रक्रिया सीखें।
 
-### [Aspose.Words Python के साथ भ्रष्ट docx पुनर्प्राप्त करें](./recover-corrupted-docx-with-aspose-words-for-python/)
+### [Aspose.Words for Python का उपयोग करके भ्रष्ट docx को पुनः प्राप्त करें](./recover-corrupted-docx-with-aspose-words-for-python/)
+Aspose.Words for Python का उपयोग करके भ्रष्ट docx फ़ाइलों को स्वचालित रूप से पुनर्प्राप्त करें। सीखें कैसे भ्रष्ट वर्ड फ़ाइल खोलें, रिकवरी मोड सक्षम करें, और कुछ ही मिनटों में भ्रष्ट docx को ठीक करें।
 
 ## अतिरिक्त संसाधन
 

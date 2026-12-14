@@ -31,17 +31,13 @@ Los tutoriales se centran en optimizar los flujos de trabajo de procesamiento de
 Al dominar la conversión de documentos con Aspose.Words para Python, los desarrolladores pueden simplificar sus procesos de gestión documental. Los tutoriales ofrecen instrucciones paso a paso, ejemplos de código y ejemplos prácticos, lo que permite a los desarrolladores implementar una sólida funcionalidad de conversión de documentos en sus aplicaciones Python. Úselos para aprovechar al máximo el potencial de Aspose.Words y lograr una conversión y gestión de documentos fluidas.
 
 ## Tutoriales de conversión de documentos de Python
-### [How to save docx as plain text and export equations to LaTeX – step‑by‑step guide](./how-to-save-docx-as-plain-text-and-export-equations-to-latex/)
-
-
-### [How to save docx as pdf with Aspose.Words while exporting shapes](./how-to-save-docx-as-pdf-with-aspose-words-while-exporting-sh/)
-
-
 ### [Conversión de documentos de Python: la guía completa](./python-document-conversion/)
 Aprenda a convertir documentos en Python con Aspose.Words para Python. Convierta, manipule y personalice documentos fácilmente. ¡Aumente su productividad ahora!
 
 ### [Cómo guardar Markdown desde Word – Guía completa de Python](./how-to-save-markdown-from-word-complete-python-guide/)
 Aprenda a guardar documentos de Word como archivos Markdown usando Aspose.Words para Python. Guía paso a paso y ejemplos de código.
+
+### [Cómo guardar Markdown desde un archivo DOCX usando Aspose.Words para Python](./how-to-save-markdown-from-a-docx-file-using-aspose-words-for/)
 
 ### [Guardar Word como Markdown, exportar ecuaciones a LaTeX (Python)](./save-word-as-markdown-export-equations-to-latex-python/)
 Aprende a guardar documentos de Word como Markdown y exportar ecuaciones a LaTeX usando Aspose.Words para Python.
@@ -55,8 +51,6 @@ Aprenda a reparar archivos DOCX corruptos y convertirlos a PDF usando Aspose.Wor
 
 ### [Cómo recuperar DOCX dañado y convertirlo a markdown, texto plano y PDF con Aspose.Words](./how-to-recover-corrupted-docx-and-convert-it-to-markdown-pla/)
 Aprenda a reparar archivos DOCX corruptos y convertirlos a Markdown, texto sin formato y PDF usando Aspose.Words para Python.
-
-### [Cómo recuperar DOCX dañado y convertir a markdown](./how-to-recover-corrupted-docx-and-convert-to-markdown/)
 
 ### [Cómo exportar LaTeX desde Word – Convertir DOCX a Markdown](./how-to-export-latex-from-word-convert-docx-to-markdown/)
 Aprende a exportar contenido LaTeX desde Word y convertir archivos DOCX a Markdown con Aspose.Words para Python.
@@ -188,7 +182,6 @@ Aprenda a exportar ecuaciones de Word a LaTeX usando Aspose.Words paso a paso.
 ### [Exportar DOCX a PDF – generar PDF accesible](./export-docx-to-pdf-generate-accessible-pdf/)
 Aprenda a convertir archivos DOCX a PDF accesibles con Aspose.Words para Python, conservando la estructura y cumpliendo normas de accesibilidad.
 ### [Guardar Word como Markdown con Aspose.Words para Python – guía paso a paso](./save-word-as-markdown-with-aspose-words-for-python-step-s/)
-
 Aprenda a guardar documentos de Word como archivos Markdown usando Aspose.Words para Python. Guía paso a paso y ejemplos de código.
 
 ### [Convertir docx a txt en Python – guía completa](./convert-docx-to-txt-in-python-full-guide/)
@@ -269,936 +262,94 @@ Aprenda a guardar documentos de Word como archivos Markdown usando Aspose.Words 
 ### [Convertir docx a txt en Python – guía completa](./convert-docx-to-txt-in-python-full-guide/)
 Aprenda a convertir archivos DOCX a TXT usando Aspose.Words para Python. Guía paso a paso y ejemplos de código.
 
-### [Guardar Word como PDF con etiquetado de formas – Guía completa de Python](./save-word-as-pdf-with-shape-tagging-full-python-guide/)
-Aprenda a guardar documentos Word como PDF conservando etiquetas de formas usando Aspose.Words para Python. Guía paso a paso y ejemplos de código.
+### [Guardar Word como PDF con Aspose.Words – Guía de Python](./save-word-as-pdf-with-aspose-words-python-guide/)
+Aprenda a guardar documentos de Word como PDF usando Aspose.Words para Python. Instrucciones paso a paso y ejemplos de código.
 
-### [Cómo guardar Word como PDF con etiquetado de formas en Python](./how-to-save-word-as-pdf-with-shape-tagging-in-python/)
-Aprenda a guardar documentos Word como PDF conservando etiquetas de formas usando Aspose.Words para Python. Guía paso a paso y ejemplos de código.
+### [Guardar docx como PNG – guía paso a paso para desarrolladores Python](./save-docx-as-png-step-by-step-guide-for-python-developers/)
+Aprenda a convertir documentos DOCX a imágenes PNG usando Aspose.Words para Python. Guía paso a paso con ejemplos de código.
 
-### [Guardar Word como PDF con Aspose.Words – Guía de Python](./save-word-as-pdf-with-aspose-words-complete-python-guide/)
-Aprenda a guardar documentos de Word en PDF usando Aspose.Words para Python. Guía paso a paso con ejemplos de código.
+### [Cargar Markdown con Python y Aspose.Words – guía completa](./load-markdown-python-with-aspose-words-full-guide/)
+Aprenda a cargar archivos Markdown en Python usando Aspose.Words. Guía completa con ejemplos de código.
+### [Crear PDF accesible desde DOCX con Aspose.Words](./create-accessible-pdf-from-docx-with-aspose-words/)
+Aprenda a generar PDFs accesibles a partir de documentos DOCX usando Aspose.Words para Python.
 
-### [Crear PDF accesible desde Word – Guía completa de programación](./create-accessible-pdf-from-word-complete-programming-guide/)
-Aprenda a generar PDFs accesibles desde documentos Word usando Aspose.Words para Python. Guía paso a paso con ejemplos de código.
+### [Cómo guardar PDF desde DOCX usando Aspose.Words (Python)](./how-to-save-pdf-from-docx-using-aspose-words-python/)
+Aprenda a convertir documentos DOCX a PDF con Aspose.Words para Python, paso a paso y con ejemplos de código.
+### [Exportar ecuaciones a LaTeX desde Word usando Aspose.Words para Python](./export-equations-to-latex-from-word-using-aspose-words-p/)
+Aprende a exportar ecuaciones de Word a formato LaTeX con Aspose.Words para Python.
 
-### [Exportar docx como markdown – Guía completa paso a paso](./export-docx-as-markdown-full-step-by-step-guide/)
-Aprenda a exportar archivos DOCX a Markdown usando Aspose.Words para Python con instrucciones detalladas y ejemplos de código.
+### [Cómo convertir docx a pdf con Aspose.Words en Python](./how-to-convert-docx-to-pdf-with-aspose-words-in-python/)
+Aprende a convertir archivos DOCX a PDF usando Aspose.Words para Python de manera sencilla y eficiente.
 
-### [Crear cuadrícula PNG desde documento Word – Guía completa paso a paso](./create-png-grid-from-word-document-complete-step-by-step-gui/)
-Aprenda a generar una cuadrícula de imágenes PNG a partir de un documento Word usando Aspose.Words para Python. Guía paso a paso con ejemplos de código.
-### [Guardar Word como PDF – Convertir formas a incrustadas con Aspose.Words](./save-word-as-pdf-convert-shapes-to-inline-with-aspose-words/)
-Aprenda a guardar documentos Word como PDF y convertir formas a imágenes incrustadas usando Aspose.Words para Python.
+### [Cómo convertir markdown a docx con Aspose.Words en Python](./how-to-convert-markdown-to-docx-with-aspose-words-in-python/)
+Aprenda a convertir archivos Markdown a DOCX usando Aspose.Words para Python de forma sencilla.
 
-### [Convertir docx a pdf con Python – Guía completa](./convert-docx-to-pdf-with-python-complete-guide/)
-Aprenda a convertir archivos DOCX a PDF usando Aspose.Words para Python con una guía paso a paso.
+### [Cómo exportar Markdown desde Word con Aspose.Words](./how-to-export-markdown-from-a-word-document-with-aspose-word/)
+Aprenda a exportar contenido Markdown desde documentos Word con Aspose.Words para Python.
 
-### [Convertir DOCX a PDF en Python – Guía completa paso a paso](./convert-docx-to-pdf-in-python-complete-step-by-step-guide/)
-Aprenda a convertir DOCX a PDF en Python con Aspose.Words mediante una guía completa paso a paso.
-### [Guardar Word como Markdown – Guía completa usando Aspose.Words](./save-word-as-markdown-complete-guide-using-aspose-words/)
-Descubra cómo convertir documentos Word a formato Markdown con Aspose.Words para Python. Instrucciones detalladas y ejemplos prácticos.
+### [Guardar documento como imagen: convertir DOCX a PNG en Python](./save-document-as-image-convert-docx-to-png-in-python/)
 
-### [Guardar docx como pdf con Aspose.Words – Guía paso a paso](./save-docx-as-pdf-with-aspose-words-step-by-step-guide/)
-Aprenda a guardar archivos DOCX como PDF usando Aspose.Words para Python. Guía paso a paso con ejemplos de código.
+### [Cómo guardar Word como markdown con soporte de tablas usando Aspose.Words](./how-to-save-word-as-markdown-with-table-support-using-aspose/)
+Aprenda a guardar documentos Word como archivos Markdown con soporte de tablas usando Aspose.Words para Python.
+### [Cómo guardar Word como PDF con Aspose Words – guía paso a paso](./how-to-save-word-as-pdf-with-aspose-words-step-by-step-guide/)
+Aprenda a guardar documentos de Word como PDF usando Aspose.Words para Python. Guía paso a paso con ejemplos de código.
 
-### [Exportar Word a Markdown – Guía completa con extracción de imágenes en Python](./export-word-to-markdown-full-guide-with-image-extraction-in/)
-Aprenda a exportar documentos Word a Markdown y extraer imágenes usando Aspose.Words para Python. Guía paso a paso y ejemplos de código.
+### [Convertir docx a txt y exportar ecuaciones de Word como LaTeX – Guía completa](./convert-docx-to-txt-and-export-word-equations-to-latex/)
+Aprenda a convertir archivos DOCX a TXT y exportar ecuaciones de Word a LaTeX usando Aspose.Words para Python.
+### [Cómo guardar Word como markdown con soporte de tablas usando Aspose.Words](./how-to-save-word-as-markdown-with-table-support-using-aspose/)
+Aprenda a guardar documentos Word como archivos Markdown con soporte de tablas usando Aspose.Words para Python.
 
-### [Convertir docx a markdown con Python – Guía completa paso a paso](./convert-docx-to-markdown-with-python-full-step-by-step-guide/)
-Aprende a convertir archivos DOCX a Markdown usando Aspose.Words para Python. Guía paso a paso con ejemplos de código.
+### [Cómo guardar Word como PDF con Aspose Words – guía paso a paso](./how-to-save-word-as-pdf-with-aspose-words-step-by-step-guide/)
+Aprenda a guardar documentos de Word como PDF usando Aspose.Words para Python. Guía paso a paso con ejemplos de código.
 
-### [Cómo guardar Word como PDF – Guía completa de Aspose.Words](./how-to-save-word-as-pdf-complete-aspose-words-guide/)
-Aprenda a guardar documentos de Word como PDF usando Aspose.Words para Python. Guía paso a paso y ejemplos de código.
+### [Convertir docx a txt y exportar ecuaciones de Word como LaTeX – Guía completa](./convert-docx-to-txt-and-export-word-equations-to-latex/)
+Aprenda a convertir archivos DOCX a TXT y exportar ecuaciones de Word a LaTeX usando Aspose.Words para Python.
+### [Cómo guardar Word como markdown y preservar ecuaciones con Aspose.Words para Python](./how-to-save-word-as-markdown-and-preserve-equations-with-asp/)
+Aprenda a guardar documentos Word en formato markdown manteniendo ecuaciones usando Aspose.Words para Python.
 
-### [Convertir docx a markdown – Guía completa de Python con extracción de imágenes](./convert-docx-to-markdown-complete-python-guide-with-image-ex/)
-Aprenda a convertir archivos DOCX a Markdown y extraer imágenes usando Aspose.Words para Python. Guía paso a paso con ejemplos.
+### [Cómo recuperar archivos docx y convertirlos a markdown, PDF o txt con Aspose.Words para Python](./how-to-recover-docx-files-and-convert-them-to-markdown-pdf-o/)
+Aprenda a recuperar archivos DOCX dañados y convertirlos a Markdown, PDF o TXT con Aspose.Words para Python.
 
-### [Convertir docx a markdown – Guía completa de Aspose.Words](./convert-docx-to-markdown-complete-aspose-words-guide/)
-Aprenda a convertir archivos DOCX a Markdown con Aspose.Words para Python. Guía completa con ejemplos y extracción de imágenes.
+### [Cómo guardar docx como markdown con LaTeX usando Aspose.Words](./how-to-save-docx-as-markdown-with-latex-using-aspose/)
+Aprenda a guardar archivos DOCX como Markdown con soporte LaTeX usando Aspose.Words para Python.
 
-### [Convertir docx a markdown – Guía completa con ecuaciones LaTeX](./convert-docx-to-markdown-complete-guide-with-latex-equations/)
-Aprenda a convertir archivos DOCX a Markdown incluyendo ecuaciones LaTeX con Aspose.Words para Python.
+### [Cómo guardar docx como pdf con Aspose.Words en Python](./how-to-save-docx-as-pdf-with-aspose-words-in-python/)
+Aprenda a convertir archivos DOCX a PDF usando Aspose.Words para Python de manera sencilla y eficiente.
 
-### [Guardar DOCX como PDF con Python – convertir DOCX a PDF y exportar formas](./save-docx-as-pdf-with-python-convert-docx-to-pdf-and-export/)
-Aprenda a convertir archivos DOCX a PDF y exportar sus formas usando Aspose.Words para Python.
+### [Cómo guardar docx como txt con Aspose.Words para Python](./how-to-save-docx-as-txt-with-aspose-words-for-python/)
+Aprenda a convertir archivos DOCX a texto plano (TXT) usando Aspose.Words para Python de forma sencilla y rápida.
 
-### [Crear PDF accesible – Convertir Word a PDF con Python](./create-accessible-pdf-convert-word-to-pdf-with-python/)
-Aprenda a generar PDFs accesibles a partir de documentos Word usando Aspose.Words para Python, cumpliendo normas de accesibilidad.
+### [Cómo crear un PDF accesible a partir de un documento Word usando Python](./how-to-create-an-accessible-pdf-from-a-word-document-using-p/)
+Aprenda a generar PDFs accesibles desde documentos Word con Aspose.Words para Python, cumpliendo normas de accesibilidad.
+### [Convertir docx a markdown y exportar a PDF con Aspose.Words](./convert-docx-to-markdown-and-export-to-pdf-with-aspose-words/)
+Aprenda a convertir archivos DOCX a Markdown y luego exportarlos a PDF usando Aspose.Words para Python.
 
-### [Cómo renombrar imágenes al convertir DOCX a Markdown](./how-to-rename-images-when-converting-docx-to-markdown/)
-Aprenda a renombrar imágenes automáticamente al convertir archivos DOCX a Markdown con Aspose.Words para Python.
-
-### [Guardar como PDF con Aspose.Words – Guía completa de programación](./save-as-pdf-with-aspose-words-complete-programming-guide/)
-Aprenda a guardar documentos como PDF usando Aspose.Words para Python. Guía paso a paso y ejemplos de código.
-
-### [Convertir DOCX a PDF con Aspose.Words – Guía](./convert-docx-to-pdf-with-aspose-words-guide/)
-Aprenda a convertir archivos DOCX a PDF de forma sencilla con Aspose.Words para Python. Guía paso a paso y ejemplos de código.
-
-### [Exportar ecuaciones de Word a LaTeX – Guía paso a paso](./export-word-equations-latex-with-aspose-words-step-by-step-g/)
-Aprenda a exportar ecuaciones de Word a LaTeX usando Aspose.Words paso a paso.
-
-### [Exportar DOCX a PDF – generar PDF accesible](./export-docx-to-pdf-generate-accessible-pdf/)
-Aprenda a convertir archivos DOCX a PDF accesibles con Aspose.Words para Python, conservando la estructura y cumpliendo normas de accesibilidad.
-### [Guardar Word como Markdown con Aspose.Words para Python – guía paso a paso](./save-word-as-markdown-with-aspose-words-for-python-step-s/)
-Aprenda a guardar documentos de Word como archivos Markdown usando Aspose.Words para Python. Guía paso a paso y ejemplos de código.
-
-### [Convertir docx a txt en Python – guía completa](./convert-docx-to-txt-in-python-full-guide/)
-Aprenda a convertir archivos DOCX a TXT usando Aspose.Words para Python. Guía paso a paso y ejemplos de código.
-
-### [Guardar Word como PDF con etiquetado de formas – Guía completa de Python](./save-word-as-pdf-with-shape-tagging-full-python-guide/)
-Aprenda a guardar documentos Word como PDF conservando etiquetas de formas usando Aspose.Words para Python. Guía paso a paso y ejemplos de código.
-
-### [Cómo guardar Word como PDF con etiquetado de formas en Python](./how-to-save-word-as-pdf-with-shape-tagging-in-python/)
-Aprenda a guardar documentos Word como PDF conservando etiquetas de formas usando Aspose.Words para Python. Guía paso a paso y ejemplos de código.
-
-### [Guardar Word como PDF con Aspose.Words – Guía de Python](./save-word-as-pdf-with-aspose-words-complete-python-guide/)
-Aprenda a guardar documentos de Word en PDF usando Aspose.Words para Python. Guía paso a paso con ejemplos de código.
-
-### [Crear PDF accesible desde Word – Guía completa de programación](./create-accessible-pdf-from-word-complete-programming-guide/)
-Aprenda a generar PDFs accesibles desde documentos Word usando Aspose.Words para Python. Guía paso a paso con ejemplos de código.
-
-### [Exportar docx como markdown – Guía completa paso a paso](./export-docx-as-markdown-full-step-by-step-guide/)
-Aprenda a exportar archivos DOCX a Markdown usando Aspose.Words para Python con instrucciones detalladas y ejemplos de código.
-
-### [Crear cuadrícula PNG desde documento Word – Guía completa paso a paso](./create-png-grid-from-word-document-complete-step-by-step-gui/)
-Aprenda a generar una cuadrícula de imágenes PNG a partir de un documento Word usando Aspose.Words para Python. Guía paso a paso con ejemplos de código.
-### [Guardar Word como PDF – Convertir formas a incrustadas con Aspose.Words](./save-word-as-pdf-convert-shapes-to-inline-with-aspose-words/)
-Aprenda a guardar documentos Word como PDF y convertir formas a imágenes incrustadas usando Aspose.Words para Python.
-
-### [Convertir docx a pdf con Python – Guía completa](./convert-docx-to-pdf-with-python-complete-guide/)
-Aprenda a convertir archivos DOCX a PDF usando Aspose.Words para Python con una guía paso a paso.
-
-### [Convertir DOCX a PDF en Python – Guía completa paso a paso](./convert-docx-to-pdf-in-python-complete-step-by-step-guide/)
-Aprenda a convertir DOCX a PDF en Python con Aspose.Words mediante una guía completa paso a paso.
-### [Guardar Word como Markdown – Guía completa usando Aspose.Words](./save-word-as-markdown-complete-guide-using-aspose-words/)
-Descubra cómo convertir documentos Word a formato Markdown con Aspose.Words para Python. Instrucciones detalladas y ejemplos prácticos.
-
-### [Guardar docx como pdf con Aspose.Words – Guía paso a paso](./save-docx-as-pdf-with-aspose-words-step-by-step-guide/)
-Aprenda a guardar archivos DOCX como PDF usando Aspose.Words para Python. Guía paso a paso con ejemplos de código.
-
-### [Exportar Word a Markdown – Guía completa con extracción de imágenes en Python](./export-word-to-markdown-full-guide-with-image-extraction-in/)
-Aprenda a exportar documentos Word a Markdown y extraer imágenes usando Aspose.Words para Python. Guía paso a paso y ejemplos de código.
-
-### [Convertir docx a markdown con Python – Guía completa paso a paso](./convert-docx-to-markdown-with-python-full-step-by-step-guide/)
-Aprende a convertir archivos DOCX a Markdown usando Aspose.Words para Python. Guía paso a paso con ejemplos de código.
-
-### [Cómo guardar Word como PDF – Guía completa de Aspose.Words](./how-to-save-word-as-pdf-complete-aspose-words-guide/)
-Aprenda a guardar documentos de Word como PDF usando Aspose.Words para Python. Guía paso a paso y ejemplos de código.
-
-### [Convertir docx a markdown – Guía completa de Python con extracción de imágenes](./convert-docx-to-markdown-complete-python-guide-with-image-ex/)
-Aprenda a convertir archivos DOCX a Markdown y extraer imágenes usando Aspose.Words para Python. Guía paso a paso con ejemplos.
-
-### [Convertir docx a markdown – Guía completa de Aspose.Words](./convert-docx-to-markdown-complete-aspose-words-guide/)
-Aprenda a convertir archivos DOCX a Markdown con Aspose.Words para Python. Guía completa con ejemplos y extracción de imágenes.
-
-### [Convertir docx a markdown – Guía completa con ecuaciones LaTeX](./convert-docx-to-markdown-complete-guide-with-latex-equations/)
-Aprenda a convertir archivos DOCX a Markdown incluyendo ecuaciones LaTeX con Aspose.Words para Python.
+### [Cómo convertir docx a markdown con Aspose.Words (Python)](./how-to-convert-docx-to-markdown-with-aspose-words-python/)
+Aprenda a convertir archivos DOCX a Markdown usando Aspose.Words para Python de forma sencilla.
 
 ### [Guardar DOCX como PDF con Python – convertir DOCX a PDF y exportar formas](./save-docx-as-pdf-with-python-convert-docx-to-pdf-and-export/)
-Aprenda a convertir archivos DOCX a PDF y exportar sus formas usando Aspose.Words para Python.
 
-### [Crear PDF accesible – Convertir Word a PDF con Python](./create-accessible-pdf-convert-word-to-pdf-with-python/)
-Aprenda a generar PDFs accesibles a partir de documentos Word usando Aspose.Words para Python, cumpliendo normas de accesibilidad.
+### [Cómo convertir docx a txt y exportar ecuaciones como LaTeX](./how-to-convert-docx-to-txt-and-export-equations-as-latex/)
 
-### [Cómo renombrar imágenes al convertir DOCX a Markdown](./how-to-rename-images-when-converting-docx-to-markdown/)
-Aprenda a renombrar imágenes automáticamente al convertir archivos DOCX a Markdown con Aspose.Words para Python.
+### [Cómo convertir docx a txt usando Aspose.Words para Python](./how-to-convert-docx-to-txt-using-aspose-words-for-python/)
+Aprenda a convertir archivos DOCX a texto plano (TXT) con Aspose.Words para Python. Guía paso a paso y ejemplos de código.
+### [Cómo exportar markdown y recuperar un DOCX dañado con Aspose.Words](./how-to-export-markdown-and-recover-a-corrupted-docx-with-asp/)
+Aprenda a exportar contenido Markdown y a reparar archivos DOCX corruptos usando Aspose.Words para Python.
 
-### [Guardar como PDF con Aspose.Words – Guía completa de programación](./save-as-pdf-with-aspose-words-complete-programming-guide/)
-Aprenda a guardar documentos como PDF usando Aspose.Words para Python. Guía paso a paso y ejemplos de código.
+### [Cómo recuperar un docx corrupto y convertirlo a markdown](./how-to-recover-corrupted-docx-and-convert-to-markdown/)
+Recupera archivos docx corruptos y conviértelos a markdown usando Aspose.Words para Python. Sigue una guía paso a paso que también muestra cómo guardar PDF en línea.
 
-### [Convertir DOCX a PDF con Aspose.Words – Guía](./convert-docx-to-pdf-with-aspose-words-guide/)
-Aprenda a convertir archivos DOCX a PDF de forma sencilla con Aspose.Words para Python. Guía paso a paso y ejemplos de código.
+### [Cómo guardar un documento como PDF con accesibilidad usando Aspose.Words](./how-to-save-document-as-pdf-with-accessibility-using-aspose/)
+Aprende a guardar documentos como PDF y generar un archivo PDF/UA accesible en Python. Incluye código paso a paso, consejos y verificación.
 
-### [Exportar ecuaciones de Word a LaTeX – Guía paso a paso](./export-word-equations-latex-with-aspose-words-step-by-step-g/)
-Aprenda a exportar ecuaciones de Word a LaTeX usando Aspose.Words paso a paso.
+### [Cómo guardar un docx como PDF con Aspose.Words mientras se exportan formas](./how-to-save-docx-as-pdf-with-aspose-words-while-exporting-sh/)
+Aprende cómo guardar docx como pdf usando Aspose.Words, convertir docx a pdf y exportar formas flotantes como etiquetas en línea en un solo paso.
 
-### [Exportar DOCX a PDF – generar PDF accesible](./export-docx-to-pdf-generate-accessible-pdf/)
-Aprenda a convertir archivos DOCX a PDF accesibles con Aspose.Words para Python, conservando la estructura y cumpliendo normas de accesibilidad.
-### [Guardar Word como Markdown con Aspose.Words para Python – guía paso a paso](./save-word-as-markdown-with-aspose-words-for-python-step-s/)
-Aprenda a guardar documentos de Word como archivos Markdown usando Aspose.Words para Python. Guía paso a paso y ejemplos de código.
+### [Cómo guardar un docx como texto plano y exportar ecuaciones a LaTeX – guía paso a paso](./how-to-save-docx-as-plain-text-and-export-equations-to-latex/)
+Aprende a guardar docx como txt, convertir ecuaciones de Word a LaTeX y exportar archivos de texto plano con Aspose.Words en minutos.
 
-### [Convertir docx a txt en Python – guía completa](./convert-docx-to-txt-in-python-full-guide/)
-Aprenda a convertir archivos DOCX a TXT usando Aspose.Words para Python. Guía paso a paso y ejemplos de código.
-
-### [Guardar Word como PDF con etiquetado de formas – Guía completa de Python](./save-word-as-pdf-with-shape-tagging-full-python-guide/)
-Aprenda a guardar documentos Word como PDF conservando etiquetas de formas usando Aspose.Words para Python. Guía paso a paso y ejemplos de código.
-
-### [Cómo guardar Word como PDF con etiquetado de formas en Python](./how-to-save-word-as-pdf-with-shape-tagging-in-python/)
-Aprenda a guardar documentos Word como PDF conservando etiquetas de formas usando Aspose.Words para Python. Guía paso a paso y ejemplos de código.
-
-### [Guardar Word como PDF con Aspose.Words – Guía de Python](./save-word-as-pdf-with-aspose-words-complete-python-guide/)
-Aprenda a guardar documentos de Word en PDF usando Aspose.Words para Python. Guía paso a paso con ejemplos de código.
-
-### [Crear PDF accesible desde Word – Guía completa de programación](./create-accessible-pdf-from-word-complete-programming-guide/)
-Aprenda a generar PDFs accesibles desde documentos Word usando Aspose.Words para Python. Guía paso a paso con ejemplos de código.
-
-### [Exportar docx como markdown – Guía completa paso a paso](./export-docx-as-markdown-full-step-by-step-guide/)
-Aprenda a exportar archivos DOCX a Markdown usando Aspose.Words para Python con instrucciones detalladas y ejemplos de código.
-
-### [Crear cuadrícula PNG desde documento Word – Guía completa paso a paso](./create-png-grid-from-word-document-complete-step-by-step-gui/)
-Aprenda a generar una cuadrícula de imágenes PNG a partir de un documento Word usando Aspose.Words para Python. Guía paso a paso con ejemplos de código.
-### [Guardar Word como PDF – Convertir formas a incrustadas con Aspose.Words](./save-word-as-pdf-convert-shapes-to-inline-with-aspose-words/)
-Aprenda a guardar documentos Word como PDF y convertir formas a imágenes incrustadas usando Aspose.Words para Python.
-
-### [Convertir docx a pdf con Python – Guía completa](./convert-docx-to-pdf-with-python-complete-guide/)
-Aprenda a convertir archivos DOCX a PDF usando Aspose.Words para Python con una guía paso a paso.
-
-### [Convertir DOCX a PDF en Python – Guía completa paso a paso](./convert-docx-to-pdf-in-python-complete-step-by-step-guide/)
-Aprenda a convertir DOCX a PDF en Python con Aspose.Words mediante una guía completa paso a paso.
-### [Guardar Word como Markdown – Guía completa usando Aspose.Words](./save-word-as-markdown-complete-guide-using-aspose-words/)
-Descubra cómo convertir documentos Word a formato Markdown con Aspose.Words para Python. Instrucciones detalladas y ejemplos prácticos.
-
-### [Guardar docx como pdf con Aspose.Words – Guía paso a paso](./save-docx-as-pdf-with-aspose-words-step-by-step-guide/)
-Aprenda a guardar archivos DOCX como PDF usando Aspose.Words para Python. Guía paso a paso con ejemplos de código.
-
-### [Exportar Word a Markdown – Guía completa con extracción de imágenes en Python](./export-word-to-markdown-full-guide-with-image-extraction-in/)
-Aprenda a exportar documentos Word a Markdown y extraer imágenes usando Aspose.Words para Python. Guía paso a paso y ejemplos de código.
-
-### [Convertir docx a markdown con Python – Guía completa paso a paso](./convert-docx-to-markdown-with-python-full-step-by-step-guide/)
-Aprende a convertir archivos DOCX a Markdown usando Aspose.Words para Python. Guía paso a paso con ejemplos de código.
-
-### [Cómo guardar Word como PDF – Guía completa de Aspose.Words](./how-to-save-word-as-pdf-complete-aspose-words-guide/)
-Aprenda a guardar documentos de Word como PDF usando Aspose.Words para Python. Guía paso a paso y ejemplos de código.
-
-### [Convertir docx a markdown – Guía completa de Python con extracción de imágenes](./convert-docx-to-markdown-complete-python-guide-with-image-ex/)
-Aprenda a convertir archivos DOCX a Markdown y extraer imágenes usando Aspose.Words para Python. Guía paso a paso con ejemplos.
-
-### [Convertir docx a markdown – Guía completa de Aspose.Words](./convert-docx-to-markdown-complete-aspose-words-guide/)
-Aprenda a convertir archivos DOCX a Markdown con Aspose.Words para Python. Guía completa con ejemplos y extracción de imágenes.
-
-### [Convertir docx a markdown – Guía completa con ecuaciones LaTeX](./convert-docx-to-markdown-complete-guide-with-latex-equations/)
-Aprenda a convertir archivos DOCX a Markdown incluyendo ecuaciones LaTeX con Aspose.Words para Python.
-
-### [Guardar DOCX como PDF con Python – convertir DOCX a PDF y exportar formas](./save-docx-as-pdf-with-python-convert-docx-to-pdf-and-export/)
-Aprenda a convertir archivos DOCX a PDF y exportar sus formas usando Aspose.Words para Python.
-
-### [Crear PDF accesible – Convertir Word a PDF con Python](./create-accessible-pdf-convert-word-to-pdf-with-python/)
-Aprenda a generar PDFs accesibles a partir de documentos Word usando Aspose.Words para Python, cumpliendo normas de accesibilidad.
-
-### [Cómo renombrar imágenes al convertir DOCX a Markdown](./how-to-rename-images-when-converting-docx-to-markdown/)
-Aprenda a renombrar imágenes automáticamente al convertir archivos DOCX a Markdown con Aspose.Words para Python.
-
-### [Guardar como PDF con Aspose.Words – Guía completa de programación](./save-as-pdf-with-aspose-words-complete-programming-guide/)
-Aprenda a guardar documentos como PDF usando Aspose.Words para Python. Guía paso a paso y ejemplos de código.
-
-### [Convertir DOCX a PDF con Aspose.Words – Guía](./convert-docx-to-pdf-with-aspose-words-guide/)
-Aprenda a convertir archivos DOCX a PDF de forma sencilla con Aspose.Words para Python. Guía paso a paso y ejemplos de código.
-
-### [Exportar ecuaciones de Word a LaTeX – Guía paso a paso](./export-word-equations-latex-with-aspose-words-step-by-step-g/)
-Aprenda a exportar ecuaciones de Word a LaTeX usando Aspose.Words paso a paso.
-
-### [Exportar DOCX a PDF – generar PDF accesible](./export-docx-to-pdf-generate-accessible-pdf/)
-Aprenda a convertir archivos DOCX a PDF accesibles con Aspose.Words para Python, conservando la estructura y cumpliendo normas de accesibilidad.
-### [Guardar Word como Markdown con Aspose.Words para Python – guía paso a paso](./save-word-as-markdown-with-aspose-words-for-python-step-s/)
-Aprenda a guardar documentos de Word como archivos Markdown usando Aspose.Words para Python. Guía paso a paso y ejemplos de código.
-
-### [Convertir docx a txt en Python – guía completa](./convert-docx-to-txt-in-python-full-guide/)
-Aprenda a convertir archivos DOCX a TXT usando Aspose.Words para Python. Guía paso a paso y ejemplos de código.
-
-### [Guardar Word como PDF con etiquetado de formas – Guía completa de Python](./save-word-as-pdf-with-shape-tagging-full-python-guide/)
-Aprenda a guardar documentos Word como PDF conservando etiquetas de formas usando Aspose.Words para Python. Guía paso a paso y ejemplos de código.
-
-### [Cómo guardar Word como PDF con etiquetado de formas en Python](./how-to-save-word-as-pdf-with-shape-tagging-in-python/)
-Aprenda a guardar documentos Word como PDF conservando etiquetas de formas usando Aspose.Words para Python. Guía paso a paso y ejemplos de código.
-
-### [Guardar Word como PDF con Aspose.Words – Guía de Python](./save-word-as-pdf-with-aspose-words-complete-python-guide/)
-Aprenda a guardar documentos de Word en PDF usando Aspose.Words para Python. Guía paso a paso con ejemplos de código.
-
-### [Crear PDF accesible desde Word – Guía completa de programación](./create-accessible-pdf-from-word-complete-programming-guide/)
-Aprenda a generar PDFs accesibles desde documentos Word usando Aspose.Words para Python. Guía paso a paso con ejemplos de código.
-
-### [Exportar docx como markdown – Guía completa paso a paso](./export-docx-as-markdown-full-step-by-step-guide/)
-Aprenda a exportar archivos DOCX a Markdown usando Aspose.Words para Python con instrucciones detalladas y ejemplos de código.
-
-### [Crear cuadrícula PNG desde documento Word – Guía completa paso a paso](./create-png-grid-from-word-document-complete-step-by-step-gui/)
-Aprenda a generar una cuadrícula de imágenes PNG a partir de un documento Word usando Aspose.Words para Python. Guía paso a paso con ejemplos de código.
-### [Guardar Word como PDF – Convertir formas a incrustadas con Aspose.Words](./save-word-as-pdf-convert-shapes-to-inline-with-aspose-words/)
-Aprenda a guardar documentos Word como PDF y convertir formas a imágenes incrustadas usando Aspose.Words para Python.
-
-### [Convertir docx a pdf con Python – Guía completa](./convert-docx-to-pdf-with-python-complete-guide/)
-Aprenda a convertir archivos DOCX a PDF usando Aspose.Words para Python con una guía paso a paso.
-
-### [Convertir DOCX a PDF en Python – Guía completa paso a paso](./convert-docx-to-pdf-in-python-complete-step-by-step-guide/)
-Aprenda a convertir DOCX a PDF en Python con Aspose.Words mediante una guía completa paso a paso.
-### [Guardar Word como Markdown – Guía completa usando Aspose.Words](./save-word-as-markdown-complete-guide-using-aspose-words/)
-Descubra cómo convertir documentos Word a formato Markdown con Aspose.Words para Python. Instrucciones detalladas y ejemplos prácticos.
-
-### [Guardar docx como pdf con Aspose.Words – Guía paso a paso](./save-docx-as-pdf-with-aspose-words-step-by-step-guide/)
-Aprenda a guardar archivos DOCX como PDF usando Aspose.Words para Python. Guía paso a paso con ejemplos de código.
-
-### [Exportar Word a Markdown – Guía completa con extracción de imágenes en Python](./export-word-to-markdown-full-guide-with-image-extraction-in/)
-Aprenda a exportar documentos Word a Markdown y extraer imágenes usando Aspose.Words para Python. Guía paso a paso y ejemplos de código.
-
-### [Convertir docx a markdown con Python – Guía completa paso a paso](./convert-docx-to-markdown-with-python-full-step-by-step-guide/)
-Aprende a convertir archivos DOCX a Markdown usando Aspose.Words para Python. Guía paso a paso con ejemplos de código.
-
-### [Cómo guardar Word como PDF – Guía completa de Aspose.Words](./how-to-save-word-as-pdf-complete-aspose-words-guide/)
-Aprenda a guardar documentos de Word como PDF usando Aspose.Words para Python. Guía paso a paso y ejemplos de código.
-
-### [Convertir docx a markdown – Guía completa de Python con extracción de imágenes](./convert-docx-to-markdown-complete-python-guide-with-image-ex/)
-Aprenda a convertir archivos DOCX a Markdown y extraer imágenes usando Aspose.Words para Python. Guía paso a paso con ejemplos.
-
-### [Convertir docx a markdown – Guía completa de Aspose.Words](./convert-docx-to-markdown-complete-aspose-words-guide/)
-Aprenda a convertir archivos DOCX a Markdown con Aspose.Words para Python. Guía completa con ejemplos y extracción de imágenes.
-
-### [Convertir docx a markdown – Guía completa con ecuaciones LaTeX](./convert-docx-to-markdown-complete-guide-with-latex-equations/)
-Aprenda a convertir archivos DOCX a Markdown incluyendo ecuaciones LaTeX con Aspose.Words para Python.
-
-### [Guardar DOCX como PDF con Python – convertir DOCX a PDF y exportar formas](./save-docx-as-pdf-with-python-convert-docx-to-pdf-and-export/)
-Aprenda a convertir archivos DOCX a PDF y exportar sus formas usando Aspose.Words para Python.
-
-### [Crear PDF accesible – Convertir Word a PDF con Python](./create-accessible-pdf-convert-word-to-pdf-with-python/)
-Aprenda a generar PDFs accesibles a partir de documentos Word usando Aspose.Words para Python, cumpliendo normas de accesibilidad.
-
-### [Cómo renombrar imágenes al convertir DOCX a Markdown](./how-to-rename-images-when-converting-docx-to-markdown/)
-Aprenda a renombrar imágenes automáticamente al convertir archivos DOCX a Markdown con Aspose.Words para Python.
-
-### [Guardar como PDF con Aspose.Words – Guía completa de programación](./save-as-pdf-with-aspose-words-complete-programming-guide/)
-Aprenda a guardar documentos como PDF usando Aspose.Words para Python. Guía paso a paso y ejemplos de código.
-
-### [Convertir DOCX a PDF con Aspose.Words – Guía](./convert-docx-to-pdf-with-aspose-words-guide/)
-Aprenda a convertir archivos DOCX a PDF de forma sencilla con Aspose.Words para Python. Guía paso a paso y ejemplos de código.
-
-### [Exportar ecuaciones de Word a LaTeX – Guía paso a paso](./export-word-equations-latex-with-aspose-words-step-by-step-g/)
-Aprenda a exportar ecuaciones de Word a LaTeX usando Aspose.Words paso a paso.
-
-### [Exportar DOCX a PDF – generar PDF accesible](./export-docx-to-pdf-generate-accessible-pdf/)
-Aprenda a convertir archivos DOCX a PDF accesibles con Aspose.Words para Python, conservando la estructura y cumpliendo normas de accesibilidad.
-### [Guardar Word como Markdown con Aspose.Words para Python – guía paso a paso](./save-word-as-markdown-with-aspose-words-for-python-step-s/)
-Aprenda a guardar documentos de Word como archivos Markdown usando Aspose.Words para Python. Guía paso a paso y ejemplos de código.
-
-### [Convertir docx a txt en Python – guía completa](./convert-docx-to-txt-in-python-full-guide/)
-Aprenda a convertir archivos DOCX a TXT usando Aspose.Words para Python. Guía paso a paso y ejemplos de código.
-
-### [Guardar Word como PDF con etiquetado de formas – Guía completa de Python](./save-word-as-pdf-with-shape-tagging-full-python-guide/)
-Aprenda a guardar documentos Word como PDF conservando etiquetas de formas usando Aspose.Words para Python. Guía paso a paso y ejemplos de código.
-
-### [Cómo guardar Word como PDF con etiquetado de formas en Python](./how-to-save-word-as-pdf-with-shape-tagging-in-python/)
-Aprenda a guardar documentos Word como PDF conservando etiquetas de formas usando Aspose.Words para Python. Guía paso a paso y ejemplos de código.
-
-### [Guardar Word como PDF con Aspose.Words – Guía de Python](./save-word-as-pdf-with-aspose-words-complete-python-guide/)
-Aprenda a guardar documentos de Word en PDF usando Aspose.Words para Python. Guía paso a paso con ejemplos de código.
-
-### [Crear PDF accesible desde Word – Guía completa de programación](./create-accessible-pdf-from-word-complete-programming-guide/)
-Aprenda a generar PDFs accesibles desde documentos Word usando Aspose.Words para Python. Guía paso a paso con ejemplos de código.
-
-### [Exportar docx como markdown – Guía completa paso a paso](./export-docx-as-markdown-full-step-by-step-guide/)
-Aprenda a exportar archivos DOCX a Markdown usando Aspose.Words para Python con instrucciones detalladas y ejemplos de código.
-
-### [Crear cuadrícula PNG desde documento Word – Guía completa paso a paso](./create-png-grid-from-word-document-complete-step-by-step-gui/)
-Aprenda a generar una cuadrícula de imágenes PNG a partir de un documento Word usando Aspose.Words para Python. Guía paso a paso con ejemplos de código.
-### [Guardar Word como PDF – Convertir formas a incrustadas con Aspose.Words](./save-word-as-pdf-convert-shapes-to-inline-with-aspose-words/)
-Aprenda a guardar documentos Word como PDF y convertir formas a imágenes incrustadas usando Aspose.Words para Python.
-
-### [Convertir docx a pdf con Python – Guía completa](./convert-docx-to-pdf-with-python-complete-guide/)
-Aprenda a convertir archivos DOCX a PDF usando Aspose.Words para Python con una guía paso a paso.
-
-### [Convertir DOCX a PDF en Python – Guía completa paso a paso](./convert-docx-to-pdf-in-python-complete-step-by-step-guide/)
-Aprenda a convertir DOCX a PDF en Python con Aspose.Words mediante una guía completa paso a paso.
-### [Guardar Word como Markdown – Guía completa usando Aspose.Words](./save-word-as-markdown-complete-guide-using-aspose-words/)
-Descubra cómo convertir documentos Word a formato Markdown con Aspose.Words para Python. Instrucciones detalladas y ejemplos prácticos.
-
-### [Guardar docx como pdf con Aspose.Words – Guía paso a paso](./save-docx-as-pdf-with-aspose-words-step-by-step-guide/)
-Aprenda a guardar archivos DOCX como PDF usando Aspose.Words para Python. Guía paso a paso con ejemplos de código.
-
-### [Exportar Word a Markdown – Guía completa con extracción de imágenes en Python](./export-word-to-markdown-full-guide-with-image-extraction-in/)
-Aprenda a exportar documentos Word a Markdown y extraer imágenes usando Aspose.Words para Python. Guía paso a paso y ejemplos de código.
-
-### [Convertir docx a markdown con Python – Guía completa paso a paso](./convert-docx-to-markdown-with-python-full-step-by-step-guide/)
-Aprende a convertir archivos DOCX a Markdown usando Aspose.Words para Python. Guía paso a paso con ejemplos de código.
-
-### [Cómo guardar Word como PDF – Guía completa de Aspose.Words](./how-to-save-word-as-pdf-complete-aspose-words-guide/)
-Aprenda a guardar documentos de Word como PDF usando Aspose.Words para Python. Guía paso a paso y ejemplos de código.
-
-### [Convertir docx a markdown – Guía completa de Python con extracción de imágenes](./convert-docx-to-markdown-complete-python-guide-with-image-ex/)
-Aprenda a convertir archivos DOCX a Markdown y extraer imágenes usando Aspose.Words para Python. Guía paso a paso con ejemplos.
-
-### [Convertir docx a markdown – Guía completa de Aspose.Words](./convert-docx-to-markdown-complete-aspose-words-guide/)
-Aprenda a convertir archivos DOCX a Markdown con Aspose.Words para Python. Guía completa con ejemplos y extracción de imágenes.
-
-### [Convertir docx a markdown – Guía completa con ecuaciones LaTeX](./convert-docx-to-markdown-complete-guide-with-latex-equations/)
-Aprenda a convertir archivos DOCX a Markdown incluyendo ecuaciones LaTeX con Aspose.Words para Python.
-
-### [Guardar DOCX como PDF con Python – convertir DOCX a PDF y exportar formas](./save-docx-as-pdf-with-python-convert-docx-to-pdf-and-export/)
-Aprenda a convertir archivos DOCX a PDF y exportar sus formas usando Aspose.Words para Python.
-
-### [Crear PDF accesible – Convertir Word a PDF con Python](./create-accessible-pdf-convert-word-to-pdf-with-python/)
-Aprenda a generar PDFs accesibles a partir de documentos Word usando Aspose.Words para Python, cumpliendo normas de accesibilidad.
-
-### [Cómo renombrar imágenes al convertir DOCX a Markdown](./how-to-rename-images-when-converting-docx-to-markdown/)
-Aprenda a renombrar imágenes automáticamente al convertir archivos DOCX a Markdown con Aspose.Words para Python.
-
-### [Guardar como PDF con Aspose.Words – Guía completa de programación](./save-as-pdf-with-aspose-words-complete-programming-guide/)
-Aprenda a guardar documentos como PDF usando Aspose.Words para Python. Guía paso a paso y ejemplos de código.
-
-### [Convertir DOCX a PDF con Aspose.Words – Guía](./convert-docx-to-pdf-with-aspose-words-guide/)
-Aprenda a convertir archivos DOCX a PDF de forma sencilla con Aspose.Words para Python. Guía paso a paso y ejemplos de código.
-
-### [Exportar ecuaciones de Word a LaTeX – Guía paso a paso](./export-word-equations-latex-with-aspose-words-step-by-step-g/)
-Aprenda a exportar ecuaciones de Word a LaTeX usando Aspose.Words paso a paso.
-
-### [Exportar DOCX a PDF – generar PDF accesible](./export-docx-to-pdf-generate-accessible-pdf/)
-Aprenda a convertir archivos DOCX a PDF accesibles con Aspose.Words para Python, conservando la estructura y cumpliendo normas de accesibilidad.
-### [Guardar Word como Markdown con Aspose.Words para Python – guía paso a paso](./save-word-as-markdown-with-aspose-words-for-python-step-s/)
-Aprenda a guardar documentos de Word como archivos Markdown usando Aspose.Words para Python. Guía paso a paso y ejemplos de código.
-
-### [Convertir docx a txt en Python – guía completa](./convert-docx-to-txt-in-python-full-guide/)
-Aprenda a convertir archivos DOCX a TXT usando Aspose.Words para Python. Guía paso a paso y ejemplos de código.
-
-### [Guardar Word como PDF con etiquetado de formas – Guía completa de Python](./save-word-as-pdf-with-shape-tagging-full-python-guide/)
-Aprenda a guardar documentos Word como PDF conservando etiquetas de formas usando Aspose.Words para Python. Guía paso a paso y ejemplos de código.
-
-### [Cómo guardar Word como PDF con etiquetado de formas en Python](./how-to-save-word-as-pdf-with-shape-tagging-in-python/)
-Aprenda a guardar documentos Word como PDF conservando etiquetas de formas usando Aspose.Words para Python. Guía paso a paso y ejemplos de código.
-
-### [Guardar Word como PDF con Aspose.Words – Guía de Python](./save-word-as-pdf-with-aspose-words-complete-python-guide/)
-Aprenda a guardar documentos de Word en PDF usando Aspose.Words para Python. Guía paso a paso con ejemplos de código.
-
-### [Crear PDF accesible desde Word – Guía completa de programación](./create-accessible-pdf-from-word-complete-programming-guide/)
-Aprenda a generar PDFs accesibles desde documentos Word usando Aspose.Words para Python. Guía paso a paso con ejemplos de código.
-
-### [Exportar docx como markdown – Guía completa paso a paso](./export-docx-as-markdown-full-step-by-step-guide/)
-Aprenda a exportar archivos DOCX a Markdown usando Aspose.Words para Python con instrucciones detalladas y ejemplos de código.
-
-### [Crear cuadrícula PNG desde documento Word – Guía completa paso a paso](./create-png-grid-from-word-document-complete-step-by-step-gui/)
-Aprenda a generar una cuadrícula de imágenes PNG a partir de un documento Word usando Aspose.Words para Python. Guía paso a paso con ejemplos de código.
-### [Guardar Word como PDF – Convertir formas a incrustadas con Aspose.Words](./save-word-as-pdf-convert-shapes-to-inline-with-aspose-words/)
-Aprenda a guardar documentos Word como PDF y convertir formas a imágenes incrustadas usando Aspose.Words para Python.
-
-### [Convertir docx a pdf con Python – Guía completa](./convert-docx-to-pdf-with-python-complete-guide/)
-Aprenda a convertir archivos DOCX a PDF usando Aspose.Words para Python con una guía paso a paso.
-
-### [Convertir DOCX a PDF en Python – Guía completa paso a paso](./convert-docx-to-pdf-in-python-complete-step-by-step-guide/)
-Aprenda a convertir DOCX a PDF en Python con Aspose.Words mediante una guía completa paso a paso.
-### [Guardar Word como Markdown – Guía completa usando Aspose.Words](./save-word-as-markdown-complete-guide-using-aspose-words/)
-Descubra cómo convertir documentos Word a formato Markdown con Aspose.Words para Python. Instrucciones detalladas y ejemplos prácticos.
-
-### [Guardar docx como pdf con Aspose.Words – Guía paso a paso](./save-docx-as-pdf-with-aspose-words-step-by-step-guide/)
-Aprenda a guardar archivos DOCX como PDF usando Aspose.Words para Python. Guía paso a paso con ejemplos de código.
-
-### [Exportar Word a Markdown – Guía completa con extracción de imágenes en Python](./export-word-to-markdown-full-guide-with-image-extraction-in/)
-Aprenda a exportar documentos Word a Markdown y extraer imágenes usando Aspose.Words para Python. Guía paso a paso y ejemplos de código.
-
-### [Convertir docx a markdown con Python – Guía completa paso a paso](./convert-docx-to-markdown-with-python-full-step-by-step-guide/)
-Aprende a convertir archivos DOCX a Markdown usando Aspose.Words para Python. Guía paso a paso con ejemplos de código.
-
-### [Cómo guardar Word como PDF – Guía completa de Aspose.Words](./how-to-save-word-as-pdf-complete-aspose-words-guide/)
-Aprenda a guardar documentos de Word como PDF usando Aspose.Words para Python. Guía paso a paso y ejemplos de código.
-
-### [Convertir docx a markdown – Guía completa de Python con extracción de imágenes](./convert-docx-to-markdown-complete-python-guide-with-image-ex/)
-Aprenda a convertir archivos DOCX a Markdown y extraer imágenes usando Aspose.Words para Python. Guía paso a paso con ejemplos.
-
-### [Convertir docx a markdown – Guía completa de Aspose.Words](./convert-docx-to-markdown-complete-aspose-words-guide/)
-Aprenda a convertir archivos DOCX a Markdown con Aspose.Words para Python. Guía completa con ejemplos y extracción de imágenes.
-
-### [Convertir docx a markdown – Guía completa con ecuaciones LaTeX](./convert-docx-to-markdown-complete-guide-with-latex-equations/)
-Aprenda a convertir archivos DOCX a Markdown incluyendo ecuaciones LaTeX con Aspose.Words para Python.
-
-### [Guardar DOCX como PDF con Python – convertir DOCX a PDF y exportar formas](./save-docx-as-pdf-with-python-convert-docx-to-pdf-and-export/)
-Aprenda a convertir archivos DOCX a PDF y exportar sus formas usando Aspose.Words para Python.
-
-### [Crear PDF accesible – Convertir Word a PDF con Python](./create-accessible-pdf-convert-word-to-pdf-with-python/)
-Aprenda a generar PDFs accesibles a partir de documentos Word usando Aspose.Words para Python, cumpliendo normas de accesibilidad.
-
-### [Cómo renombrar imágenes al convertir DOCX a Markdown](./how-to-rename-images-when-converting-docx-to-markdown/)
-Aprenda a renombrar imágenes automáticamente al convertir archivos DOCX a Markdown con Aspose.Words para Python.
-
-### [Guardar como PDF con Aspose.Words – Guía completa de programación](./save-as-pdf-with-aspose-words-complete-programming-guide/)
-Aprenda a guardar documentos como PDF usando Aspose.Words para Python. Guía paso a paso y ejemplos de código.
-
-### [Convertir DOCX a PDF con Aspose.Words – Guía](./convert-docx-to-pdf-with-aspose-words-guide/)
-Aprenda a convertir archivos DOCX a PDF de forma sencilla con Aspose.Words para Python. Guía paso a paso y ejemplos de código.
-
-### [Exportar ecuaciones de Word a LaTeX – Guía paso a paso](./export-word-equations-latex-with-aspose-words-step-by-step-g/)
-Aprenda a exportar ecuaciones de Word a LaTeX usando Aspose.Words paso a paso.
-
-### [Exportar DOCX a PDF – generar PDF accesible](./export-docx-to-pdf-generate-accessible-pdf/)
-Aprenda a convertir archivos DOCX a PDF accesibles con Aspose.Words para Python, conservando la estructura y cumpliendo normas de accesibilidad.
-### [Guardar Word como Markdown con Aspose.Words para Python – guía paso a paso](./save-word-as-markdown-with-aspose-words-for-python-step-s/)
-Aprenda a guardar documentos de Word como archivos Markdown usando Aspose.Words para Python. Guía paso a paso y ejemplos de código.
-
-### [Convertir docx a txt en Python – guía completa](./convert-docx-to-txt-in-python-full-guide/)
-Aprenda a convertir archivos DOCX a TXT usando Aspose.Words para Python. Guía paso a paso y ejemplos de código.
-
-### [Guardar Word como PDF con etiquetado de formas – Guía completa de Python](./save-word-as-pdf-with-shape-tagging-full-python-guide/)
-Aprenda a guardar documentos Word como PDF conservando etiquetas de formas usando Aspose.Words para Python. Guía paso a paso y ejemplos de código.
-
-### [Cómo guardar Word como PDF con etiquetado de formas en Python](./how-to-save-word-as-pdf-with-shape-tagging-in-python/)
-Aprenda a guardar documentos Word como PDF conservando etiquetas de formas usando Aspose.Words para Python. Guía paso a paso y ejemplos de código.
-
-### [Guardar Word como PDF con Aspose.Words – Guía de Python](./save-word-as-pdf-with-aspose-words-complete-python-guide/)
-Aprenda a guardar documentos de Word en PDF usando Aspose.Words para Python. Guía paso a paso con ejemplos de código.
-
-### [Crear PDF accesible desde Word – Guía completa de programación](./create-accessible-pdf-from-word-complete-programming-guide/)
-Aprenda a generar PDFs accesibles desde documentos Word usando Aspose.Words para Python. Guía paso a paso con ejemplos de código.
-
-### [Exportar docx como markdown – Guía completa paso a paso](./export-docx-as-markdown-full-step-by-step-guide/)
-Aprenda a exportar archivos DOCX a Markdown usando Aspose.Words para Python con instrucciones detalladas y ejemplos de código.
-
-### [Crear cuadrícula PNG desde documento Word – Guía completa paso a paso](./create-png-grid-from-word-document-complete-step-by-step-gui/)
-Aprenda a generar una cuadrícula de imágenes PNG a partir de un documento Word usando Aspose.Words para Python. Guía paso a paso con ejemplos de código.
-### [Guardar Word como PDF – Convertir formas a incrustadas con Aspose.Words](./save-word-as-pdf-convert-shapes-to-inline-with-aspose-words/)
-Aprenda a guardar documentos Word como PDF y convertir formas a imágenes incrustadas usando Aspose.Words para Python.
-
-### [Convertir docx a pdf con Python – Guía completa](./convert-docx-to-pdf-with-python-complete-guide/)
-Aprenda a convertir archivos DOCX a PDF usando Aspose.Words para Python con una guía paso a paso.
-
-### [Convertir DOCX a PDF en Python – Guía completa paso a paso](./convert-docx-to-pdf-in-python-complete-step-by-step-guide/)
-Aprenda a convertir DOCX a PDF en Python con Aspose.Words mediante una guía completa paso a paso.
-### [Guardar Word como Markdown – Guía completa usando Aspose.Words](./save-word-as-markdown-complete-guide-using-aspose-words/)
-Descubra cómo convertir documentos Word a formato Markdown con Aspose.Words para Python. Instrucciones detalladas y ejemplos prácticos.
-
-### [Guardar docx como pdf con Aspose.Words – Guía paso a paso](./save-docx-as-pdf-with-aspose-words-step-by-step-guide/)
-Aprenda a guardar archivos DOCX como PDF usando Aspose.Words para Python. Guía paso a paso con ejemplos de código.
-
-### [Exportar Word a Markdown – Guía completa con extracción de imágenes en Python](./export-word-to-markdown-full-guide-with-image-extraction-in/)
-Aprenda a exportar documentos Word a Markdown y extraer imágenes usando Aspose.Words para Python. Guía paso a paso y ejemplos de código.
-
-### [Convertir docx a markdown con Python – Guía completa paso a paso](./convert-docx-to-markdown-with-python-full-step-by-step-guide/)
-Aprende a convertir archivos DOCX a Markdown usando Aspose.Words para Python. Guía paso a paso con ejemplos de código.
-
-### [Cómo guardar Word como PDF – Guía completa de Aspose.Words](./how-to-save-word-as-pdf-complete-aspose-words-guide/)
-Aprenda a guardar documentos de Word como PDF usando Aspose.Words para Python. Guía paso a paso y ejemplos de código.
-
-### [Convertir docx a markdown – Guía completa de Python con extracción de imágenes](./convert-docx-to-markdown-complete-python-guide-with-image-ex/)
-Aprenda a convertir archivos DOCX a Markdown y extraer imágenes usando Aspose.Words para Python. Guía paso a paso con ejemplos.
-
-### [Convertir docx a markdown – Guía completa de Aspose.Words](./convert-docx-to-markdown-complete-aspose-words-guide/)
-Aprenda a convertir archivos DOCX a Markdown con Aspose.Words para Python. Guía completa con ejemplos y extracción de imágenes.
-
-### [Convertir docx a markdown – Guía completa con ecuaciones LaTeX](./convert-docx-to-markdown-complete-guide-with-latex-equations/)
-Aprenda a convertir archivos DOCX a Markdown incluyendo ecuaciones LaTeX con Aspose.Words para Python.
-
-### [Guardar DOCX como PDF con Python – convertir DOCX a PDF y exportar formas](./save-docx-as-pdf-with-python-convert-docx-to-pdf-and-export/)
-Aprenda a convertir archivos DOCX a PDF y exportar sus formas usando Aspose.Words para Python.
-
-### [Crear PDF accesible – Convertir Word a PDF con Python](./create-accessible-pdf-convert-word-to-pdf-with-python/)
-Aprenda a generar PDFs accesibles a partir de documentos Word usando Aspose.Words para Python, cumpliendo normas de accesibilidad.
-
-### [Cómo renombrar imágenes al convertir DOCX a Markdown](./how-to-rename-images-when-converting-docx-to-markdown/)
-Aprenda a renombrar imágenes automáticamente al convertir archivos DOCX a Markdown con Aspose.Words para Python.
-
-### [Guardar como PDF con Aspose.Words – Guía completa de programación](./save-as-pdf-with-aspose-words-complete-programming-guide/)
-Aprenda a guardar documentos como PDF usando Aspose.Words para Python. Guía paso a paso y ejemplos de código.
-
-### [Convertir DOCX a PDF con Aspose.Words – Guía](./convert-docx-to-pdf-with-aspose-words-guide/)
-Aprenda a convertir archivos DOCX a PDF de forma sencilla con Aspose.Words para Python. Guía paso a paso y ejemplos de código.
-
-### [Exportar ecuaciones de Word a LaTeX – Guía paso a paso](./export-word-equations-latex-with-aspose-words-step-by-step-g/)
-Aprenda a exportar ecuaciones de Word a LaTeX usando Aspose.Words paso a paso.
-
-### [Exportar DOCX a PDF – generar PDF accesible](./export-docx-to-pdf-generate-accessible-pdf/)
-Aprenda a convertir archivos DOCX a PDF accesibles con Aspose.Words para Python, conservando la estructura y cumpliendo normas de accesibilidad.
-### [Guardar Word como Markdown con Aspose.Words para Python – guía paso a paso](./save-word-as-markdown-with-aspose-words-for-python-step-s/)
-Aprenda a guardar documentos de Word como archivos Markdown usando Aspose.Words para Python. Guía paso a paso y ejemplos de código.
-
-### [Convertir docx a txt en Python – guía completa](./convert-docx-to-txt-in-python-full-guide/)
-Aprenda a convertir archivos DOCX a TXT usando Aspose.Words para Python. Guía paso a paso y ejemplos de código.
-
-### [Guardar Word como PDF con etiquetado de formas – Guía completa de Python](./save-word-as-pdf-with-shape-tagging-full-python-guide/)
-Aprenda a guardar documentos Word como PDF conservando etiquetas de formas usando Aspose.Words para Python. Guía paso a paso y ejemplos de código.
-
-### [Cómo guardar Word como PDF con etiquetado de formas en Python](./how-to-save-word-as-pdf-with-shape-tagging-in-python/)
-Aprenda a guardar documentos Word como PDF conservando etiquetas de formas usando Aspose.Words para Python. Guía paso a paso y ejemplos de código.
-
-### [Guardar Word como PDF con Aspose.Words – Guía de Python](./save-word-as-pdf-with-aspose-words-complete-python-guide/)
-Aprenda a guardar documentos de Word en PDF usando Aspose.Words para Python. Guía paso a paso con ejemplos de código.
-
-### [Crear PDF accesible desde Word – Guía completa de programación](./create-accessible-pdf-from-word-complete-programming-guide/)
-Aprenda a generar PDFs accesibles desde documentos Word usando Aspose.Words para Python. Guía paso a paso con ejemplos de código.
-
-### [Exportar docx como markdown – Guía completa paso a paso](./export-docx-as-markdown-full-step-by-step-guide/)
-Aprenda a exportar archivos DOCX a Markdown usando Aspose.Words para Python con instrucciones detalladas y ejemplos de código.
-
-### [Crear cuadrícula PNG desde documento Word – Guía completa paso a paso](./create-png-grid-from-word-document-complete-step-by-step-gui/)
-Aprenda a generar una cuadrícula de imágenes PNG a partir de un documento Word usando Aspose.Words para Python. Guía paso a paso con ejemplos de código.
-### [Guardar Word como PDF – Convertir formas a incrustadas con Aspose.Words](./save-word-as-pdf-convert-shapes-to-inline-with-aspose-words/)
-Aprenda a guardar documentos Word como PDF y convertir formas a imágenes incrustadas usando Aspose.Words para Python.
-
-### [Convertir docx a pdf con Python – Guía completa](./convert-docx-to-pdf-with-python-complete-guide/)
-Aprenda a convertir archivos DOCX a PDF usando Aspose.Words para Python con una guía paso a paso.
-
-### [Convertir DOCX a PDF en Python – Guía completa paso a paso](./convert-docx-to-pdf-in-python-complete-step-by-step-guide/)
-Aprenda a convertir DOCX a PDF en Python con Aspose.Words mediante una guía completa paso a paso.
-### [Guardar Word como Markdown – Guía completa usando Aspose.Words](./save-word-as-markdown-complete-guide-using-aspose-words/)
-Descubra cómo convertir documentos Word a formato Markdown con Aspose.Words para Python. Instrucciones detalladas y ejemplos prácticos.
-
-### [Guardar docx como pdf con Aspose.Words – Guía paso a paso](./save-docx-as-pdf-with-aspose-words-step-by-step-guide/)
-Aprenda a guardar archivos DOCX como PDF usando Aspose.Words para Python. Guía paso a paso con ejemplos de código.
-
-### [Exportar Word a Markdown – Guía completa con extracción de imágenes en Python](./export-word-to-markdown-full-guide-with-image-extraction-in/)
-Aprenda a exportar documentos Word a Markdown y extraer imágenes usando Aspose.Words para Python. Guía paso a paso y ejemplos de código.
-
-### [Convertir docx a markdown con Python – Guía completa paso a paso](./convert-docx-to-markdown-with-python-full-step-by-step-guide/)
-Aprende a convertir archivos DOCX a Markdown usando Aspose.Words para Python. Guía paso a paso con ejemplos de código.
-
-### [Cómo guardar Word como PDF – Guía completa de Aspose.Words](./how-to-save-word-as-pdf-complete-aspose-words-guide/)
-Aprenda a guardar documentos de Word como PDF usando Aspose.Words para Python. Guía paso a paso y ejemplos de código.
-
-### [Convertir docx a markdown – Guía completa de Python con extracción de imágenes](./convert-docx-to-markdown-complete-python-guide-with-image-ex/)
-Aprenda a convertir archivos DOCX a Markdown y extraer imágenes usando Aspose.Words para Python. Guía paso a paso con ejemplos.
-
-### [Convertir docx a markdown – Guía completa de Aspose.Words](./convert-docx-to-markdown-complete-aspose-words-guide/)
-Aprenda a convertir archivos DOCX a Markdown con Aspose.Words para Python. Guía completa con ejemplos y extracción de imágenes.
-
-### [Convertir docx a markdown – Guía completa con ecuaciones LaTeX](./convert-docx-to-markdown-complete-guide-with-latex-equations/)
-Aprenda a convertir archivos DOCX a Markdown incluyendo ecuaciones LaTeX con Aspose.Words para Python.
-
-### [Guardar DOCX como PDF con Python – convertir DOCX a PDF y exportar formas](./save-docx-as-pdf-with-python-convert-docx-to-pdf-and-export/)
-Aprenda a convertir archivos DOCX a PDF y exportar sus formas usando Aspose.Words para Python.
-
-### [Crear PDF accesible – Convertir Word a PDF con Python](./create-accessible-pdf-convert-word-to-pdf-with-python/)
-Aprenda a generar PDFs accesibles a partir de documentos Word usando Aspose.Words para Python, cumpliendo normas de accesibilidad.
-
-### [Cómo renombrar imágenes al convertir DOCX a Markdown](./how-to-rename-images-when-converting-docx-to-markdown/)
-Aprenda a renombrar imágenes automáticamente al convertir archivos DOCX a Markdown con Aspose.Words para Python.
-
-### [Guardar como PDF con Aspose.Words – Guía completa de programación](./save-as-pdf-with-aspose-words-complete-programming-guide/)
-Aprenda a guardar documentos como PDF usando Aspose.Words para Python. Guía paso a paso y ejemplos de código.
-
-### [Convertir DOCX a PDF con Aspose.Words – Guía](./convert-docx-to-pdf-with-aspose-words-guide/)
-Aprenda a convertir archivos DOCX a PDF de forma sencilla con Aspose.Words para Python. Guía paso a paso y ejemplos de código.
-
-### [Exportar ecuaciones de Word a LaTeX – Guía paso a paso](./export-word-equations-latex-with-aspose-words-step-by-step-g/)
-Aprenda a exportar ecuaciones de Word a LaTeX usando Aspose.Words paso a paso.
-
-### [Exportar DOCX a PDF – generar PDF accesible](./export-docx-to-pdf-generate-accessible-pdf/)
-Aprenda a convertir archivos DOCX a PDF accesibles con Aspose.Words para Python, conservando la estructura y cumpliendo normas de accesibilidad.
-### [Guardar Word como Markdown con Aspose.Words para Python – guía paso a paso](./save-word-as-markdown-with-aspose-words-for-python-step-s/)
-Aprenda a guardar documentos de Word como archivos Markdown usando Aspose.Words para Python. Guía paso a paso y ejemplos de código.
-
-### [Convertir docx a txt en Python – guía completa](./convert-docx-to-txt-in-python-full-guide/)
-Aprenda a convertir archivos DOCX a TXT usando Aspose.Words para Python. Guía paso a paso y ejemplos de código.
-
-### [Guardar Word como PDF con etiquetado de formas – Guía completa de Python](./save-word-as-pdf-with-shape-tagging-full-python-guide/)
-Aprenda a guardar documentos Word como PDF conservando etiquetas de formas usando Aspose.Words para Python. Guía paso a paso y ejemplos de código.
-
-### [Cómo guardar Word como PDF con etiquetado de formas en Python](./how-to-save-word-as-pdf-with-shape-tagging-in-python/)
-Aprenda a guardar documentos Word como PDF conservando etiquetas de formas usando Aspose.Words para Python. Guía paso a paso y ejemplos de código.
-
-### [Guardar Word como PDF con Aspose.Words – Guía de Python](./save-word-as-pdf-with-aspose-words-complete-python-guide/)
-Aprenda a guardar documentos de Word en PDF usando Aspose.Words para Python. Guía paso a paso con ejemplos de código.
-
-### [Crear PDF accesible desde Word – Guía completa de programación](./create-accessible-pdf-from-word-complete-programming-guide/)
-Aprenda a generar PDFs accesibles desde documentos Word usando Aspose.Words para Python. Guía paso a paso con ejemplos de código.
-
-### [Exportar docx como markdown – Guía completa paso a paso](./export-docx-as-markdown-full-step-by-step-guide/)
-Aprenda a exportar archivos DOCX a Markdown usando Aspose.Words para Python con instrucciones detalladas y ejemplos de código.
-
-### [Crear cuadrícula PNG desde documento Word – Guía completa paso a paso](./create-png-grid-from-word-document-complete-step-by-step-gui/)
-Aprenda a generar una cuadrícula de imágenes PNG a partir de un documento Word usando Aspose.Words para Python. Guía paso a paso con ejemplos de código.
-### [Guardar Word como PDF – Convertir formas a incrustadas con Aspose.Words](./save-word-as-pdf-convert-shapes-to-inline-with-aspose-words/)
-Aprenda a guardar documentos Word como PDF y convertir formas a imágenes incrustadas usando Aspose.Words para Python.
-
-### [Convertir docx a pdf con Python – Guía completa](./convert-docx-to-pdf-with-python-complete-guide/)
-Aprenda a convertir archivos DOCX a PDF usando Aspose.Words para Python con una guía paso a paso.
-
-### [Convertir DOCX a PDF en Python – Guía completa paso a paso](./convert-docx-to-pdf-in-python-complete-step-by-step-guide/)
-Aprenda a convertir DOCX a PDF en Python con Aspose.Words mediante una guía completa paso a paso.
-### [Guardar Word como Markdown – Guía completa usando Aspose.Words](./save-word-as-markdown-complete-guide-using-aspose-words/)
-Descubra cómo convertir documentos Word a formato Markdown con Aspose.Words para Python. Instrucciones detalladas y ejemplos prácticos.
-
-### [Guardar docx como pdf con Aspose.Words – Guía paso a paso](./save-docx-as-pdf-with-aspose-words-step-by-step-guide/)
-Aprenda a guardar archivos DOCX como PDF usando Aspose.Words para Python. Guía paso a paso con ejemplos de código.
-
-### [Exportar Word a Markdown – Guía completa con extracción de imágenes en Python](./export-word-to-markdown-full-guide-with-image-extraction-in/)
-Aprenda a exportar documentos Word a Markdown y extraer imágenes usando Aspose.Words para Python. Guía paso a paso y ejemplos de código.
-
-### [Convertir docx a markdown con Python – Guía completa paso a paso](./convert-docx-to-markdown-with-python-full-step-by-step-guide/)
-Aprende a convertir archivos DOCX a Markdown usando Aspose.Words para Python. Guía paso a paso con ejemplos de código.
-
-### [Cómo guardar Word como PDF – Guía completa de Aspose.Words](./how-to-save-word-as-pdf-complete-aspose-words-guide/)
-Aprenda a guardar documentos de Word como PDF usando Aspose.Words para Python. Guía paso a paso y ejemplos de código.
-
-### [Convertir docx a markdown – Guía completa de Python con extracción de imágenes](./convert-docx-to-markdown-complete-python-guide-with-image-ex/)
-Aprenda a convertir archivos DOCX a Markdown y extraer imágenes usando Aspose.Words para Python. Guía paso a paso con ejemplos.
-
-### [Convertir docx a markdown – Guía completa de Aspose.Words](./convert-docx-to-markdown-complete-aspose-words-guide/)
-Aprenda a convertir archivos DOCX a Markdown con Aspose.Words para Python. Guía completa con ejemplos y extracción de imágenes.
-
-### [Convertir docx a markdown – Guía completa con ecuaciones LaTeX](./convert-docx-to-markdown-complete-guide-with-latex-equations/)
-Aprenda a convertir archivos DOCX a Markdown incluyendo ecuaciones LaTeX con Aspose.Words para Python.
-
-### [Guardar DOCX como PDF con Python – convertir DOCX a PDF y exportar formas](./save-docx-as-pdf-with-python-convert-docx-to-pdf-and-export/)
-Aprenda a convertir archivos DOCX a PDF y exportar sus formas usando Aspose.Words para Python.
-
-### [Crear PDF accesible – Convertir Word a PDF con Python](./create-accessible-pdf-convert-word-to-pdf-with-python/)
-Aprenda a generar PDFs accesibles a partir de documentos Word usando Aspose.Words para Python, cumpliendo normas de accesibilidad.
-
-### [Cómo renombrar imágenes al convertir DOCX a Markdown](./how-to-rename-images-when-converting-docx-to-markdown/)
-Aprenda a renombrar imágenes automáticamente al convertir archivos DOCX a Markdown con Aspose.Words para Python.
-
-### [Guardar como PDF con Aspose.Words – Guía completa de programación](./save-as-pdf-with-aspose-words-complete-programming-guide/)
-Aprenda a guardar documentos como PDF usando Aspose.Words para Python. Guía paso a paso y ejemplos de código.
-
-### [Convertir DOCX a PDF con Aspose.Words – Guía](./convert-docx-to-pdf-with-aspose-words-guide/)
-Aprenda a convertir archivos DOCX a PDF de forma sencilla con Aspose.Words para Python. Guía paso a paso y ejemplos de código.
-
-### [Exportar ecuaciones de Word a LaTeX – Guía paso a paso](./export-word-equations-latex-with-aspose-words-step-by-step-g/)
-Aprenda a exportar ecuaciones de Word a LaTeX usando Aspose.Words paso a paso.
-
-### [Exportar DOCX a PDF – generar PDF accesible](./export-docx-to-pdf-generate-accessible-pdf/)
-Aprenda a convertir archivos DOCX a PDF accesibles con Aspose.Words para Python, conservando la estructura y cumpliendo normas de accesibilidad.
-### [Guardar Word como Markdown con Aspose.Words para Python – guía paso a paso](./save-word-as-markdown-with-aspose-words-for-python-step-s/)
-Aprenda a guardar documentos de Word como archivos Markdown usando Aspose.Words para Python. Guía paso a paso y ejemplos de código.
-
-### [Convertir docx a txt en Python – guía completa](./convert-docx-to-txt-in-python-full-guide/)
-Aprenda a convertir archivos DOCX a TXT usando Aspose.Words para Python. Guía paso a paso y ejemplos de código.
-
-### [Guardar Word como PDF con etiquetado de formas – Guía completa de Python](./save-word-as-pdf-with-shape-tagging-full-python-guide/)
-Aprenda a guardar documentos Word como PDF conservando etiquetas de formas usando Aspose.Words para Python. Guía paso a paso y ejemplos de código.
-
-### [Cómo guardar Word como PDF con etiquetado de formas en Python](./how-to-save-word-as-pdf-with-shape-tagging-in-python/)
-Aprenda a guardar documentos Word como PDF conservando etiquetas de formas usando Aspose.Words para Python. Guía paso a paso y ejemplos de código.
-
-### [Guardar Word como PDF con Aspose.Words – Guía de Python](./save-word-as-pdf-with-aspose-words-complete-python-guide/)
-Aprenda a guardar documentos de Word en PDF usando Aspose.Words para Python. Guía paso a paso con ejemplos de código.
-
-### [Crear PDF accesible desde Word – Guía completa de programación](./create-accessible-pdf-from-word-complete-programming-guide/)
-Aprenda a generar PDFs accesibles desde documentos Word usando Aspose.Words para Python. Guía paso a paso con ejemplos de código.
-
-### [Exportar docx como markdown – Guía completa paso a paso](./export-docx-as-markdown-full-step-by-step-guide/)
-Aprenda a exportar archivos DOCX a Markdown usando Aspose.Words para Python con instrucciones detalladas y ejemplos de código.
-
-### [Crear cuadrícula PNG desde documento Word – Guía completa paso a paso](./create-png-grid-from-word-document-complete-step-by-step-gui/)
-Aprenda a generar una cuadrícula de imágenes PNG a partir de un documento Word usando Aspose.Words para Python. Guía paso a paso con ejemplos de código.
-### [Guardar Word como PDF – Convertir formas a incrustadas con Aspose.Words](./save-word-as-pdf-convert-shapes-to-inline-with-aspose-words/)
-Aprenda a guardar documentos Word como PDF y convertir formas a imágenes incrustadas usando Aspose.Words para Python.
-
-### [Convertir docx a pdf con Python – Guía completa](./convert-docx-to-pdf-with-python-complete-guide/)
-Aprenda a convertir archivos DOCX a PDF usando Aspose.Words para Python con una guía paso a paso.
-
-### [Convertir DOCX a PDF en Python – Guía completa paso a paso](./convert-docx-to-pdf-in-python-complete-step-by-step-guide/)
-Aprenda a convertir DOCX a PDF en Python con Aspose.Words mediante una guía completa paso a paso.
-### [Guardar Word como Markdown – Guía completa usando Aspose.Words](./save-word-as-markdown-complete-guide-using-aspose-words/)
-Descubra cómo convertir documentos Word a formato Markdown con Aspose.Words para Python. Instrucciones detalladas y ejemplos prácticos.
-
-### [Guardar docx como pdf con Aspose.Words – Guía paso a paso](./save-docx-as-pdf-with-aspose-words-step-by-step-guide/)
-Aprenda a guardar archivos DOCX como PDF usando Aspose.Words para Python. Guía paso a paso con ejemplos de código.
-
-### [Exportar Word a Markdown – Guía completa con extracción de imágenes en Python](./export-word-to-markdown-full-guide-with-image-extraction-in/)
-Aprenda a exportar documentos Word a Markdown y extraer imágenes usando Aspose.Words para Python. Guía paso a paso y ejemplos de código.
-
-### [Convertir docx a markdown con Python – Guía completa paso a paso](./convert-docx-to-markdown-with-python-full-step-by-step-guide/)
-Aprende a convertir archivos DOCX a Markdown usando Aspose.Words para Python. Guía paso a paso con ejemplos de código.
-
-### [Cómo guardar Word como PDF – Guía completa de Aspose.Words](./how-to-save-word-as-pdf-complete-aspose-words-guide/)
-Aprenda a guardar documentos de Word como PDF usando Aspose.Words para Python. Guía paso a paso y ejemplos de código.
-
-### [Convertir docx a markdown – Guía completa de Python con extracción de imágenes](./convert-docx-to-markdown-complete-python-guide-with-image-ex/)
-Aprenda a convertir archivos DOCX a Markdown y extraer imágenes usando Aspose.Words para Python. Guía paso a paso con ejemplos.
-
-### [Convertir docx a markdown – Guía completa de Aspose.Words](./convert-docx-to-markdown-complete-aspose-words-guide/)
-Aprenda a convertir archivos DOCX a Markdown con Aspose.Words para Python. Guía completa con ejemplos y extracción de imágenes.
-
-### [Convertir docx a markdown – Guía completa con ecuaciones LaTeX](./convert-docx-to-markdown-complete-guide-with-latex-equations/)
-Aprenda a convertir archivos DOCX a Markdown incluyendo ecuaciones LaTeX con Aspose.Words para Python.
-
-### [Guardar DOCX como PDF con Python – convertir DOCX a PDF y exportar formas](./save-docx-as-pdf-with-python-convert-docx-to-pdf-and-export/)
-Aprenda a convertir archivos DOCX a PDF y exportar sus formas usando Aspose.Words para Python.
-
-### [Crear PDF accesible – Convertir Word a PDF con Python](./create-accessible-pdf-convert-word-to-pdf-with-python/)
-Aprenda a generar PDFs accesibles a partir de documentos Word usando Aspose.Words para Python, cumpliendo normas de accesibilidad.
-
-### [Cómo renombrar imágenes al convertir DOCX a Markdown](./how-to-rename-images-when-converting-docx-to-markdown/)
-Aprenda a renombrar imágenes automáticamente al convertir archivos DOCX a Markdown con Aspose.Words para Python.
-
-### [Guardar como PDF con Aspose.Words – Guía completa de programación](./save-as-pdf-with-aspose-words-complete-programming-guide/)
-Aprenda a guardar documentos como PDF usando Aspose.Words para Python. Guía paso a paso y ejemplos de código.
-
-### [Convertir DOCX a PDF con Aspose.Words – Guía](./convert-docx-to-pdf-with-aspose-words-guide/)
-Aprenda a convertir archivos DOCX a PDF de forma sencilla con Aspose.Words para Python. Guía paso a paso y ejemplos de código.
-
-### [Exportar ecuaciones de Word a LaTeX – Guía paso a paso](./export-word-equations-latex-with-aspose-words-step-by-step-g/)
-Aprenda a exportar ecuaciones de Word a LaTeX usando Aspose.Words paso a paso.
-
-### [Exportar DOCX a PDF – generar PDF accesible](./export-docx-to-pdf-generate-accessible-pdf/)
-Aprenda a convertir archivos DOCX a PDF accesibles con Aspose.Words para Python, conservando la estructura y cumpliendo normas de accesibilidad.
-### [Guardar Word como Markdown con Aspose.Words para Python – guía paso a paso](./save-word-as-markdown-with-aspose-words-for-python-step-s/)
-Aprenda a guardar documentos de Word como archivos Markdown usando Aspose.Words para Python. Guía paso a paso y ejemplos de código.
-
-### [Convertir docx a txt en Python – guía completa](./convert-docx-to-txt-in-python-full-guide/)
-Aprenda a convertir archivos DOCX a TXT usando Aspose.Words para Python. Guía paso a paso y ejemplos de código.
-
-### [Guardar Word como PDF con etiquetado de formas – Guía completa de Python](./save-word-as-pdf-with-shape-tagging-full-python-guide/)
-Aprenda a guardar documentos Word como PDF conservando etiquetas de formas usando Aspose.Words para Python. Guía paso a paso y ejemplos de código.
-
-### [Cómo guardar Word como PDF con etiquetado de formas en Python](./how-to-save-word-as-pdf-with-shape-tagging-in-python/)
-Aprenda a guardar documentos Word como PDF conservando etiquetas de formas usando Aspose.Words para Python. Guía paso a paso y ejemplos de código.
-
-### [Guardar Word como PDF con Aspose.Words – Guía de Python](./save-word-as-pdf-with-aspose-words-complete-python-guide/)
-Aprenda a guardar documentos de Word en PDF usando Aspose.Words para Python. Guía paso a paso con ejemplos de código.
-
-### [Crear PDF accesible desde Word – Guía completa de programación](./create-accessible-pdf-from-word-complete-programming-guide/)
-Aprenda a generar PDFs accesibles desde documentos Word usando Aspose.Words para Python. Guía paso a paso con ejemplos de código.
-
-### [Exportar docx como markdown – Guía completa paso a paso](./export-docx-as-markdown-full-step-by-step-guide/)
-Aprenda a exportar archivos DOCX a Markdown usando Aspose.Words para Python con instrucciones detalladas y ejemplos de código.
-
-### [Crear cuadrícula PNG desde documento Word – Guía completa paso a paso](./create-png-grid-from-word-document-complete-step-by-step-gui/)
-Aprenda a generar una cuadrícula de imágenes PNG a partir de un documento Word usando Aspose.Words para Python. Guía paso a paso con ejemplos de código.
-### [Guardar Word como PDF – Convertir formas a incrustadas con Aspose.Words](./save-word-as-pdf-convert-shapes-to-inline-with-aspose-words/)
-Aprenda a guardar documentos Word como PDF y convertir formas a imágenes incrustadas usando Aspose.Words para Python.
-
-### [Convertir docx a pdf con Python – Guía completa](./convert-docx-to-pdf-with-python-complete-guide/)
-Aprenda a convertir archivos DOCX a PDF usando Aspose.Words para Python con una guía paso a paso.
-
-### [Convertir DOCX a PDF en Python – Guía completa paso a paso](./convert-docx-to-pdf-in-python-complete-step-by-step-guide/)
-Aprenda a convertir DOCX a PDF en Python con Aspose.Words mediante una guía completa paso a paso.
-### [Guardar Word como Markdown – Guía completa usando Aspose.Words](./save-word-as-markdown-complete-guide-using-aspose-words/)
-Descubra cómo convertir documentos Word a formato Markdown con Aspose.Words para Python. Instrucciones detalladas y ejemplos prácticos.
-
-### [Guardar docx como pdf con Aspose.Words – Guía paso a paso](./save-docx-as-pdf-with-aspose-words-step-by-step-guide/)
-Aprenda a guardar archivos DOCX como PDF usando Aspose.Words para Python. Guía paso a paso con ejemplos de código.
-
-### [Exportar Word a Markdown – Guía completa con extracción de imágenes en Python](./export-word-to-markdown-full-guide-with-image-extraction-in/)
-Aprenda a exportar documentos Word a Markdown y extraer imágenes usando Aspose.Words para Python. Guía paso a paso y ejemplos de código.
-
-### [Convertir docx a markdown con Python – Guía completa paso a paso](./convert-docx-to-markdown-with-python-full-step-by-step-guide/)
-Aprende a convertir archivos DOCX a Markdown usando Aspose.Words para Python. Guía paso a paso con ejemplos de código.
-
-### [Cómo guardar Word como PDF – Guía completa de Aspose.Words](./how-to-save-word-as-pdf-complete-aspose-words-guide/)
-Aprenda a guardar documentos de Word como PDF usando Aspose.Words para Python. Guía paso a paso y ejemplos de código.
-
-### [Convertir docx a markdown – Guía completa de Python con extracción de imágenes](./convert-docx-to-markdown-complete-python-guide-with-image-ex/)
-Aprenda a convertir archivos DOCX a Markdown y extraer imágenes usando Aspose.Words para Python. Guía paso a paso con ejemplos.
-
-### [Convertir docx a markdown – Guía completa de Aspose.Words](./convert-docx-to-markdown-complete-aspose-words-guide/)
-Aprenda a convertir archivos DOCX a Markdown con Aspose.Words para Python. Guía completa con ejemplos y extracción de imágenes.
-
-### [Convertir docx a markdown – Guía completa con ecuaciones LaTeX](./convert-docx-to-markdown-complete-guide-with-latex-equations/)
-Aprenda a convertir archivos DOCX a Markdown incluyendo ecuaciones LaTeX con Aspose.Words para Python.
-
-### [Guardar DOCX como PDF con Python – convertir DOCX a PDF y exportar formas](./save-docx-as-pdf-with-python-convert-docx-to-pdf-and-export/)
-Aprenda a convertir archivos DOCX a PDF y exportar sus formas usando Aspose.Words para Python.
-
-### [Crear PDF accesible – Convertir Word a PDF con Python](./create-accessible-pdf-convert-word-to-pdf-with-python/)
-Aprenda a generar PDFs accesibles a partir de documentos Word usando Aspose.Words para Python, cumpliendo normas de accesibilidad.
-
-### [Cómo renombrar imágenes al convertir DOCX a Markdown](./how-to-rename-images-when-converting-docx-to-markdown/)
-Aprenda a renombrar imágenes automáticamente al convertir archivos DOCX a Markdown con Aspose.Words para Python.
-
-### [Guardar como PDF con Aspose.Words – Guía completa de programación](./save-as-pdf-with-aspose-words-complete-programming-guide/)
-Aprenda a guardar documentos como PDF usando Aspose.Words para Python. Guía paso a paso y ejemplos de código.
-
-### [Convertir DOCX a PDF con Aspose.Words – Guía](./convert-docx-to-pdf-with-aspose-words-guide/)
-Aprenda a convertir archivos DOCX a PDF de forma sencilla con Aspose.Words para Python. Guía paso a paso y ejemplos de código.
-
-### [Exportar ecuaciones de Word a LaTeX – Guía paso a paso](./export-word-equations-latex-with-aspose-words-step-by-step-g/)
-Aprenda a exportar ecuaciones de Word a LaTeX usando Aspose.Words paso a paso.
-
-### [Exportar DOCX a PDF – generar PDF accesible](./export-docx-to-pdf-generate-accessible-pdf/)
-Aprenda a convertir archivos DOCX a PDF accesibles con Aspose.Words para Python, conservando la estructura y cumpliendo normas de accesibilidad.
-### [Guardar Word como Markdown con Aspose.Words para Python – guía paso a paso](./save-word-as-markdown-with-aspose-words-for-python-step-s/)
-Aprenda a guardar documentos de Word como archivos Markdown usando Aspose.Words para Python. Guía paso a paso y ejemplos de código.
-
-### [Convertir docx a txt en Python – guía completa](./convert-docx-to-txt-in-python-full-guide/)
-Aprenda a convertir archivos DOCX a TXT usando Aspose.Words para Python. Guía paso a paso y ejemplos de código.
-
-### [Guardar Word como PDF con etiquetado de formas – Guía completa de Python](./save-word-as-pdf-with-shape-tagging-full-python-guide/)
-Aprenda a guardar documentos Word como PDF conservando etiquetas de formas usando Aspose.Words para Python. Guía paso a paso y ejemplos de código.
-
-### [Cómo guardar Word como PDF con etiquetado de formas en Python](./how-to-save-word-as-pdf-with-shape-tagging-in-python/)
-Aprenda a guardar documentos Word como PDF conservando etiquetas de formas usando Aspose.Words para Python. Guía paso a paso y ejemplos de código.
-
-### [Guardar Word como PDF con Aspose.Words – Guía de Python](./save-word-as-pdf-with-aspose-words-complete-python-guide/)
-Aprenda a guardar documentos de Word en PDF usando Aspose.Words para Python. Guía paso a paso con ejemplos de código.
-
-### [Crear PDF accesible desde Word – Guía completa de programación](./create-accessible-pdf-from-word-complete-programming-guide/)
-Aprenda a generar PDFs accesibles desde documentos Word usando Aspose.Words para Python. Guía paso a paso con ejemplos de código.
-
-### [Exportar docx como markdown – Guía completa paso a paso](./export-docx-as-markdown-full-step-by-step-guide/)
-Aprenda a exportar archivos DOCX a Markdown usando Aspose.Words para Python con instrucciones detalladas y ejemplos de código.
-
-### [Crear cuadrícula PNG desde documento Word – Guía completa paso a paso](./create-png-grid-from-word-document-complete-step-by-step-gui/)
-Aprenda a generar una cuadrícula de imágenes PNG a partir de un documento Word usando Aspose.Words para Python. Guía paso a paso con ejemplos de código.
-### [Guardar Word como PDF – Convertir formas a incrustadas con Aspose.Words](./save-word-as-pdf-convert-shapes-to-inline-with-aspose-words/)
-Aprenda a guardar documentos Word como PDF y convertir formas a imágenes incrustadas usando Aspose.Words para Python.
-
-### [Convertir docx a pdf con Python – Guía completa](./convert-docx-to-pdf-with-python-complete-guide/)
-Aprenda a convertir archivos DOCX a PDF usando Aspose.Words para Python con una guía paso a paso.
-
-### [Convertir DOCX a PDF en Python – Guía completa paso a paso](./convert-docx-to-pdf-in-python-complete-step-by-step-guide/)
-Aprenda a convertir DOCX a PDF en Python con Aspose.Words mediante una guía completa paso a paso.
-### [Guardar Word como Markdown – Guía completa usando Aspose.Words](./save-word-as-markdown-complete-guide-using-aspose-words/)
-Descubra cómo convertir documentos Word a formato Markdown con Aspose.Words para Python. Instrucciones detalladas y ejemplos prácticos.
-
-### [Guardar docx como pdf con Aspose.Words – Guía paso a paso](./save-docx-as-pdf-with-aspose-words-step-by-step-guide/)
-Aprenda a guardar archivos DOCX como PDF usando Aspose.Words para Python. Guía paso a paso con ejemplos de código.
-
-### [Exportar Word a Markdown – Guía completa con extracción de imágenes en Python](./export-word-to-markdown-full-guide-with-image-extraction-in/)
-Aprenda a exportar documentos Word a Markdown y extraer imágenes usando Aspose.Words para Python. Guía paso a paso y ejemplos de código.
-
-### [Convertir docx a markdown con Python – Guía completa paso a paso](./convert-docx-to-markdown-with-python-full-step-by-step-guide/)
-Aprende a convertir archivos DOCX a Markdown usando Aspose.Words para Python. Guía paso a paso con ejemplos de código.
-
-### [Cómo guardar Word como PDF – Guía completa de Aspose.Words](./how-to-save-word-as-pdf-complete-aspose-words-guide/)
-Aprenda a guardar documentos de Word como PDF usando Aspose.Words para Python. Guía paso a paso y ejemplos de código.
-
-### [Convertir docx a markdown – Guía completa de Python con extracción de imágenes](./convert-docx-to-markdown-complete-python-guide-with-image-ex/)
-Aprenda a convertir archivos DOCX a Markdown y extraer imágenes usando Aspose.Words para Python. Guía paso a paso con ejemplos.
-
-### [Convertir docx a markdown – Guía completa de Aspose.Words](./convert-docx-to-markdown-complete-aspose-words-guide/)
-Aprenda a convertir archivos DOCX a Markdown con Aspose.Words para Python. Guía completa con ejemplos y extracción de imágenes.
-
-### [Convertir docx a markdown – Guía completa con ecuaciones LaTeX](./convert-docx-to-markdown-complete-guide-with-latex-equations/)
-Aprenda a convertir archivos DOCX a Markdown incluyendo ecuaciones LaTeX con Aspose.Words para Python.
-
-### [Guardar DOCX como PDF con Python – convertir DOCX a PDF y exportar formas](./save-docx-as-pdf-with-python-convert-docx-to-pdf-and-export/)
-Aprenda a convertir archivos DOCX a PDF y exportar sus formas usando Aspose.Words para Python.
-
-### [Crear PDF accesible – Convertir Word a PDF con Python](./create-accessible-pdf-convert-word-to-pdf-with-python/)
-Aprenda a generar PDFs accesibles a partir de documentos Word usando Aspose.Words para Python, cumpliendo normas de accesibilidad.
-
-### [Cómo renombrar imágenes al convertir DOCX a Markdown](./how-to-rename-images-when-converting-docx-to-markdown/)
-Aprenda a renombrar imágenes automáticamente al convertir archivos DOCX a Markdown con Aspose.Words para Python.
-
-### [Guardar como PDF con Aspose.Words – Guía completa de programación](./save-as-pdf-with-aspose-words-complete-programming-guide/)
-Aprenda a guardar documentos como PDF usando Aspose.Words para Python. Guía paso a paso y ejemplos de código.
-
-### [Convertir DOCX a PDF con Aspose.Words – Guía](./convert-docx-to-pdf-with-aspose-words-guide/)
-Aprenda a convertir archivos DOCX a PDF de forma sencilla con Aspose.Words para Python. Guía paso a paso y ejemplos de código.
-
-### [Exportar ecuaciones de Word a LaTeX – Guía paso a paso](./export-word-equations-latex-with-aspose-words-step-by-step-g/)
-Aprenda a exportar ecuaciones de Word a LaTeX usando Aspose.Words paso a paso.
-
-### [Exportar DOCX a PDF – generar PDF accesible](./export-docx-to-pdf-generate-accessible-pdf/)
-Aprenda a convertir archivos DOCX a PDF accesibles con Aspose.Words para Python, conservando la estructura y cumpliendo normas de accesibilidad.
-### [Guardar Word como Markdown con Aspose.Words para Python – guía paso a paso](./save-word-as-markdown-with-aspose-words-for-python-step-s/)
-Aprenda a guardar documentos de Word como archivos Markdown usando Aspose.Words para Python. Guía paso a paso y ejemplos de código.
-
-### [Convertir docx a txt en Python – guía completa](./convert-docx-to-txt-in-python-full-guide/)
-Aprenda a convertir archivos DOCX a TXT usando Aspose.Words para Python. Guía paso a paso y ejemplos de código.
-
-### [Guardar Word como PDF con etiquetado de formas – Guía completa de Python](./save-word-as-pdf-with-shape-tagging-full-python-guide/)
-Aprenda a guardar documentos Word como PDF conservando etiquetas de formas usando Aspose.Words para Python. Guía paso a paso y ejemplos de código.
-
-### [Cómo guardar Word como PDF con etiquetado de formas en Python](./how-to-save-word-as-pdf-with-shape-tagging-in-python/)
-Aprenda a guardar documentos Word como PDF conservando etiquetas de formas usando Aspose.Words para Python. Guía paso a paso y ejemplos de código.
-
-### [Guardar Word como PDF con Aspose.Words – Guía de Python](./save-word-as-pdf-with-aspose-words-complete-python-guide/)
-Aprenda a guardar documentos de Word en PDF usando Aspose.Words para Python. Guía paso a paso con ejemplos de código.
-
-### [Crear PDF accesible desde Word – Guía completa de programación](./create-accessible-pdf-from-word-complete-programming-guide/)
-Aprenda a generar PDFs accesibles desde documentos Word usando Aspose.Words para Python. Guía paso a paso con ejemplos de código.
-
-### [Exportar docx como markdown – Guía completa paso a paso](./export-docx-as-markdown-full-step-by-step-guide/)
-Aprenda a exportar archivos DOCX a Markdown usando Aspose.Words para Python con instrucciones detalladas y ejemplos de código.
-
-### [Crear cuadrícula PNG desde documento Word – Guía completa paso a paso](./create-png-grid-from-word-document-complete-step-by-step-gui/)
-Aprenda a generar una cuadrícula de imágenes PNG a partir de un documento Word usando Aspose.Words para Python. Guía paso a paso con ejemplos de código.
-### [Guardar Word como PDF – Convertir formas a incrustadas con Aspose.Words](./save-word-as-pdf-convert-shapes-to-inline-with-aspose-words/)
-Aprenda a guardar documentos Word como PDF y convertir formas a imágenes incrustadas usando Aspose.Words para Python.
-
-### [Convertir docx a pdf con Python – Guía completa](./convert-docx-to-pdf-with-python-complete-guide/)
-Aprenda a convertir archivos DOCX a PDF usando Aspose.Words para Python con una guía paso a paso.
-
-### [Convertir DOCX a PDF en Python – Guía completa paso a paso](./convert-docx-to-pdf-in-python-complete-step-by-step-guide/)
-Aprenda a convertir DOCX a PDF en Python con Aspose.Words mediante una guía completa paso a paso.
-### [Guardar Word como Markdown – Guía completa usando Aspose.Words](./save-word-as-markdown-complete-guide-using-aspose-words/)
-Descubra cómo convertir documentos Word a formato Markdown con Aspose.Words para Python. Instrucciones detalladas y ejemplos prácticos.
-
-### [Guardar docx como pdf con Aspose.Words – Guía paso a paso](./save-docx-as-pdf-with-aspose-words-step-by-step-guide/)
-Aprenda a guardar archivos DOCX como PDF usando Aspose.Words para Python. Guía paso a paso con ejemplos de código.
+### [Cómo guardar Word como Markdown con ecuaciones LaTeX usando Aspose.Words para Python](./how-to-save-word-as-markdown-with-latex-equations-using-aspo/)
+Aprende a guardar Word como Markdown y exportar ecuaciones de Word a LaTeX. Esta guía paso a paso cubre la conversión de docx a markdown y el manejo de matemáticas con LaTeX.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

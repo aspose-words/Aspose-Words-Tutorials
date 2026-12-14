@@ -1,0 +1,7 @@
+Title: How to save markdown as docx using Java
+Slug: how-to-save-markdown-as-docx-using-java
+Category: document-conversion-and-export
+ProcessedDate: 2026-11-28T21:32:49.555405
+SourceRepo: AI Search API
+Keywords: save markdown as docx, convert markdown to word, how to convert markdown, markdown to word document, export markdown to docx
+PRNumber: 1218

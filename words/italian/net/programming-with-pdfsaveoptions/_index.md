@@ -48,11 +48,9 @@ Che tu voglia convertire documenti Word in PDF per la distribuzione online, l'ar
 | [Salva Word come PDF con Aspose Words – Guida completa C#](./save-word-as-pdf-with-aspose-words-complete-c-guide/) | Scopri come convertire documenti Word in PDF usando Aspose.Words con una guida completa in C#. |
 | [Salva DOCX come PDF con Aspose.Words – Guida completa C#](./save-docx-as-pdf-with-aspose-words-complete-c-guide/) | Guida completa in C# per convertire documenti DOCX in PDF usando Aspose.Words. |
 | [Converti DOCX in PDF con Aspose.Words – Guida completa di programmazione](./convert-docx-to-pdf-with-aspose-words-complete-programming-g/) | Guida completa per convertire documenti DOCX in PDF usando Aspose.Words per .NET, con esempi di codice passo passo. |
-| [Crea PDF accessibile da Word con C# – Guida passo‑passo](./create-accessible-pdf-from-word-with-c-step-by-step-guide/) | Scopri come generare PDF accessibili da documenti Word usando Aspose.Words per .NET con C#, includendo tag di accessibilità e struttura semantica. |
 | [Crea PDF accessibile in C# – Tutorial di accessibilità PDF](./create-accessible-pdf-in-c-pdf-accessibility-tutorial/) | Scopri come generare PDF accessibili in C# con Aspose.Words per .NET, includendo tag di struttura, testo alternativo e impostazioni di lettura. |
 | [Crea PDF accessibile da Word – Guida completa](./create-accessible-pdf-from-word-complete-guide/) | Scopri come creare PDF accessibili da documenti Word con questa guida completa, includendo impostazioni di accessibilità e best practice. |
 | [Crea PDF accessibile – Guida passo passo per la conformità PDF/UA](./create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/) | Scopri come creare PDF accessibili conformi a PDF/UA con Aspose.Words per .NET in questa guida dettagliata. |
-| [Crea PDF accessibile da Word in C# – Guida completa](./create-accessible-pdf-from-word-in-c-complete-guide/) | Scopri come generare PDF accessibili da documenti Word usando Aspose.Words per .NET con C#. Segui la nostra guida passo passo. |
 | [Salva docx come pdf con esportazione forme – Guida completa](./save-docx-as-pdf-with-shape-export-complete-guide/) | Scopri come esportare le forme e salvare un documento DOCX come PDF con Aspose.Words per .NET in questa guida completa. |
 | [Salva documento come PDF con Aspose.Words – Guida completa C#](./save-document-as-pdf-with-aspose-words-complete-c-guide/) | Scopri come salvare un documento Word in PDF usando Aspose.Words con una guida completa in C#. |
 | [Crea PDF accessibile – Guida passo‑passo per sviluppatori](./create-accessible-pdf-step-by-step-guide-for-developers/) | Scopri come creare PDF accessibili con Aspose.Words per .NET, seguendo questa guida passo‑passo per sviluppatori. |
@@ -75,7 +73,6 @@ Che tu voglia convertire documenti Word in PDF per la distribuzione online, l'ar
 | [Crea file PDF/UA conforme da Word – Guida completa all'esportazione](./create-pdf-ua-compliant-file-from-word-full-export-guide/) | Scopri come generare un file PDF/UA conforme da Word con Aspose.Words per .NET, passo dopo passo. |
 | [Crea PDF accessibile in C# – Guida passo‑passo](./create-accessible-pdf-in-c-step-by-step-guide/) | Guida dettagliata per creare PDF accessibili in C# con Aspose.Words, includendo tag di struttura e impostazioni di accessibilità. |
 | [Salva documento come PDF in C# – Esporta forme in linea](./save-document-as-pdf-in-c-export-inline-shapes/) | Scopri come esportare le forme in linea durante la conversione di un documento Word in PDF con Aspose.Words per .NET. |
-| [Come impostare RenderChoiceFormFieldBorder su false durante la conversione da Word a PDF](./how-to-set-renderchoiceformfieldborder-false-when-converting/) | Scopri come disabilitare il bordo dei campi modulo durante la conversione da Word a PDF con Aspose.Words per .NET. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

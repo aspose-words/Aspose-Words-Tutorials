@@ -40,7 +40,6 @@
 ### [Как добавить тень в C# – Полное руководство по программированию](./how-to-add-shadow-in-c-complete-programming-guide/)
 Узнайте, как добавить тень в C# с помощью полного руководства по программированию.
 
-### [Добавление прямоугольника в PDF с помощью Aspose.Words – пошаговое руководство](./add-rectangle-to-pdf-with-aspose-words-step-by-step-guide/)
 Узнайте, как добавить прямоугольник в PDF с помощью Aspose.Words, следуя пошаговым инструкциям.
 ### [Создание прямоугольной фигуры в Python – Полное руководство по добавлению теней и сохранению в PDF](./create-rectangle-shape-in-python-full-guide-to-adding-shadow/)
 Узнайте, как создать прямоугольную форму, добавить тень и сохранить документ в PDF с помощью Aspose.Words для Python-net.
@@ -66,6 +65,9 @@
 ### [Добавление тени к фигуре в Python – полное руководство Aspose.Words](./add-shadow-to-shape-in-python-complete-aspose-words-guide/)
 ### [Как добавить тень к фигуре Word с помощью Python](./how-to-add-shadow-to-a-word-shape-using-python/)
 Узнайте, как добавить тень к фигурам в документах Word с помощью Aspose.Words для Python.
+### [Как сохранить PNG и добавить тень к фигуре с помощью Aspose.Words](./how-to-save-png-and-add-shadow-to-shape-with-aspose-words/)
+Узнайте, как сохранять изображения в формате PNG и добавлять тень к фигурам с помощью Aspose.Words.
+
 ### [Как создать столбчатую диаграмму в Python с помощью Aspose.Words](./how-to-create-column-chart-python-with-aspose-words/)
 Узнайте, как создавать столбчатые диаграммы в Python с помощью Aspose.Words.
 ### [Как применить эффект тени к фигуре Word с помощью Aspose.Words](./how-to-apply-shadow-effect-to-a-word-shape-with-aspose-words/)
@@ -85,11 +87,14 @@
 ### [Как создать документ с прямоугольной фигурой и тенью в Python](./how-to-create-document-with-a-rectangle-shape-and-shadow-in/)
 Узнайте, как создать документ с прямоугольником и тенью, используя Aspose.Words для Python.
 
-### [Как добавить тень к фигуре в Word с помощью Python](./how-to-add-shadow-to-shape-in-word-using-python/)
-    Узнайте, как добавить тень к фигурам в документах Word, используя Aspose.Words для Python.
+### [Пример тени фигуры Aspose.Words в Python](./aspose-words-shape-shadow-example-in-python/)
+Узнайте, как добавить тень к фигурам в документе Word с помощью Aspose.Words для Python.
 
 ### [Как добавить тень к фигуре в документе Word с помощью Python](./how-to-add-shadow-to-shape-in-a-word-document-using-python/)
-Узнайте, как добавить тень к фигурам в документе Word, используя Aspose.Words для Python.
+Добавьте тень к фигуре в документе Word с помощью Python. Узнайте, как вставить прямоугольную форму в Word и применить прозрачную тень с использованием Aspose.Words.
+
+### [Как добавить тень к фигуре в Word с помощью Python](./how-to-add-shadow-to-shape-in-word-using-python/)
+Узнайте, как добавить тень к фигуре в Word с помощью Aspose.Words для Python — пошаговый код, объяснения и лучшие практики.
 
 ## Дополнительные ресурсы
 

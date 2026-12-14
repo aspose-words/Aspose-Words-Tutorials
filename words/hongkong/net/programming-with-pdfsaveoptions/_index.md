@@ -46,13 +46,11 @@ Aspose.Words for .NET 教學中有關使用 PdfSaveOptions 進行文字處理的
 | [在 PDF 文件中插入影像](./interpolate-images/) |透過我們的逐步指南了解如何使用 Aspose.Words for .NET 在 PDF 文件中插入影像。輕鬆提升 PDF 的影像品質。 |
 | [使用 Aspose Words 將 Word 儲存為 PDF – 完整 C# 指南](./save-word-as-pdf-with-aspose-words-complete-c-guide/) |一步步教學，使用 Aspose.Words 於 C# 中將 Word 文件完整轉換為 PDF。 |
 | [使用 Aspose.Words 將 docx 另存為 PDF – 完整 C# 指南](./save-docx-as-pdf-with-aspose-words-complete-c-guide/) |透過本完整 C# 教學，了解如何使用 Aspose.Words 將 docx 檔案轉換為高品質 PDF。 |
-| [使用 C# 從 Word 建立可存取的 PDF – 步驟指南](./create-accessible-pdf-from-word-with-c-step-by-step-guide/) |了解如何使用 Aspose.Words for .NET 以 C# 從 Word 文件生成符合可存取性標準的 PDF。 |
 | [在 C# 中建立可存取的 PDF – PDF 可存取性教學](./create-accessible-pdf-in-c-pdf-accessibility-tutorial/) |使用 Aspose.Words for .NET 在 C# 中建立符合可存取性標準的 PDF 文件。 |
 | [在 C# 中建立可存取的 PDF – 逐步指南](./create-accessible-pdf-in-c-step-by-step-guide/) |使用 Aspose.Words for .NET 在 C# 中建立符合可存取性標準的 PDF，遵循本逐步指南完成設定。 |
 | [從 Word 建立可存取的 PDF – 完整指南](./create-accessible-pdf-from-word-complete-guide/) |了解如何使用 Aspose.Words for .NET 從 Word 文件建立符合無障礙標準的 PDF，完整步驟指南。 |
 | [從 Word 建立可存取的 PDF – 完整程式設計指南](./create-accessible-pdf-from-word-complete-programming-guide/) |了解如何使用 Aspose.Words for .NET 從 Word 文件完整程式化建立符合可存取性標準的 PDF。 |
 | [建立可存取的 PDF – PDF/UA 合規逐步指南](./create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/) |本指南說明如何使用 Aspose.Words for .NET 建立符合 PDF/UA 標準的可存取 PDF，確保所有使用者皆能閱讀。 |
-| [使用 C# 從 Word 建立可存取的 PDF – 完整指南](./create-accessible-pdf-from-word-in-c-complete-guide/) |了解如何使用 Aspose.Words for .NET 在 C# 中將 Word 文件轉換為符合可存取性標準的 PDF，完整步驟說明。 |
 | [將 DOCX 轉為 PDF 並匯出形狀 – 完整指南](./save-docx-as-pdf-with-shape-export-complete-guide/) |本完整指南說明如何使用 Aspose.Words for .NET 將 DOCX 轉換為 PDF，並匯出文件中的形狀。 |
 | [使用 Aspose.Words 將文件儲存為 PDF – 完整 C# 指南](./save-document-as-pdf-with-aspose-words-complete-c-guide/) |本完整 C# 教學說明如何使用 Aspose.Words 將 Word 文件轉換並儲存為 PDF，涵蓋設定與最佳化技巧。 |
 | [建立可存取的 PDF – 開發人員逐步指南](./create-accessible-pdf-step-by-step-guide-for-developers/) |了解如何使用 Aspose.Words for .NET 建立符合可存取性標準的 PDF，提供逐步指導。 |
@@ -76,7 +74,6 @@ Aspose.Words for .NET 教學中有關使用 PdfSaveOptions 進行文字處理的
 | [使用 Aspose.Words 將 Word 另存為 PDF – 完整可存取性指南](./save-word-as-pdf-complete-guide-with-accessibility/) |透過本完整指南，了解如何使用 Aspose.Words 將 Word 文件轉換為符合可存取性標準的 PDF。 |
 | [從 Word 建立符合 PDF/UA 標準的完整匯出檔案](./create-pdf-ua-compliant-file-from-word-full-export-guide/) |本指南說明如何使用 Aspose.Words for .NET 從 Word 建立符合 PDF/UA 標準的完整匯出檔案。 |
 | [在 C# 中將文件另存為 PDF – 匯出內嵌圖形](./save-document-as-pdf-in-c-export-inline-shapes/) |透過本逐步指南了解如何使用 Aspose.Words for .NET 在 C# 中將文件另存為 PDF 並匯出內嵌圖形。 |
-| [在將 Word 轉換為 PDF 時將 RenderChoiceFormFieldBorder 設為 false](./how-to-set-renderchoiceformfieldborder-false-when-converting/) |說明如何在使用 Aspose.Words for .NET 轉換 Word 為 PDF 時，將 RenderChoiceFormFieldBorder 設為 false 以避免表單欄位邊框顯示。 |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -67,14 +67,14 @@ Leer hoe u Word-documenten naar PostScript-formaat converteert met Aspose.Words 
 ### [Herstel beschadigd DOCX – Open & laad Word-document](./recover-corrupted-docx-open-load-word-document/)
 Leer hoe u beschadigde DOCX-bestanden kunt herstellen en openen met Aspose.Words voor Python-net.
 
-### [Herstel beschadigd DOCX – Complete Python-gids](./recover-corrupted-docx-complete-python-guide/)
+### [Herstel beschadigde DOCX – Complete Python-gids](./recover-corrupted-docx-complete-python-guide/)
 Leer hoe u beschadigde DOCX-bestanden kunt herstellen met Aspose.Words voor Python-net.
 
 ### [Hoe docx‑bestanden te herstellen met Aspose.Words voor Python – stapsgewijze handleiding](./how-to-recover-docx-files-with-aspose-words-for-python-step/)
 Leer hoe u beschadigde DOCX-bestanden kunt herstellen met Aspose.Words voor Python in een stapsgewijze gids.
 
 ### [Herstel beschadigd docx met Aspose.Words voor Python](./recover-corrupted-docx-with-aspose-words-for-python/)
-Leer hoe u beschadigde docx-bestanden kunt herstellen met Aspose.Words voor Python.
+Herstel automatisch corrupte docx‑bestanden met Aspose.Words voor Python. Leer hoe je een corrupt Word‑bestand opent, herstelmodus inschakelt en corrupte docx in enkele minuten repareert.
 
 ## Aanvullende bronnen
 

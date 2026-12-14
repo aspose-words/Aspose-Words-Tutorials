@@ -33,7 +33,6 @@ Geliştiriciler, Python için Aspose.Words ile belge dönüştürme konusunda uz
 ## Python Belge Dönüştürme Eğitimleri
 ### [Create accessible PDF from Word with Aspose.Words for Python](./create-accessible-pdf-from-word-with-aspose-words-for-python/)
 
-### [Erişilebilir PDF Olarak Belge Kaydetme – Aspose.Words Kullanarak](./how-to-save-document-as-pdf-with-accessibility-using-aspose/)
 
 ### [How to save Word as PDF and convert DOCX to Markdown](./how-to-save-word-as-pdf-and-convert-docx-to-markdown/)
 
@@ -42,20 +41,21 @@ Geliştiriciler, Python için Aspose.Words ile belge dönüştürme konusunda uz
 Python için Aspose.Words ile Python belge dönüşümünü öğrenin. Belgeleri zahmetsizce dönüştürün, düzenleyin ve özelleştirin. Şimdi üretkenliği artırın!
 
 ### [Word'den Markdown Kaydetme – Tam Python Kılavuzu](./how-to-save-markdown-from-word-complete-python-guide/)
-Aspose.Words for Python kullanarak Word belgelerinden Markdown dosyalarına nasıl kaydedileceğini adım adım öğrenin.
+
 
 ### [Word'ü Markdown Olarak Kaydet – Tam Python Kılavuzu](./save-word-as-markdown-complete-python-guide/)
-Aspose.Words for Python ile Word belgelerini doğrudan Markdown formatına kaydetmeyi adım adım öğrenin.
+
+### [Aspose.Words for Python ile bir DOCX dosyasından Markdown kaydetme](./how-to-save-markdown-from-a-docx-file-using-aspose-words-for/)
+
 ### [Word'ü Markdown Olarak Kaydet – Aspose.Words for Python ile adım adım kılavuz](./save-word-as-markdown-with-aspose-words-for-python-step-by-s/)
-Aspose.Words for Python kullanarak Word belgelerini Markdown formatına kaydetmeyi adım adım öğrenin.
+
+### [Word'ü Markdown Olarak Kaydet – Aspose.Words for Python ile adım adım kılavuz](./save-word-as-markdown-with-aspose-words-for-python-step-by-s/)
 
 ### [Bozuk DOCX Dosyasını Kurtarın ve Word'ü Markdown'a Dönüştür](./recover-corrupted-docx-convert-word-to-markdown/)
-Aspose.Words for Python kullanarak bozuk DOCX dosyalarını onarın ve Word belgelerini Markdown formatına dönüştürün.
 
 ### [Bozuk DOCX Dosyasını Kurtarın ve Aspose.Words ile markdown, düz metin ve PDF'ye Dönüştür](./how-to-recover-corrupted-docx-and-convert-it-to-markdown-pla/)
-Aspose.Words for Python ile bozuk DOCX dosyalarını onarın ve markdown, düz metin ve PDF formatlarına dönüştürün.
 
-### [Bozuk DOCX Dosyasını Kurtarın ve Markdown'a Dönüştür](./how-to-recover-corrupted-docx-and-convert-to-markdown/)
+### [Aspose.Words ile markdown dışa aktarımı ve bozuk DOCX kurtarma](./how-to-export-markdown-and-recover-a-corrupted-docx-with-asp/)
 
 ### [Word'den LaTeX Dışa Aktarma – DOCX'i Markdown'a Dönüştürme](./how-to-export-latex-from-word-convert-docx-to-markdown/)
 Aspose.Words for Python kullanarak Word belgelerinden LaTeX dışa aktarımı ve DOCX'i Markdown'a dönüştürmeyi öğrenin.
@@ -64,10 +64,8 @@ Aspose.Words for Python kullanarak Word belgelerinden LaTeX dışa aktarımı ve
 Aspose.Words for Python kullanarak DOCX dosyalarını Markdown formatına kaydedin ve denklemleri LaTeX'e dönüştürün.
 ### [Word'den LaTeX Dışa Aktarma ve DOCX'i Markdown'a Dönüştürme](./how-to-export-latex-from-word-and-convert-docx-to-markdown/)
 Aspose.Words for Python kullanarak Word belgelerinden LaTeX dışa aktarımı ve DOCX'i Markdown'a dönüştürmeyi öğrenin.
-### [Aspose.Words ile LaTeX denklemleriyle docx'i txt olarak kaydetme](./how-to-save-docx-as-txt-with-latex-equations-using-as/)
+### [Aspose.Words ile LaTeX denklemleriyle docx'i txt olarak kaydetme](./how-to-save-docx-as-txt-with-latex-equations-using-aspose-wo/)
 Aspose.Words for Python kullanarak docx dosyasını LaTeX denklemleriyle txt formatına kaydetmeyi öğrenin.
-
-### [Aspose.Words for Python ile LaTeX denklemleriyle Word'ü Markdown olarak kaydetme](./how-to-save-word-as-markdown-with-latex-equations-using-aspo/)
 
 ### [Word'den PDF Oluşturma – Aspose.Words ile Tam Python Kılavuzu](./create-pdf-from-word-complete-python-guide-with-aspose-words/)
 Aspose.Words for Python kullanarak Word belgelerinden PDF dosyaları oluşturmayı adım adım öğrenin.
@@ -127,9 +125,50 @@ Aspose.Words for Python kullanarak DOCX dosyalarını LaTeX tabanlı TXT format�
 
 ### [Word'ü Şekil Etiketleme ile PDF Olarak Kaydet – Tam Python Kılavuzu](./how-to-save-word-as-pdf-with-shape-tagging-in-python/)
 
-### [Şekilleri Dışa Aktarırken Aspose.Words ile docx'i PDF Olarak Kaydet](./how-to-save-docx-as-pdf-with-aspose-words-while-exporting-sh/)
+### [Word'ü Şekil Etiketleme ile PDF Olarak Kaydet – Tam Python Kılavuzu](./how-to-save-word-as-pdf-with-shape-tagging-in-python/)
 
-### [Docx'i Düz Metin Olarak Kaydet ve Denklemleri LaTeX'e Dışa Aktar – Adım Adım Kılavuz](./how-to-save-docx-as-plain-text-and-export-equations-to-latex/)
+### [Word'ü Şekil Etiketleme ile PDF Olarak Kaydet – Tam Python Kılavuzu](./how-to-save-word-as-pdf-with-shape-tagging-in-python/)
+
+### [Word'ü Şekil Etiketleme ile PDF Olarak Kaydet – Tam Python Kılavuzu](./how-to-save-word-as-pdf-with-shape-tagging-in-python/)
+
+### [Word'ü Şekil Etiketleme ile PDF Olarak Kaydet – Tam Python Kılavuzu](./how-to-save-word-as-pdf-with-shape-tagging-in-python/)
+
+### [Word'ü Şekil Etiketleme ile PDF Olarak Kaydet – Tam Python Kılavuzu](./how-to-save-word-as-pdf-with-shape-tagging-in-python/)
+
+### [Word'ü Şekil Etiketleme ile PDF Olarak Kaydet – Tam Python Kılavuzu](./how-to-save-word-as-pdf-with-shape-tagging-in-python/)
+
+### [Word'ü Şekil Etiketleme ile PDF Olarak Kaydet – Tam Python Kılavuzu](./how-to-save-word-as-pdf-with-shape-tagging-in-python/)
+
+### [Word'ü Şekil Etiketleme ile PDF Olarak Kaydet – Tam Python Kılavuzu](./how-to-save-word-as-pdf-with-shape-tagging-in-python/)
+
+### [Word'ü Şekil Etiketleme ile PDF Olarak Kaydet – Tam Python Kılavuzu](./how-to-save-word-as-pdf-with-shape-tagging-in-python/)
+
+### [Word'ü Şekil Etiketleme ile PDF Olarak Kaydet – Tam Python Kılavuzu](./how-to-save-word-as-pdf-with-shape-tagging-in-python/)
+
+### [Word'ü Şekil Etiketleme ile PDF Olarak Kaydet – Tam Python Kılavuzu](./how-to-save-word-as-pdf-with-shape-tagging-in-python/)
+
+### [Word'ü Şekil Etiketleme ile PDF Olarak Kaydet – Tam Python Kılavuzu](./how-to-save-word-as-pdf-with-shape-tagging-in-python/)
+
+### [Word'ü Şekil Etiketleme ile PDF Olarak Kaydet – Tam Python Kılavuzu](./how-to-save-word-as-pdf-with-shape-tagging-in-python/)
+
+### [Word'ü Şekil Etiketleme ile PDF Olarak Kaydet – Tam Python Kılavuzu](./how-to-save-word-as-pdf-with-shape-tagging-in-python/)
+
+### [Aspose.Words for Python ile docx'i txt'ye dönüştürme](./how-to-convert-docx-to-txt-using-aspose-words-for-python/)
+
+### [Bozuk docx dosyasını nasıl kurtarır ve markdown'a dönüştürürsünüz](./how-to-recover-corrupted-docx-and-convert-to-markdown/)
+Aspose.Words for Python kullanarak bozuk docx dosyalarını kurtarın ve markdown’a dönüştürün. PDF’yi satır içi olarak kaydetmeyi de gösteren adım adım bir kılavuzu izleyin.
+
+### [Aspose.Words kullanarak belgeyi erişilebilir PDF olarak kaydetme](./how-to-save-document-as-pdf-with-accessibility-using-aspose/)
+Python’da belgeyi PDF olarak kaydetmeyi ve erişilebilir bir PDF/UA dosyası oluşturmayı öğrenin. Adım adım kod, ipuçları ve doğrulama içerir.
+
+### [Şekilleri dışa aktarırken Aspose.Words ile docx'i PDF olarak nasıl kaydedilir](./how-to-save-docx-as-pdf-with-aspose-words-while-exporting-sh/)
+Aspose.Words kullanarak docx dosyasını pdf olarak kaydetmeyi, docx'i pdf'ye dönüştürmeyi ve yüzen şekilleri tek adımda satır içi etiketler olarak dışa aktarmayı öğrenin.
+
+### [docx dosyasını düz metin olarak kaydetme ve denklemleri LaTeX'e aktarma – adım adım rehber](./how-to-save-docx-as-plain-text-and-export-equations-to-latex/)
+docx dosyasını txt olarak kaydetmeyi, Word denklemlerini LaTeX'e dönüştürmeyi ve Aspose.Words ile dakikalar içinde düz metin dosyalarını dışa aktarmayı öğrenin.
+
+### [Aspose.Words for Python kullanarak Word belgesini LaTeX denklemleriyle Markdown olarak nasıl kaydedilir](./how-to-save-word-as-markdown-with-latex-equations-using-aspo/)
+Word'ü Markdown olarak kaydetmeyi ve Word denklemlerini LaTeX'e aktarmayı öğrenin. Bu adım adım kılavuz, docx dosyasını Markdown'a dönüştürmeyi ve LaTeX ile matematiği yönetmeyi kapsar.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

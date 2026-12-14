@@ -42,7 +42,6 @@ Tìm hiểu cách thêm bóng đổ vào các hình dạng trong tài liệu Wor
 ### [Cách Thêm Bóng Đổ trong C# – Hướng Dẫn Lập Trình Đầy Đủ](./how-to-add-shadow-in-c-complete-programming-guide/)
 Hướng dẫn chi tiết cách thêm hiệu ứng bóng cho đối tượng trong tài liệu Word bằng C# và Aspose.Words.
 
-### [Thêm hình chữ nhật vào PDF với Aspose.Words – Hướng dẫn từng bước](./add-rectangle-to-pdf-with-aspose-words-step-by-step-guide/)
 Hướng dẫn chi tiết cách chèn hình chữ nhật vào tài liệu PDF bằng Aspose.Words trong Python-net.
 ### [Tạo hình chữ nhật trong Python – Hướng dẫn đầy đủ về Thêm bóng và Lưu dưới dạng PDF](./create-rectangle-shape-in-python-full-guide-to-adding-shadow/)
 Hướng dẫn chi tiết cách tạo hình chữ nhật, áp dụng hiệu ứng bóng và lưu tài liệu dưới dạng PDF bằng Aspose.Words cho Python-net.
@@ -67,8 +66,6 @@ Hướng dẫn cách vẽ hình chữ nhật vào tệp PDF bằng Aspose.Words 
 Hướng dẫn chi tiết cách thêm bóng đổ vào hình dạng trong tài liệu Word bằng Python và Aspose.Words.
 ### [Cách thêm bóng đổ vào hình dạng Word bằng Python](./how-to-add-shadow-to-a-word-shape-using-python/)
 Hướng dẫn chi tiết cách áp dụng hiệu ứng bóng đổ cho hình dạng trong tài liệu Word bằng Python và Aspose.Words.
-### [Cách thêm bóng đổ vào hình dạng trong Word bằng Python](./how-to-add-shadow-to-shape-in-word-using-python/)
-Hướng dẫn chi tiết cách áp dụng hiệu ứng bóng đổ cho hình dạng trong tài liệu Word bằng Python và Aspose.Words.
 ### [Cách lưu PNG và thêm bóng đổ vào hình dạng với Aspose.Words](./how-to-save-png-and-add-shadow-to-shape-with-aspose-words/)
 Hướng dẫn cách lưu hình ảnh PNG và áp dụng hiệu ứng bóng đổ cho hình dạng trong tài liệu Word bằng Aspose.Words.
 
@@ -88,10 +85,14 @@ Hướng dẫn chi tiết cách tạo tài liệu Word trống và áp dụng hi
 Hướng dẫn chi tiết cách tạo tài liệu Word trống và áp dụng hiệu ứng bóng đổ cho hình dạng bằng Aspose.Words cho Python-net.
 
 ### [Cách tạo tài liệu với hình chữ nhật và bóng đổ trong Python](./how-to-create-document-with-a-rectangle-shape-and-shadow-in/)
-Hướng dẫn chi tiết cách tạo tài liệu Word với hình chữ nhật và hiệu ứng bóng đổ bằng Aspose.Words cho Python-net.
 
-### [Cách thêm bóng đổ vào hình dạng trong tài liệu Word bằng Python](./how-to-add-shadow-to-shape-in-a-word-document-using-python/)
-Hướng dẫn chi tiết cách áp dụng hiệu ứng bóng đổ cho hình dạng trong tài liệu Word bằng Python và Aspose.Words.
+### [Ví dụ bóng đổ hình dạng Aspose.Words trong Python](./aspose-words-shape-shadow-example-in-python/)
+
+### [Cách thêm bóng cho hình dạng trong tài liệu Word bằng Python](./how-to-add-shadow-to-shape-in-a-word-document-using-python/)
+Thêm bóng cho hình dạng trong tài liệu Word bằng Python. Tìm hiểu cách chèn hình chữ nhật trong Word và áp dụng bóng trong suốt bằng Aspose.Words.
+
+### [Cách thêm bóng cho hình dạng trong Word bằng Python](./how-to-add-shadow-to-shape-in-word-using-python/)
+Học cách thêm bóng cho hình dạng trong Word bằng Aspose.Words cho Python – mã từng bước, giải thích và các thực tiễn tốt nhất.
 
 ## Tài nguyên bổ sung
 

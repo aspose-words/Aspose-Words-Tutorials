@@ -102,7 +102,7 @@ Aprenda a recuperar documentos Word corrompidos usando Aspose.Words, com etapas 
 Aprenda a recuperar arquivos DOCX corrompidos passo a passo usando Aspose.Words para Python, com exemplos completos e dicas avançadas.
 
 ### [Recuperar docx corrompido com Aspose.Words para Python](./recover-corrupted-docx-with-aspose-words-for-python/)
-Aprenda a recuperar arquivos DOCX corrompidos usando Aspose.Words para Python, garantindo a integridade dos documentos.
+Recupere arquivos docx corrompidos automaticamente usando Aspose.Words para Python. Aprenda a abrir arquivos Word corrompidos, habilitar o modo de recuperação e corrigir docx corrompidos em minutos.
 
 ## Recursos adicionais
 

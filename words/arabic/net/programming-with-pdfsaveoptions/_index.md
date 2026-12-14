@@ -46,11 +46,9 @@
 | [استيفاء الصور في مستند PDF](./interpolate-images/) | تعلّم كيفية دمج الصور في مستند PDF باستخدام Aspose.Words for .NET من خلال دليلنا المفصل. حسّن جودة صور ملف PDF بسهولة. |
 | [حفظ مستند Word كملف PDF باستخدام Aspose Words – دليل C# كامل](./save-word-as-pdf-with-aspose-words-complete-c-guide/) |دليل شامل خطوة بخطوة لتحويل مستندات Word إلى PDF باستخدام Aspose.Words مع مثال كامل بلغة C#. |
 | [حفظ ملف docx كـ pdf باستخدام Aspose.Words – دليل C# كامل](./save-docx-as-pdf-with-aspose-words-complete-c-guide/) | دليل شامل خطوة بخطوة لتحويل ملفات docx إلى pdf باستخدام Aspose.Words في بيئة C#. |
-| [إنشاء ملف PDF يمكن الوصول إليه من Word باستخدام C# – دليل خطوة بخطوة](./create-accessible-pdf-from-word-with-c-step-by-step-guide/) | تعلم كيفية إنشاء ملفات PDF قابلة للوصول من مستندات Word باستخدام Aspose.Words وC# باتباع دليلنا التفصيلي خطوة بخطوة. |
 | [إنشاء ملف PDF قابل للوصول في C# – دليل إمكانية الوصول إلى PDF](./create-accessible-pdf-in-c-pdf-accessibility-tutorial/) | تعلم كيفية إنشاء ملفات PDF قابلة للوصول وفق معايير WCAG باستخدام Aspose.Words لـ .NET في C# خطوة بخطوة. |
 | [إنشاء ملف PDF قابل للوصول من Word – دليل كامل](./create-accessible-pdf-from-word-complete-guide/) | تعلم كيفية إنشاء ملفات PDF قابلة للوصول من مستندات Word باستخدام Aspose.Words لـ .NET خطوة بخطوة. |
 | [إنشاء ملف PDF قابل للوصول من Word – دليل برمجة كامل](./create-accessible-pdf-from-word-complete-programming-guide/) | دليل شامل خطوة بخطوة لإنشاء ملفات PDF قابلة للوصول من مستندات Word باستخدام Aspose.Words لـ .NET. |
-| [إنشاء PDF يمكن الوصول إليه من Word باستخدام C# – دليل كامل](./create-accessible-pdf-from-word-in-c-complete-guide/) | تعلم كيفية إنشاء ملفات PDF قابلة للوصول من مستندات Word باستخدام Aspose.Words لـ .NET في C# خطوة بخطوة. |
 | [حفظ ملف docx كـ pdf مع تصدير الشكل – دليل كامل](./save-docx-as-pdf-with-shape-export-complete-guide/) | تعلم كيفية حفظ مستندات docx كملفات PDF مع تصدير الأشكال باستخدام Aspose.Words لـ .NET خطوة بخطوة. |
 | [إنشاء PDF يمكن الوصول إليه – دليل خطوة بخطوة للمطورين](./create-accessible-pdf-step-by-step-guide-for-developers/) |دليل خطوة بخطوة لإنشاء ملفات PDF قابلة للوصول باستخدام Aspose.Words لـ .NET. |
 | [تحويل docx إلى pdf – دليل شامل لإنشاء ملفات PDF قابلة للوصول](./convert-docx-to-pdf-complete-guide-for-accessible-pdfs/) |تعلم كيفية تحويل مستندات docx إلى PDF مع تحسين إمكانية الوصول وفقًا لمعايير WCAG باستخدام Aspose.Words لـ .NET. |
@@ -76,7 +74,6 @@
 | [إنشاء ملف PDF/UA متوافق من Word – دليل تصدير كامل](./create-pdf-ua-compliant-file-from-word-full-export-guide/) |دليل شامل خطوة بخطوة لتصدير ملفات PDF/UA متوافقة من مستندات Word باستخدام Aspose.Words لـ .NET. |
 | [إنشاء ملف PDF قابل للوصول في C# – دليل خطوة بخطوة](./create-accessible-pdf-in-c-step-by-step-guide/) | تعلم كيفية إنشاء ملفات PDF قابلة للوصول وفق معايير WCAG باستخدام Aspose.Words لـ .NET في C# خطوة بخطوة. |
 | [حفظ المستند كملف PDF في C# – تصدير الأشكال المضمنة](./save-document-as-pdf-in-c-export-inline-shapes/) |تعلم كيفية تصدير الأشكال المضمنة عند حفظ مستند Word كملف PDF باستخدام Aspose.Words for .NET في C# خطوة بخطوة. |
-| [كيفية تعيين RenderChoiceFormFieldBorder إلى false عند تحويل Word إلى PDF](./how-to-set-renderchoiceformfieldborder-false-when-converting/) | تعلم كيفية تعطيل حدود حقول الاختيار عند تحويل مستندات Word إلى PDF باستخدام Aspose.Words. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

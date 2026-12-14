@@ -102,8 +102,8 @@
 ### [กู้ไฟล์ DOCX ที่เสียหาย – คู่มือ Python ฉบับสมบูรณ์](./recover-corrupted-docx-complete-python-guide/)
 เรียนรู้วิธีกู้ไฟล์ DOCX ที่เสียหายโดยใช้ Aspose.Words สำหรับ Python อย่างละเอียด
 
-### [กู้ไฟล์ DOCX ด้วย Aspose.Words สำหรับ Python](./recover-corrupted-docx-with-aspose-words-for-python/)
-เรียนรู้วิธีกู้ไฟล์ DOCX ที่เสียหายด้วย Aspose.Words สำหรับ Python
+### [กู้คืนไฟล์ docx ที่เสียหายด้วย Aspose.Words สำหรับ Python](./recover-corrupted-docx-with-aspose-words-for-python/)
+กู้ไฟล์ docx ที่เสียหายโดยอัตโนมัติด้วย Aspose.Words for Python เรียนรู้วิธีเปิดไฟล์ Word ที่เสียหาย, เปิดโหมดการกู้คืน, และแก้ไขไฟล์ docx ที่เสียหายในไม่กี่นาที.
 
 ## แหล่งข้อมูลเพิ่มเติม
 

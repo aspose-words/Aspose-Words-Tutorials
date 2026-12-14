@@ -96,8 +96,8 @@ Dowiedz się, jak naprawić uszkodzony dokument Word przy użyciu Aspose.Words, 
 ### [Odzyskaj uszkodzony DOCX – kompletny przewodnik w Pythonie](./recover-corrupted-docx-complete-python-guide/)
 Pełny przewodnik, jak naprawić i przywrócić uszkodzone pliki DOCX przy użyciu Aspose.Words dla Python-net.
 
-    ### [Odzyskaj uszkodzony DOCX przy użyciu Aspose.Words dla Pythona](./recover-corrupted-docx-with-aspose-words-for-python/)
-Dowiedz się, jak przywrócić uszkodzony plik DOCX przy użyciu Aspose.Words w Pythonie.
+### [Odzyskaj uszkodzony plik docx przy użyciu Aspose.Words dla Pythona](./recover-corrupted-docx-with-aspose-words-for-python/)
+Odzyskaj uszkodzone pliki docx automatycznie przy użyciu Aspose.Words for Python. Dowiedz się, jak otworzyć uszkodzony plik Word, włączyć tryb odzyskiwania i naprawić uszkodzony docx w kilka minut.
 
 ## Dodatkowe zasoby
 

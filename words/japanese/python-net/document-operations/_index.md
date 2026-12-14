@@ -88,9 +88,6 @@ Aspose.Words for Python を使用して破損した DOCX ファイルを復元�
 ### [Aspose.Words で破損した DOCX を復元 – ステップバイステップ ガイド](./recover-corrupted-docx-with-aspose-words-step-by-step-guide/)
 Aspose.Words を使用して破損した DOCX ファイルを復元し、読み込む手順を詳しく解説します。
 
-### [Aspose.Words for Python を使用して破損した docx を復元する](./recover-corrupted-docx-with-aspose-words-for-python/)
-Aspose.Words for Python を使用して破損した docx ファイルを簡単に復元する手順を解説します。
-
 ## 破損した DOCX の復元 – Word 文書を開いて読み込む
 破損した DOCX ファイルを開き、復元して読み込む方法をステップバイステップで解説します。
 
@@ -104,6 +101,9 @@ Aspose.Words を活用して破損した Word ファイルを検出し、復元�
 Python を使用して破損した DOCX ファイルを完全に復元し、読み込む方法をステップバイステップで解説します。
 ### [Aspose.Words for Python で docx ファイルを復元する方法 – ステップバイステップ ガイド](./how-to-recover-docx-files-with-aspose-words-for-python-step/)
 Aspose.Words for Python を使用して、破損した docx ファイルを復元する手順を詳しく解説します。
+
+### [Aspose.Words for Pythonで破損したdocxを復元する](./recover-corrupted-docx-with-aspose-words-for-python/)
+Aspose.Words for Python を使用して、破損した docx ファイルを自動的に復元します。破損した Word ファイルの開き方、リカバリーモードの有効化、数分で破損した docx を修正する方法を学びましょう。
 
 ## 追加リソース
 

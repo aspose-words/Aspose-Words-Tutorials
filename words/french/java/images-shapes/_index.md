@@ -33,8 +33,12 @@ Dans le domaine du traitement de documents, l'intégration d'images et de formes
 
 ### [How to hide shape in a Word document using Java](./how-to-hide-shape-in-a-word-document-using-java/)
 
+### [Comment masquer une forme dans Word avec Aspose.Words](./how-to-hide-shape-in-word-using-aspose-words/)
 
 ### [How to group shapes in Word with C# and DocumentBuilder](./how-to-group-shapes-in-word-with-c-and-documentbuilder/)
+
+### [Comment regrouper des formes dans Word et définir leurs dimensions par programme](./how-to-group-shapes-in-word-and-set-their-dimensions-program/)
+Apprenez à regrouper des formes et à définir leurs dimensions via le code.
 
 ### [Comment créer une forme rectangle et regrouper des formes dans Word avec C#](./how-to-create-rectangle-shape-and-group-shapes-in-word-using/)
 Apprenez à créer une forme rectangle et à regrouper des formes dans Word avec C#.
@@ -165,6 +169,12 @@ Apprenez à insérer et gérer des formes groupées dans vos documents Word avec
 ### [Créer une forme rectangle dans un document Word en Java](./create-rectangle-shape-in-a-word-document-using-java/)
 
 ### [Comment utiliser Aspose pour insérer une image et la masquer dans un document Word](./how-to-use-aspose-to-insert-image-and-hide-it-in-a-word-docu/)
+
+### [Ajouter une forme rectangle et regrouper des formes en Java](./add-rectangle-shape-and-group-shapes-in-java/)
+
+### [Comment ajouter une forme aux documents Word avec Aspose.Words pour Java](./how-to-add-shape-to-word-documents-with-aspose-words-for-jav/)
+
+Apprenez à insérer et configurer une forme dans un document Word à l'aide d'Aspose.Words pour Java.
 
 ## Ressources supplémentaires
 

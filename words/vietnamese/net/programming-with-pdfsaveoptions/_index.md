@@ -46,11 +46,9 @@ Cho dù bạn muốn chuyển đổi tài liệu Word sang PDF để phân phố
 | [Chèn hình ảnh vào tài liệu PDF](./interpolate-images/) | Tìm hiểu cách chèn hình ảnh vào tài liệu PDF bằng Aspose.Words cho .NET với hướng dẫn từng bước của chúng tôi. Cải thiện chất lượng hình ảnh PDF của bạn một cách dễ dàng. |
 | [Lưu Word thành PDF với Aspose Words – Hướng dẫn đầy đủ C#](./save-word-as-pdf-with-aspose-words-complete-c-guide/) | Hướng dẫn chi tiết cách lưu tài liệu Word thành PDF bằng Aspose.Words trong C#. |
 | [Lưu docx thành pdf với Aspose.Words – Hướng dẫn C# đầy đủ](./save-docx-as-pdf-with-aspose-words-complete-c-guide/) | Hướng dẫn chi tiết cách lưu tài liệu DOCX thành PDF bằng Aspose.Words trong C#. |
-| [Tạo PDF có thể truy cập từ Word bằng C# – Hướng dẫn từng bước](./create-accessible-pdf-from-word-with-c-step-by-step-guide/) | Hướng dẫn chi tiết cách tạo PDF có khả năng truy cập từ tài liệu Word bằng Aspose.Words cho .NET. |
 | [Tạo PDF có thể truy cập trong C# – Hướng dẫn truy cập PDF](./create-accessible-pdf-in-c-pdf-accessibility-tutorial/) | Hướng dẫn tạo PDF đáp ứng tiêu chuẩn truy cập, bao gồm thẻ, cấu trúc và nội dung cho người dùng khuyết tật bằng Aspose.Words cho .NET. |
 | [Tạo PDF có thể truy cập từ Word – Hướng dẫn đầy đủ](./create-accessible-pdf-from-word-complete-guide/) | Hướng dẫn chi tiết cách tạo PDF có khả năng truy cập từ tài liệu Word bằng Aspose.Words cho .NET. |
 | [Tạo PDF có thể truy cập – Hướng dẫn từng bước để tuân thủ PDF/UA](./create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/) | Hướng dẫn chi tiết cách tạo PDF đáp ứng tiêu chuẩn PDF/UA để đảm bảo khả năng truy cập cho mọi người. |
-| [Tạo PDF có thể truy cập từ Word bằng C# – Hướng dẫn toàn diện](./create-accessible-pdf-from-word-in-c-complete-guide/) | Hướng dẫn chi tiết cách tạo PDF có khả năng truy cập từ tài liệu Word bằng C# với Aspose.Words cho .NET. |
 | [Lưu docx thành pdf với xuất Shape – Hướng dẫn đầy đủ](./save-docx-as-pdf-with-shape-export-complete-guide/) | Hướng dẫn chi tiết cách lưu tài liệu DOCX thành PDF với việc xuất hình dạng, bao gồm các tùy chọn và mã mẫu. |
 | [Lưu tài liệu dưới dạng PDF với Aspose.Words – Hướng dẫn C# đầy đủ](./save-document-as-pdf-with-aspose-words-complete-c-guide/) | Hướng dẫn chi tiết cách lưu tài liệu Word thành PDF bằng Aspose.Words trong C#. |
 | [Tạo PDF có khả năng truy cập – Hướng dẫn từng bước cho nhà phát triển](./create-accessible-pdf-step-by-step-guide-for-developers/) | Hướng dẫn chi tiết cách tạo PDF có khả năng truy cập cho người dùng khuyết tật bằng Aspose.Words cho .NET. |
@@ -76,7 +74,6 @@ Cho dù bạn muốn chuyển đổi tài liệu Word sang PDF để phân phố
 | [Tạo tệp PDF/UA tuân thủ từ Word – Hướng dẫn xuất đầy đủ](./create-pdf-ua-compliant-file-from-word-full-export-guide/) | Hướng dẫn đầy đủ cách tạo tệp PDF/UA tuân thủ tiêu chuẩn từ tài liệu Word. |
 | [Tạo PDF có thể truy cập trong C# – Hướng dẫn từng bước](./create-accessible-pdf-in-c-step-by-step-guide/) | Hướng dẫn chi tiết cách tạo PDF có thể truy cập trong C# bằng Aspose.Words cho .NET, bao gồm các bước thiết lập và tối ưu hoá. |
 | [Lưu tài liệu dưới dạng PDF trong C# – Xuất hình dạng nội tuyến](./save-document-as-pdf-in-c-export-inline-shapes/) | Hướng dẫn chi tiết cách xuất các hình dạng nội tuyến khi lưu tài liệu Word thành PDF bằng Aspose.Words cho .NET trong C#. |
-| [Cách đặt RenderChoiceFormFieldBorder thành false khi chuyển đổi Word sang PDF](./how-to-set-renderchoiceformfieldborder-false-when-converting/) | Hướng dẫn tắt RenderChoiceFormFieldBorder khi chuyển đổi tài liệu Word sang PDF bằng Aspose.Words cho .NET. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

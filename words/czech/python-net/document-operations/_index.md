@@ -100,8 +100,8 @@ Naučte se, jak pomocí Aspose.Words obnovit a opravit poškozené soubory Word 
 ### [Obnova poškozeného DOCX – Kompletní průvodce v Pythonu](./recover-corrupted-docx-complete-python-guide/)
 Naučte se kompletně obnovit poškozené soubory DOCX pomocí Aspose.Words pro Python‑net s podrobnými ukázkami a tipy.
 
-### [Obnova poškozeného docx pomocí Aspose.Words pro Python](./recover-corrupted-docx-with-aspose-words-for-python/)
-Naučte se, jak obnovit poškozené soubory DOCX pomocí Aspose.Words pro Python.
+### [Obnovit poškozený docx pomocí Aspose.Words pro Python](./recover-corrupted-docx-with-aspose-words-for-python/)
+Automaticky obnovte poškozené soubory docx pomocí Aspose.Words pro Python. Naučte se otevřít poškozený soubor Word, aktivovat režim obnovy a během několika minut opravit poškozený docx.
 
 ## Další zdroje
 
