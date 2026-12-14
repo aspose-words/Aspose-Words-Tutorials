@@ -89,6 +89,12 @@
 ### [ตัวอย่างเงารูปร่าง Aspose.Words ใน Python](./aspose-words-shape-shadow-example-in-python/)
 เรียนรู้วิธีเพิ่มเงาให้กับรูปร่างในเอกสาร Word ด้วย Aspose.Words สำหรับ Python
 
+### [วิธีเพิ่มเงาให้กับรูปทรงในเอกสาร Word ด้วย Python](./how-to-add-shadow-to-shape-in-a-word-document-using-python/)
+เพิ่มเงาให้กับรูปร่างในเอกสาร Word ด้วย Python เรียนรู้วิธีแทรกรูปสี่เหลี่ยมใน Word และใช้เงาโปร่งแสงด้วย Aspose.Words.
+
+### [วิธีเพิ่มเงาให้กับรูปร่างใน Word ด้วย Python](./how-to-add-shadow-to-shape-in-word-using-python/)
+เรียนรู้วิธีเพิ่มเงาให้กับรูปทรงใน Word ด้วย Aspose.Words for Python – โค้ดทีละขั้นตอน คำอธิบาย และแนวปฏิบัติที่ดีที่สุด.
+
 ## แหล่งข้อมูลเพิ่มเติม
 
 - [เอกสาร Aspose.Words สำหรับ Python-net](https://docs.aspose.com/words/python-net/)

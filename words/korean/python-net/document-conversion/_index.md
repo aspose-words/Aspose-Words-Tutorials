@@ -122,6 +122,21 @@ Aspose.Words를 활용해 접근성 PDF를 생성하는 방법을 단계별로 �
 ### [Word를 PDF로 저장 – Aspose.Words로 접근성 있는 PDF/A‑2U 생성](./save-word-as-pdf-generate-accessible-pdf-a-2u-with-aspose-wo/)
 Aspose.Words를 사용해 Word 문서를 PDF/A‑2U 형식으로 변환하여 접근성을 보장하는 방법을 단계별로 안내합니다.
 
+### [손상된 docx 복구 및 마크다운으로 변환하는 방법](./how-to-recover-corrupted-docx-and-convert-to-markdown/)
+Aspose.Words for Python을 사용하여 손상된 docx 파일을 복구하고 markdown으로 변환합니다. PDF를 인라인으로 저장하는 방법도 포함된 단계별 가이드를 따라보세요.
+
+### [Aspose.Words를 사용하여 접근성을 갖춘 PDF로 문서 저장하는 방법](./how-to-save-document-as-pdf-with-accessibility-using-aspose/)
+Python에서 문서를 PDF로 저장하고 접근 가능한 PDF/UA 파일을 생성하는 방법을 배웁니다. 단계별 코드, 팁 및 검증이 포함됩니다.
+
+### [Aspose.Words를 사용하여 도형을 내보내면서 docx를 PDF로 저장하는 방법](./how-to-save-docx-as-pdf-with-aspose-words-while-exporting-sh/)
+Aspose.Words를 사용해 docx를 pdf로 저장하고, docx를 pdf로 변환하며, 부동형 도형을 인라인 태그로 한 번에 내보내는 방법을 배워보세요.
+
+### [docx를 일반 텍스트로 저장하고 수식을 LaTeX로 내보내는 방법 – 단계별 가이드](./how-to-save-docx-as-plain-text-and-export-equations-to-latex/)
+Aspose.Words를 사용해 몇 분 만에 docx를 txt로 저장하고, Word 수식을 LaTeX로 변환하며, 일반 텍스트 파일을 내보내는 방법을 배워보세요.
+
+### [Aspose.Words for Python을 사용하여 LaTeX 수식이 포함된 Word를 Markdown으로 저장하는 방법](./how-to-save-word-as-markdown-with-latex-equations-using-aspo/)
+Word를 Markdown으로 저장하고 Word 수식을 LaTeX로 내보내는 방법을 배워보세요. 이 단계별 가이드는 docx를 Markdown으로 변환하고 LaTeX로 수학을 처리하는 방법을 다룹니다.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

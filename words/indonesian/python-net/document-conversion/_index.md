@@ -169,6 +169,21 @@ Pelajari cara mengonversi file DOCX menjadi TXT menggunakan Aspose.Words untuk P
 Pelajari cara mengonversi file DOCX menjadi Markdown dengan Aspose.Words untuk Python.
 ### [Cara menyimpan Word sebagai PDF dengan penandaan bentuk di Python](./how-to-save-word-as-pdf-with-shape-tagging-in-python/)
 
+### [Cara memulihkan docx yang rusak dan mengonversinya ke markdown](./how-to-recover-corrupted-docx-and-convert-to-markdown/)
+Pulihkan file docx yang rusak dan konversi menjadi markdown menggunakan Aspose.Words untuk Python. Ikuti panduan langkah demi langkah yang juga menunjukkan cara menyimpan PDF secara inline.
+
+### [Cara menyimpan dokumen sebagai PDF dengan aksesibilitas menggunakan Aspose.Words](./how-to-save-document-as-pdf-with-accessibility-using-aspose/)
+Pelajari cara menyimpan dokumen sebagai PDF dan menghasilkan file PDF/UA yang dapat diakses menggunakan Python. Termasuk kode langkah demi langkah, tips, dan verifikasi.
+
+### [Cara menyimpan docx sebagai PDF dengan Aspose.Words sambil mengekspor shape](./how-to-save-docx-as-pdf-with-aspose-words-while-exporting-sh/)
+Pelajari cara menyimpan docx sebagai pdf menggunakan Aspose.Words, mengonversi docx ke pdf, dan mengekspor bentuk mengambang sebagai tag inline dalam satu langkah.
+
+### [Cara menyimpan docx sebagai teks biasa dan mengekspor persamaan ke LaTeX – panduan langkah demi langkah](./how-to-save-docx-as-plain-text-and-export-equations-to-latex/)
+Pelajari cara menyimpan docx sebagai txt, mengonversi persamaan Word ke LaTeX, dan mengekspor file teks biasa dengan Aspose.Words dalam hitungan menit.
+
+### [Cara menyimpan Word sebagai Markdown dengan persamaan LaTeX menggunakan Aspose.Words untuk Python](./how-to-save-word-as-markdown-with-latex-equations-using-aspo/)
+Pelajari cara menyimpan Word sebagai Markdown dan mengekspor persamaan Word ke LaTeX. Panduan langkah demi langkah ini mencakup mengonversi docx ke markdown serta menangani matematika dengan LaTeX.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

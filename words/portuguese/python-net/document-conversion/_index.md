@@ -392,6 +392,21 @@ Aprenda a salvar documentos Word como PDF e converter formas em objetos inline u
 ### [Como salvar Markdown de um arquivo DOCX usando Aspose.Words para Python](./how-to-save-markdown-from-a-docx-file-using-aspose-words-for/)
 Aprenda a salvar arquivos DOCX como Markdown usando Aspose.Words para Python. Guia passo a passo.
 
+### [Como recuperar docx corrompido e converter para markdown](./how-to-recover-corrupted-docx-and-convert-to-markdown/)
+Recupere arquivos DOCX corrompidos e converta-os para Markdown usando Aspose.Words para Python. Siga um guia passo a passo que também mostra como salvar PDF embutido.
+
+### [Como salvar documento como PDF com acessibilidade usando Aspose.Words](./how-to-save-document-as-pdf-with-accessibility-using-aspose/)
+Aprenda a salvar documentos como PDF e gerar um arquivo PDF/UA acessível em Python. Inclui código passo a passo, dicas e verificação.
+
+### [Como salvar docx como PDF com Aspose.Words ao exportar formas](./how-to-save-docx-as-pdf-with-aspose-words-while-exporting-sh/)
+Aprenda como salvar docx como PDF usando Aspose.Words, converter docx para PDF e exportar formas flutuantes como tags inline em uma única etapa.
+
+### [Como salvar docx como texto simples e exportar equações para LaTeX – guia passo a passo](./how-to-save-docx-as-plain-text-and-export-equations-to-latex/)
+Aprenda a salvar docx como txt, converter equações do Word para LaTeX e exportar arquivos de texto simples com Aspose.Words em minutos.
+
+### [Como salvar Word como Markdown com equações LaTeX usando Aspose.Words para Python](./how-to-save-word-as-markdown-with-latex-equations-using-aspo/)
+Aprenda a salvar Word como Markdown e exportar equações do Word para LaTeX. Este guia passo a passo cobre a conversão de docx para markdown e o tratamento de matemática com LaTeX.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

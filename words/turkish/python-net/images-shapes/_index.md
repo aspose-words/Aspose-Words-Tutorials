@@ -92,6 +92,12 @@ Python ile Aspose.Words kullanarak boş bir Word belgesi oluşturun ve şekiller
 ### [Python'da Dikdörtgen Şekil ve Gölge ile Belge Oluşturma](./how-to-create-document-with-a-rectangle-shape-and-shadow-in/)
 Python kullanarak Word belgesine dikdörtgen şekil ve gölge eklemeyi öğrenin.
 
+### [Python kullanarak bir Word belgesindeki şekle gölge ekleme](./how-to-add-shadow-to-shape-in-a-word-document-using-python/)
+Python ile bir Word belgesindeki şekle gölge ekleyin. Word’de dikdörtgen şekli nasıl ekleyeceğinizi ve Aspose.Words kullanarak şeffaf gölgeyi nasıl uygulayacağınızı öğrenin.
+
+### [Python kullanarak Word'de şekle gölge ekleme](./how-to-add-shadow-to-shape-in-word-using-python/)
+Aspose.Words for Python ile Word'de şekle gölge eklemeyi öğrenin – adım adım kod, açıklamalar ve en iyi uygulamalar.
+
 ## Ek Kaynaklar
 
 - [Aspose.Words for Python-net Belgeleri](https://docs.aspose.com/words/python-net/)

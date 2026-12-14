@@ -73,6 +73,9 @@ Leer hoe u beschadigde DOCX-bestanden kunt herstellen met Aspose.Words voor Pyth
 ### [Hoe docx‑bestanden te herstellen met Aspose.Words voor Python – stapsgewijze handleiding](./how-to-recover-docx-files-with-aspose-words-for-python-step/)
 Leer hoe u beschadigde DOCX-bestanden kunt herstellen met Aspose.Words voor Python in een stapsgewijze gids.
 
+### [Herstel beschadigd docx met Aspose.Words voor Python](./recover-corrupted-docx-with-aspose-words-for-python/)
+Herstel automatisch corrupte docx‑bestanden met Aspose.Words voor Python. Leer hoe je een corrupt Word‑bestand opent, herstelmodus inschakelt en corrupte docx in enkele minuten repareert.
+
 ## Aanvullende bronnen
 
 - [Aspose.Words voor Python-net-documentatie](https://docs.aspose.com/words/python-net/)

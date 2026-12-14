@@ -238,6 +238,21 @@ Naučte se pomocí Aspose.Words pro Python uložit dokument Word jako PDF a ozna
 ### [Jak převést docx na txt pomocí Aspose.Words pro Python](./how-to-convert-docx-to-txt-using-aspose-words-for-python/)
 Naučte se převést soubory DOCX na prostý textový formát TXT pomocí Aspose.Words pro Python.
 
+### [Jak obnovit poškozený docx a převést jej do markdownu](./how-to-recover-corrupted-docx-and-convert-to-markdown/)
+Obnovte poškozené soubory docx a převeďte je do markdownu pomocí Aspose.Words pro Python. Postupujte podle krok‑za‑krokem průvodce, který také ukazuje, jak uložit PDF inline.
+
+### [Jak uložit dokument jako PDF s přístupností pomocí Aspose.Words](./how-to-save-document-as-pdf-with-accessibility-using-aspose/)
+Naučte se, jak uložit dokument jako PDF a vygenerovat přístupný soubor PDF/UA v Pythonu. Obsahuje krok‑za‑krokem kód, tipy a ověření.
+
+### [Jak uložit docx jako pdf pomocí Aspose.Words při exportu tvarů](./how-to-save-docx-as-pdf-with-aspose-words-while-exporting-sh/)
+Naučte se, jak uložit docx jako pdf pomocí Aspose.Words, převést docx na pdf a exportovat plovoucí tvary jako vložené značky v jednom kroku.
+
+### [Jak uložit docx jako prostý text a exportovat rovnice do LaTeXu – krok za krokem](./how-to-save-docx-as-plain-text-and-export-equations-to-latex/)
+Naučte se, jak uložit docx jako txt, převést rovnice Wordu do LaTeXu a exportovat čisté textové soubory pomocí Aspose.Words během několika minut.
+
+### [Jak uložit Word jako Markdown s LaTeX rovnicemi pomocí Aspose.Words pro Python](./how-to-save-word-as-markdown-with-latex-equations-using-aspo/)
+Naučte se uložit Word jako Markdown a exportovat rovnice z Wordu do LaTeXu. Tento krok‑za‑krokem průvodce pokrývá převod docx na markdown a práci s matematikou v LaTeXu.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

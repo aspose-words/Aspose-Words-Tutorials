@@ -87,6 +87,12 @@ Learn how to create a Word document with a rectangle shape and shadow using Aspo
 
 ### [Aspose.Words shape shadow example in Python](./aspose-words-shape-shadow-example-in-python/)
 
+### [How to add shadow to shape in a Word document using Python](./how-to-add-shadow-to-shape-in-a-word-document-using-python/)
+Add shadow to shape in a Word document with Python. Learn how to insert rectangle shape in Word and apply a transparent shadow using Aspose.Words.
+
+### [How to add shadow to shape in Word using Python](./how-to-add-shadow-to-shape-in-word-using-python/)
+Learn how to add shadow to shape in Word with Aspose.Words for Python – step‑by‑step code, explanations, and best practices.
+
 ## Additional Resources
 
 - [Aspose.Words for Python-net Documentation](https://docs.aspose.com/words/python-net/)

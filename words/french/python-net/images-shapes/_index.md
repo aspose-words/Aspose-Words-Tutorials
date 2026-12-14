@@ -92,6 +92,12 @@ Apprenez à créer un document Word contenant une forme rectangulaire avec ombre
 ### [Exemple d'ombre de forme Aspose.Words en Python](./aspose-words-shape-shadow-example-in-python/)
 Apprenez à appliquer une ombre à une forme avec Aspose.Words pour Python.
 
+### [Comment ajouter une ombre à une forme dans un document Word avec Python](./how-to-add-shadow-to-shape-in-a-word-document-using-python/)
+Ajoutez une ombre à une forme dans un document Word avec Python. Apprenez comment insérer une forme rectangulaire dans Word et appliquer une ombre transparente à l’aide d’Aspose.Words.
+
+### [Comment ajouter une ombre à une forme dans Word en utilisant Python](./how-to-add-shadow-to-shape-in-word-using-python/)
+Apprenez à ajouter une ombre à une forme dans Word avec Aspose.Words pour Python – code pas à pas, explications et meilleures pratiques.
+
 ## Ressources supplémentaires
 
 - [Aspose.Words pour la documentation Python-net](https://docs.aspose.com/words/python-net/)

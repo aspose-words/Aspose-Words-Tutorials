@@ -306,6 +306,21 @@ Dowiedz się, jak przy użyciu Aspose.Words for Python odzyskać uszkodzony plik
 
 ### [Jak wyeksportować markdown i odzyskać uszkodzony DOCX przy użyciu Aspose.Words](./how-to-export-markdown-and-recover-a-corrupted-docx-with-asp/)
 
+### [Jak odzyskać uszkodzony plik docx i przekonwertować go na markdown](./how-to-recover-corrupted-docx-and-convert-to-markdown/)
+Odzyskaj uszkodzone pliki docx i przekonwertuj je na markdown przy użyciu Aspose.Words for Python. Postępuj zgodnie z przewodnikiem krok po kroku, który także pokazuje, jak zapisać PDF w linii.
+
+### [Jak zapisać dokument jako PDF z dostępnością przy użyciu Aspose.Words](./how-to-save-document-as-pdf-with-accessibility-using-aspose/)
+Dowiedz się, jak zapisać dokument jako PDF i wygenerować dostępny plik PDF/UA w Pythonie. Zawiera kod krok po kroku, wskazówki i weryfikację.
+
+### [Jak zapisać docx jako pdf przy użyciu Aspose.Words podczas eksportowania kształtów](./how-to-save-docx-as-pdf-with-aspose-words-while-exporting-sh/)
+Dowiedz się, jak zapisać plik docx jako pdf przy użyciu Aspose.Words, konwertować docx na pdf i eksportować pływające kształty jako znaczniki inline w jednym kroku.
+
+### [Jak zapisać plik docx jako zwykły tekst i wyeksportować równania do LaTeX – przewodnik krok po kroku](./how-to-save-docx-as-plain-text-and-export-equations-to-latex/)
+Dowiedz się, jak zapisać plik docx jako txt, przekształcić równania Worda na LaTeX i wyeksportować pliki tekstowe za pomocą Aspose.Words w kilka minut.
+
+### [Jak zapisać dokument Word jako Markdown z równaniami LaTeX przy użyciu Aspose.Words dla Pythona](./how-to-save-word-as-markdown-with-latex-equations-using-aspo/)
+Naucz się zapisywać dokumenty Word jako Markdown i eksportować równania Word do LaTeX. Ten przewodnik krok po kroku obejmuje konwersję plików docx do markdown oraz obsługę matematyki w LaTeX.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

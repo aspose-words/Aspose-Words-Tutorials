@@ -155,6 +155,21 @@ Aspose.Words for Python kullanarak DOCX dosyalarını LaTeX tabanlı TXT format�
 
 ### [Aspose.Words for Python ile docx'i txt'ye dönüştürme](./how-to-convert-docx-to-txt-using-aspose-words-for-python/)
 
+### [Bozuk docx dosyasını nasıl kurtarır ve markdown'a dönüştürürsünüz](./how-to-recover-corrupted-docx-and-convert-to-markdown/)
+Aspose.Words for Python kullanarak bozuk docx dosyalarını kurtarın ve markdown’a dönüştürün. PDF’yi satır içi olarak kaydetmeyi de gösteren adım adım bir kılavuzu izleyin.
+
+### [Aspose.Words kullanarak belgeyi erişilebilir PDF olarak kaydetme](./how-to-save-document-as-pdf-with-accessibility-using-aspose/)
+Python’da belgeyi PDF olarak kaydetmeyi ve erişilebilir bir PDF/UA dosyası oluşturmayı öğrenin. Adım adım kod, ipuçları ve doğrulama içerir.
+
+### [Şekilleri dışa aktarırken Aspose.Words ile docx'i PDF olarak nasıl kaydedilir](./how-to-save-docx-as-pdf-with-aspose-words-while-exporting-sh/)
+Aspose.Words kullanarak docx dosyasını pdf olarak kaydetmeyi, docx'i pdf'ye dönüştürmeyi ve yüzen şekilleri tek adımda satır içi etiketler olarak dışa aktarmayı öğrenin.
+
+### [docx dosyasını düz metin olarak kaydetme ve denklemleri LaTeX'e aktarma – adım adım rehber](./how-to-save-docx-as-plain-text-and-export-equations-to-latex/)
+docx dosyasını txt olarak kaydetmeyi, Word denklemlerini LaTeX'e dönüştürmeyi ve Aspose.Words ile dakikalar içinde düz metin dosyalarını dışa aktarmayı öğrenin.
+
+### [Aspose.Words for Python kullanarak Word belgesini LaTeX denklemleriyle Markdown olarak nasıl kaydedilir](./how-to-save-word-as-markdown-with-latex-equations-using-aspo/)
+Word'ü Markdown olarak kaydetmeyi ve Word denklemlerini LaTeX'e aktarmayı öğrenin. Bu adım adım kılavuz, docx dosyasını Markdown'a dönüştürmeyi ve LaTeX ile matematiği yönetmeyi kapsar.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

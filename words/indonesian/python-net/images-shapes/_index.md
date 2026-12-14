@@ -92,6 +92,12 @@ Panduan lengkap untuk membuat dokumen Word kosong dan menambahkan bayangan pada 
 
 ### [Contoh Bayangan Bentuk Aspose.Words di Python](./aspose-words-shape-shadow-example-in-python/)
 
+### [Cara menambahkan bayangan pada bentuk di dokumen Word menggunakan Python](./how-to-add-shadow-to-shape-in-a-word-document-using-python/)
+Tambahkan bayangan pada bentuk di dokumen Word dengan Python. Pelajari cara menyisipkan bentuk persegi panjang di Word dan menerapkan bayangan transparan menggunakan Aspose.Words.
+
+### [Cara menambahkan bayangan pada bentuk di Word menggunakan Python](./how-to-add-shadow-to-shape-in-word-using-python/)
+Pelajari cara menambahkan bayangan pada bentuk di Word dengan Aspose.Words untuk Python – kode langkah demi langkah, penjelasan, dan praktik terbaik.
+
 ## Sumber Daya Tambahan
 
 - [Aspose.Words untuk Dokumentasi Python-net](https://docs.aspose.com/words/python-net/)

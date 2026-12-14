@@ -1587,6 +1587,21 @@ Learn how to use Aspose.Words for Python to create an accessible PDF
 ### 如何使用 Aspose.Words 将 DOCX 文件保存为 Markdown
 学习使用 Aspose.Words for Python 将 DOCX 文件保存为 Markdown。
 
+### [如何恢复损坏的 docx 并转换为 markdown](./how-to-recover-corrupted-docx-and-convert-to-markdown/)
+使用 Aspose.Words for Python 恢复损坏的 docx 文件并将其转换为 markdown。按照一步一步的指南，其中还展示了如何内联保存 PDF。
+
+### [如何使用 Aspose.Words 将文档保存为带可访问性的 PDF](./how-to-save-document-as-pdf-with-accessibility-using-aspose/)
+学习如何在 Python 中将文档保存为 PDF 并生成可访问的 PDF/UA 文件。包括逐步代码、技巧和验证。
+
+### [如何在导出形状时使用 Aspose.Words 将 docx 保存为 PDF](./how-to-save-docx-as-pdf-with-aspose-words-while-exporting-sh/)
+了解如何使用 Aspose.Words 将 docx 保存为 pdf、将 docx 转换为 pdf，并在一步操作中将浮动形状导出为内联标签。
+
+### [如何将 docx 保存为纯文本并导出公式为 LaTeX – 步骤指南](./how-to-save-docx-as-plain-text-and-export-equations-to-latex/)
+学习如何将 docx 保存为 txt，将 Word 方程式转换为 LaTeX，并使用 Aspose.Words 在几分钟内导出纯文本文件。
+
+### [如何使用 Aspose.Words for Python 将 Word 保存为带 LaTeX 方程的 Markdown](./how-to-save-word-as-markdown-with-latex-equations-using-aspo/)
+学习如何将 Word 保存为 Markdown 并将 Word 公式导出为 LaTeX。本分步指南涵盖将 docx 转换为 markdown 以及使用 LaTeX 处理数学。
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

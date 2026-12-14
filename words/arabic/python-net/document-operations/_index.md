@@ -102,6 +102,9 @@
 ### [استعادة ملف DOCX تالف – دليل بايثون كامل](./recover-corrupted-docx-complete-python-guide/)
 تعلم كيفية استعادة ملفات DOCX التالفة وإصلاحها باستخدام Aspose.Words في بايثون خطوة بخطوة.
 
+### [استعادة ملف docx التالف باستخدام Aspose.Words للبايثون](./recover-corrupted-docx-with-aspose-words-for-python/)
+استعادة ملفات docx التالفة تلقائيًا باستخدام Aspose.Words للغة بايثون. تعلّم كيفية فتح ملف Word التالف، وتفعيل وضع الاسترداد، وإصلاح ملفات docx التالفة في دقائق.
+
 ## موارد إضافية
 
 - [توثيق Aspose.Words لـ Python-net](https://docs.aspose.com/words/python-net/)

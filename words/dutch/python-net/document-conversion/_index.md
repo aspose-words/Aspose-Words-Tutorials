@@ -521,6 +521,21 @@ Leer hoe je met Aspose.Words voor Python docx-bestanden naar txt converteert.
 ### [Hoe markdown te exporteren en een beschadigd DOCX te herstellen met Aspose.Words](./how-to-export-markdown-and-recover-a-corrupted-docx-with-asp/)
 Leer hoe je markdown exporteert en een beschadigd DOCX herstelt met Aspose.Words voor Python.
 
+### [Hoe een corrupte docx te herstellen en naar markdown te converteren](./how-to-recover-corrupted-docx-and-convert-to-markdown/)
+Herstel corrupte docx‑bestanden en zet ze om naar markdown met Aspose.Words voor Python. Volg een stapsgewijze handleiding die ook laat zien hoe je PDF inline opslaat.
+
+### [Hoe een document opslaan als PDF met toegankelijkheid met Aspose.Words](./how-to-save-document-as-pdf-with-accessibility-using-aspose/)
+Leer hoe je een document opslaat als PDF en een toegankelijke PDF/UA‑bestand genereert in Python. Inclusief stapsgewijze code, tips en verificatie.
+
+### [Hoe een docx opslaan als pdf met Aspose.Words bij het exporteren van vormen](./how-to-save-docx-as-pdf-with-aspose-words-while-exporting-sh/)
+Leer hoe je een docx als pdf opslaat met Aspose.Words, een docx naar pdf converteert en zwevende vormen exporteert als inline‑tags in één stap.
+
+### [Hoe je een docx opslaat als platte tekst en vergelijkingen exporteert naar LaTeX – stapsgewijze handleiding](./how-to-save-docx-as-plain-text-and-export-equations-to-latex/)
+Leer hoe je docx als txt opslaat, Word‑vergelijkingen naar LaTeX converteert en platte‑tekstbestanden exporteert met Aspose.Words in enkele minuten.
+
+### [Hoe Word als Markdown op te slaan met LaTeX‑vergelijkingen met Aspose.Words voor Python](./how-to-save-word-as-markdown-with-latex-equations-using-aspo/)
+Leer hoe je Word opslaat als Markdown en Word‑vergelijkingen exporteert naar LaTeX. Deze stapsgewijze gids behandelt het converteren van docx naar markdown en het omgaan met wiskunde in LaTeX.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

@@ -205,6 +205,21 @@ Learn how to create PDFs from Word documents using Aspose.Words for Python in a 
 ### [How to convert docx to txt using Aspose.Words for Python](./how-to-convert-docx-to-txt-using-aspose-words-for-python/)
 Convert DOCX files to plain text using Aspose.Words for Python in a simple step‑by‑step guide.
 
+### [How to recover corrupted docx and convert to markdown](./how-to-recover-corrupted-docx-and-convert-to-markdown/)
+Recover corrupted docx files and convert them to markdown using Aspose.Words for Python. Follow a step‑by‑step guide that also shows how to save PDF inline.
+
+### [How to save document as PDF with accessibility using Aspose.Words](./how-to-save-document-as-pdf-with-accessibility-using-aspose/)
+Learn how to save document as PDF and generate an accessible PDF/UA file in Python. Includes step‑by‑step code, tips, and verification.
+
+### [How to save docx as pdf with Aspose.Words while exporting shapes](./how-to-save-docx-as-pdf-with-aspose-words-while-exporting-sh/)
+Learn how to save docx as pdf using Aspose.Words, convert docx to pdf, and export floating shapes as inline tags in a single step.
+
+### [How to save docx as plain text and export equations to LaTeX – step‑by‑step guide](./how-to-save-docx-as-plain-text-and-export-equations-to-latex/)
+Learn how to save docx as txt, convert Word equations to LaTeX, and export plain‑text files with Aspose.Words in minutes.
+
+### [How to save Word as Markdown with LaTeX equations using Aspose.Words for Python](./how-to-save-word-as-markdown-with-latex-equations-using-aspo/)
+Learn to save Word as Markdown and export Word equations to LaTeX. This step‑by‑step guide covers convert docx to markdown and handling math with LaTeX.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 

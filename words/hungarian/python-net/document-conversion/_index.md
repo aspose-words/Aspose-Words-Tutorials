@@ -101,6 +101,21 @@ Ismerje meg, hogyan mentheti a Word dokumentumokat PDF‑be, majd konvertálhatj
 
 ### [Hogyan konvertálja a docx-et txt formátumba az Aspose.Words for Python segítségével](./how-to-convert-docx-to-txt-using-aspose-words-for-python/)
 
+### [Hogyan állítsuk helyre a sérült docx-et, és konvertáljuk markdown formátumba](./how-to-recover-corrupted-docx-and-convert-to-markdown/)
+Javítsd ki a sérült docx fájlokat, és konvertáld őket markdown formátumba az Aspose.Words for Python segítségével. Kövesd a lépésről‑lépésre útmutatót, amely megmutatja, hogyan mentheted el a PDF-et beágyazottan.
+
+### [Hogyan menthetünk dokumentumot PDF-ként hozzáférhetőséggel az Aspose.Words segítségével](./how-to-save-document-as-pdf-with-accessibility-using-aspose/)
+Tanulja meg, hogyan mentse el a dokumentumot PDF‑ként, és hogyan generáljon hozzáférhető PDF/UA fájlt Pythonban. Lépésről‑lépésre kód, tippek és ellenőrzés is szerepel.
+
+### [Hogyan menthetünk docx-et pdf-be az Aspose.Words használatával alakzatok exportálása közben](./how-to-save-docx-as-pdf-with-aspose-words-while-exporting-sh/)
+Tanulja meg, hogyan menthet docx-et pdf‑ként az Aspose.Words használatával, konvertálhatja a docx-et pdf‑re, és exportálhatja a lebegő alakzatokat inline címkékként egyetlen lépésben.
+
+### [Hogyan mentheted a docx fájlt egyszerű szövegként, és exportálhatod a képleteket LaTeX-be – lépésről lépésre útmutató](./how-to-save-docx-as-plain-text-and-export-equations-to-latex/)
+Tanulja meg, hogyan menthet docx fájlokat txt formátumba, konvertálhatja a Word egyenleteket LaTeX-be, és exportálhat egyszerű szöveges fájlokat az Aspose.Words segítségével percek alatt.
+
+### [Hogyan menthetünk Word dokumentumot Markdown formátumba LaTeX egyenletekkel az Aspose.Words for Python segítségével](./how-to-save-word-as-markdown-with-latex-equations-using-aspo/)
+Tanulja meg, hogyan mentse a Word dokumentumot Markdown formátumban, és exportálja a Word egyenleteket LaTeX-be. Ez a lépésről‑lépésre útmutató bemutatja a docx Markdown‑ra konvertálását és a matematikai képletek LaTeX‑ben történő kezelését.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

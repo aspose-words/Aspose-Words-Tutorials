@@ -361,6 +361,21 @@ Apprenez à créer des PDF accessibles avec Aspose.Words, en suivant un guide co
 ### [Comment convertir un docx en txt avec Aspose.Words pour Python](./how-to-convert-docx-to-txt-using-aspose-words-for-python/)
 Apprenez à convertir des fichiers DOCX en texte brut (TXT) en utilisant Aspose.Words pour Python.
 
+### [Comment récupérer un docx corrompu et le convertir en markdown](./how-to-recover-corrupted-docx-and-convert-to-markdown/)
+Récupérez les fichiers docx corrompus et convertissez‑les en markdown à l’aide d’Aspose.Words pour Python. Suivez un guide pas à pas qui montre également comment enregistrer le PDF en ligne.
+
+### [Comment enregistrer un document au format PDF avec accessibilité en utilisant Aspose.Words](./how-to-save-document-as-pdf-with-accessibility-using-aspose/)
+Apprenez à enregistrer un document au format PDF et à générer un fichier PDF/UA accessible en Python. Comprend du code étape par étape, des astuces et une vérification.
+
+### [Comment enregistrer un docx en PDF avec Aspose.Words tout en exportant les formes](./how-to-save-docx-as-pdf-with-aspose-words-while-exporting-sh/)
+Apprenez à enregistrer un docx en pdf avec Aspose.Words, à convertir un docx en pdf et à exporter les formes flottantes en tant que balises en ligne en une seule étape.
+
+### [Comment enregistrer un docx en texte brut et exporter les équations vers LaTeX – guide étape par étape](./how-to-save-docx-as-plain-text-and-export-equations-to-latex/)
+Apprenez à enregistrer les fichiers docx au format txt, à convertir les équations Word en LaTeX et à exporter des fichiers texte brut avec Aspose.Words en quelques minutes.
+
+### [Comment enregistrer un document Word au format Markdown avec des équations LaTeX en utilisant Aspose.Words pour Python](./how-to-save-word-as-markdown-with-latex-equations-using-aspo/)
+Apprenez à enregistrer Word au format Markdown et à exporter les équations Word vers LaTeX. Ce guide pas à pas couvre la conversion de docx en Markdown et la gestion des mathématiques avec LaTeX.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

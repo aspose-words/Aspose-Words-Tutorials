@@ -189,6 +189,21 @@ Hướng dẫn chi tiết cách xuất nội dung Markdown từ tệp DOCX bằn
 
 ### [Cách chuyển đổi docx sang txt bằng Aspose.Words cho Python](./how-to-convert-docx-to-txt-using-aspose-words-for-python/)
 
+### [Cách khôi phục file docx bị hỏng và chuyển sang markdown](./how-to-recover-corrupted-docx-and-convert-to-markdown/)
+Khôi phục các tệp docx bị hỏng và chuyển chúng sang markdown bằng Aspose.Words cho Python. Thực hiện theo hướng dẫn từng bước, trong đó cũng chỉ cách lưu PDF nội tuyến.
+
+### [Cách lưu tài liệu dưới dạng PDF với khả năng truy cập bằng Aspose.Words](./how-to-save-document-as-pdf-with-accessibility-using-aspose/)
+Học cách lưu tài liệu dưới dạng PDF và tạo tệp PDF/UA có khả năng truy cập trong Python. Bao gồm mã từng bước, mẹo và kiểm tra.
+
+### [Cách lưu docx thành pdf với Aspose.Words khi xuất các hình dạng](./how-to-save-docx-as-pdf-with-aspose-words-while-exporting-sh/)
+Tìm hiểu cách lưu file docx thành pdf bằng Aspose.Words, chuyển docx sang pdf và xuất các hình dạng nổi dưới dạng thẻ nội tuyến trong một bước duy nhất.
+
+### [Cách lưu file docx dưới dạng văn bản thuần và xuất các phương trình sang LaTeX – hướng dẫn từng bước](./how-to-save-docx-as-plain-text-and-export-equations-to-latex/)
+Tìm hiểu cách lưu docx thành txt, chuyển đổi các phương trình Word sang LaTeX và xuất tệp văn bản thuần với Aspose.Words trong vài phút.
+
+### [Cách lưu Word dưới dạng Markdown với các phương trình LaTeX bằng Aspose.Words cho Python](./how-to-save-word-as-markdown-with-latex-equations-using-aspo/)
+Học cách lưu Word dưới dạng Markdown và xuất các công thức Word sang LaTeX. Hướng dẫn từng bước này bao gồm chuyển đổi docx sang markdown và xử lý toán học bằng LaTeX.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

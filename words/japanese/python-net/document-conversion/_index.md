@@ -318,6 +318,21 @@ docx を txt に変換し、数式を LaTeX 形式でエクスポートする手
 
 ### [Aspose.Words for Python を使用して docx を txt に変換する方法](./how-to-convert-docx-to-txt-using-aspose-words-for-python/)
 
+### [破損したdocxを復元してmarkdownに変換する方法](./how-to-recover-corrupted-docx-and-convert-to-markdown/)
+Aspose.Words for Python を使用して、破損した docx ファイルを復元し、markdown に変換します。PDF をインラインで保存する方法も示すステップバイステップのガイドに従ってください。
+
+### [Aspose.Words を使用してアクセシビリティ対応の PDF として文書を保存する方法](./how-to-save-document-as-pdf-with-accessibility-using-aspose/)
+Pythonで文書をPDFとして保存し、アクセシブルなPDF/UAファイルを生成する方法を学びましょう。ステップバイステップのコード、ヒント、検証が含まれています。
+
+### [Aspose.WordsでシェイプをエクスポートしながらdocxをPDFとして保存する方法](./how-to-save-docx-as-pdf-with-aspose-words-while-exporting-sh/)
+Aspose.Words を使用して docx を pdf に保存し、docx を pdf に変換し、浮動形状をインラインタグとして一括エクスポートする方法を学びましょう。
+
+### [docx をプレーンテキストとして保存し、数式を LaTeX にエクスポートする方法 – ステップバイステップガイド](./how-to-save-docx-as-plain-text-and-export-equations-to-latex/)
+Aspose.Words を使って、docx を txt に保存し、Word の数式を LaTeX に変換し、プレーンテキストファイルを数分でエクスポートする方法を学びましょう。
+
+### [Aspose.Words for Python を使用して、Word を LaTeX 方程式付きの Markdown として保存する方法](./how-to-save-word-as-markdown-with-latex-equations-using-aspo/)
+Word を Markdown として保存し、Word の数式を LaTeX にエクスポートする方法を学びましょう。このステップバイステップガイドでは、docx を Markdown に変換する手順と、LaTeX で数式を扱う方法をカバーしています。
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

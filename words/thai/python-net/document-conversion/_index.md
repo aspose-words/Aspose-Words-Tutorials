@@ -63,6 +63,21 @@
 
 ### [วิธีบันทึก Word เป็น PDF – คู่มือขั้นตอนโดยละเอียด](./how-to-save-word-as-pdf-step-by-step-guide/)
 
+### [วิธีกู้ไฟล์ docx ที่เสียหายและแปลงเป็น markdown](./how-to-recover-corrupted-docx-and-convert-to-markdown/)
+กู้ไฟล์ docx ที่เสียหายและแปลงเป็น markdown ด้วย Aspose.Words for Python. ทำตามคู่มือแบบขั้นตอนต่อขั้นตอนที่ยังแสดงวิธีบันทึก PDF แบบอินไลน์.
+
+### [วิธีบันทึกเอกสารเป็น PDF พร้อมการเข้าถึงด้วย Aspose.Words](./how-to-save-document-as-pdf-with-accessibility-using-aspose/)
+เรียนรู้วิธีบันทึกเอกสารเป็น PDF และสร้างไฟล์ PDF/UA ที่เข้าถึงได้ด้วย Python รวมโค้ดขั้นตอนต่อขั้นตอน เคล็ดลับ และการตรวจสอบ
+
+### [วิธีบันทึกไฟล์ docx เป็น pdf ด้วย Aspose.Words ขณะส่งออกรูปทรง](./how-to-save-docx-as-pdf-with-aspose-words-while-exporting-sh/)
+เรียนรู้วิธีบันทึกไฟล์ docx เป็น pdf ด้วย Aspose.Words, แปลง docx เป็น pdf และส่งออกรูปทรงลอยเป็นแท็กในบรรทัดเดียวในขั้นตอนเดียว.
+
+### [วิธีบันทึกไฟล์ docx เป็นข้อความธรรมดาและส่งออกสมการเป็น LaTeX – คู่มือขั้นตอนโดยละเอียด](./how-to-save-docx-as-plain-text-and-export-equations-to-latex/)
+เรียนรู้วิธีบันทึกไฟล์ docx เป็น txt, แปลงสมการ Word เป็น LaTeX, และส่งออกไฟล์ข้อความธรรมดาด้วย Aspose.Words ภายในไม่กี่นาที.
+
+### [วิธีบันทึกไฟล์ Word เป็น Markdown พร้อมสมการ LaTeX โดยใช้ Aspose.Words สำหรับ Python](./how-to-save-word-as-markdown-with-latex-equations-using-aspo/)
+เรียนรู้วิธีบันทึกไฟล์ Word เป็น Markdown และส่งออกสมการจาก Word ไปเป็น LaTeX คู่มือแบบขั้นตอนต่อขั้นตอนนี้ครอบคลุมการแปลงไฟล์ docx เป็น markdown และการจัดการคณิตศาสตร์ด้วย LaTeX.
+
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
