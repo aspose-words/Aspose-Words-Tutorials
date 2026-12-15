@@ -37,6 +37,7 @@ Các hướng dẫn này cung cấp cho bạn cách tiếp cận thực hành, t
 | [Cách thêm điều khiển ActiveX vào Word bằng C#](./how-to-add-an-activex-control-word-in-word-with-c/) | Hướng dẫn cách chèn điều khiển ActiveX vào tài liệu Word bằng C# sử dụng Aspose.Words. |
 | [Cách tạo tài liệu Word với nút lệnh ActiveX trong C#](./how-to-create-word-document-with-an-activex-command-button-i/) | Hướng dẫn tạo tài liệu Word có nút lệnh ActiveX bằng C# sử dụng Aspose.Words. |
 | [Cách tạo tài liệu Word bằng C# với nút lệnh ActiveX](./how-to-create-word-document-c-with-an-activex-command-button/) | Hướng dẫn tạo tài liệu Word với nút lệnh ActiveX bằng C# sử dụng Aspose.Words. |
+| [Cách chèn nút ActiveX vào tài liệu Word (C#)](./how-to-insert-activex-button-in-a-word-document-c/) | Hướng dẫn cách chèn nút ActiveX vào tài liệu Word bằng C# với Aspose.Words. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

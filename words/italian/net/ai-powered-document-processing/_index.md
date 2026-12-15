@@ -60,7 +60,7 @@ Infine, non dimenticare di dare un'occhiata al nostro [Lavorare con le opzioni d
 | [Riassumere documento Word in C# – guida passo‑step con IA](./summarize-word-document-in-c-step-by-step-guide-using-ai/) | Scopri come riassumere documenti Word in C# usando l'intelligenza artificiale, con istruzioni dettagliate passo‑step. |
 | [Come tradurre DOCX in francese e automatizzare la traduzione dei documenti](./how-to-translate-docx-to-french-and-automate-document-transl/) | Scopri come tradurre automaticamente file DOCX in francese usando Aspose.Words per .NET. |
 | [Tutorial LLM locale – Come chiamare un LLM locale ed eseguire il controllo grammaticale](./local-llm-tutorial-how-to-call-a-local-llm-and-run-grammar-c/) | Scopri come integrare un modello LLM locale in Aspose.Words per .NET e utilizzare il controllo grammaticale. |
-| [Creare un report di riepilogo in C# – Guida completa passo‑step](./create-summary-report-in-c-complete-step-by-step-guide/) | Scopri come generare un report di riepilogo in C# con Aspose.Words, seguendo una guida dettagliata passo‑step. |
+| [Creare un report di riepilogo in C# – Guida completa passo‑step‑by‑step](./create-summary-report-in-c-complete-step-by-step-guide/) | Scopri come generare un report di riepilogo in C# con Aspose.Words, seguendo una guida dettagliata passo‑step‑by‑step. |
 | [Creare modello AI personalizzato – Guida completa al controllo grammaticale in C#](./create-custom-ai-model-full-guide-to-grammar-checking-in-c/) | Scopri come creare un modello AI personalizzato per il controllo grammaticale in C# con Aspose.Words per .NET. |
 | [Come utilizzare un riassuntore di documenti AI in C#](./how-to-use-an-ai-document-summarizer-in-c/) | Scopri come riassumere documenti con intelligenza artificiale in C# usando Aspose.Words, con esempi passo‑step. |
 | [Come riassumere un documento Word con provider AI in C#](./how-to-summarize-word-document-with-ai-providers-in-c/) | Scopri come riassumere documenti Word in C# utilizzando diversi provider di intelligenza artificiale. |
@@ -71,10 +71,12 @@ Infine, non dimenticare di dare un'occhiata al nostro [Lavorare con le opzioni d
 | [Come tradurre docx in francese in C# – guida passo‑a‑passo](./how-to-translate-docx-to-french-in-c-step-by-step-guide/) | Scopri come tradurre file DOCX in francese usando Aspose.Words per .NET con una guida dettagliata passo‑a‑passo in C#. |
 | [Come salvare un documento Word tradotto in C# con Google AI](./how-to-save-translated-word-document-in-c-with-google-ai/) | Scopri come salvare un documento Word tradotto in C# utilizzando l'AI di Google con Aspose.Words. |
 | [Come riassumere un documento Word con OpenAI in C#](./how-to-summarize-word-document-with-openai-in-c/) | Scopri come utilizzare OpenAI in C# per riassumere automaticamente documenti Word con Aspose.Words. |
-| [Riassumere documento Word con l'API OpenAI usando C#](./summarize-word-document-with-openai-api-using-c/) | Scopri come riassumere documenti Word usando l'API OpenAI in C# con una guida dettagliata passo‑step. |
-| [Come tradurre testo con l'API Google Translate in C# – guida passo‑a‑step](./how-to-translate-text-with-google-translate-api-in-c-step-by/) | Scopri come tradurre testo in C# usando l'API Google Translate con una guida passo‑a‑step dettagliata. |
+| [Riassumere documento Word con l'API OpenAI usando C#](./summarize-word-document-with-openai-api-using-c/) | Scopri come riassumere documenti Word usando l'API OpenAI in C# con una guida dettagliata passo‑passo. |
+| [Come tradurre testo con l'API Google Translate in C# – guida passo‑a‑passo](./how-to-translate-text-with-google-translate-api-in-c-step-by/) | Scopri come tradurre testo in C# usando l'API Google Translate con una guida passo‑a‑passo dettagliata. |
 | [Come riassumere un file Word con Aspose.Words.AI in C#](./how-to-summarize-a-word-file-with-aspose-words-ai-in-c/) | Scopri come utilizzare Aspose.Words.AI per riassumere automaticamente file Word in C# con esempi pratici. |
 | [Come caricare un file DOCX e tradurlo in francese in C#](./how-to-load-docx-and-translate-it-to-french-in-c/) | Scopri come caricare un file DOCX e tradurlo automaticamente in francese usando C# e Aspose.Words. |
+| [Come riassumere un documento Word con AI usando Aspose.Words](./how-to-ai-summarize-word-document-using-aspose-words/) | Scopri come utilizzare l'intelligenza artificiale per riassumere automaticamente documenti Word con Aspose.Words in C#. |
+| [Come tradurre docx in francese con Aspose.Words AI](./how-to-translate-docx-to-french-with-aspose-words-ai/) | Scopri come tradurre file DOCX in francese usando l'AI di Aspose.Words per .NET. |
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

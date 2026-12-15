@@ -30,10 +30,11 @@
 - [วิธีแทรกคอนโทรล Forms2Ole ใน Word ด้วย C# และ Aspose.Words](./how-to-insert-forms2ole-control-in-word-using-c-and-aspose-w/) | เรียนรู้วิธีแทรกคอนโทรล Forms2Ole ลงในเอกสาร Word ด้วย C# และ Aspose.Words
 - [อ่านคุณสมบัติ Active XControl จากไฟล์ Word](./read-active-xcontrol-properties/) | เรียนรู้วิธีการอ่านคุณสมบัติของตัวควบคุม ActiveX จากไฟล์ Word โดยใช้ Aspose.Words สำหรับ .NET ในคู่มือทีละขั้นตอน พัฒนาทักษะการจัดการเอกสารอัตโนมัติของคุณ |
 - [สร้างเอกสาร Word ด้วยปุ่ม ActiveX – คู่มือ C#](./create-word-document-with-activex-button-c-guide/) | เรียนรู้วิธีสร้างเอกสาร Word พร้อมปุ่ม ActiveX ด้วย Aspose.Words สำหรับ .NET ด้วยภาษา C#
-- [วิธีเพิ่มปุ่ม ActiveX ในเอกสาร Wordด้วย Aspose.Words](./how-to-add-activex-button-in-a-word-document-with-aspose-wor/) | เพิ่มปุ่ม ActiveX ลงในเอกสาร Wordโดยใช้ Aspose.Words สำหรับ .NET อย่างละเอียด
-- [วิธีเพิ่มควบคุม ActiveX ใน Wordด้วย C#](./how-to-add-an-activex-control-word-in-word-with-c/) | เรียนรู้วิธีเพิ่มควบคุม ActiveX ลงในเอกสาร Wordด้วย C# โดยใช้ Aspose.Words for .NET
-- [สร้างเอกสาร Wordด้วยโปรแกรมและเพิ่มปุ่ม ActiveX](./create-word-document-programmatically-and-add-activex-button/) | เรียนรู้วิธีสร้างเอกสาร Wordอย่างอัตโนมัติและเพิ่มปุ่ม ActiveXด้วย Aspose.Words for .NET |
-- [วิธีสร้างเอกสาร Wordด้วย C#พร้อมปุ่มคำสั่ง ActiveX](./how-to-create-word-document-c-with-an-activex-command-button/) | เรียนรู้วิธีสร้างเอกสาร Wordที่มีปุ่มคำสั่ง ActiveXด้วย C#และ Aspose.Words -
+- [วิธีเพิ่มปุ่ม ActiveX ในเอกสาร Word ด้วย Aspose.Words](./how-to-add-activex-button-in-a-word-document-with-aspose-wor/) | เพิ่มปุ่ม ActiveX ลงในเอกสาร Word โดยใช้ Aspose.Words สำหรับ .NET อย่างละเอียด
+- [วิธีเพิ่มควบคุม ActiveX ใน Word ด้วย C#](./how-to-add-an-activex-control-word-in-word-with-c/) | เรียนรู้วิธีเพิ่มควบคุม ActiveX ลงในเอกสาร Word ด้วย C# โดยใช้ Aspose.Words for .NET
+- [สร้างเอกสาร Word ด้วยโปรแกรมและเพิ่มปุ่ม ActiveX](./create-word-document-programmatically-and-add-activex-button/) | เรียนรู้วิธีสร้างเอกสาร Word อย่างอัตโนมัติและเพิ่มปุ่ม ActiveX ด้วย Aspose.Words for .NET |
+- [วิธีสร้างเอกสาร Word ด้วย C# พร้อมปุ่มคำสั่ง ActiveX](./how-to-create-word-document-c-with-an-activex-command-button/) | เรียนรู้วิธีสร้างเอกสาร Word ที่มีปุ่มคำสั่ง ActiveX ด้วย C# และ Aspose.Words -
+- [วิธีแทรกปุ่ม ActiveX ในเอกสาร Word (C#)](./how-to-insert-activex-button-in-a-word-document-c/) | เรียนรู้วิธีแทรกปุ่ม ActiveX ลงในเอกสาร Word ด้วย C# โดยใช้ Aspose.Words for .NET
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

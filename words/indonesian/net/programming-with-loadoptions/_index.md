@@ -49,6 +49,7 @@ Bahasa Indonesia: --- | --- Bahasa Indonesia:
 | [Buka File Word Rusak di C# – Panduan Lengkap](./open-corrupted-word-file-in-c-complete-guide/) | Pelajari cara membuka file Word yang rusak menggunakan C# dengan Aspose.Words dalam panduan langkah demi langkah. |
 | [Pulihkan DOCX Rusak – Panduan Lengkap C# untuk Memperbaiki dan Menyimpan File](./recover-corrupted-docx-complete-c-guide-to-fix-and-save-file/) | Panduan lengkap C# untuk memperbaiki file DOCX yang rusak dan menyimpannya kembali dengan Aspose.Words. |
 | [Aktifkan mode pemulihan – Pulihkan dokumen Word yang rusak](./enable-recovery-mode-recover-corrupted-word-document/) | Pelajari cara mengaktifkan mode pemulihan untuk memulihkan dokumen Word yang rusak menggunakan Aspose.Words. |
+| [Cara mengonversi markdown ke docx di C# – panduan langkah demi langkah](./how-to-convert-markdown-to-docx-in-c-step-by-step-guide/) | Pelajari cara mengonversi file markdown menjadi dokumen Word (docx) menggunakan Aspose.Words untuk .NET dengan contoh kode C# lengkap. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

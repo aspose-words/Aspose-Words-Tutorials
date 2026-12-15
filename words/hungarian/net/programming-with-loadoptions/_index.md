@@ -48,6 +48,7 @@ Ezekben az oktatóanyagokban megtanulod, hogyan használhatod a LoadOptions eszk
 | [Hogyan rögzítsünk figyelmeztetéseket – konfigurálja a betöltési beállításokat hiányzó betűtípusokhoz](./how-to-capture-warnings-configure-load-options-for-missing-f/) | Tanulja meg, hogyan lehet figyelmeztetéseket rögzíteni és a betöltési opciókat beállítani hiányzó betűtípusok esetén az Aspose.Words for .NET-ben. |
 | [Sérült DOCX helyreállítása – Teljes C# útmutató a javításhoz és mentéshez](./recover-corrupted-docx-complete-c-guide-to-fix-and-save-file/) | Ismerje meg, hogyan javíthatja és mentheti a sérült DOCX fájlokat C#-ban, részletes lépésekkel. |
 | [Helyreállítási mód engedélyezése – Sérült Word-dokumentum helyreállítása](./enable-recovery-mode-recover-corrupted-word-document/) | Ismerje meg, hogyan állíthatja be a helyreállítási módot és nyithat meg sérült Word-dokumentumokat az Aspose.Words for .NET-ben. |
+| [Hogyan konvertáljunk markdown‑t docx‑be C#‑ban – lépésről lépésre útmutató](./how-to-convert-markdown-to-docx-in-c-step-by-step-guide/) | Tanulja meg, hogyan konvertálhat markdown fájlokat docx formátumba C#‑ban lépésről lépésre. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -74,6 +74,9 @@ Terakhir, jangan lupa untuk memeriksa [Bekerja Dengan Opsi Ringkasan](./working-
 | [Ringkas dokumen Word dengan API OpenAI menggunakan C#](./summarize-word-document-with-openai-api-using-c/) | Pelajari cara merangkum dokumen Word secara otomatis menggunakan API OpenAI dengan C#. |
 | [Cara menerjemahkan teks dengan Google Translate API di C# – panduan langkah demi langkah](./how-to-translate-text-with-google-translate-api-in-c-step-by/) | Pelajari cara menggunakan Google Translate API di C# untuk menerjemahkan teks secara otomatis dengan panduan langkah demi langkah. |
 | [Cara memuat docx dan menerjemahkannya ke bahasa Prancis dalam C#](./how-to-load-docx-and-translate-it-to-french-in-c/) | Pelajari cara memuat file DOCX dan menerjemahkannya ke bahasa Prancis menggunakan C# dengan Aspose.Words. |
+| [Cara Meringkas Dokumen Word dengan AI menggunakan Aspose.Words](./how-to-ai-summarize-word-document-using-aspose-words/) | Pelajari cara meringkas dokumen Word secara otomatis menggunakan AI dengan Aspose.Words dalam C#. |
+| [Cara menerjemahkan docx ke Bahasa Prancis dengan Aspose.Words AI](./how-to-translate-docx-to-french-with-aspose-words-ai/) | Pelajari cara menggunakan Aspose.Words AI untuk menerjemahkan file DOCX ke bahasa Prancis secara otomatis. |
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

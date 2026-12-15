@@ -36,6 +36,7 @@ Ezek az oktatóanyagok gyakorlatias, lépésről lépésre bemutatják a szöveg
 | [Word dokumentum létrehozása C#-ban ActiveX parancsgombbal](./how-to-create-word-document-c-with-an-activex-command-button/) | Tanulja meg, hogyan hozhat létre Word dokumentumot C#-ban ActiveX parancsgombbal az Aspose.Words for .NET segítségével. |
 | [Üres dokumentum létrehozása, ActiveX vezérlő hozzáadása AI összefoglalóval](./create-blank-document-add-activex-control-with-ai-summary/) | Tanulja meg, hogyan hozhat létre üres Word-dokumentumot, és adhat hozzá ActiveX vezérlőt AI összefoglalóval az Aspose.Words for .NET segítségével. |
 | [ActiveX gomb hozzáadása Word dokumentumba az Aspose.Words segítségével](./how-to-add-activex-button-in-a-word-document-with-aspose-wor/) | Tanulja meg, hogyan adhat hozzá ActiveX gombot egy Word dokumentumhoz az Aspose.Words for .NET használatával. |
+| [ActiveX gomb beszúrása Word dokumentumba (C#)](./how-to-insert-activex-button-in-a-word-document-c/) | Tanulja meg, hogyan szúrhat be ActiveX gombot egy Word dokumentumba C#-ban az Aspose.Words for .NET segítségével. |
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 

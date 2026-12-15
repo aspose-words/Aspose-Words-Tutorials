@@ -45,7 +45,11 @@ Aspose.Words for .NET 圖形程式教學提供了全面的資源，用於學習�
 
 {{< tutorial-card link="./update-chart-title/" title="使用 Aspose.Words for .NET 在 Word 中更新圖表標題並切換圖例可見性" imgSrc="./update-chart-title/images/thumb.png" >}}
 
+{{< tutorial-card link="./create-pie-chart-word-document-with-aspose-words/" title="使用 Aspose.Words 建立餅圖 Word 文件" imgSrc="./create-pie-chart-word-document-with-aspose-words/images/thumb.png" >}}
 
+{{< tutorial-card link="./how-to-create-radar-chart-and-add-chart-to-word-with-c/" title="如何使用 C# 建立雷達圖並將圖表添加至 Word" imgSrc="./how-to-create-radar-chart-and-add-chart-to-word-with-c/images/thumb.png" >}}
+
+{{< tutorial-card link="./create-pie-chart-in-word-with-aspose-words/" title="使用 Aspose.Words 在 Word 中建立圓餅圖" imgSrc="./create-pie-chart-in-word-with-aspose-words/images/thumb.png" >}}
 
 
 

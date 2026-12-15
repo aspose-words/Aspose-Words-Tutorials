@@ -52,7 +52,7 @@ Slutligen, glöm inte att kolla in våra [Arbeta med sammanfattningsalternativ](
 | [Hur du använder LLM med Aspose.Words – Omskriv stycken i C#](./how-to-use-llm-with-aspose-words-rewrite-paragraphs-in-c/) | Lär dig hur du integrerar en LLM för att automatiskt omskriva stycken i Word-dokument med C# och Aspose.Words. |
 | [Hur du kontrollerar grammatik med Aspose.Words AI – Komplett guide](./how-to-check-grammar-with-aspose-words-ai-complete-guide/) | Lär dig att automatiskt kontrollera grammatik i Word-dokument med Aspose.Words AI i en steg-för-steg-guide. |
 | [Sammanfatta Word-dokument med en lokal LLM – Steg‑för‑steg C#‑guide](./summarize-word-document-with-a-local-llm-step-by-step-c-guid/) | Lär dig hur du använder en lokal LLM för att sammanfatta Word-dokument med C# i en tydlig steg‑för‑steg‑guide. |
-| [Sammanfatta text med AI i C# – Komplett programmeringsguide](./summarize-text-with-ai-in-c-complete-programming-guide/) | Lär dig att använda AI för att sammanfatta text i C# med en komplett steg-för-steg-guide. |
+| [Sammanfatta text med AI i C# – Komplett programmeringsguide](./summarize-text-with-ai-in-c-complete-programming-guide/) | Lär dig att använda AI för att sammanfatta text i C# med en komplett steg‑för‑steg‑guide. |
 | [Sammanfatta Word-dokument med Aspose.Words AI – Fullständig guide](./summarize-word-document-with-aspose-words-ai-full-guide/) | Lär dig att använda Aspose.Words AI för att sammanfatta Word-dokument i en komplett guide. |
 | [AI-dokumentsammanfattning i C# – komplett guide](./ai-document-summarization-in-c-complete-guide/) | Lär dig att med Aspose.Words för .NET och AI skapa effektiva dokumentsammanfattningar i C# med vår kompletta guide. |
 | [Skapa AI‑sammanfattning i C# – steg‑för‑steg‑guide](./create-ai-summary-in-c-step-by-step-guide/) | Skapa AI‑sammanfattning i C# med en tydlig steg‑för‑steg‑guide. |
@@ -62,6 +62,8 @@ Slutligen, glöm inte att kolla in våra [Arbeta med sammanfattningsalternativ](
 | [Hur du sammanfattar en Word-fil med Aspose.Words.AI i C#](./how-to-summarize-a-word-file-with-aspose-words-ai-in-c/) | Lär dig att automatiskt sammanfatta Word-filer med Aspose.Words.AI i C# med en steg‑för‑steg‑guide. |
 | [Hur du laddar docx och översätter det till franska i C#](./how-to-load-docx-and-translate-it-to-french-in-c/) | Lär dig att ladda en DOCX-fil och översätta den till franska med C# och Aspose.Words AI. |
 
+| [Hur man AI‑sammanfattar Word‑dokument med Aspose.Words](./how-to-ai-summarize-word-document-using-aspose-words/) | Lär dig att automatiskt sammanfatta Word‑dokument med AI och Aspose.Words i C#. |
+| [Hur du översätter docx till franska med Aspose.Words AI](./how-to-translate-docx-to-french-with-aspose-words-ai/) | Lär dig att översätta DOCX-filer till franska med hjälp av Aspose.Words AI i en steg‑för‑steg‑guide. |
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

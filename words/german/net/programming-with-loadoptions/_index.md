@@ -47,8 +47,9 @@ In diesen Tutorials lernen Sie, wie Sie mit LoadOptions Word-Dokumente mit benut
 | [Beschädigte Word-Datei in C# öffnen – Komplettanleitung](./open-corrupted-word-file-in-c-complete-guide/) | Erfahren Sie, wie Sie beschädigte Word-Dateien in C# mit Aspose.Words öffnen, reparieren und wiederherstellen – Schritt‑für‑Schritt‑Anleitung. |
 | [Wie man LoadOptions verwendet, um fehlende Schriftarten zu erkennen](./how-to-use-loadoptions-to-detect-missing-fonts/) | Erfahren Sie, wie Sie mit Aspose.Words für .NET LoadOptions einsetzen, um fehlende Schriftarten beim Laden von Dokumenten zu erkennen. |
 | [Warnungen erfassen – LoadOptions für fehlende Schriftarten konfigurieren](./how-to-capture-warnings-configure-load-options-for-missing-f/) | Erfahren Sie, wie Sie mit Aspose.Words für .NET Warnungen bei fehlenden Schriftarten erfassen und über LoadOptions behandeln. |
-| [Beschädigtes DOCX wiederherstellen – Vollständige C#-Anleitung zum Reparieren und Speichern von Dateien](./recover-corrupted-docx-complete-c-guide-to-fix-and-save-file/) | Erfahren Sie, wie Sie beschädigte DOCX-Dateien mit C# reparieren und speichern können – Schritt-für-Schritt-Anleitung. |
+| [Beschädigtes DOCX wiederherstellen – Vollständige C#-Anleitung zum Reparieren und Speichern von Dateien](./recover-corrupted-docx-complete-c-guide-to-fix-and-save-file/) | Erfahren Sie, wie Sie beschädigte DOCX-Dateien mit C# reparieren und speichern können – Schritt‑für‑Schritt‑Anleitung. |
 | [Wiederherstellungsmodus aktivieren – Beschädigtes Word-Dokument wiederherstellen](./enable-recovery-mode-recover-corrupted-word-document/) | Erfahren Sie, wie Sie den Wiederherstellungsmodus aktivieren, um beschädigte Word-Dokumente mit Aspose.Words für .NET zu reparieren. |
+| [Wie man Markdown in DOCX in C# konvertiert – Schritt‑für‑Schritt‑Anleitung](./how-to-convert-markdown-to-docx-in-c-step-by-step-guide/) | Erfahren Sie, wie Sie mit Aspose.Words für .NET Markdown-Dateien in DOCX konvertieren – detaillierte Schritt‑für‑Schritt‑Anleitung. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
