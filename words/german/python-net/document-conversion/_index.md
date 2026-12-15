@@ -171,6 +171,9 @@ Erfahren Sie, wie Sie docx als txt speichern, Word‑Formeln in LaTeX konvertier
 ### [Wie man Word mit LaTeX‑Gleichungen als Markdown speichert mit Aspose.Words für Python](./how-to-save-word-as-markdown-with-latex-equations-using-aspo/)
 Lernen Sie, Word als Markdown zu speichern und Word‑Formeln nach LaTeX zu exportieren. Diese Schritt‑für‑Schritt‑Anleitung behandelt die Konvertierung von DOCX zu Markdown und den Umgang mit Mathematik in LaTeX.
 
+### [docx in Markdown und andere Formate in Python konvertieren](./convert-docx-to-markdown-and-other-formats-in-python/)
+Konvertiere docx in Markdown in Python mit Aspose.Words und lerne, wie du docx in PDF oder Klartext mit einfachen Codebeispielen konvertierst.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

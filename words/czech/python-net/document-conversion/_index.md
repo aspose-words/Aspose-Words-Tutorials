@@ -253,6 +253,9 @@ Naučte se, jak uložit docx jako txt, převést rovnice Wordu do LaTeXu a expor
 ### [Jak uložit Word jako Markdown s LaTeX rovnicemi pomocí Aspose.Words pro Python](./how-to-save-word-as-markdown-with-latex-equations-using-aspo/)
 Naučte se uložit Word jako Markdown a exportovat rovnice z Wordu do LaTeXu. Tento krok‑za‑krokem průvodce pokrývá převod docx na markdown a práci s matematikou v LaTeXu.
 
+### [Převod docx na markdown a další formáty v Pythonu](./convert-docx-to-markdown-and-other-formats-in-python/)
+Převod docx na markdown v Pythonu pomocí Aspose.Words a naučte se, jak převést docx na PDF nebo prostý text pomocí jednoduchých příkladů kódu.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

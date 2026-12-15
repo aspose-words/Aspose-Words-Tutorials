@@ -171,6 +171,9 @@
 ### [كيفية حفظ ملف Word كـ Markdown مع معادلات LaTeX باستخدام Aspose.Words للبايثون](./how-to-save-word-as-markdown-with-latex-equations-using-aspo/)
 تعلم كيفية حفظ مستند Word كملف Markdown وتصدير معادلات Word إلى LaTeX. يغطي هذا الدليل خطوة بخطوة تحويل ملفات docx إلى Markdown ومعالجة الرياضيات باستخدام LaTeX.
 
+### [تحويل ملفات docx إلى markdown وغيرها من الصيغ باستخدام بايثون](./convert-docx-to-markdown-and-other-formats-in-python/)
+حوّل ملفات docx إلى markdown في بايثون باستخدام Aspose.Words، وتعلم كيفية تحويل ملفات docx إلى PDF أو نص عادي مع أمثلة شفرة بسيطة.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 

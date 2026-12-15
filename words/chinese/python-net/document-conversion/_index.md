@@ -1602,6 +1602,9 @@ Learn how to use Aspose.Words for Python to create an accessible PDF
 ### [如何使用 Aspose.Words for Python 将 Word 保存为带 LaTeX 方程的 Markdown](./how-to-save-word-as-markdown-with-latex-equations-using-aspo/)
 学习如何将 Word 保存为 Markdown 并将 Word 公式导出为 LaTeX。本分步指南涵盖将 docx 转换为 markdown 以及使用 LaTeX 处理数学。
 
+### [在 Python 中将 docx 转换为 markdown 及其他格式](./convert-docx-to-markdown-and-other-formats-in-python/)
+使用 Aspose.Words 在 Python 中将 docx 转换为 markdown，并通过简单的代码示例学习如何将 docx 转换为 PDF 或纯文本。
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

@@ -137,6 +137,9 @@ Aspose.Words를 사용해 몇 분 만에 docx를 txt로 저장하고, Word 수�
 ### [Aspose.Words for Python을 사용하여 LaTeX 수식이 포함된 Word를 Markdown으로 저장하는 방법](./how-to-save-word-as-markdown-with-latex-equations-using-aspo/)
 Word를 Markdown으로 저장하고 Word 수식을 LaTeX로 내보내는 방법을 배워보세요. 이 단계별 가이드는 docx를 Markdown으로 변환하고 LaTeX로 수학을 처리하는 방법을 다룹니다.
 
+### [Python에서 docx를 markdown 및 다른 형식으로 변환](./convert-docx-to-markdown-and-other-formats-in-python/)
+Aspose.Words를 사용하여 Python에서 docx를 markdown으로 변환하고, 간단한 코드 예제로 docx를 pdf 또는 일반 텍스트로 변환하는 방법을 배워보세요.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

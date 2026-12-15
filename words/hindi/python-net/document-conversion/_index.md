@@ -148,6 +148,9 @@ Aspose.Words का उपयोग करके docx को pdf के रू�
 ### [Aspose.Words for Python का उपयोग करके Word को LaTeX समीकरणों के साथ Markdown में कैसे सहेजें](./how-to-save-word-as-markdown-with-latex-equations-using-aspo/)
 Word को Markdown के रूप में सहेजना और Word समीकरणों को LaTeX में निर्यात करना सीखें। यह चरण‑दर‑चरण गाइड docx को Markdown में बदलने और LaTeX के साथ गणित को संभालने को कवर करता है।
 
+### [Python में docx को markdown और अन्य फ़ॉर्मैट्स में बदलें](./convert-docx-to-markdown-and-other-formats-in-python/)
+Aspose.Words का उपयोग करके Python में docx को markdown में बदलें, और सरल कोड उदाहरणों के साथ सीखें कि docx को PDF या साधारण टेक्स्ट में कैसे बदलें।
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

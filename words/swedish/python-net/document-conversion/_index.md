@@ -164,6 +164,9 @@ Lär dig hur du sparar docx som txt, konverterar Word‑ekvationer till LaTeX oc
 ### [Hur man sparar Word som Markdown med LaTeX‑ekvationer med Aspose.Words för Python](./how-to-save-word-as-markdown-with-latex-equations-using-aspo/)
 Lär dig spara Word som Markdown och exportera Word‑ekvationer till LaTeX. Denna steg‑för‑steg‑guide täcker konvertering av docx till markdown och hantering av matematik med LaTeX.
 
+### [Konvertera docx till markdown och andra format i Python](./convert-docx-to-markdown-and-other-formats-in-python/)
+Konvertera docx till markdown i Python med Aspose.Words, och lär dig hur du konverterar docx till pdf eller vanlig text med enkla kodexempel.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 

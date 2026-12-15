@@ -204,6 +204,9 @@ Tìm hiểu cách lưu docx thành txt, chuyển đổi các phương trình Wor
 ### [Cách lưu Word dưới dạng Markdown với các phương trình LaTeX bằng Aspose.Words cho Python](./how-to-save-word-as-markdown-with-latex-equations-using-aspo/)
 Học cách lưu Word dưới dạng Markdown và xuất các công thức Word sang LaTeX. Hướng dẫn từng bước này bao gồm chuyển đổi docx sang markdown và xử lý toán học bằng LaTeX.
 
+### [Chuyển đổi docx sang markdown và các định dạng khác trong Python](./convert-docx-to-markdown-and-other-formats-in-python/)
+Chuyển đổi docx sang markdown trong Python bằng Aspose.Words, và tìm hiểu cách chuyển docx sang pdf hoặc văn bản thuần với các ví dụ mã đơn giản.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

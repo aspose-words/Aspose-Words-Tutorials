@@ -189,6 +189,9 @@
 ### [Πώς να αποθηκεύσετε το Word ως Markdown με εξισώσεις LaTeX χρησιμοποιώντας το Aspose.Words για Python](./how-to-save-word-as-markdown-with-latex-equations-using-aspo/)
 Μάθετε πώς να αποθηκεύετε το Word ως Markdown και να εξάγετε τις εξισώσεις του Word σε LaTeX. Αυτός ο οδηγός βήμα‑βήμα καλύπτει τη μετατροπή του docx σε markdown και τη διαχείριση μαθηματικών με LaTeX.
 
+### [Μετατροπή docx σε markdown και άλλες μορφές σε Python](./convert-docx-to-markdown-and-other-formats-in-python/)
+Μετατρέψτε το docx σε markdown σε Python χρησιμοποιώντας το Aspose.Words και μάθετε πώς να μετατρέπετε το docx σε pdf ή απλό κείμενο με απλά παραδείγματα κώδικα.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

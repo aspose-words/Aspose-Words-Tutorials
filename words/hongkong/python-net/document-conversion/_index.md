@@ -127,6 +127,9 @@
 ### [如何使用 Aspose.Words for Python 將 Word 另存為含 LaTeX 方程式的 Markdown](./how-to-save-word-as-markdown-with-latex-equations-using-aspo/)
 學習將 Word 儲存為 Markdown，並將 Word 方程式匯出為 LaTeX。本分步指南涵蓋將 docx 轉換為 Markdown 以及使用 LaTeX 處理數學。
 
+### [使用 Python 將 docx 轉換為 markdown 及其他格式](./convert-docx-to-markdown-and-other-formats-in-python/)
+使用 Aspose.Words 在 Python 中將 docx 轉換為 Markdown，並學習如何使用簡單的程式範例將 docx 轉換為 PDF 或純文字。
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 

@@ -252,6 +252,9 @@
 ### [Как сохранить документ Word в формате Markdown с уравнениями LaTeX, используя Aspose.Words для Python](./how-to-save-word-as-markdown-with-latex-equations-using-aspo/)
 Научитесь сохранять документы Word в формате Markdown и экспортировать уравнения Word в LaTeX. Это пошаговое руководство охватывает конвертацию docx в Markdown и работу с математикой в LaTeX.
 
+### [Преобразовать docx в markdown и другие форматы на Python](./convert-docx-to-markdown-and-other-formats-in-python/)
+Преобразуйте docx в markdown в Python с использованием Aspose.Words и узнайте, как преобразовать docx в PDF или обычный текст с простыми примерами кода.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

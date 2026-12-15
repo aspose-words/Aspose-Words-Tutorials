@@ -536,6 +536,9 @@ Leer hoe je docx als txt opslaat, Word‑vergelijkingen naar LaTeX converteert e
 ### [Hoe Word als Markdown op te slaan met LaTeX‑vergelijkingen met Aspose.Words voor Python](./how-to-save-word-as-markdown-with-latex-equations-using-aspo/)
 Leer hoe je Word opslaat als Markdown en Word‑vergelijkingen exporteert naar LaTeX. Deze stapsgewijze gids behandelt het converteren van docx naar markdown en het omgaan met wiskunde in LaTeX.
 
+### [Converteer docx naar markdown en andere formaten in Python](./convert-docx-to-markdown-and-other-formats-in-python/)
+Converteer docx naar markdown in Python met Aspose.Words, en leer hoe je docx naar pdf of platte tekst kunt converteren met eenvoudige codevoorbeelden.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

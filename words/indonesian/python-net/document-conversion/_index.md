@@ -184,6 +184,9 @@ Pelajari cara menyimpan docx sebagai txt, mengonversi persamaan Word ke LaTeX, d
 ### [Cara menyimpan Word sebagai Markdown dengan persamaan LaTeX menggunakan Aspose.Words untuk Python](./how-to-save-word-as-markdown-with-latex-equations-using-aspo/)
 Pelajari cara menyimpan Word sebagai Markdown dan mengekspor persamaan Word ke LaTeX. Panduan langkah demi langkah ini mencakup mengonversi docx ke markdown serta menangani matematika dengan LaTeX.
 
+### [Konversi docx ke markdown dan format lain di Python](./convert-docx-to-markdown-and-other-formats-in-python/)
+Konversi docx ke markdown dalam Python menggunakan Aspose.Words, dan pelajari cara mengonversi docx ke PDF atau teks biasa dengan contoh kode sederhana.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

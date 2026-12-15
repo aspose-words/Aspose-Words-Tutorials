@@ -321,6 +321,9 @@ Dowiedz się, jak zapisać plik docx jako txt, przekształcić równania Worda n
 ### [Jak zapisać dokument Word jako Markdown z równaniami LaTeX przy użyciu Aspose.Words dla Pythona](./how-to-save-word-as-markdown-with-latex-equations-using-aspo/)
 Naucz się zapisywać dokumenty Word jako Markdown i eksportować równania Word do LaTeX. Ten przewodnik krok po kroku obejmuje konwersję plików docx do markdown oraz obsługę matematyki w LaTeX.
 
+### [Konwertuj docx na markdown i inne formaty w Pythonie](./convert-docx-to-markdown-and-other-formats-in-python/)
+Konwertuj pliki docx na markdown w Pythonie przy użyciu Aspose.Words i dowiedz się, jak przekształcić docx na PDF lub zwykły tekst za pomocą prostych przykładów kodu.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

@@ -78,6 +78,9 @@
 ### [วิธีบันทึกไฟล์ Word เป็น Markdown พร้อมสมการ LaTeX โดยใช้ Aspose.Words สำหรับ Python](./how-to-save-word-as-markdown-with-latex-equations-using-aspo/)
 เรียนรู้วิธีบันทึกไฟล์ Word เป็น Markdown และส่งออกสมการจาก Word ไปเป็น LaTeX คู่มือแบบขั้นตอนต่อขั้นตอนนี้ครอบคลุมการแปลงไฟล์ docx เป็น markdown และการจัดการคณิตศาสตร์ด้วย LaTeX.
 
+### [แปลง docx เป็น markdown และรูปแบบอื่นใน Python](./convert-docx-to-markdown-and-other-formats-in-python/)
+แปลงไฟล์ docx เป็น markdown ด้วย Python โดยใช้ Aspose.Words และเรียนรู้วิธีแปลงไฟล์ docx เป็น PDF หรือข้อความธรรมดาด้วยตัวอย่างโค้ดง่าย ๆ.
+
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
