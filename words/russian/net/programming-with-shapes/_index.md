@@ -56,6 +56,7 @@
 | [Создать документ Word программно и сгруппировать фигуры в C#](./create-word-document-programmatically-and-group-shapes-in-c/) | Узнайте, как программно создать документ Word и объединить фигуры в одну группу с помощью Aspose.Words для .NET. |
 | [Вставить прямоугольную форму в Word с C# – полное руководство](./insert-rectangle-shape-in-word-with-c-complete-guide/) | Узнайте, как вставить прямоугольную форму в документ Word с помощью C# в этом полном пошаговом руководстве. |
 | [Создать пустой документ Word с фигурой прямоугольника](./create-a-blank-word-document-and-add-a-rectangle-shape/) | Узнайте, как создать пустой документ Word и добавить в него прямоугольную фигуру с помощью Aspose.Words для .NET. |
+| [Программно создать документ Word с фигурами в C#](./programmatically-create-word-document-with-shapes-in-c/) | Узнайте, как программно создать документ Word с фигурами, используя C# и Aspose.Words. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

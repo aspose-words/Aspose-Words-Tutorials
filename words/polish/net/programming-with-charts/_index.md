@@ -70,11 +70,12 @@ Dzięki tym samouczkom będziesz w stanie ulepszyć swoje dokumenty Word, dodaj�
 | [Jak dodać etykiety danych do wykresu Word w C# – przewodnik krok po kroku](./how-to-add-data-labels-to-a-word-chart-in-c-step-by-step-gui/) | Dowiedz się, jak dodać etykiety danych do wykresu w dokumencie Word przy użyciu Aspose.Words dla .NET w C#. |
 | [Niestandardowe rozmieszczenie etykiet danych dla wykresów w C#](./custom-data-label-placement-for-charts-in-c/) | Dowiedz się, jak umieścić etykiety danych w wybranym miejscu wykresu w Aspose.Words dla .NET przy użyciu C#. |
 | [Dostosuj pojedynczy punkt danych wykresu na wykresie](./single-chart-data-point/) | Dowiedz się, jak dostosować pojedyncze punkty danych wykresu za pomocą Aspose.Words dla .NET w szczegółowym przewodniku krok po kroku. Ulepsz swoje wykresy za pomocą unikalnych znaczników i rozmiarów. |
-| [Dostosuj pojedynczą serię wykresów na wykresie](./single-chart-series/) | Dowiedz się, jak dostosować pojedynczą serię wykresów w dokumencie Word za pomocą Aspose.Words dla .NET. Postępuj zgodnie z naszym przewodnikiem krok po kroku, aby uzyskać bezproblemowe działanie. |
+| [Dostosuj pojedynczą serię wykresów na wykresie](./single-chart-series/) | Dowiedz się, jak dostosować pojedną serię wykresów w dokumencie Word przy użyciu Aspose.Words dla .NET. Postępuj zgodnie z naszym przewodnikiem krok po kroku, aby uzyskać bezproblemowe działanie. |
 | [Wyrzucanie wycinka wykresu kołowego w C# z Aspose.Words – Pełny przewodnik](./explode-pie-chart-slice-in-c-with-aspose-words-full-guide/) | Dowiedz się, jak w C# wyodrębnić fragment wykresu kołowego przy użyciu Aspose.Words w pełnym przewodniku krok po kroku. |
 | [Jak sformatować serie na wykresie liniowym w Wordzie w C#](./how-to-format-series-in-a-word-line-chart-with-c/) | Dowiedz się, jak formatować serie wykresu liniowego w dokumencie Word przy użyciu Aspose.Words i C#. |
 | [Jak utworzyć dokument Word w C# z wykresem kolumnowym i sformatowanymi etykietami](./how-to-create-word-document-c-with-a-column-chart-and-format/) | Dowiedz się, jak w C# utworzyć dokument Word z wykresem kolumnowym i sformatowanymi etykietami danych. |
 | [Jak utworzyć dokument Word z niestandardowym wykresem kołowym w C#](./how-to-create-word-document-with-a-customized-pie-chart-in-c/) | Dowiedz się, jak utworzyć dokument Word z niestandardowym wykresem kołowym w C# przy użyciu Aspose.Words dla .NET. |
+| [Utwórz wykres kołowy w Wordzie przy użyciu Aspose.Words](./create-pie-chart-in-word-with-aspose-words/) | Dowiedz się, jak w prosty sposób dodać wykres kołowy do dokumentu Word przy użyciu Aspose.Words dla .NET. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

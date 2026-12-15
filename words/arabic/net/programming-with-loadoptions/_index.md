@@ -49,6 +49,7 @@
 | [كيفية التقاط التحذيرات – ضبط خيارات التحميل للخطوط المفقودة](./how-to-capture-warnings-configure-load-options-for-missing-f/) | تعلّم كيفية التقاط التحذيرات وضبط خيارات التحميل للتعامل مع الخطوط المفقودة في مستندات Word باستخدام Aspose.Words لـ .NET. |
 | [استعادة ملف DOCX تالف – دليل C# كامل للإصلاح والحفظ](./recover-corrupted-docx-complete-c-guide-to-fix-and-save-file/) | تعلم كيفية استعادة ملفات DOCX التالفة باستخدام Aspose.Words لـ .NET مع دليل خطوة بخطوة بلغة C#. |
 | [تمكين وضع الاستعادة – استعادة مستند Word تالف](./enable-recovery-mode-recover-corrupted-word-document/) | تعلم كيفية تمكين وضع الاستعادة لاستعادة مستندات Word التالفة باستخدام Aspose.Words لـ .NET. |
+| [كيفية تحويل markdown إلى docx في C# – دليل خطوة بخطوة](./how-to-convert-markdown-to-docx-in-c-step-by-step-guide/) | تعلم كيفية تحويل ملفات markdown إلى مستندات Word بصيغة docx باستخدام Aspose.Words في C# خطوة بخطوة. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

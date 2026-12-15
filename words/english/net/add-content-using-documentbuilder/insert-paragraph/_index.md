@@ -32,7 +32,6 @@ Before diving into the tutorial, ensure you have the following prerequisites:
 Firstly, let's import the necessary namespaces to get started:
 ```csharp
 using Aspose.Words;
-using Aspose.Words.Builder;
 using System.Drawing;
 ```
 
@@ -65,7 +64,7 @@ paragraphFormat.KeepTogether = true;
 
 ## Step 3: Insert the Paragraph
 
-Now, add your desired content using the `WriteLn` method of `DocumentBuilder`.
+Now, add your desired content using the `Writeln` method of `DocumentBuilder`.
 ```csharp
 builder.Writeln("A whole paragraph.");
 ```
@@ -82,18 +81,6 @@ doc.Save(dataDir + "AddContentUsingDocumentBuilder.InsertParagraph.docx");
 Congratulations! You've successfully inserted a formatted paragraph into a Word document using Aspose.Words for .NET. This process allows you to dynamically generate rich content tailored to your application's needs.
 
 ## FAQ's
-
-### Can I use Aspose.Words for .NET with .NET Core applications?
-Yes, Aspose.Words for .NET supports .NET Core applications along with the .NET Framework.
-
-### How can I get a temporary license for Aspose.Words for .NET?
-You can obtain a temporary license from [here](https://purchase.aspose.com/temporary-license/).
-
-### Is Aspose.Words for .NET compatible with Microsoft Word versions?
-Yes, Aspose.Words for .NET ensures compatibility with various Microsoft Word versions, including recent releases.
-
-### Does Aspose.Words for .NET support document encryption?
-Yes, you can encrypt and secure your documents programmatically using Aspose.Words for .NET.
 
 ### Where can I find more help and support for Aspose.Words for .NET?
 Visit the [Aspose.Words forum](https://forum.aspose.com/c/words/8) for community support and discussions.

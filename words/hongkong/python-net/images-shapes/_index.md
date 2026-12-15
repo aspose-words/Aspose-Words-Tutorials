@@ -40,7 +40,6 @@ Aspose.Words Python-net 教程中的「圖像和形狀」類別旨在幫助開�
     ### [如何在 Word 中使用 Aspose 插入矩形並添加陰影](./how-to-insert-rectangle-and-add-shadow-in-word-using-aspose/)
     了解如何使用 Aspose 在 Word 文件中插入矩形並為其添加陰影，以提升視覺效果。
 
-    ### [使用 Aspose.Words 向 PDF 添加矩形 – 步驟指南](./add-rectangle-to-pdf-with-aspose-words-step-by-step-guide/)
 本指南說明如何使用 Aspose.Words 在 PDF 中繪製矩形，涵蓋程式碼示例與操作步驟。
 
     ### [建立 Word 文件 Python – 為形狀添加陰影指南](./create-word-document-python-add-shadow-to-shape-guide/)
@@ -90,6 +89,15 @@ Aspose.Words Python-net 教程中的「圖像和形狀」類別旨在幫助開�
 
     ### [建立空白 Word 文件並為形狀添加陰影 – 完整教學](./create-blank-word-document-and-add-shadow-to-shape-full-tuto/)
 了解如何使用 Aspose.Words for Python‑net 建立空白 Word 文件，並為形狀添加陰影的完整步驟。
+
+    ### [Aspose.Words 形狀陰影範例（Python）](./aspose-words-shape-shadow-example-in-python/)
+    示範如何在 Python 中使用 Aspose.Words 為形狀添加陰影效果。
+
+### [如何使用 Python 為 Word 文件中的形狀添加陰影](./how-to-add-shadow-to-shape-in-a-word-document-using-python/)
+在 Word 文件中使用 Python 為形狀添加陰影。了解如何在 Word 中插入矩形形狀，並使用 Aspose.Words 套用透明陰影。
+
+### [如何使用 Python 為 Word 中的圖形添加陰影](./how-to-add-shadow-to-shape-in-word-using-python/)
+學習如何在 Word 中使用 Aspose.Words for Python 為形狀添加陰影——逐步程式碼、說明與最佳實踐。
 
 ## 其他資源
 

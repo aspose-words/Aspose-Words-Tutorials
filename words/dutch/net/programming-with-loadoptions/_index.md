@@ -49,6 +49,7 @@ In deze tutorials leert u hoe u LoadOptions kunt gebruiken om Word-documenten me
 | [Open een beschadigd Word‑bestand in C# – Complete gids](./open-corrupted-word-file-in-c-complete-guide/) | Leer stap voor stap hoe u een beschadigd Word‑bestand opent in C# met deze volledige gids. |
 | [Hoe waarschuwingen vast te leggen – laadopties configureren voor ontbrekende lettertypen](./how-to-capture-warnings-configure-load-options-for-missing-f/) | Leer hoe u waarschuwingen detecteert en verwerkt bij ontbrekende lettertypen door LoadOptions in te stellen. |
 | [Herstel beschadigde DOCX – Complete C#-gids om bestanden te repareren en op te slaan](./recover-corrupted-docx-complete-c-guide-to-fix-and-save-file/) | Leer hoe u beschadigde DOCX-bestanden kunt herstellen en opslaan met een volledige C#-handleiding. |
+| [Hoe markdown naar docx converteren in C# – stap‑voor‑stap gids](./how-to-convert-markdown-to-docx-in-c-step-by-step-guide/) | Leer hoe u markdown-bestanden omzet naar DOCX in C# met Aspose.Words, stap voor stap uitgelegd. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

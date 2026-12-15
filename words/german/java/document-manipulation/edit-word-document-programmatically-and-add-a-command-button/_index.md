@@ -256,9 +256,7 @@ Fühlen Sie sich frei, mit der Größe, Position und Ereignisbehandlung der Scha
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man programmgesteuert einen Befehlsbutton in ein Word‑Dokument hinzufügt](/words/english/net/working-with-oleobjects-and-activex/how-to-add-a-command-button-programmatically-in-a-word-docum/)
 - [Word‑Dokument programmgesteuert erstellen und ActiveX‑Button hinzufügen](/words/english/net/working-with-oleobjects-and-activex/create-word-document-programmatically-and-add-activex-button/)
-- [Befehlsbutton zu Word‑Dokument mit Aspose.Words hinzufügen – Komplett‑Leitfaden](/words/english/net/working-with-oleobjects-and-activex/add-command-button-to-word-document-with-aspose-words-comple/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

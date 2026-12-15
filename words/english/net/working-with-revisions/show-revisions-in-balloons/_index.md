@@ -36,7 +36,6 @@ First things first, let's import the necessary namespaces in your C# project. Th
 ```csharp
 using Aspose.Words;
 using Aspose.Words.Layout;
-using Aspose.Words.RevisionOptions;
 ```
 
 Let's break down the process into simple, easy-to-follow steps.
@@ -88,7 +87,7 @@ And there you have it! By following these simple steps, you can easily show revi
 Yes, Aspose.Words allows you to customize the color of the revision bars to suit your preferences.
 
 ### Is it possible to show only specific types of revisions in balloons?
-Absolutely. You can configure Aspose.Words to display only certain types of revisions, such as deletions or formatting changes, in balloons.
+No. Aspose.Words provides only three predefined ways to display revisions in balloons, controlled by the `ShowInBalloons` property: `None`, `Format`, and `FormatAndDelete`. You cannot arbitrarily select individual revision types.
 
 ### How do I get a temporary license for Aspose.Words?
 You can obtain a temporary license [here](https://purchase.aspose.com/temporary-license/).

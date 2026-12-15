@@ -39,7 +39,6 @@ Korzystając z Aspose.Words dla .NET i postępując zgodnie z tymi samouczkami, 
 | [Utwórz dokument Word z prostokątem z cieniem – przewodnik krok po kroku](./create-word-document-with-a-shadowed-rectangle-step-by-step/) | Dowiedz się, jak w Aspose.Words dla .NET utworzyć dokument Word zawierający prostokąt z efektem cienia, krok po kroku. |
 | [Utwórz prostokątny kształt z cieniem w C# przy użyciu Aspose.Words](./create-rectangle-shape-with-shadow-in-c-using-aspose-words/) | Dowiedz się, jak utworzyć prostokątny kształt z efektem cienia w dokumentach Word przy użyciu Aspose.Words i C#. |
 | [Utwórz prostokątny kształt i dodaj cień w C#](./create-rectangle-shape-and-how-to-add-shadow-in-c/) | Dowiedz się, jak utworzyć prostokątny kształt i dodać cień w dokumentach Word przy użyciu Aspose.Words dla .NET w C#. |
-
 | [Utwórz dokument Word z cieniowanym prostokątnym kształtem – kompletny przewodnik](./create-word-document-with-shadowed-rectangle-complete-guide/) | Dowiedz się, jak w Aspose.Words dla .NET utworzyć dokument Word zawierający cieniowany prostokątny kształt, krok po kroku. |
 | [Utwórz pusty dokument Word i dodaj prostokątny kształt](./create-a-blank-word-document-and-add-a-rectangle-shape/) | Dowiedz się, jak w Aspose.Words dla .NET utworzyć pusty dokument Word oraz dodać do niego prostokątny kształt. |
 | [Utwórz pusty dokument Word za pomocą Aspose.Words – przewodnik krok po kroku](./create-blank-word-document-with-aspose-words-step-by-step-gu/) | Dowiedz się, jak utworzyć pusty dokument Word przy użyciu Aspose.Words, korzystając z naszego przewodnika krok po kroku. |
@@ -57,13 +56,12 @@ Korzystając z Aspose.Words dla .NET i postępując zgodnie z tymi samouczkami, 
 | [Kształty grupowe w Wordzie przy użyciu C# – kompletny przewodnik programistyczny](./group-shapes-in-word-using-c-complete-programming-guide/) | Kompletny przewodnik, jak tworzyć i zarządzać grupami kształtów w dokumentach Word przy użyciu Aspose.Words i C#. |
 | [Utwórz dokument Word programowo i grupuj kształty w C#](./create-word-document-programmatically-and-group-shapes-in-c/) | Dowiedz się, jak programowo tworzyć dokument Word i grupować kształty przy użyciu Aspose.Words w C#. |
 | [Wstaw prostokątny kształt w Wordzie przy użyciu C# – kompletny przewodnik](./insert-rectangle-shape-in-word-with-c-complete-guide/) | Dowiedz się, jak w C# wstawić prostokątny kształt w dokumencie Word, korzystając z Aspose.Words – kompletny przewodnik krok po kroku. |
+| [Programowo utwórz dokument Word z kształtami w C#](./programmatically-create-word-document-with-shapes-in-c/) | Dowiedz się, jak programowo tworzyć dokumenty Word z kształtami przy użyciu Aspose.Words i C#. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
-
 
 {{< /blocks/products/pf/main-container >}}
 
 {{< /blocks/products/pf/main-wrap-class >}}
-
 
 {{< blocks/products/products-backtop-button >}}
