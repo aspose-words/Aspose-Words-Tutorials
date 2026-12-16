@@ -382,6 +382,9 @@ Scopri come convertire file Markdown in DOCX con Aspose.Words per Java, passo‑
 ### [Come salvare un documento come docx da un file Markdown in Java](./how-to-save-document-as-docx-from-a-markdown-file-in-java/)
 Salva un file Markdown come documento DOCX usando Aspose.Words per Java.
 
+### [Come salvare markdown come docx usando Java](./how-to-save-markdown-as-docx-using-java/)
+Scopri come salvare markdown come docx con Java. Questa guida passo passo ti mostra come convertire markdown in Word, esportare markdown in docx e mantenere intatta la formattazione.
+
 ## Domande frequenti
 
 **Q: Come aggiungo una filigrana a un PDF esistente usando Aspose.Words?**  

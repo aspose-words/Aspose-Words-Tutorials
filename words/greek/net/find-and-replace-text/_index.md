@@ -36,6 +36,7 @@
 | [Αντικατάσταση με συμβολοσειρά](./replace-with-string/) | Μάθετε πώς να αντικαθιστάτε συμβολοσειρές σε έγγραφα Word χρησιμοποιώντας το Aspose.Words για .NET με αυτόν τον οδηγό βήμα προς βήμα. Ιδανικό για προγραμματιστές που θέλουν να αυτοματοποιήσουν την επεξεργασία εγγράφων. |
 | [Αντικατάσταση κειμένου σε πίνακα](./replace-text-in-table/) | Αντικαταστήστε εύκολα κείμενο σε πίνακα του Word χρησιμοποιώντας το Aspose.Words για .NET με αυτόν τον λεπτομερή οδηγό βήμα προς βήμα. |
 | [Πώς να δημιουργήσετε πρότυπο εγγράφου και να το συμπληρώσετε με δεδομένα σε C#](./how-to-generate-document-template-and-fill-it-with-data-in-c/) | Μάθετε πώς να δημιουργήσετε πρότυπο εγγράφου Word και να το γεμίσετε με δεδομένα χρησιμοποιώντας C# και Aspose.Words. |
+| [Πώς να κάνετε mail merge εγγράφου με το Aspose.Words](./how-to-mail-merge-a-document-with-aspose-words/) | Μάθετε πώς να εκτελείτε mail merge εγγράφων Word χρησιμοποιώντας το Aspose.Words για .NET. |
 | [Πώς να αντικαταστήσετε σύμβολα κράτησης θέσης σε αρχεία docx με το Aspose.Words](./how-to-replace-placeholders-in-docx-files-with-aspose-words/) | Μάθετε πώς να αντικαθιστάτε σύμβολα κράτησης θέσης σε αρχεία DOCX με το Aspose.Words για .NET. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}

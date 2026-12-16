@@ -30,7 +30,6 @@ Používáním Aspose.Words pro .NET a podle těchto tutoriálů zvládnete mani
 | [Vytvořit obdélníkový tvar a seskupit více tvarů v C#](./create-rectangle-shape-and-group-multiple-shapes-in-c/) | Naučte se, jak vytvořit obdélníkový tvar a seskupit více tvarů v dokumentech Word pomocí Aspose.Words pro .NET v C#. |
 | [Jak seskupit tvary ve Wordu pomocí C# a Aspose.Words](./how-to-group-shapes-in-word-using-c-and-aspose-words/) | Naučte se, jak seskupit tvary ve Wordu pomocí C# a Aspose.Words v tomto podrobném návodu. |
 | [Jak seskupit tvary ve Wordu pomocí Aspose.Words C#](./how-to-group-shapes-in-word-using-aspose-words-c/) | Naučte se, jak seskupit tvary ve Wordu pomocí Aspose.Words v C#. |
-| [Jak skrýt tvar ve Wordu pomocí C# – krok za krokem](./how-to-hide-shape-in-word-using-c-step-by-step-guide/) | Naučte se, jak skrýt tvar v dokumentu Word pomocí Aspose.Words pro .NET v C#. |
 | [Jak vytvořit prázdný dokument Word a seskupit tvary v C#](./how-to-create-blank-word-document-and-group-shapes-in-c/) | Naučte se, jak pomocí Aspose.Words pro .NET vytvořit prázdný dokument Word a seskupit tvary v C#. |
 | [Vložit tvar](./insert-shape/) | Naučte se, jak vkládat a manipulovat s tvary v dokumentech Wordu pomocí Aspose.Words pro .NET s naším podrobným návodem. |
 | [Poměr stran uzamčen](./aspect-ratio-locked/) | Naučte se, jak uzamknout poměr stran tvarů v dokumentech Wordu pomocí Aspose.Words pro .NET. Postupujte podle tohoto podrobného návodu, abyste zachovali proporce obrázků a tvarů. |
@@ -57,6 +56,7 @@ Používáním Aspose.Words pro .NET a podle těchto tutoriálů zvládnete mani
 | [Vytvořit prázdný dokument Word se skrytým eliptickým tvarem – kompletní průvodce C#](./create-a-blank-word-document-with-a-hidden-ellipse-shape-ful/) | Naučte se, jak vytvořit prázdný dokument Word a přidat do něj skrytý eliptický tvar pomocí Aspose.Words pro .NET v C#. |
 | [Jak vytvořit skrytý tvar docx pomocí Aspose.Words v C#](./how-to-create-hidden-shape-docx-with-aspose-words-in-c/) | Naučte se, jak pomocí Aspose.Words v C# vytvořit dokument DOCX se skrytým tvarem. |
 | [Vytvořit dokument Word programově a seskupit tvary v C#](./create-word-document-programmatically-and-group-shapes-in-c/) | Naučte se, jak programově vytvořit dokument Word a seskupit tvary pomocí Aspose.Words pro .NET v C#. |
+| [Programově vytvořit dokument Word s tvary v C#](./programmatically-create-word-document-with-shapes-in-c/) | Naučte se, jak programově vytvořit dokument Word s tvary pomocí Aspose.Words pro .NET v C#. |
 | [Vložit obdélníkový tvar ve Wordu pomocí C# – kompletní průvodce](./insert-rectangle-shape-in-word-with-c-complete-guide/) | Kompletní návod, jak vložit obdélníkový tvar do dokumentu Word pomocí C# a Aspose.Words. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}

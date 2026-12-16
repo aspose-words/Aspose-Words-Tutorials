@@ -43,6 +43,7 @@ Przykłady kodu zawarte w samouczkach pomogą Ci zrozumieć koncepcje i ćwiczy�
 | [Jak dodać kontrolkę zawartości w dokumencie Word przy użyciu Aspose.Words](./how-to-add-content-control-word-in-a-word-document-using-asp/) | Dowiedz się, jak dodać kontrolkę zawartości w dokumencie Word przy użyciu Aspose.Words. |
 | [Utwórz nowy dokument Word i wstaw kontrolkę zawartości w C#](./create-new-word-document-and-insert-content-control-in-c/) | Dowiedz się, jak utworzyć nowy dokument Word i dodać kontrolkę zawartości przy użyciu C# i Aspose.Words. |
 | [Jak utworzyć dokument Word z kontrolkami zawartości w C#](./how-to-create-word-document-with-content-controls-in-c/) | Dowiedz się, jak w C# stworzyć dokument Word z kontrolkami zawartości przy użyciu Aspose.Words. |
+| [Utwórz dokument Word z kontrolką tekstu zwykłego w C# przy użyciu Aspose.Words](./create-word-document-with-a-plain-text-control-in-c-using-as/) | Dowiedz się, jak programowo utworzyć dokument Word z kontrolką tekstu zwykłego w C# przy użyciu Aspose.Words. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

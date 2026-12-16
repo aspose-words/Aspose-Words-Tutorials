@@ -36,6 +36,7 @@ Niezależnie od tego, czy musisz zastąpić określone słowa, zaktualizować sz
 | [Zamień na ciąg](./replace-with-string/) | Dowiedz się, jak zamieniać ciągi w dokumentach Worda za pomocą Aspose.Words dla .NET dzięki temu przewodnikowi krok po kroku. Idealne dla programistów, którzy chcą zautomatyzować edycję dokumentów. |
 | [Zamień tekst w tabeli](./replace-text-in-table/) | Bezproblemowo zamienisz tekst w tabeli programu Word za pomocą narzędzia Aspose.Words dla platformy .NET dzięki temu szczegółowemu przewodnikowi krok po kroku. |
 | [Jak wygenerować szablon dokumentu i wypełnić go danymi w C#](./how-to-generate-document-template-and-fill-it-with-data-in-c/) | Dowiedz się, jak tworzyć szablony dokumentów i wypełniać je danymi przy użyciu Aspose.Words w C#. |
+| [Jak wykonać scalanie korespondencji dokumentu przy użyciu Aspose.Words](./how-to-mail-merge-a-document-with-aspose-words/) | Dowiedz się, jak automatycznie łączyć dane i generować spersonalizowane dokumenty Word przy pomocy Aspose.Words dla .NET. |
 | [Jak zastąpić symbole zastępcze w plikach docx przy użyciu Aspose.Words](./how-to-replace-placeholders-in-docx-files-with-aspose-words/) | Dowiedz się, jak zamienić symbole zastępcze w dokumentach DOCX przy użyciu Aspose.Words dla .NET. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}

@@ -31,10 +31,12 @@ Bahasa Indonesia: --- | --- Bahasa Indonesia:
 | [Buat Dokumen Word dengan Tombol ActiveX – Panduan C#](./create-word-document-with-activex-button-c-guide/) | Pelajari cara membuat dokumen Word dengan tombol ActiveX menggunakan Aspose.Words untuk .NET dalam panduan C# langkah demi langkah. |
 | [Cara Membuat Dokumen Word C# dengan Tombol Perintah ActiveX](./how-to-create-word-document-c-with-an-activex-command-button/) | Pelajari cara membuat dokumen Word menggunakan C# dengan menambahkan tombol perintah ActiveX menggunakan Aspose.Words untuk .NET. |
 | [Buat dokumen kosong, tambahkan kontrol ActiveX dengan ringkasan AI](./create-blank-document-add-activex-control-with-ai-summary/) | Pelajari cara membuat dokumen kosong dan menambahkan kontrol ActiveX yang dilengkapi ringkasan AI menggunakan Aspose.Words untuk .NET. |
-| [Cara Menambahkan Tombol ActiveX dalam Dokumen Word dengan Aspose.Words](./how-to-add-activex-button-in-a-word-document-with-aspose-wor/) | Pelajari cara menambahkan tombol ActiveX ke dokumen Word menggunakan Aspose.Words untuk .NET dalam panduan langkah demi langkah. |
+| [Cara Menambahkan Tombol ActiveX dalam Dokumen Word dengan Aspose.Words](./how-to-add-activex-button-in-a-word-document-with-aspose-wor/) | Pelajari cara menambahkan tombol ActiveX ke dokumen Word menggunakan Aspose.Words dalam panduan langkah demi langkah. |
+| [Cara menyisipkan tombol ActiveX dalam dokumen Word (C#)](./how-to-insert-activex-button-in-a-word-document-c/) | Pelajari cara menambahkan tombol ActiveX ke dokumen Word menggunakan Aspose.Words untuk .NET dengan C#. |
 | [Cara Membuat Tombol Perintah ActiveX di Word menggunakan C#](./how-to-create-activex-command-button-in-word-using-c/) | Pelajari cara membuat tombol perintah ActiveX di dokumen Word menggunakan C# dengan Aspose.Words untuk .NET. |
 | [Cara Menambahkan Kontrol ActiveX ke Word dengan C#](./how-to-add-an-activex-control-word-in-word-with-c/) | Pelajari cara menambahkan kontrol ActiveX ke dokumen Word menggunakan Aspose.Words untuk .NET dengan C#. |
 | [Buat dokumen Word secara programatis dan tambahkan tombol ActiveX](./create-word-document-programmatically-and-add-activex-button/) | Pelajari cara membuat dokumen Word secara programatis dan menambahkan tombol ActiveX menggunakan Aspose.Words untuk .NET. |
+| [Cara menyisipkan kontrol Forms2Ole di Word menggunakan C# dan Aspose.Words](./how-to-insert-forms2ole-control-in-word-using-c-and-aspose-w/) | Pelajari cara menambahkan kontrol Forms2Ole ke dokumen Word dengan C# dan Aspose.Words. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

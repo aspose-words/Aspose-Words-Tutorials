@@ -319,6 +319,9 @@ Leer hoe je met Aspose.Words for Java een DOCX‑bestand omzet naar Markdown, in
 ### [Hoe een document opslaan als docx vanuit een Markdown‑bestand in Java](./how-to-save-document-as-docx-from-a-markdown-file-in-java/)
 Leer hoe je een Markdown‑bestand converteert en opslaat als DOCX met Aspose.Words for Java.
 
+### [Hoe markdown opslaan als docx met Java](./how-to-save-markdown-as-docx-using-java/)
+Leer hoe je markdown als docx kunt opslaan met Java. Deze stapsgewijze handleiding laat zien hoe je markdown naar Word converteert, markdown exporteert naar docx, en de opmaak intact houdt.
+
 ## Veelgestelde Vragen
 
 **Q: Hoe voeg ik een watermark toe aan een bestaande PDF met Aspose.Words?**  

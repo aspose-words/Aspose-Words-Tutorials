@@ -383,6 +383,9 @@ Learn how to format tables and apply table styles in Aspose.Words for Java. Expl
 ### [วิธีแปลง docx เป็น markdown in Java with table support](./how-to-convert-docx-to-markdown-in-java-with-table-support/)
 เรียนรู้วิธีแปลงไฟล์ DOCX เป็น Markdown พร้อมการสนับสนุนตารางใน Java ด้วย Aspose.Words
 
+### [วิธีบันทึก markdown เป็น docx ด้วย Java](./how-to-save-markdown-as-docx-using-java/)
+เรียนรู้วิธีบันทึก markdown เป็นไฟล์ docx ด้วย Java คู่มือขั้นตอนต่อขั้นตอนนี้จะแสดงวิธีแปลง markdown เป็น Word ส่งออก markdown เป็น docx และรักษาการจัดรูปแบบให้คงเดิม
+
 ## คำถามที่พบบ่อย
 
 **Q: ฉันจะเพิ่มลายน้ำให้กับ PDF ที่มีอยู่โดยใช้ Aspose.Words อย่างไร?**  

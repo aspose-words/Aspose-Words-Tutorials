@@ -101,6 +101,9 @@ Erfahren Sie, wie Sie beschädigte Word-Dokumente mit Aspose.Words vollständig 
 ### [Beschädigtes DOCX wiederherstellen – Vollständiger Python-Leitfaden](./recover-corrupted-docx-complete-python-guide/)
 Erfahren Sie, wie Sie beschädigte DOCX-Dateien mit Aspose.Words für Python‑net vollständig wiederherstellen und öffnen.
 
+### [Beschädigte docx mit Aspose.Words für Python wiederherstellen](./recover-corrupted-docx-with-aspose-words-for-python/)
+Stellen Sie beschädigte DOCX-Dateien automatisch mit Aspose.Words für Python wieder her. Erfahren Sie, wie Sie beschädigte Word‑Dateien öffnen, den Wiederherstellungsmodus aktivieren und beschädigte DOCX‑Dateien in wenigen Minuten reparieren.
+
 ## Weitere Ressourcen
 
 - [Aspose.Words für die Python-Net-Dokumentation](https://docs.aspose.com/words/python-net/)

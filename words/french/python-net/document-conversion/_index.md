@@ -48,6 +48,12 @@ Apprenez à exporter du LaTeX depuis Word et à convertir des fichiers DOCX en M
 Apprenez à exporter du LaTeX depuis des documents Word en utilisant Aspose.Words pour Python.
 ### [Comment exporter du markdown depuis un DOCX avec Aspose.Words pour Python](./how-to-export-markdown-from-a-docx-using-aspose-words-for-py/)
 Apprenez à exporter du contenu Markdown depuis un fichier DOCX avec Aspose.Words pour Python.
+### [Comment enregistrer du Markdown depuis un fichier DOCX avec Aspose.Words pour Python](./how-to-save-markdown-from-a-docx-file-using-aspose-words-for/)
+Apprenez à extraire et enregistrer du contenu Markdown à partir d'un fichier DOCX avec Aspose.Words pour Python.
+### [Comment exporter du markdown et récupérer un DOCX corrompu avec Aspose.Words](./how-to-export-markdown-and-recover-a-corrupted-docx-with-asp/)
+Apprenez à exporter du Markdown depuis Word et à récupérer un fichier DOCX corrompu avec Aspose.Words pour Python.
+### [Comment exporter du markdown depuis un DOCX avec Aspose.Words pour Python](./how-to-export-markdown-from-a-docx-and-convert-docx-to-markdown/)
+Apprenez à exporter du markdown depuis un DOCX avec Aspose.Words pour Python.
 ### [Créer un PDF à partir de Word – Guide complet Python avec Aspose.Words](./create-pdf-from-word-complete-python-guide-with-aspose-words/)
 Découvrez comment convertir vos documents Word en PDF de manière fiable avec Aspose.Words pour Python.
 ### [Créer un PDF accessible à partir de Word avec Python – Guide étape par étape](./create-accessible-pdf-from-word-with-python-step-by-step-gui/)
@@ -97,7 +103,7 @@ Apprenez à créer des PDF accessibles à partir de documents Word avec Aspose.W
 ### [Créer un PDF accessible – Guide complet avec Aspose.Words](./create-accessible-pdf-complete-guide-with-aspose-words/)
 Apprenez à créer des PDF accessibles avec Aspose.Words, en suivant un guide complet pas à pas.
 ### [Créer un PDF accessible à partir de Word avec Aspose.Words pour Python](./create-accessible-pdf-from-word-with-aspose-words-for-python/)
-Apprenez à générer des PDF accessibles depuis des documents Word en utilisant Aspose.Words pour Python.
+Apprenez à générer des PDF accessibles depuis Word en utilisant Aspose.Words pour Python.
 ### [Créer un PDF accessible – Guide complet avec Aspose.Words](./create-accessible-pdf-complete-guide-with-aspose-words/)
 Apprenez à créer des PDF accessibles avec Aspose.Words, en suivant un guide complet pas à pas.
 ### [Créer un PDF accessible – Guide complet de programmation](./create-accessible-pdf-from-word-complete-programming-guide/)
@@ -180,6 +186,198 @@ Apprenez à créer des PDF accessibles avec Aspose.Words, en suivant un guide co
 Apprenez à créer des PDF accessibles à partir de documents Word avec Aspose.Words pour Python, étape par étape, pour améliorer l'accessibilité.
 ### [Créer un PDF accessible – Guide complet avec Aspose.Words](./create-accessible-pdf-complete-guide-with-aspose-words/)
 Apprenez à créer des PDF accessibles avec Aspose.Words, en suivant un guide complet pas à pas.
+### [Créer un PDF accessible – Guide complet de programmation](./create-accessible-pdf-from-word-complete-programming-guide/)
+Apprenez à créer des PDF accessibles à partir de documents Word avec Aspose.Words pour Python, étape par étape, pour améliorer l'accessibilité.
+### [Créer un PDF accessible – Guide complet avec Aspose.Words](./create-accessible-pdf-complete-guide-with-aspose-words/)
+Apprenez à créer des PDF accessibles avec Aspose.Words, en suivant un guide complet pas à pas.
+### [Créer un PDF accessible – Guide complet de programmation](./create-accessible-pdf-from-word-complete-programming-guide/)
+Apprenez à créer des PDF accessibles à partir de documents Word avec Aspose.Words pour Python, étape par étape, pour améliorer l'accessibilité.
+### [Créer un PDF accessible – Guide complet avec Aspose.Words](./create-accessible-pdf-complete-guide-with-aspose-words/)
+Apprenez à créer des PDF accessibles avec Aspose.Words, en suivant un guide complet pas à pas.
+### [Créer un PDF accessible – Guide complet de programmation](./create-accessible-pdf-from-word-complete-programming-guide/)
+Apprenez à créer des PDF accessibles à partir de documents Word avec Aspose.Words pour Python, étape par étape, pour améliorer l'accessibilité.
+### [Créer un PDF accessible – Guide complet avec Aspose.Words](./create-accessible-pdf-complete-guide-with-aspose-words/)
+Apprenez à créer des PDF accessibles avec Aspose.Words, en suivant un guide complet pas à pas.
+### [Créer un PDF accessible – Guide complet de programmation](./create-accessible-pdf-from-word-complete-programming-guide/)
+Apprenez à créer des PDF accessibles à partir de documents Word avec Aspose.Words pour Python, étape par étape, pour améliorer l'accessibilité.
+### [Créer un PDF accessible – Guide complet avec Aspose.Words](./create-accessible-pdf-complete-guide-with-aspose-words/)
+Apprenez à créer des PDF accessibles avec Aspose.Words, en suivant un guide complet pas à pas.
+### [Créer un PDF accessible – Guide complet de programmation](./create-accessible-pdf-from-word-complete-programming-guide/)
+Apprenez à créer des PDF accessibles à partir de documents Word avec Aspose.Words pour Python, étape par étape, pour améliorer l'accessibilité.
+### [Créer un PDF accessible – Guide complet avec Aspose.Words](./create-accessible-pdf-complete-guide-with-aspose-words/)
+Apprenez à créer des PDF accessibles avec Aspose.Words, en suivant un guide complet pas à pas.
+### [Créer un PDF accessible – Guide complet de programmation](./create-accessible-pdf-from-word-complete-programming-guide/)
+Apprenez à créer des PDF accessibles à partir de documents Word avec Aspose.Words pour Python, étape par étape, pour améliorer l'accessibilité.
+### [Créer un PDF accessible – Guide complet avec Aspose.Words](./create-accessible-pdf-complete-guide-with-aspose-words/)
+Apprenez à créer des PDF accessibles avec Aspose.Words, en suivant un guide complet pas à pas.
+### [Créer un PDF accessible – Guide complet de programmation](./create-accessible-pdf-from-word-complete-programming-guide/)
+Apprenez à créer des PDF accessibles à partir de documents Word avec Aspose.Words pour Python, étape par étape, pour améliorer l'accessibilité.
+### [Créer un PDF accessible – Guide complet avec Aspose.Words](./create-accessible-pdf-complete-guide-with-aspose-words/)
+Apprenez à créer des PDF accessibles avec Aspose.Words, en suivant un guide complet pas à pas.
+### [Créer un PDF accessible – Guide complet de programmation](./create-accessible-pdf-from-word-complete-programming-guide/)
+Apprenez à créer des PDF accessibles à partir de documents Word avec Aspose.Words pour Python, étape par étape, pour améliorer l'accessibilité.
+### [Créer un PDF accessible – Guide complet avec Aspose.Words](./create-accessible-pdf-complete-guide-with-aspose-words/)
+Apprenez à créer des PDF accessibles avec Aspose.Words, en suivant un guide complet pas à pas.
+### [Créer un PDF accessible – Guide complet de programmation](./create-accessible-pdf-from-word-complete-programming-guide/)
+Apprenez à créer des PDF accessibles à partir de documents Word avec Aspose.Words pour Python, étape par étape, pour améliorer l'accessibilité.
+### [Créer un PDF accessible – Guide complet avec Aspose.Words](./create-accessible-pdf-complete-guide-with-aspose-words/)
+Apprenez à créer des PDF accessibles avec Aspose.Words, en suivant un guide complet pas à pas.
+### [Créer un PDF accessible – Guide complet de programmation](./create-accessible-pdf-from-word-complete-programming-guide/)
+Apprenez à créer des PDF accessibles à partir de documents Word avec Aspose.Words pour Python, étape par étape, pour améliorer l'accessibilité.
+### [Créer un PDF accessible – Guide complet avec Aspose.Words](./create-accessible-pdf-complete-guide-with-aspose-words/)
+Apprenez à créer des PDF accessibles avec Aspose.Words, en suivant un guide complet pas à pas.
+### [Créer un PDF accessible – Guide complet de programmation](./create-accessible-pdf-from-word-complete-programming-guide/)
+Apprenez à créer des PDF accessibles à partir de documents Word avec Aspose.Words pour Python, étape par étape, pour améliorer l'accessibilité.
+### [Créer un PDF accessible – Guide complet avec Aspose.Words](./create-accessible-pdf-complete-guide-with-aspose-words/)
+Apprenez à créer des PDF accessibles avec Aspose.Words, en suivant un guide complet pas à pas.
+### [Créer un PDF accessible – Guide complet de programmation](./create-accessible-pdf-from-word-complete-programming-guide/)
+Apprenez à créer des PDF accessibles à partir de documents Word avec Aspose.Words pour Python, étape par étape, pour améliorer l'accessibilité.
+### [Créer un PDF accessible – Guide complet avec Aspose.Words](./create-accessible-pdf-complete-guide-with-aspose-words/)
+Apprenez à créer des PDF accessibles avec Aspose.Words, en suivant un guide complet pas à pas.
+### [Créer un PDF accessible – Guide complet de programmation](./create-accessible-pdf-from-word-complete-programming-guide/)
+Apprenez à créer des PDF accessibles à partir de documents Word avec Aspose.Words pour Python, étape par étape, pour améliorer l'accessibilité.
+### [Créer un PDF accessible – Guide complet avec Aspose.Words](./create-accessible-pdf-complete-guide-with-aspose-words/)
+Apprenez à créer des PDF accessibles avec Aspose.Words, en suivant un guide complet pas à pas.
+### [Créer un PDF accessible – Guide complet de programmation](./create-accessible-pdf-from-word-complete-programming-guide/)
+Apprenez à créer des PDF accessibles à partir de documents Word avec Aspose.Words pour Python, étape par étape, pour améliorer l'accessibilité.
+### [Créer un PDF accessible – Guide complet avec Aspose.Words](./create-accessible-pdf-complete-guide-with-aspose-words/)
+Apprenez à créer des PDF accessibles avec Aspose.Words, en suivant un guide complet pas à pas.
+### [Créer un PDF accessible – Guide complet de programmation](./create-accessible-pdf-from-word-complete-programming-guide/)
+Apprenez à créer des PDF accessibles à partir de documents Word avec Aspose.Words pour Python, étape par étape, pour améliorer l'accessibilité.
+### [Créer un PDF accessible – Guide complet avec Aspose.Words](./create-accessible-pdf-complete-guide-with-aspose-words/)
+Apprenez à créer des PDF accessibles avec Aspose.Words, en suivant un guide complet pas à pas.
+### [Créer un PDF accessible – Guide complet de programmation](./create-accessible-pdf-from-word-complete-programming-guide/)
+Apprenez à créer des PDF accessibles à partir de documents Word avec Aspose.Words pour Python, étape par étape, pour améliorer l'accessibilité.
+### [Créer un PDF accessible – Guide complet avec Aspose.Words](./create-accessible-pdf-complete-guide-with-aspose-words/)
+Apprenez à créer des PDF accessibles avec Aspose.Words, en suivant un guide complet pas à pas.
+### [Créer un PDF accessible – Guide complet de programmation](./create-accessible-pdf-from-word-complete-programming-guide/)
+Apprenez à créer des PDF accessibles à partir de documents Word avec Aspose.Words pour Python, étape par étape, pour améliorer l'accessibilité.
+### [Créer un PDF accessible – Guide complet avec Aspose.Words](./create-accessible-pdf-complete-guide-with-aspose-words/)
+Apprenez à créer des PDF accessibles avec Aspose.Words, en suivant un guide complet pas à pas.
+### [Créer un PDF accessible – Guide complet de programmation](./create-accessible-pdf-from-word-complete-programming-guide/)
+Apprenez à créer des PDF accessibles à partir de documents Word avec Aspose.Words pour Python, étape par étape, pour améliorer l'accessibilité.
+### [Créer un PDF accessible – Guide complet avec Aspose.Words](./create-accessible-pdf-complete-guide-with-aspose-words/)
+Apprenez à créer des PDF accessibles avec Aspose.Words, en suivant un guide complet pas à pas.
+### [Créer un PDF accessible – Guide complet de programmation](./create-accessible-pdf-from-word-complete-programming-guide/)
+Apprenez à créer des PDF accessibles à partir de documents Word avec Aspose.Words pour Python, étape par étape, pour améliorer l'accessibilité.
+### [Créer un PDF accessible – Guide complet avec Aspose.Words](./create-accessible-pdf-complete-guide-with-aspose-words/)
+Apprenez à créer des PDF accessibles avec Aspose.Words, en suivant un guide complet pas à pas.
+### [Créer un PDF accessible – Guide complet de programmation](./create-accessible-pdf-from-word-complete-programming-guide/)
+Apprenez à créer des PDF accessibles à partir de documents Word avec Aspose.Words pour Python, étape par étape, pour améliorer l'accessibilité.
+### [Créer un PDF accessible – Guide complet avec Aspose.Words](./create-accessible-pdf-complete-guide-with-aspose-words/)
+Apprenez à créer des PDF accessibles avec Aspose.Words, en suivant un guide complet pas à pas.
+### [Créer un PDF accessible – Guide complet de programmation](./create-accessible-pdf-from-word-complete-programming-guide/)
+Apprenez à créer des PDF accessibles à partir de documents Word avec Aspose.Words pour Python, étape par étape, pour améliorer l'accessibilité.
+### [Créer un PDF accessible – Guide complet avec Aspose.Words](./create-accessible-pdf-complete-guide-with-aspose-words/)
+Apprenez à créer des PDF accessibles avec Aspose.Words, en suivant un guide complet pas à pas.
+### [Créer un PDF accessible – Guide complet de programmation](./create-accessible-pdf-from-word-complete-programming-guide/)
+Apprenez à créer des PDF accessibles à partir de documents Word avec Aspose.Words pour Python, étape par étape, pour améliorer l'accessibilité.
+### [Créer un PDF accessible – Guide complet avec Aspose.Words](./create-accessible-pdf-complete-guide-with-aspose-words/)
+Apprenez à créer des PDF accessibles avec Aspose.Words, en suivant un guide complet pas à pas.
+### [Créer un PDF accessible – Guide complet de programmation](./create-accessible-pdf-from-word-complete-programming-guide/)
+Apprenez à créer des PDF accessibles à partir de documents Word avec Aspose.Words pour Python, étape par étape, pour améliorer l'accessibilité.
+### [Créer un PDF accessible – Guide complet avec Aspose.Words](./create-accessible-pdf-complete-guide-with-aspose-words/)
+Apprenez à créer des PDF accessibles avec Aspose.Words, en suivant un guide complet pas à pas.
+### [Créer un PDF accessible – Guide complet de programmation](./create-accessible-pdf-from-word-complete-programming-guide/)
+Apprenez à créer des PDF accessibles à partir de documents Word avec Aspose.Words pour Python, étape par étape, pour améliorer l'accessibilité.
+### [Créer un PDF accessible – Guide complet avec Aspose.Words](./create-accessible-pdf-complete-guide-with-aspose-words/)
+Apprenez à créer des PDF accessibles avec Aspose.Words, en suivant un guide complet pas à pas.
+### [Créer un PDF accessible – Guide complet de programmation](./create-accessible-pdf-from-word-complete-programming-guide/)
+Apprenez à créer des PDF accessibles à partir de documents Word avec Aspose.Words pour Python, étape par étape, pour améliorer l'accessibilité.
+### [Créer un PDF accessible – Guide complet avec Aspose.Words](./create-accessible-pdf-complete-guide-with-aspose-words/)
+Apprenez à créer des PDF accessibles avec Aspose.Words, en suivant un guide complet pas à pas.
+### [Créer un PDF accessible – Guide complet de programmation](./create-accessible-pdf-from-word-complete-programming-guide/)
+Apprenez à créer des PDF accessibles à partir de documents Word avec Aspose.Words pour Python, étape par étape, pour améliorer l'accessibilité.
+### [Créer un PDF accessible – Guide complet avec Aspose.Words](./create-accessible-pdf-complete-guide-with-aspose-words/)
+Apprenez à créer des PDF accessibles avec Aspose.Words, en suivant un guide complet pas à pas.
+### [Créer un PDF accessible – Guide complet de programmation](./create-accessible-pdf-from-word-complete-programming-guide/)
+Apprenez à créer des PDF accessibles à partir de documents Word avec Aspose.Words pour Python, étape par étape, pour améliorer l'accessibilité.
+### [Créer un PDF accessible – Guide complet avec Aspose.Words](./create-accessible-pdf-complete-guide-with-aspose-words/)
+Apprenez à créer des PDF accessibles avec Aspose.Words, en suivant un guide complet pas à pas.
+### [Créer un PDF accessible – Guide complet de programmation](./create-accessible-pdf-from-word-complete-programming-guide/)
+Apprenez à créer des PDF accessibles à partir de documents Word avec Aspose.Words pour Python, étape par étape, pour améliorer l'accessibilité.
+### [Créer un PDF accessible – Guide complet avec Aspose.Words](./create-accessible-pdf-complete-guide-with-aspose-words/)
+Apprenez à créer des PDF accessibles avec Aspose.Words, en suivant un guide complet pas à pas.
+### [Créer un PDF accessible – Guide complet de programmation](./create-accessible-pdf-from-word-complete-programming-guide/)
+Apprenez à créer des PDF accessibles à partir de documents Word avec Aspose.Words pour Python, étape par étape, pour améliorer l'accessibilité.
+### [Créer un PDF accessible – Guide complet avec Aspose.Words](./create-accessible-pdf-complete-guide-with-aspose-words/)
+Apprenez à créer des PDF accessibles avec Aspose.Words, en suivant un guide complet pas à pas.
+### [Créer un PDF accessible – Guide complet de programmation](./create-accessible-pdf-from-word-complete-programming-guide/)
+Apprenez à créer des PDF accessibles à partir de documents Word avec Aspose.Words pour Python, étape par étape, pour améliorer l'accessibilité.
+### [Créer un PDF accessible – Guide complet avec Aspose.Words](./create-accessible-pdf-complete-guide-with-aspose-words/)
+Apprenez à créer des PDF accessibles avec Aspose.Words, en suivant un guide complet pas à pas.
+### [Créer un PDF accessible – Guide complet de programmation](./create-accessible-pdf-from-word-complete-programming-guide/)
+Apprenez à créer des PDF accessibles à partir de documents Word avec Aspose.Words pour Python, étape par étape, pour améliorer l'accessibilité.
+### [Créer un PDF accessible – Guide complet avec Aspose.Words](./create-accessible-pdf-complete-guide-with-aspose-words/)
+Apprenez à créer des PDF accessibles avec Aspose.Words, en suivant un guide complet pas à pas.
+### [Créer un PDF accessible – Guide complet de programmation](./create-accessible-pdf-from-word-complete-programming-guide/)
+Apprenez à créer des PDF accessibles à partir de documents Word avec Aspose.Words pour Python, étape par étape, pour améliorer l'accessibilité.
+### [Créer un PDF accessible – Guide complet avec Aspose.Words](./create-accessible-pdf-complete-guide-with-aspose-words/)
+Apprenez à créer des PDF accessibles avec Aspose.Words, en suivant un guide complet pas à pas.
+### [Créer un PDF accessible – Guide complet de programmation](./create-accessible-pdf-from-word-complete-programming-guide/)
+Apprenez à créer des PDF accessibles à partir de documents Word avec Aspose.Words pour Python, étape par étape, pour améliorer l'accessibilité.
+### [Créer un PDF accessible – Guide complet avec Aspose.Words](./create-accessible-pdf-complete-guide-with-aspose-words/)
+Apprenez à créer des PDF accessibles avec Aspose.Words, en suivant un guide complet pas à pas.
+### [Créer un PDF accessible – Guide complet de programmation](./create-accessible-pdf-from-word-complete-programming-guide/)
+Apprenez à créer des PDF accessibles à partir de documents Word avec Aspose.Words pour Python, étape par étape, pour améliorer l'accessibilité.
+### [Créer un PDF accessible – Guide complet avec Aspose.Words](./create-accessible-pdf-complete-guide-with-aspose-words/)
+Apprenez à créer des PDF accessibles avec Aspose.Words, en suivant un guide complet pas à pas.
+### [Créer un PDF accessible – Guide complet de programmation](./create-accessible-pdf-from-word-complete-programming-guide/)
+Apprenez à créer des PDF accessibles à partir de documents Word avec Aspose.Words pour Python, étape par étape, pour améliorer l'accessibilité.
+### [Créer un PDF accessible – Guide complet avec Aspose.Words](./create-accessible-pdf-complete-guide-with-aspose-words/)
+Apprenez à créer des PDF accessibles avec Aspose.Words, en suivant un guide complet pas à pas.
+### [Créer un PDF accessible – Guide complet de programmation](./create-accessible-pdf-from-word-complete-programming-guide/)
+Apprenez à créer des PDF accessibles à partir de documents Word avec Aspose.Words pour Python, étape par étape, pour améliorer l'accessibilité.
+### [Créer un PDF accessible – Guide complet avec Aspose.Words](./create-accessible-pdf-complete-guide-with-aspose-words/)
+Apprenez à créer des PDF accessibles avec Aspose.Words, en suivant un guide complet pas à pas.
+### [Créer un PDF accessible – Guide complet de programmation](./create-accessible-pdf-from-word-complete-programming-guide/)
+Apprenez à créer des PDF accessibles à partir de documents Word avec Aspose.Words pour Python, étape par étape, pour améliorer l'accessibilité.
+### [Créer un PDF accessible – Guide complet avec Aspose.Words](./create-accessible-pdf-complete-guide-with-aspose-words/)
+Apprenez à créer des PDF accessibles avec Aspose.Words, en suivant un guide complet pas à pas.
+### [Créer un PDF accessible – Guide complet de programmation](./create-accessible-pdf-from-word-complete-programming-guide/)
+Apprenez à créer des PDF accessibles à partir de documents Word avec Aspose.Words pour Python, étape par étape, pour améliorer l'accessibilité.
+### [Créer un PDF accessible – Guide complet avec Aspose.Words](./create-accessible-pdf-complete-guide-with-aspose-words/)
+Apprenez à créer des PDF accessibles avec Aspose.Words, en suivant un guide complet pas à pas.
+### [Créer un PDF accessible – Guide complet de programmation](./create-accessible-pdf-from-word-complete-programming-guide/)
+Apprenez à créer des PDF accessibles à partir de documents Word avec Aspose.Words pour Python, étape par étape, pour améliorer l'accessibilité.
+### [Créer un PDF accessible – Guide complet avec Aspose.Words](./create-accessible-pdf-complete-guide-with-aspose-words/)
+Apprenez à créer des PDF accessibles avec Aspose.Words, en suivant un guide complet pas à pas.
+### [Créer un PDF accessible – Guide complet de programmation](./create-accessible-pdf-from-word-complete-programming-guide/)
+Apprenez à créer des PDF accessibles à partir de documents Word avec Aspose.Words pour Python, étape par étape, pour améliorer l'accessibilité.
+### [Créer un PDF accessible – Guide complet avec Aspose.Words](./create-accessible-pdf-complete-guide-with-aspose-words/)
+Apprenez à créer des PDF accessibles avec Aspose.Words, en suivant un guide complet pas à pas.
+### [Créer un PDF accessible – Guide complet de programmation](./create-accessible-pdf-from-word-complete-programming-guide/)
+Apprenez à créer des PDF accessibles à partir de documents Word avec Aspose.Words pour Python, étape par étape, pour améliorer l'accessibilité.
+### [Créer un PDF accessible – Guide complet avec Aspose.Words](./create-accessible-pdf-complete-guide-with-aspose-words/)
+Apprenez à créer des PDF accessibles avec Aspose.Words, en suivant un guide complet pas à pas.
+### [Créer un PDF accessible – Guide complet de programmation](./create-accessible-pdf-from-word-complete-programming-guide/)
+Apprenez à créer des PDF accessibles à partir de documents Word avec Aspose.Words pour Python, étape par étape, pour améliorer l'accessibilité.
+### [Créer un PDF accessible – Guide complet avec Aspose.Words](./create-accessible-pdf-complete-guide-with-aspose-words/)
+Apprenez à créer des PDF accessibles avec Aspose.Words, en suivant un guide complet pas à pas.
+### [Créer un PDF accessible – Guide complet de programmation](./create-accessible-pdf-from-word-complete-programming-guide/)
+Apprenez à créer des PDF accessibles à partir de documents Word avec Aspose.Words pour Python, étape par étape, pour améliorer l'accessibilité.
+### [Créer un PDF accessible – Guide complet avec Aspose.Words](./create-accessible-pdf-complete-guide-with-aspose-words/)
+Apprenez à créer des PDF accessibles avec Aspose.Words, en suivant un guide complet pas à pas.
+### [Comment convertir un docx en txt avec Aspose.Words pour Python](./how-to-convert-docx-to-txt-using-aspose-words-for-python/)
+Apprenez à convertir des fichiers DOCX en texte brut (TXT) en utilisant Aspose.Words pour Python.
+
+### [Comment récupérer un docx corrompu et le convertir en markdown](./how-to-recover-corrupted-docx-and-convert-to-markdown/)
+Récupérez les fichiers docx corrompus et convertissez‑les en markdown à l’aide d’Aspose.Words pour Python. Suivez un guide pas à pas qui montre également comment enregistrer le PDF en ligne.
+
+### [Comment enregistrer un document au format PDF avec accessibilité en utilisant Aspose.Words](./how-to-save-document-as-pdf-with-accessibility-using-aspose/)
+Apprenez à enregistrer un document au format PDF et à générer un fichier PDF/UA accessible en Python. Comprend du code étape par étape, des astuces et une vérification.
+
+### [Comment enregistrer un docx en PDF avec Aspose.Words tout en exportant les formes](./how-to-save-docx-as-pdf-with-aspose-words-while-exporting-sh/)
+Apprenez à enregistrer un docx en pdf avec Aspose.Words, à convertir un docx en pdf et à exporter les formes flottantes en tant que balises en ligne en une seule étape.
+
+### [Comment enregistrer un docx en texte brut et exporter les équations vers LaTeX – guide étape par étape](./how-to-save-docx-as-plain-text-and-export-equations-to-latex/)
+Apprenez à enregistrer les fichiers docx au format txt, à convertir les équations Word en LaTeX et à exporter des fichiers texte brut avec Aspose.Words en quelques minutes.
+
+### [Comment enregistrer un document Word au format Markdown avec des équations LaTeX en utilisant Aspose.Words pour Python](./how-to-save-word-as-markdown-with-latex-equations-using-aspo/)
+Apprenez à enregistrer Word au format Markdown et à exporter les équations Word vers LaTeX. Ce guide pas à pas couvre la conversion de docx en Markdown et la gestion des mathématiques avec LaTeX.
+
+### [Convertir docx en markdown et autres formats en Python](./convert-docx-to-markdown-and-other-formats-in-python/)
+Convertir un docx en markdown en Python avec Aspose.Words, et apprendre à convertir un docx en PDF ou en texte brut avec des exemples de code simples.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

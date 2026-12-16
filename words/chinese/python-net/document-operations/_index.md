@@ -100,6 +100,9 @@ Aspose.Words Python-net 代码教程
 ### [恢复损坏的 DOCX – 完整 Python 指南](./recover-corrupted-docx-complete-python-guide/)
 全面指南，帮助您使用 Aspose.Words for Python-net 修复并恢复损坏的 DOCX 文件。
 
+### [使用 Aspose.Words for Python 恢复损坏的 docx](./recover-corrupted-docx-with-aspose-words-for-python/)
+使用 Aspose.Words for Python 自动恢复损坏的 docx 文件。学习如何打开损坏的 Word 文件、启用恢复模式，并在几分钟内修复损坏的 docx。
+
 ## 其他资源
 
 - [Aspose.Words for Python-net 文档](https://docs.aspose.com/words/python-net/)

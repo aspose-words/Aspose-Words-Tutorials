@@ -30,11 +30,13 @@
 | [قراءة خصائص Active XControl من ملف Word](./read-active-xcontrol-properties/) | تعلّم كيفية قراءة خصائص عناصر تحكم ActiveX من ملفات Word باستخدام Aspose.Words لـ .NET في دليل خطوة بخطوة. حسّن مهاراتك في أتمتة المستندات. |
 | [إنشاء مستند Word بزر ActiveX – دليل C#](./create-word-document-with-activex-button-c-guide/) | تعرّف على إنشاء مستند Word يحتوي على زر ActiveX باستخدام C# ومكتبة Aspose.Words خطوة بخطوة. |
 | [كيفية إضافة زر ActiveX في مستند Word باستخدام Aspose.Words](./how-to-add-activex-button-in-a-word-document-with-aspose-wor/) | تعلم كيفية إضافة زر ActiveX إلى مستند Word باستخدام Aspose.Words في دليل خطوة بخطوة. |
+| [كيفية إدراج زر ActiveX في مستند Word (C#)](./how-to-insert-activex-button-in-a-word-document-c/) | تعلم خطوة بخطوة كيفية إدراج زر ActiveX في مستند Word باستخدام C# ومكتبة Aspose.Words. |
 | [كيفية إنشاء زر أمر ActiveX في Word باستخدام C#](./how-to-create-activex-command-button-in-word-using-c/) | تعلّم كيفية إنشاء زر أمر ActiveX في مستند Word باستخدام C# مع Aspose.Words لـ .NET. |
 | [كيفية إضافة عنصر تحكم ActiveX في Word باستخدام C#](./how-to-add-an-activex-control-word-in-word-with-c/) | تعلم كيفية إضافة عنصر تحكم ActiveX إلى مستند Word باستخدام C# و Aspose.Words. |
 | [إنشاء مستند Word برمجيًا وإضافة زر ActiveX](./create-word-document-programmatically-and-add-activex-button/) | تعلّم كيفية إنشاء مستند Word برمجيًا وإضافة زر ActiveX باستخدام Aspose.Words لـ .NET. |
 | [إنشاء مستند فارغ، إضافة عنصر تحكم ActiveX مع ملخص AI](./create-blank-document-add-activex-control-with-ai-summary/) | تعرّف على كيفية إنشاء مستند فارغ وإضافة عنصر تحكم ActiveX مع ملخّص ذكي باستخدام Aspose.Words for .NET. |
 | [كيفية إنشاء مستند Word C# مع زر أمر ActiveX](./how-to-create-word-document-c-with-an-activex-command-button/) | تعلّم كيفية إنشاء مستند Word باستخدام C# وإضافة زر أمر ActiveX باستخدام Aspose.Words. |
+| [كيفية إدراج عنصر تحكم Forms2Ole في Word باستخدام C# و Aspose.Words](./how-to-insert-forms2ole-control-in-word-using-c-and-aspose-w/) | تعلم كيفية إدراج عنصر Forms2Ole في مستند Word باستخدام C# ومكتبة Aspose.Words خطوة بخطوة. |
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 

@@ -37,6 +37,7 @@ Cho dù bạn cần thay thế các từ cụ thể, cập nhật mẫu văn b�
 | [Thay thế văn bản trong bảng](./replace-text-in-table/) | Thay thế văn bản trong bảng Word một cách dễ dàng bằng Aspose.Words cho .NET với hướng dẫn chi tiết từng bước này. |
 | [Cách tạo mẫu tài liệu và điền dữ liệu vào bằng C#](./how-to-generate-document-template-and-fill-it-with-data-in-c/) | Hướng dẫn tạo mẫu tài liệu và tự động điền dữ liệu bằng C# với Aspose.Words cho .NET. |
 | [Cách thay thế các placeholder trong tệp docx bằng Aspose.Words](./how-to-replace-placeholders-in-docx-files-with-aspose-words/) | Hướng dẫn chi tiết cách thay thế các placeholder trong tệp DOCX bằng Aspose.Words cho .NET. |
+| [Cách mail merge tài liệu với Aspose.Words](./how-to-mail-merge-a-document-with-aspose-words/) | Hướng dẫn cách sử dụng tính năng mail merge trong Aspose.Words để tạo tài liệu Word tự động từ dữ liệu. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

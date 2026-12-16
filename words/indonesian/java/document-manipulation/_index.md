@@ -143,6 +143,11 @@ Pelajari cara membuat dokumen Word kosong dan menambahkan tombol ActiveX menggun
 Pelajari cara menyisipkan kontrol konten teks biasa ke dalam dokumen Word menggunakan C#.
 ### [Cara menyisipkan kontrol konten, mengatur teks placeholder di Word dengan Java](./how-to-insert-content-control-set-placeholder-text-word-in-j/)
 Pelajari cara menyisipkan kontrol konten dan mengatur teks placeholder dalam dokumen Word menggunakan Aspose.Words untuk Java.
+### [Cara membuat diagram lingkaran, menyisipkannya, dan menyesuaikan orientasi di Java](./how-to-create-a-pie-chart-insert-it-and-customize-orientatio/)
+Pelajari cara membuat diagram lingkaran, menyisipkannya ke dokumen, dan menyesuaikan orientasinya menggunakan Aspose.Words untuk Java.
+
+### [Cara menambahkan kontrol ActiveX ke dokumen Word dengan C#](./how-to-add-activex-controls-to-a-word-document-with-c/)
+Pelajari cara menambahkan kontrol ActiveX di C#—menyisipkan kontrol ActiveX, menambahkan tombol perintah, dan menyimpan dokumen sebagai DOCX. Panduan langkah demi langkah untuk file Word interaktif.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

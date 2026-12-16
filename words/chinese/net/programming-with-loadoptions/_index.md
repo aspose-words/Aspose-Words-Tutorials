@@ -53,6 +53,7 @@ Aspose.Words for .NET 教程为希望掌握使用 LoadOptions 进行文字处理
 | [如何使用 LoadOptions 检测缺失字体](./how-to-use-loadoptions-to-detect-missing-fonts/) 了解如何使用 Aspose.Words for .NET 的 LoadOptions 检测文档中缺失的字体，并进行相应处理。|
 | [恢复损坏的 DOCX – 完整的 C# 修复与保存指南](./recover-corrupted-docx-complete-c-guide-to-fix-and-save-file/) 了解如何使用 Aspose.Words for .NET 在 C# 中恢复损坏的 DOCX 文件并保存修复后的文档。分步指南。|
 | [启用恢复模式 – 恢复损坏的 Word 文档](./enable-recovery-mode-recover-corrupted-word-document/) 了解如何在 Aspose.Words for .NET 中启用恢复模式，以打开并修复损坏的 Word 文档。|
+| [如何在 C# 中将 markdown 转换为 docx – 分步指南](./how-to-convert-markdown-to-docx-in-c-step-by-step-guide/) 了解如何使用 Aspose.Words for .NET 在 C# 中将 markdown 文件转换为 docx，提供完整的分步示例。|
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

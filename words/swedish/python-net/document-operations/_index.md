@@ -97,6 +97,9 @@ Lär dig hur du återställer skadade DOCX-filer med Aspose.Words i Python‑net
     ### [Återställ korrupt DOCX – Komplett Python-guide](./recover-corrupted-docx-complete-python-guide/)
 Lär dig hur du återställer korrupta DOCX-filer med en komplett Python-guide för Aspose.Words.
 
+### [Återställ korrupt docx med Aspose.Words för Python](./recover-corrupted-docx-with-aspose-words-for-python/)
+Återställ korrupta docx-filer automatiskt med Aspose.Words för Python. Lär dig att öppna en korrupt Word-fil, aktivera återställningsläge och fixa korrupta docx-filer på några minuter.
+
 ## Ytterligare resurser
 
 - [Aspose.Words för Python-net-dokumentation](https://docs.aspose.com/words/python-net/)

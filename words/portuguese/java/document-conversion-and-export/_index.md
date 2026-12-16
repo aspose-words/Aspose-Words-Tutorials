@@ -362,6 +362,9 @@ Aprenda a gerar PDFs acessíveis a partir de documentos DOCX usando Aspose.Words
 ### [Como Salvar PNG a partir do Word – Guia Completo Passo a Passo](./how-to-save-png-from-word-complete-step-by-step-guide/)
 Aprenda a extrair e salvar imagens PNG de documentos Word usando Aspose.Words for Java em um guia detalhado passo a passo.
 
+### [Como salvar markdown como docx usando Java](./how-to-save-markdown-as-docx-using-java/)
+Aprenda como salvar markdown como docx com Java. Este guia passo a passo mostra como converter markdown para Word, exportar markdown para docx e manter a formatação intacta.
+
 ## Perguntas Frequentes
 
 **Q: Como adiciono uma marca d'água a um PDF existente usando Aspose.Words?**  

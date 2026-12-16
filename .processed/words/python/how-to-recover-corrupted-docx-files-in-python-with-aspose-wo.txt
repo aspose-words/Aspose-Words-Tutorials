@@ -1,0 +1,7 @@
+Title: How to recover corrupted docx files in Python with Aspose.Words
+Slug: how-to-recover-corrupted-docx-files-in-python-with-aspose-wo
+Category: document-options-and-settings
+ProcessedDate: 2026-12-02T04:23:11.026675
+SourceRepo: AI Search API
+Keywords: recover corrupted docx, recover corrupted word file, recover broken docx file, load word document with recovery
+PRNumber: 1258

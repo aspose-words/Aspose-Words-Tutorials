@@ -417,6 +417,9 @@ Naučte se převést soubor Markdown na DOCX pomocí Aspose.Words for Java v ně
 ### [Jak uložit dokument jako docx ze souboru Markdown v Javě](./how-to-save-document-as-docx-from-a-markdown-file-in-java/)
 Uložte dokument jako DOCX přímo z Markdown souboru pomocí Aspose.Words for Java.
 
+### [Jak uložit markdown jako docx pomocí Javy](./how-to-save-markdown-as-docx-using-java/)
+Naučte se, jak uložit markdown jako docx pomocí Javy. Tento krok za krokem průvodce vám ukáže, jak převést markdown do Wordu, exportovat markdown do docx a zachovat formátování beze změny.
+
 ## Často kladené otázky
 
 **Q: Jak přidám vodoznak do existujícího PDF pomocí Aspose.Words?**  

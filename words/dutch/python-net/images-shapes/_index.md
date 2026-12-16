@@ -89,6 +89,15 @@ Volledige gids voor het aanmaken van een leeg Word-document en het toevoegen van
 ### [Hoe een document met een rechthoekvorm en schaduw te maken in Python](./how-to-create-document-with-a-rectangle-shape-and-shadow-in/)
 Leer hoe u een document maakt met een rechthoek en schaduw in Python met Aspose.Words.
 
+### [Voorbeeld van vormschaduw met Aspose.Words in Python](./aspose-words-shape-shadow-example-in-python/)
+Leer hoe u een schaduweffect toevoegt aan een vorm in een Word-document met Aspose.Words voor Python.
+
+### [Hoe voeg je een schaduw toe aan een vorm in een Word‑document met Python](./how-to-add-shadow-to-shape-in-a-word-document-using-python/)
+Schaduw toevoegen aan een vorm in een Word‑document met Python. Leer hoe je een rechthoekvorm in Word invoegt en een transparante schaduw toepast met Aspose.Words.
+
+### [Hoe voeg je een schaduw toe aan een vorm in Word met Python](./how-to-add-shadow-to-shape-in-word-using-python/)
+Leer hoe je een schaduw aan een vorm in Word toevoegt met Aspose.Words voor Python – stapsgewijze code, uitleg en beste praktijken.
+
 ## Aanvullende bronnen
 
 - [Aspose.Words voor Python-net-documentatie](https://docs.aspose.com/words/python-net/)
