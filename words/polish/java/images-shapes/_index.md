@@ -199,6 +199,12 @@ Dowiedz się, jak w Javie utworzyć pusty dokument Word oraz grupować kształty
 ### [Utwórz dokument Word z ukrytym obrazem w Javie przy użyciu Aspose.Words](./create-word-document-with-a-hidden-image-in-java-using-aspos/)
 Dowiedz się, jak w Javie utworzyć dokument Word zawierający ukryty obraz przy użyciu Aspose.Words.
 
+### [Jak ukryć słowo‑obraz w dokumencie Word przy użyciu Javy](./how-to-hide-image-word-in-a-word-document-using-java/)
+ukryj obraz w dokumencie Word przy użyciu Javy – przewodnik krok po kroku, zawierający kod ukrywania obrazu, jak ukryć obraz, usunąć słowo obraz i uczynić kształt niewidzialnym.
+
+### [Jak wstawić kształt przy użyciu DocumentBuilder w C#](./how-to-insert-shape-using-documentbuilder-in-c/)
+Wstaw kształt przy użyciu DocumentBuilder w C#, aby utworzyć grupowane kształty w pliku DOCX. Postępuj zgodnie z tym szczegółowym przewodnikiem Aspose.Words z pełnym kodem.
+
 ## Dodatkowe zasoby
 - [Aspose.Words dla dokumentacji Java](https://reference.aspose.com/words/java/)
 - [Aspose.Words dla Java API Reference](https://reference.aspose.com/words/java/)

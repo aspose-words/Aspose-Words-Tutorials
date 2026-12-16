@@ -283,6 +283,9 @@ Aspose.Words for Java 的主要功能之一是能夠 **convert docx to pdf** 以
 
 ### [如何在 Java 中將 Markdown 檔案儲存為 docx 文件](./how-to-save-document-as-docx-from-a-markdown-file-in-java/)
 
+### [如何使用 Java 將 Markdown 儲存為 docx 檔](./how-to-save-markdown-as-docx-using-java/)
+學習如何使用 Java 將 Markdown 儲存為 docx。這一步一步的指南會教你如何將 Markdown 轉換為 Word、匯出 Markdown 為 docx，並保持格式完整。
+
 ## 常見問題
 
 **Q: How do I add a watermark to an existing PDF using Aspose.Words?**  

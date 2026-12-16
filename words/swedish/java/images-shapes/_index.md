@@ -199,6 +199,12 @@ Lär dig hur du skapar ett tomt Word-dokument och infogar en dold ellipsform med
 
 ### [Hur man skapar ett tomt Word-dokument och grupperar former i Java](./how-to-create-a-blank-word-document-and-group-shapes-in-java/)
 
+### [Hur man döljer bildord i ett Word-dokument med Java](./how-to-hide-image-word-in-a-word-document-using-java/)
+dölj bildord i ett Word-dokument med Java – steg‑för‑steg‑guide som innehåller kod för att dölja bild, hur man döljer bild, tar bort bildord och gör formen osynlig.
+
+### [Hur man infogar en form med DocumentBuilder i C#](./how-to-insert-shape-using-documentbuilder-in-c/)
+Infoga form med DocumentBuilder i C# för att skapa grupperade former i en DOCX‑fil. Följ denna steg‑för‑steg Aspose.Words‑guide med fullständig kod.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 

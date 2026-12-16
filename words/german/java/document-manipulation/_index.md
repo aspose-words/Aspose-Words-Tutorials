@@ -154,6 +154,9 @@ zur Dokumentbearbeitung
 
 Erfahren Sie, wie Sie ein Kreisdiagramm in Java erstellen, einfügen und die Ausrichtung anpassen.
 
+### [Wie man ActiveX‑Steuerelemente zu einem Word‑Dokument mit C# hinzufügt](./how-to-add-activex-controls-to-a-word-document-with-c/)
+Erfahren Sie, wie Sie ActiveX‑Steuerelemente in C# hinzufügen – ActiveX‑Steuerelement einfügen, Befehls‑Schaltfläche hinzufügen und das Dokument als DOCX speichern. Schritt‑für‑Schritt‑Anleitung für interaktive Word‑Dateien.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 

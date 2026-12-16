@@ -138,6 +138,9 @@ C# を使用して Word 文書にプレーンテキスト コンテンツ コン
 ### [プログラムで Word 文書を編集し、コマンドボタンを追加する](./edit-word-document-programmatically-and-add-a-command-button/)
 ### [Javaで円グラフを作成し、挿入して向きをカスタマイズする方法](./how-to-create-a-pie-chart-insert-it-and-customize-orientatio/)
 
+### [C#でWord文書にActiveXコントロールを追加する方法](./how-to-add-activex-controls-to-a-word-document-with-c/)
+C#でActiveXコントロールを追加する方法を学びましょう—ActiveXコントロールの挿入、コマンドボタンの追加、そして文書をDOCXとして保存します。インタラクティブなWordファイルのためのステップバイステップガイド。
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

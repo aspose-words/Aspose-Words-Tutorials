@@ -146,6 +146,9 @@ Pelajari cara menyisipkan kontrol konten dan mengatur teks placeholder dalam dok
 ### [Cara membuat diagram lingkaran, menyisipkannya, dan menyesuaikan orientasi di Java](./how-to-create-a-pie-chart-insert-it-and-customize-orientatio/)
 Pelajari cara membuat diagram lingkaran, menyisipkannya ke dokumen, dan menyesuaikan orientasinya menggunakan Aspose.Words untuk Java.
 
+### [Cara menambahkan kontrol ActiveX ke dokumen Word dengan C#](./how-to-add-activex-controls-to-a-word-document-with-c/)
+Pelajari cara menambahkan kontrol ActiveX di C#—menyisipkan kontrol ActiveX, menambahkan tombol perintah, dan menyimpan dokumen sebagai DOCX. Panduan langkah demi langkah untuk file Word interaktif.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

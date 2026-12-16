@@ -192,6 +192,12 @@
 ### [إنشاء مستند Word بصورة مخفية في Java باستخدام Aspose.Words](./create-word-document-with-a-hidden-image-in-java-using-aspos/)
 دليل لإنشاء مستند Word يحتوي على صورة مخفية باستخدام Aspose.Words لجافا.
 
+### [كيفية إخفاء كلمة الصورة في مستند Word باستخدام Java](./how-to-hide-image-word-in-a-word-document-using-java/)
+إخفاء كلمة الصورة في مستند Word باستخدام Java – دليل خطوة بخطوة يتضمن كود إخفاء الصورة، كيفية إخفاء الصورة، إزالة كلمة الصورة وجعل الشكل غير مرئي.
+
+### [كيفية إدراج شكل باستخدام DocumentBuilder في C#](./how-to-insert-shape-using-documentbuilder-in-c/)
+إدراج شكل باستخدام DocumentBuilder في C# لإنشاء أشكال مجمعة في ملف DOCX. اتبع هذا الدليل خطوة بخطوة من Aspose.Words مع الكود الكامل.
+
 ## موارد إضافية
 - [توثيق Aspose.Words لـ Java](https://reference.aspose.com/words/java/)
 - [مرجع Aspose.Words لواجهة برمجة تطبيقات Java](https://reference.aspose.com/words/java/)

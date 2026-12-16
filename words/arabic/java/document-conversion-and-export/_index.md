@@ -390,6 +390,9 @@ weight: 22
 ### [كيفية حفظ Markdown كملف DOCX باستخدام Aspose.Words للـ Java](./how-to-save-markdown-as-docx-using-aspose-words-for-java/)
 تعلم كيفية تحويل ملفات Markdown إلى مستندات DOCX باستخدام Aspose.Words for Java خطوة بخطوة.
 
+### [كيفية حفظ ملف markdown كملف docx باستخدام Java](./how-to-save-markdown-as-docx-using-java/)
+تعلم كيفية حفظ ملفات الماركداون بصيغة docx باستخدام جافا. يوضح لك هذا الدليل خطوة بخطوة كيفية تحويل الماركداون إلى وورد، وتصدير الماركداون إلى docx، والحفاظ على تنسيق النص.
+
 ## الأسئلة المتكررة
 
 **س: كيف يمكنني إضافة علامة مائية إلى ملف PDF موجود باستخدام Aspose.Words؟**  

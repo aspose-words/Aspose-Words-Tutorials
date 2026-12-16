@@ -1467,6 +1467,9 @@ Aprenda a gerar documentos Word de forma programática usando Aspose.Words para 
 ### [Como criar um gráfico de pizza, inseri-lo e personalizar a orientação no Java](./how-to-create-a-pie-chart-insert-it-and-customize-orientatio/)
 Aprenda a gerar um gráfico de pizza, inseri‑lo em um documento e ajustar sua orientação usando Aspose.Words para Java.
 
+### [Como adicionar controles ActiveX a um documento Word com C#](./how-to-add-activex-controls-to-a-word-document-with-c/)
+Aprenda a adicionar controles ActiveX em C# — inserir controle ActiveX, adicionar botão de comando e salvar o documento como DOCX. Guia passo a passo para arquivos Word interativos.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 

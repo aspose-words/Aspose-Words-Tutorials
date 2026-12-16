@@ -203,6 +203,12 @@
 ### [สร้างเอกสาร Word พร้อมรูปภาพที่ซ่อนอยู่ใน Java ด้วย Aspose.Words](./create-word-document-with-a-hidden-image-in-java-using-aspos/)
 เรียนรู้วิธีแทรกรูปภาพที่ซ่อนอยู่ในเอกสาร Word ด้วย Aspose.Words สำหรับ Java
 
+### [วิธีซ่อนรูปภาพในเอกสาร Word ด้วย Java](./how-to-hide-image-word-in-a-word-document-using-java/)
+ซ่อนคำว่า image ในเอกสาร Word ด้วย Java – คู่มือขั้นตอนโดยละเอียดที่รวมโค้ดการซ่อนรูปภาพ, วิธีการซ่อนรูปภาพ, การลบคำว่า image และทำให้รูปทรงเป็นแบบมองไม่เห็น.
+
+### [วิธีแทรกรูปทรงโดยใช้ DocumentBuilder ใน C#](./how-to-insert-shape-using-documentbuilder-in-c/)
+แทรกรูปร่างโดยใช้ DocumentBuilder ใน C# เพื่อสร้างรูปทรงที่จัดกลุ่มในไฟล์ DOCX ทำตามคู่มือ Aspose.Words แบบขั้นตอนต่อขั้นตอนพร้อมโค้ดเต็ม
+
 ## แหล่งข้อมูลเพิ่มเติม
 - [เอกสาร Aspose.Words สำหรับ Java](https://reference.aspose.com/words/java/)
 - [เอกสารอ้างอิง Aspose.Words สำหรับ Java API](https://reference.aspose.com/words/java/)

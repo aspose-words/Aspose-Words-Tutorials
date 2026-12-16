@@ -136,6 +136,9 @@ Aspose.Words for Java를 사용해 빈 Word 문서를 생성하는 방법을 단
 ### [C#용 Aspose.Words에서 태그 이름 설정 및 SDT 추가](./how-to-set-tag-name-and-add-sdt-in-a-word-document-with-c/)
 ### [C#에서 일반 텍스트 콘텐츠 컨트롤이 있는 빈 Word 문서 만들기](./how-to-create-blank-word-document-with-a-plain-text-content/)
 
+### [C#를 사용하여 Word 문서에 ActiveX 컨트롤 추가하는 방법](./how-to-add-activex-controls-to-a-word-document-with-c/)
+C#에서 ActiveX 컨트롤을 추가하는 방법을 배우세요—ActiveX 컨트롤 삽입, 명령 버튼 추가, 그리고 문서를 DOCX 형식으로 저장합니다. 인터랙티브 워드 파일을 위한 단계별 가이드.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 

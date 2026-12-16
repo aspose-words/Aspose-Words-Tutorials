@@ -332,6 +332,12 @@ Aprenda a gerar um documento Word vazio e agrupar formas usando Aspose.Words par
 ### [Criar documento Word com uma imagem oculta em Java usando Aspose.Words](./create-word-document-with-a-hidden-image-in-java-using-aspos/)
 Aprenda a inserir uma imagem oculta em documentos Word com Aspose.Words para Java.
 
+### [Como ocultar a imagem em um documento Word usando Java](./how-to-hide-image-word-in-a-word-document-using-java/)
+ocultar imagem em um documento Word com Java – guia passo a passo que inclui código para ocultar a imagem, como ocultar a imagem, remover a imagem e tornar a forma invisível.
+
+### [Como inserir forma usando DocumentBuilder em C#](./how-to-insert-shape-using-documentbuilder-in-c/)
+Inserir forma usando DocumentBuilder em C# para criar formas agrupadas em um arquivo DOCX. Siga este guia passo a passo do Aspose.Words com código completo.
+
 ## Recursos adicionais
 - [Aspose.Words para documentação Java](https://reference.aspose.com/words/java/)
 - [Referência da API Aspose.Words para Java](https://reference.aspose.com/words/java/)

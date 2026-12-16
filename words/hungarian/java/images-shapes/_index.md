@@ -1837,6 +1837,12 @@ Ismerje meg, hogyan hozhat létre üres Word dokumentumot és csoportosíthatja 
 
 ### [Hogyan adjunk hozzá alakzatot Word dokumentumokhoz az Aspose.Words for Java-val](./how-to-add-shape-to-word-documents-with-aspose-words-for-jav/)
 
+### [Hogyan rejtsünk el egy képszót egy Word-dokumentumban Java segítségével](./how-to-hide-image-word-in-a-word-document-using-java/)
+Kép szó elrejtése egy Word dokumentumban Java-val – lépésről‑lépésre útmutató, amely tartalmazza a kép elrejtésének kódját, a kép elrejtésének módját, a kép szó eltávolítását és a forma láthatatlanná tételét.
+
+### [Hogyan szúrjunk be alakzatot a DocumentBuilder használatával C#-ban](./how-to-insert-shape-using-documentbuilder-in-c/)
+Alakzat beszúrása a DocumentBuilder segítségével C#-ban, csoportosított alakzatok létrehozása egy DOCX fájlban. Kövesse ezt a lépésről‑lépésre Aspose.Words útmutatót teljes kóddal.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}

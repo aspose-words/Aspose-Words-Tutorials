@@ -185,6 +185,12 @@ Pelajari cara menyisipkan gambar tersembunyi ke dalam dokumen Word menggunakan A
 - [Dukungan Gratis](https://forum.aspose.com/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 
+### [Cara menyembunyikan kata gambar dalam dokumen Word menggunakan Java](./how-to-hide-image-word-in-a-word-document-using-java/)
+menyembunyikan gambar di dokumen Word dengan Java – panduan langkah demi langkah yang mencakup kode menyembunyikan gambar, cara menyembunyikan gambar, menghapus gambar, dan membuat bentuk tidak terlihat.
+
+### [Cara menyisipkan bentuk menggunakan DocumentBuilder di C#](./how-to-insert-shape-using-documentbuilder-in-c/)
+Sisipkan bentuk menggunakan DocumentBuilder di C# untuk membuat bentuk yang dikelompokkan dalam file DOCX. Ikuti panduan Aspose.Words langkah demi langkah dengan kode lengkap.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

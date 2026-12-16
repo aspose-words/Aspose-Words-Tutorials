@@ -139,6 +139,12 @@ C# में Aspose.Words का उपयोग करके आकृति �
 
 ### [Aspose.Words for Java के साथ Word दस्तावेज़ में आकृति कैसे जोड़ें](./how-to-add-shape-to-word-documents-with-aspose-words-for-jav/)
 
+### [जावा का उपयोग करके वर्ड दस्तावेज़ में इमेज शब्द को कैसे छुपाएँ](./how-to-hide-image-word-in-a-word-document-using-java/)
+जावा के साथ वर्ड दस्तावेज़ में इमेज शब्द को छुपाएँ – चरण‑दर‑चरण गाइड जिसमें छवि छुपाने का कोड, छवि को कैसे छुपाएँ, इमेज शब्द को हटाएँ और आकार को अदृश्य बनाएं शामिल हैं।
+
+### [C# में DocumentBuilder का उपयोग करके आकार कैसे सम्मिलित करें](./how-to-insert-shape-using-documentbuilder-in-c/)
+C# में DocumentBuilder का उपयोग करके DOCX फ़ाइल में समूहित आकार बनाने के लिए आकार सम्मिलित करें। पूर्ण कोड के साथ इस चरण‑दर‑चरण Aspose.Words गाइड का पालन करें।
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 

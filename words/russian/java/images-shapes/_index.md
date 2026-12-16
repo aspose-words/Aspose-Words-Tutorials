@@ -225,6 +225,12 @@
 
 ### [Как группировать фигуры в Word и программно задавать их размеры](./how-to-group-shapes-in-word-and-set-their-dimensions-program/)
 
+### [Как скрыть изображение слова в документе Word с помощью Java](./how-to-hide-image-word-in-a-word-document-using-java/)
+скрыть изображение в документе Word с помощью Java – пошаговое руководство, включающее код скрытия изображения, как скрыть изображение, удалить изображение Word и сделать форму невидимой.
+
+### [Как вставить форму с помощью DocumentBuilder в C#](./how-to-insert-shape-using-documentbuilder-in-c/)
+Вставка фигуры с помощью DocumentBuilder в C# для создания сгруппированных фигур в файле DOCX. Следуйте этому пошаговому руководству Aspose.Words с полным кодом.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}

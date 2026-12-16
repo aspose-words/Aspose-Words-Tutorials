@@ -201,6 +201,12 @@ Apprenez à créer un document Word vierge et à regrouper plusieurs formes à l
 ### [Créer un document Word avec une image cachée en Java à l'aide d'Aspose.Words](./create-word-document-with-a-hidden-image-in-java-using-aspos/)
 Apprenez à insérer une image cachée dans un document Word en Java avec Aspose.Words.
 
+### [Comment masquer le mot « image » dans un document Word à l'aide de Java](./how-to-hide-image-word-in-a-word-document-using-java/)
+cacher le mot image dans un document Word avec Java – guide étape par étape incluant le code de masquage d’image, comment masquer une image, supprimer le mot image et rendre la forme invisible.
+
+### [Comment insérer une forme à l'aide de DocumentBuilder en C#](./how-to-insert-shape-using-documentbuilder-in-c/)
+Insérer une forme à l’aide de DocumentBuilder en C# pour créer des formes groupées dans un fichier DOCX. Suivez ce guide pas à pas d’Aspose.Words avec le code complet.
+
 ## Ressources supplémentaires
 - [Documentation Aspose.Words pour Java](https://reference.aspose.com/words/java/)
 - [Référence de l'API Aspose.Words pour Java](https://reference.aspose.com/words/java/)

@@ -186,6 +186,12 @@ Java를 사용해 사각형 도형을 삽입하고 그룹화하는 방법을 단
 ### [Aspose.Words for Java를 사용하여 Word 문서에 도형 추가하는 방법](./how-to-add-shape-to-word-documents-with-aspose-words-for-jav/)
 ### [Java에서 그룹 도형을 삽입하고 차원 설정하기](./how-to-group-shapes-in-word-and-set-their-dimensions-program/)
 
+### [Java를 사용하여 Word 문서에서 이미지 단어를 숨기는 방법](./how-to-hide-image-word-in-a-word-document-using-java/)
+Java를 사용하여 Word 문서에서 이미지(그림) 단어 숨기기 – 숨기기 코드, 그림을 숨기는 방법, 이미지 단어 제거 및 도형을 보이지 않게 만드는 단계별 가이드.
+
+### [C#에서 DocumentBuilder를 사용하여 도형 삽입하는 방법](./how-to-insert-shape-using-documentbuilder-in-c/)
+C#에서 DocumentBuilder를 사용하여 도형을 삽입하고 DOCX 파일에 그룹화된 도형을 만듭니다. 전체 코드가 포함된 단계별 Aspose.Words 가이드를 따라하세요.
+
 
 ## 추가 자료
 

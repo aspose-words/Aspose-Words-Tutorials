@@ -237,6 +237,12 @@ Learn how to embed a hidden image in a Word document using Aspose.Words for Java
 
 ### [Create a blank Word document and add a rectangle shape](./create-a-blank-word-document-and-add-a-rectangle-shape/)
 
+### [How to hide image word in a Word document using Java](./how-to-hide-image-word-in-a-word-document-using-java/)
+hide image word in a Word document with Java – step‑by‑step guide that includes hide picture code, how to hide picture, remove image word and make shape invisible.
+
+### [How to insert shape using DocumentBuilder in C#](./how-to-insert-shape-using-documentbuilder-in-c/)
+Insert shape using DocumentBuilder in C# to create grouped shapes in a DOCX file. Follow this step‑by‑step Aspose.Words guide with full code.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

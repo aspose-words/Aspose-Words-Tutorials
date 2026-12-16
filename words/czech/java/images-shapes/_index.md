@@ -200,6 +200,12 @@ Naučte se, jak vytvořit prázdný dokument Word a seskupit tvary pomocí Aspos
 ### [Vytvoření dokumentu Word s skrytým obrázkem v Javě pomocí Aspose.Words](./create-word-document-with-a-hidden-image-in-java-using-aspos/)
 Naučte se, jak vložit skrytý obrázek do dokumentu Word v Javě pomocí Aspose.Words.
 
+### [Jak skrýt obrázek slova v dokumentu Word pomocí Javy](./how-to-hide-image-word-in-a-word-document-using-java/)
+Skrýt obrázek ve Word dokumentu pomocí Javy – krok za krokem průvodce, který obsahuje kód pro skrytí obrázku, jak obrázek skrýt, odstranit slovo obrázek a učinit tvar neviditelným.
+
+### [Jak vložit tvar pomocí DocumentBuilder v C#](./how-to-insert-shape-using-documentbuilder-in-c/)
+Vložte tvar pomocí DocumentBuilder v C# pro vytvoření seskupených tvarů v souboru DOCX. Postupujte podle tohoto podrobného návodu Aspose.Words s kompletním kódem.
+
 ## Další zdroje
 - [Dokumentace k Aspose.Words pro Javu](https://reference.aspose.com/words/java/)
 - [Referenční příručka k Aspose.Words pro Java API](https://reference.aspose.com/words/java/)

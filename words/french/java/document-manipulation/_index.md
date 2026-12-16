@@ -147,6 +147,9 @@ Apprenez à créer un document Word vierge et à y ajouter un bouton ActiveX en 
 ### [Comment créer un diagramme circulaire, l’insérer et personnaliser son orientation](./how-to-create-a-pie-chart-insert-it-and-customize-orientatio/)
 Créez un diagramme circulaire, insérez‑le dans votre document et personnalisez son orientation avec Aspose.Words pour Java.
 
+### [Comment ajouter des contrôles ActiveX à un document Word avec C#](./how-to-add-activex-controls-to-a-word-document-with-c/)
+Apprenez à ajouter des contrôles ActiveX en C# — insérer un contrôle ActiveX, ajouter un bouton de commande et enregistrer le document au format DOCX. Guide étape par étape pour des fichiers Word interactifs.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

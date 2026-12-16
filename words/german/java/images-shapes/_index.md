@@ -210,6 +210,12 @@ Erfahren Sie, wie Sie mit Aspose.Words für Java ein Word‑Dokument erstellen, 
 - [Kostenloser Support](https://forum.aspose.com/)
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 
+### [Wie man ein Bildwort in einem Word-Dokument mit Java ausblendet](./how-to-hide-image-word-in-a-word-document-using-java/)
+Bildwort in einem Word‑Dokument mit Java ausblenden – Schritt‑für‑Schritt‑Anleitung, die den Code zum Ausblenden von Bildern, Anweisungen zum Ausblenden von Bildern, das Entfernen des Bildworts und das Unsichtbarmachen von Formen enthält.
+
+### [Wie man mit DocumentBuilder in C# eine Form einfügt](./how-to-insert-shape-using-documentbuilder-in-c/)
+Form mit DocumentBuilder in C# einfügen, um gruppierte Formen in einer DOCX‑Datei zu erstellen. Folgen Sie dieser Schritt‑für‑Schritt‑Anleitung von Aspose.Words mit vollständigem Code.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 

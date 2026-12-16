@@ -149,6 +149,9 @@ Create a blank Word document using Aspose.Words for Java. Simple step-by-step gu
 
 ### [How to create a pie chart, insert it, and customize orientation in Java](./how-to-create-a-pie-chart-insert-it-and-customize-orientatio/)
 
+### [How to add ActiveX controls to a Word document with C#](./how-to-add-activex-controls-to-a-word-document-with-c/)
+Learn how to add ActiveX controls in C#—insert ActiveX control, add command button, and save document as DOCX. Step‑by‑step guide for interactive Word files.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

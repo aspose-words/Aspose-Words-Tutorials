@@ -143,6 +143,9 @@ Leer hoe u een inhoudsbesturingselement toevoegt en een placeholder-tekst instel
 ### [Hoe een cirkeldiagram maken, invoegen en oriëntatie aanpassen in Java](./how-to-create-a-pie-chart-insert-it-and-customize-orientatio/)
 Leer hoe u een cirkeldiagram maakt, invoegt en de oriëntatie aanpast met Aspose.Words voor Java.
 
+### [Hoe ActiveX‑besturingselementen toe te voegen aan een Word‑document met C#](./how-to-add-activex-controls-to-a-word-document-with-c/)
+Leer hoe u ActiveX‑besturingselementen toevoegt in C#—voeg een ActiveX‑besturingselement in, voeg een opdrachtknop toe en sla het document op als DOCX. Stapsgewijze handleiding voor interactieve Word‑bestanden.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 

@@ -159,6 +159,9 @@ Dowiedz się, jak szybko utworzyć pusty dokument Word przy pomocy Aspose.Words 
 ### [Jak utworzyć wykres kołowy, wstawić go i dostosować orientację w Javie](./how-to-create-a-pie-chart-insert-it-and-customize-orientatio/)
 Dowiedz się, jak w Aspose.Words for Java stworzyć wykres kołowy, wstawić go do dokumentu i zmienić jego orientację.
 
+### [Jak dodać kontrolki ActiveX do dokumentu Word w C#](./how-to-add-activex-controls-to-a-word-document-with-c/)
+Dowiedz się, jak dodawać kontrolki ActiveX w C# — wstaw kontrolkę ActiveX, dodaj przycisk polecenia i zapisz dokument jako DOCX. Przewodnik krok po kroku po interaktywnych plikach Word.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 

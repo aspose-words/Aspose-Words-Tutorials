@@ -209,6 +209,12 @@ Java kullanarak boş bir Word belgesi oluşturmayı ve şekilleri gruplanmayı �
 ### [Aspose.Words kullanarak Java'da gizli bir resimle Word belgesi oluşturma](./create-word-document-with-a-hidden-image-in-java-using-aspos/)
 Aspose.Words for Java ile gizli bir resim ekleyerek Word belgesi oluşturmayı öğrenin.
 
+### [Java kullanarak bir Word belgesinde resim kelimesini gizleme](./how-to-hide-image-word-in-a-word-document-using-java/)
+Java ile bir Word belgesinde görsel kelimesini gizleme – görseli gizleme kodu, görseli nasıl gizleyeceğiniz, görsel kelimesini kaldırma ve şekli görünmez yapma adım adım rehberi.
+
+### [C#'ta DocumentBuilder kullanarak şekil nasıl eklenir](./how-to-insert-shape-using-documentbuilder-in-c/)
+C#'ta DocumentBuilder kullanarak şekil ekleyin ve bir DOCX dosyasında gruplanmış şekiller oluşturun. Tam kodlu bu adım adım Aspose.Words rehberini izleyin.
+
 ## Ek Kaynaklar
 - [Java Belgeleri için Aspose.Words](https://reference.aspose.com/words/java/)
 - [Aspose.Words for Java API Referansı](https://reference.aspose.com/words/java/)

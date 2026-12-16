@@ -137,6 +137,9 @@ Aprenda a crear un documento Word vacío usando Aspose.Words para Java.
 ### [Cómo establecer el nombre de etiqueta y agregar SDT en un documento Word con C#](./how-to-set-tag-name-and-add-sdt-in-a-word-document-with-c/)
 ### [Cómo crear un documento Word en blanco con un control de contenido de texto sin formato en C#](./how-to-create-blank-word-document-with-a-plain-text-content/)
 
+### [Cómo agregar controles ActiveX a un documento de Word con C#](./how-to-add-activex-controls-to-a-word-document-with-c/)
+Aprende cómo agregar controles ActiveX en C# — insertar un control ActiveX, añadir un botón de comando y guardar el documento como DOCX. Guía paso a paso para archivos Word interactivos.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 

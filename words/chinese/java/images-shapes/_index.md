@@ -167,6 +167,12 @@ Aspose.Words Java 代码教程
 ### [使用 Aspose.Words 在 Java 中创建带隐藏图像的 Word 文档](./create-word-document-with-a-hidden-image-in-java-using-aspos/)
 演示如何在 Java 中使用 Aspose.Words 将隐藏图像嵌入 Word 文档。
 
+### [如何使用 Java 在 Word 文档中隐藏图片文字](./how-to-hide-image-word-in-a-word-document-using-java/)
+使用 Java 在 Word 文档中隐藏图片文字 – 包含隐藏图片代码、如何隐藏图片、删除图片文字以及使形状不可见的逐步指南。
+
+### [如何在 C# 中使用 DocumentBuilder 插入形状](./how-to-insert-shape-using-documentbuilder-in-c/)
+使用 C# 中的 DocumentBuilder 插入形状，以在 DOCX 文件中创建分组形状。请按照此分步 Aspose.Words 指南进行操作，附带完整代码。
+
 ## 其他资源
 - [Aspose.Words for Java 文档](https://reference.aspose.com/words/java/)
 - [Aspose.Words for Java API参考](https://reference.aspose.com/words/java/)

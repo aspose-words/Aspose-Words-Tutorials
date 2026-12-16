@@ -133,6 +133,9 @@ Java'da içerik denetimi ekleyip yer tutucu metni ayarlamayı adım adım öğre
 ### [Java'da pasta grafiği oluşturma, ekleme ve yönlendirmeyi özelleştirme](./how-to-create-a-pie-chart-insert-it-and-customize-orientatio/)
 ### [C# ile bir Word belgesinde etiket adını ayarlama ve SDT ekleme](./how-to-set-tag-name-and-add-sdt-in-a-word-document-with-c/)
 
+### [C# ile bir Word belgesine ActiveX denetimlerini nasıl eklenir?](./how-to-add-activex-controls-to-a-word-document-with-c/)
+C#'de ActiveX denetimlerini eklemeyi öğrenin—ActiveX denetimi ekleyin, komut düğmesi ekleyin ve belgeyi DOCX olarak kaydedin. Etkileşimli Word dosyaları için adım adım rehber.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 

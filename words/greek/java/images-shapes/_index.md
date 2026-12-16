@@ -136,6 +136,12 @@
 ### [Δημιουργία εγγράφου Word με κρυφή εικόνα σε Java χρησιμοποιώντας το Aspose.Words](./create-word-document-with-a-hidden-image-in-java-using-aspos/)
 Μάθετε πώς να ενσωματώσετε κρυφή εικόνα σε έγγραφο Word χρησιμοποιώντας το Aspose.Words για Java.
 
+### [Πώς να κρύψετε τη λέξη εικόνας σε ένα έγγραφο Word χρησιμοποιώντας Java](./how-to-hide-image-word-in-a-word-document-using-java/)
+Απόκρυψη λέξης εικόνας σε έγγραφο Word με Java – οδηγός βήμα‑βήμα που περιλαμβάνει κώδικα απόκρυψης εικόνας, πώς να κρύψετε την εικόνα, να αφαιρέσετε τη λέξη εικόνας και να κάνετε το σχήμα αόρατο.
+
+### [Πώς να εισάγετε σχήμα χρησιμοποιώντας το DocumentBuilder σε C#](./how-to-insert-shape-using-documentbuilder-in-c/)
+Εισαγωγή σχήματος χρησιμοποιώντας το DocumentBuilder σε C# για τη δημιουργία ομαδοποιημένων σχημάτων σε αρχείο DOCX. Ακολουθήστε αυτόν τον οδηγό Aspose.Words βήμα‑βήμα με πλήρη κώδικα.
+
 ## Πρόσθετοι Πόροι
 - [Aspose.Words για τεκμηρίωση Java](https://reference.aspose.com/words/java/)
 - [Aspose.Words για αναφορά API Java](https://reference.aspose.com/words/java/)

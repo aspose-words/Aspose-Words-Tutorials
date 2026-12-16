@@ -337,6 +337,9 @@ Aspose.Words for Java を使用して、Word 文書からアクセシブルな P
 
 ### [PDF 保存オプション – Java で DOCX を PDF に変換するフルコントロール](./pdf-save-options-convert-docx-to-pdf-in-java-with-full-contr/)
 
+### [JavaでMarkdownをdocxとして保存する方法](./how-to-save-markdown-as-docx-using-java/)
+JavaでMarkdownをdocxとして保存する方法を学びましょう。このステップバイステップガイドでは、MarkdownをWordに変換し、docxにエクスポートし、書式をそのまま保持する方法を示します。
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

@@ -393,6 +393,12 @@ Impara a raggruppare forme e definire le dimensioni in modo programmatico.
 
 ### [Come aggiungere una forma ai documenti Word con Aspose.Words per Java](./how-to-add-shape-to-word-documents-with-aspose-words-for-jav/)
 
+### [Come nascondere la parola immagine in un documento Word usando Java](./how-to-hide-image-word-in-a-word-document-using-java/)
+nascondere la parola immagine in un documento Word con Java – guida passo‑passo che include il codice per nascondere l’immagine, come nascondere l’immagine, rimuovere la parola immagine e rendere la forma invisibile.
+
+### [Come inserire una forma usando DocumentBuilder in C#](./how-to-insert-shape-using-documentbuilder-in-c/)
+Inserisci una forma usando DocumentBuilder in C# per creare forme raggruppate in un file DOCX. Segui questa guida passo‑passo di Aspose.Words con il codice completo.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

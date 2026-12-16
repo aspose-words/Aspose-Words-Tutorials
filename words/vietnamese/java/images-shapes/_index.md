@@ -233,6 +233,12 @@ Hướng dẫn tạo tài liệu Word trống và nhóm các hình dạng trong 
 - [Hỗ trợ miễn phí](https://forum.aspose.com/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 
+### [Cách ẩn hình ảnh trong tài liệu Word bằng Java](./how-to-hide-image-word-in-a-word-document-using-java/)
+ẩn hình ảnh trong tài liệu Word bằng Java – hướng dẫn chi tiết từng bước bao gồm mã ẩn ảnh, cách ẩn ảnh, xóa hình ảnh và làm cho hình dạng trở nên vô hình.
+
+### [Cách chèn hình dạng bằng DocumentBuilder trong C#](./how-to-insert-shape-using-documentbuilder-in-c/)
+Chèn hình dạng bằng DocumentBuilder trong C# để tạo các hình dạng nhóm trong tệp DOCX. Thực hiện theo hướng dẫn chi tiết từng bước của Aspose.Words kèm mã nguồn đầy đủ.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 

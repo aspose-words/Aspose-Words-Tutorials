@@ -463,6 +463,9 @@ Dowiedz się, jak konwertować pliki Markdown do formatu DOCX w Javie przy pomoc
 ### [Jak zapisać dokument jako docx z pliku Markdown w Javie](./how-to-save-document-as-docx-from-a-markdown-file-in-java/)
 Dowiedz się, jak zapisać dokument jako DOCX z pliku Markdown przy użyciu Aspose.Words for Java.
 
+### [Jak zapisać markdown jako docx w Javie](./how-to-save-markdown-as-docx-using-java/)
+Dowiedz się, jak zapisać markdown jako docx w Javie. Ten przewodnik krok po kroku pokazuje, jak przekonwertować markdown na Word, wyeksportować markdown do docx i zachować formatowanie.
+
 ## Najczęściej zadawane pytania
 
 **Q: Jak dodać znak wodny do istniejącego PDF przy użyciu Aspose.Words?**  

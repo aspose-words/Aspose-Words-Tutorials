@@ -141,6 +141,9 @@ Aspose.Words สำหรับ Java เป็น API ที่มีประ�
 ### [วิธีสร้างแผนภูมิวงกลม แทรกและปรับทิศทางใน Java](./how-to-create-a-pie-chart-insert-it-and-customize-orientatio/)
 เรียนรู้วิธีสร้างแผนภูมิวงกลมใน Aspose.Words for Java แทรกลงในเอกสารและปรับทิศทางตามต้องการ
 
+### [วิธีเพิ่มคอนโทรล ActiveX ลงในเอกสาร Word ด้วย C#](./how-to-add-activex-controls-to-a-word-document-with-c/)
+เรียนรู้วิธีเพิ่มคอนโทรล ActiveX ใน C# — แทรกคอนโทรล ActiveX, เพิ่มปุ่มคำสั่ง, และบันทึกเอกสารเป็น DOCX คู่มือแบบขั้นตอนต่อขั้นตอนสำหรับไฟล์ Word ที่โต้ตอบได้
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 

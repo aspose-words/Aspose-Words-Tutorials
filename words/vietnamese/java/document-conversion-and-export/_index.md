@@ -362,6 +362,9 @@ Hướng dẫn chi tiết cách chuyển đổi tài liệu DOCX sang Markdown t
 ### [Cách tạo biểu đồ tròn trong Word và lưu docx dưới dạng PDF](./how-to-create-pie-chart-in-word-and-save-docx-as-pdf/)
 Hướng dẫn tạo biểu đồ tròn trong Word và lưu tài liệu DOCX dưới dạng PDF bằng Aspose.Words cho Java.
 
+### [Cách lưu markdown thành file docx bằng Java](./how-to-save-markdown-as-docx-using-java/)
+Học cách lưu markdown dưới dạng docx bằng Java. Hướng dẫn từng bước này chỉ cho bạn cách chuyển markdown sang Word, xuất markdown ra định dạng docx và giữ nguyên định dạng.
+
 ## Câu hỏi thường gặp
 
 **Q: Làm thế nào để thêm watermark vào PDF hiện có bằng Aspose.Words?**  

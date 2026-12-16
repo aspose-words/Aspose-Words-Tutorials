@@ -142,6 +142,9 @@ C# में Aspose.Words का उपयोग करके एक खाल�
 ### [Java में पाई चार्ट बनाना, सम्मिलित करना और अभिविन्यास को अनुकूलित करना](./how-to-create-a-pie-chart-insert-it-and-customize-orientatio/)
 Java के लिए Aspose.Words का उपयोग करके पाई चार्ट बनाएं, उसे दस्तावेज़ में डालें और अभिविन्यास को अनुकूलित करें।
 
+### [C# के साथ Word दस्तावेज़ में ActiveX नियंत्रण कैसे जोड़ें](./how-to-add-activex-controls-to-a-word-document-with-c/)
+C# में ActiveX नियंत्रण कैसे जोड़ें सीखें—ActiveX नियंत्रण डालें, कमांड बटन जोड़ें, और दस्तावेज़ को DOCX के रूप में सहेजें। इंटरैक्टिव Word फ़ाइलों के लिए चरण‑दर‑चरण गाइड।
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

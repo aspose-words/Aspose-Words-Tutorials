@@ -158,6 +158,9 @@ Hướng dẫn tạo tài liệu Word trống và chèn điều khiển nội du
 ### [Cách tạo biểu đồ tròn, chèn nó và tùy chỉnh hướng trong Java](./how-to-create-a-pie-chart-insert-it-and-customize-orientatio/)
 Hướng dẫn tạo biểu đồ tròn, chèn vào tài liệu và điều chỉnh hướng bằng Aspose.Words cho Java.
 
+### [Cách thêm điều khiển ActiveX vào tài liệu Word bằng C#](./how-to-add-activex-controls-to-a-word-document-with-c/)
+Tìm hiểu cách thêm điều khiển ActiveX trong C# — chèn điều khiển ActiveX, thêm nút lệnh và lưu tài liệu dưới dạng DOCX. Hướng dẫn từng bước cho các tệp Word tương tác.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

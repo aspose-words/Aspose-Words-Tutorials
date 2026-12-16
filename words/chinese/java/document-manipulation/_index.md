@@ -97,6 +97,9 @@ Aspose.Words for Java 是一款功能强大且用途广泛的 API，允许开发
 ### [如何在 Java 中创建饼图、插入并自定义方向](./how-to-create-a-pie-chart-insert-it-and-customize-orientatio/)
 学习如何使用 Aspose.Words for Java 创建饼图、将其插入文档并调整方向。
 
+### [如何使用 C# 向 Word 文档添加 ActiveX 控件](./how-to-add-activex-controls-to-a-word-document-with-c/)
+学习如何在 C# 中添加 ActiveX 控件——插入 ActiveX 控件、添加命令按钮，并将文档保存为 DOCX。交互式 Word 文件的逐步指南。
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 

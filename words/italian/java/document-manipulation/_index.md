@@ -141,6 +141,9 @@ Impara a generare un documento Word vuoto usando Aspose.Words per Java con pochi
 
 ### [Come creare un grafico a torta, inserirlo e personalizzare l'orientamento in Java](./how-to-create-a-pie-chart-insert-it-and-customize-orientatio/)
 
+### [Come aggiungere controlli ActiveX a un documento Word con C#](./how-to-add-activex-controls-to-a-word-document-with-c/)
+Scopri come aggiungere controlli ActiveX in C# — inserisci un controllo ActiveX, aggiungi un pulsante di comando e salva il documento come DOCX. Guida passo‑passo per file Word interattivi.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 
