@@ -34,10 +34,15 @@ Trong lĩnh vực xử lý tài liệu, việc tích hợp hình ảnh và hình
 ### [How to hide shape in a Word document using Java](./how-to-hide-shape-in-a-word-document-using-java/)
 
 
+### [Cách ẩn hình dạng trong Word bằng Aspose.Words](./how-to-hide-shape-in-word-using-aspose-words/)
+
+
 ### [How to group shapes in Word with C# and DocumentBuilder](./how-to-group-shapes-in-word-with-c-and-documentbuilder/)
 
 ### [Cách tạo hình chữ nhật và nhóm các hình dạng trong Word bằng C#](./how-to-create-rectangle-shape-and-group-shapes-in-word-using/)
 
+### [Thêm hình chữ nhật và nhóm các hình dạng trong Java](./add-rectangle-shape-and-group-shapes-in-java/)
+Hướng dẫn chi tiết cách thêm hình chữ nhật và nhóm các hình dạng trong tài liệu Word bằng Java.
 
 ### [Lưu trang và hình ảnh tùy chỉnh trong Java với Aspose.Words Callbacks](./aspose-words-java-callback-custom-savings/)
 Hướng dẫn mã cho Aspose.Words Java
@@ -68,7 +73,7 @@ Hướng dẫn chi tiết cách chèn và tùy chỉnh hộp văn bản có hi�
 Hướng dẫn chi tiết cách tạo tài liệu PDF và chèn hình chữ nhật bằng Aspose.Words trong C#.
 
 ### [Tạo tài liệu Word bằng Java – Thêm bóng vào hình dạng](./create-word-document-java-add-shadow-to-shape-guide/)
-Hướng dẫn cách chèn và áp dụng hiệu ứng bóng cho các hình dạng trong tài liệu Word bằng Aspose.Words cho Java.
+Hướng dẫn cách chèn hình dạng có bóng vào tài liệu Word bằng Aspose.Words cho Java.
 
 ### [Nhóm các hình dạng trong Word với Java – Hướng dẫn chi tiết từng bước](./group-shapes-in-word-with-java-complete-step-by-step-guide/)
 Hướng dẫn chi tiết cách nhóm các hình dạng trong tài liệu Word bằng Java.
@@ -100,10 +105,6 @@ Hướng dẫn chi tiết cách nhóm các hình dạng trong tài liệu Word b
 
 ### [Ẩn hình ảnh trong Word – hướng dẫn từng bước Java với Aspose](./hide-picture-in-word-step-by-step-java-guide-with-aspose/)
 Hướng dẫn chi tiết cách ẩn hình ảnh trong tài liệu Word bằng Aspose.Words cho Java.
-
-### [Cách ẩn hình ảnh trong tài liệu Word bằng Java](./how-to-hide-image-word-in-a-word-document-using-java/)
-Hướng dẫn chi tiết cách ẩn hình ảnh trong tài liệu Word bằng Aspose.Words cho Java.
-
 ### [Cách nhóm các hình dạng trong tài liệu Word bằng Aspose.Words](./how-to-group-shapes-in-a-word-document-using-aspose-words/)
 Hướng dẫn chi tiết cách nhóm các hình dạng trong tài liệu Word bằng Aspose.Words cho Java.
 
@@ -175,6 +176,10 @@ Hướng dẫn tạo biểu đồ donut trong tài liệu Word bằng Aspose.Wor
 Hướng dẫn tạo biểu đồ donut và chèn biểu đồ tròn trong tài liệu Word bằng Aspose.Words cho Java.
 
 ### [Cách tạo tài liệu Word trống có hình ellipse ẩn](./create-a-blank-word-document-with-a-hidden-ellipse-shape/)
+### [Cách nhóm các hình dạng trong Word và đặt kích thước của chúng bằng lập trình](./how-to-group-shapes-in-word-and-set-their-dimensions-program/)
+
+## Tài nguyên bổ sung
+
 Hướng dẫn tạo tài liệu Word trống và chèn hình ellipse ẩn.
 
 ### [Cách tạo tài liệu Word với biểu đồ tròn trong Java](./how-to-create-a-word-document-with-a-pie-chart-in-java/)
@@ -197,7 +202,7 @@ Hướng dẫn tạo tài liệu Word trống và nhóm các hình dạng trong 
 ### [Tạo tài liệu Word với hình ảnh ẩn trong Java bằng Aspose.Words](./create-word-document-with-a-hidden-image-in-java-using-aspos/)
 Hướng dẫn tạo tài liệu Word và chèn hình ảnh ẩn bằng Aspose.Words cho Java.
 
-### [Cách chèn hình dạng bằng DocumentBuilder trong C#](./how-to-insert-shape-using-documentbuilder-in-c/)
+### [Cách thêm hình dạng vào tài liệu Word bằng Aspose.Words cho Java](./how-to-add-shape-to-word-documents-with-aspose-words-for-jav/)
 
 ## Tài nguyên bổ sung
 
@@ -221,16 +226,18 @@ Hướng dẫn tạo biểu đồ donut trong tài liệu Word bằng Aspose.Wor
 ### [Cách tạo tài liệu Word trống và nhóm các hình dạng trong Java](./how-to-create-a-blank-word-document-and-group-shapes-in-java/)
 Hướng dẫn tạo tài liệu Word trống và nhóm các hình dạng trong Java bằng Aspose.Words.
 
-### [Tạo tài liệu Word với hình ảnh ẩn trong Java bằng Aspose.Words](./create-word-document-with-a-hidden-image-in-java-using-aspos/)
-Hướng dẫn tạo tài liệu Word và chèn hình ảnh ẩn bằng Aspose.Words cho Java.
-
-## Tài nguyên bổ sung
-- [Tài liệu Aspose.Words cho Java](https://reference.aspose.com/words/java/)
+### [Tài liệu Aspose.Words cho Java](https://reference.aspose.com/words/java/)
 - [Tài liệu tham khảo API Aspose.Words cho Java](https://reference.aspose.com/words/java/)
 - [Tải xuống Aspose.Words cho Java](https://releases.aspose.com/words/java/)
 - [Diễn đàn Aspose.Words](https://forum.aspose.com/c/words/8)
 - [Hỗ trợ miễn phí](https://forum.aspose.com/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
+
+### [Cách ẩn hình ảnh trong tài liệu Word bằng Java](./how-to-hide-image-word-in-a-word-document-using-java/)
+ẩn hình ảnh trong tài liệu Word bằng Java – hướng dẫn chi tiết từng bước bao gồm mã ẩn ảnh, cách ẩn ảnh, xóa hình ảnh và làm cho hình dạng trở nên vô hình.
+
+### [Cách chèn hình dạng bằng DocumentBuilder trong C#](./how-to-insert-shape-using-documentbuilder-in-c/)
+Chèn hình dạng bằng DocumentBuilder trong C# để tạo các hình dạng nhóm trong tệp DOCX. Thực hiện theo hướng dẫn chi tiết từng bước của Aspose.Words kèm mã nguồn đầy đủ.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

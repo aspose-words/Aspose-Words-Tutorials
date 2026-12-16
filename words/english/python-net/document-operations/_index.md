@@ -98,6 +98,9 @@ Learn how to recover and open corrupted DOCX files using Aspose.Words for Python
     ### [How to recover docx files with Aspose.Words for Python – step‑by‑step guide](./how-to-recover-docx-files-with-aspose-words-for-python-step/)
 Step‑by‑step guide to recover corrupted DOCX files using Aspose.Words for Python.
 
+### [Recover corrupted docx with Aspose.Words for Python](./recover-corrupted-docx-with-aspose-words-for-python/)
+Recover corrupted docx files automatically using Aspose.Words for Python. Learn to open corrupted word file, enable recovery mode, and fix corrupted docx in minutes.
+
 ## Additional Resources
 
 - [Aspose.Words for Python-net Documentation](https://docs.aspose.com/words/python-net/)

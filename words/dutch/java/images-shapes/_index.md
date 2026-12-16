@@ -30,14 +30,14 @@ In de wereld van documentverwerking is het integreren van afbeeldingen en vormen
 
 ### [How to create rectangle shape and group shapes in Word using C#](./how-to-create-rectangle-shape-and-group-shapes-in-word-using/)
 
+### [Rechthoekvorm toevoegen en vormen groeperen in Java](./add-rectangle-shape-and-group-shapes-in-java/)
 
 ### [How to insert ellipse and rectangle shapes inside a group shape with Aspose.Words](./how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
 
 
 ### [How to hide shape in a Word document using Java](./how-to-hide-shape-in-a-word-document-using-java/)
 
-
-### [Hoe afbeelding verbergen in een Word-document met Java](./how-to-hide-image-word-in-a-word-document-using-java/)
+### [Hoe een vorm verbergen in Word met Aspose.Words](./how-to-hide-shape-in-word-using-aspose-words/)
 
 
 ### [How to group shapes in Word with C# and DocumentBuilder](./how-to-group-shapes-in-word-with-c-and-documentbuilder/)
@@ -165,9 +165,8 @@ Leer hoe u een leeg Word-document maakt en meerdere vormen groept met Aspose.Wor
 
 ### [Hoe Aspose te gebruiken om een afbeelding in te voegen en te verbergen in een Word-document](./how-to-use-aspose-to-insert-image-and-hide-it-in-a-word-docu/)
 
-### [Hoe een leeg Word-document te maken en een verborgen ellipsvorm toe te voegen in C#](./how-to-create-blank-word-document-and-add-a-hidden-ellipse-s/)
-
-### [Hoe een vorm in te voegen met DocumentBuilder in C#](./how-to-insert-shape-using-documentbuilder-in-c/)
+### [Hoe een vorm toe te voegen aan Word-documenten met Aspose.Words voor Java](./how-to-add-shape-to-word-documents-with-aspose-words-for-jav/)
+### [Hoe vormen groeperen in Word en hun afmetingen programmatisch instellen](./how-to-group-shapes-in-word-and-set-their-dimensions-program/)
 
 ## Aanvullende bronnen
 
@@ -193,6 +192,12 @@ Leer hoe u een leeg Word-document maakt en vormen groept met Aspose.Words voor J
 
 ### [Maak een Word-document met een verborgen afbeelding in Java met Aspose.Words](./create-word-document-with-a-hidden-image-in-java-using-aspos/)
 Leer hoe u een verborgen afbeelding toevoegt aan een Word-document met Aspose.Words voor Java.
+
+### [Hoe een afbeeldingwoord te verbergen in een Word‑document met Java](./how-to-hide-image-word-in-a-word-document-using-java/)
+verberg afbeelding in een Word‑document met Java – stapsgewijze handleiding met code om een afbeelding te verbergen, hoe je een afbeelding verbergt, het woord afbeelding verwijdert en de vorm onzichtbaar maakt.
+
+### [Hoe een vorm in te voegen met DocumentBuilder in C#](./how-to-insert-shape-using-documentbuilder-in-c/)
+Vorm invoegen met DocumentBuilder in C# om gegroepeerde vormen te maken in een DOCX‑bestand. Volg deze stapsgewijze Aspose.Words‑gids met volledige code.
 
 ## Aanvullende bronnen
 - [Aspose.Words voor Java-documentatie](https://reference.aspose.com/words/java/)

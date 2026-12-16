@@ -57,13 +57,11 @@
 | [Πώς να δημιουργήσετε κενό έγγραφο Word και σχήματα ομάδας σε C#](./how-to-create-blank-word-document-and-group-shapes-in-c/) |  |
 | [Δημιουργία ορθογωνίου σχήματος στο Word με C# – πλήρης οδηγός](./insert-rectangle-shape-in-word-with-c-complete-guide/) | Οδηγός βήμα‑βήμα για την προσθήκη ορθογωνίου σχήματος σε έγγραφο Word με C#. |
 | [Δημιουργία κενής εγγράφου Word και προσθήκη σχήματος ορθογωνίου](./create-a-blank-word-document-and-add-a-rectangle-shape/) | Μάθετε πώς να δημιουργήσετε ένα κενό έγγραφο Word και να προσθέσετε σχήμα ορθογωνίου χρησιμοποιώντας Aspose.Words για .NET. |
-
+| [Προγραμματιστική δημιουργία εγγράφου Word με σχήματα σε C#](./programmatically-create-word-document-with-shapes-in-c/) | Μάθετε πώς να δημιουργήσετε προγραμματιστικά ένα έγγραφο Word με σχήματα χρησιμοποιώντας C# και Aspose.Words. |
 {{< /blocks/products/pf/tutorial-page-section >}}
-
 
 {{< /blocks/products/pf/main-container >}}
 
 {{< /blocks/products/pf/main-wrap-class >}}
-
 
 {{< blocks/products/products-backtop-button >}}

@@ -132,8 +132,6 @@ Lär dig hur du skapar en ActiveX-knapp i ett DOCX-dokument med Java, steg-för-
 
 ### [Skapa ett tomt Word-dokument och lägg till en ActiveX-knapp i C#](./create-a-blank-word-document-and-add-an-activex-button-in-c/)
 
-### [Hur man lägger till ActiveX-kontroller i ett Word-dokument med C#](./how-to-add-activex-controls-to-a-word-document-with-c/)
-
 ### [Skapa ett tomt dokument med en interaktiv kommandoknapp i Word med Java](./create-blank-document-with-an-interactive-command-button-in/)
 
 Lär dig hur du skapar ett tomt Word-dokument och lägger till en interaktiv kommandoknapp med Aspose.Words för Java.
@@ -155,7 +153,10 @@ Lär dig hur du snabbt skapar ett tomt Word-dokument i Java med Aspose.Words.
 
 ### [Hur man ställer in taggnamn och lägger till SDT i ett Word-dokument med C#](./how-to-set-tag-name-and-add-sdt-in-a-word-document-with-c/)
 
-Lär dig hur du sätter taggnamn och lägger till Structured Document Tags i ett Word-dokument med C#.
+### [Hur man skapar ett cirkeldiagram, infogar det och anpassar orienteringen i Java](./how-to-create-a-pie-chart-insert-it-and-customize-orientatio/)
+
+### [Hur man lägger till ActiveX‑kontroller i ett Word‑dokument med C#](./how-to-add-activex-controls-to-a-word-document-with-c/)
+Lär dig hur du lägger till ActiveX‑kontroller i C# — infoga ActiveX‑kontroll, lägga till kommandoknapp och spara dokumentet som DOCX. Steg‑för‑steg‑guide för interaktiva Word‑filer.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

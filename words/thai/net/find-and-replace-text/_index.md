@@ -37,6 +37,7 @@ Aspose.Words สำหรับ .NET เป็นไลบรารีที่�
 | [วิธีแทนที่ตัวแปรในไฟล์ docx ด้วย Aspose.Words](./how-to-replace-placeholders-in-docx-files-with-aspose-words/) | เรียนรู้วิธีแทนที่ตัวแปรในไฟล์ DOCX ด้วย Aspose.Words สำหรับ .NET อย่างละเอียด
 | [แทนที่ข้อความในตาราง](./replace-text-in-table/) | แทนที่ข้อความในตาราง Word ได้อย่างง่ายดายโดยใช้ Aspose.Words สำหรับ .NET ด้วยคำแนะนำทีละขั้นตอนโดยละเอียดนี้
 - [วิธีสร้างเทมเพลตเอกสารและเติมข้อมูลใน C#](./how-to-generate-document-template-and-fill-it-with-data-in-c/) | เรียนรู้วิธีสร้างเทมเพลตเอกสาร Word และเติมข้อมูลอัตโนมัติด้วย Aspose.Words สำหรับ .NET ใน C#
+- [วิธีทำเมลเมิร์จเอกสารด้วย Aspose.Words](./how-to-mail-merge-a-document-with-aspose-words/) | เรียนรู้วิธีใช้เมลเมิร์จเพื่อสร้างเอกสารหลายฉบับจากเทมเพลตด้วย Aspose.Words สำหรับ .NET
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

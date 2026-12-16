@@ -30,10 +30,9 @@
 
 ### [How to hide shape in a Word document using Java](./how-to-hide-shape-in-a-word-document-using-java/)
 
+### [Πώς να κρύψετε σχήμα σε Word χρησιμοποιώντας το Aspose.Words](./how-to-hide-shape-in-word-using-aspose-words/)
 
 ### [How to group shapes in Word with C# and DocumentBuilder](./how-to-group-shapes-in-word-with-c-and-documentbuilder/)
-
-### [Πώς να εισαγάγετε σχήμα χρησιμοποιώντας το DocumentBuilder σε C#](./how-to-insert-shape-using-documentbuilder-in-c/)
 
 ### [Πώς να δημιουργήσετε σχήμα ορθογωνίου και να ομαδοποιήσετε σχήματα σε Word χρησιμοποιώντας C#](./how-to-create-rectangle-shape-and-group-shapes-in-word-using/)
 
@@ -72,6 +71,9 @@
 ### [Ομαδοποίηση σχημάτων σε Word με Java – Πλήρης οδηγός βήμα προς βήμα](./group-shapes-in-word-with-java-complete-step-by-step-guide/)
 Μάθετε πώς να ομαδοποιήσετε σχήματα σε έγγραφα Word χρησιμοποιώντας το Aspose.Words για Java, με πλήρη βήματα και παραδείγματα.
 
+### [Προσθήκη σχήματος ορθογωνίου και ομαδοποίηση σχημάτων σε Java](./add-rectangle-shape-and-group-shapes-in-java/)
+### [Πώς να ομαδοποιήσετε σχήματα στο Word και να ορίσετε τις διαστάσεις τους προγραμματιστικά](./how-to-group-shapes-in-word-and-set-their-dimensions-program/)
+
 ### [Δημιουργία εγγράφου Word Java – Προσθήκη σχήματος με εφέ σκιάς](./create-word-document-java-add-shape-with-shadow-effect/)
 Μάθετε πώς να προσθέσετε σχήμα με εφέ σκιάς σε έγγραφο Word χρησιμοποιώντας το Aspose.Words για Java.
 
@@ -101,11 +103,13 @@
 
 ### [Δημιουργία σχήματος ορθογωνίου σε Word με Java – Πλήρης Οδηγός](./create-rectangle-shape-in-word-with-java-full-guide/)
 
+### [Δημιουργία σχήματος ορθογωνίου σε έγγραφο Word χρησιμοποιώντας Java](./create-rectangle-shape-in-a-word-document-using-java/)
+
 ### [Δημιουργία σχήματος πλαισίου κειμένου σε Java – Πλήρης οδηγός προσθήκης σκιών](./create-text-box-shape-in-java-complete-guide-to-adding-shado/)
 
 ### [Πώς να χρησιμοποιήσετε το Aspose για να εισάγετε εικόνα και να την κρύψετε σε έγγραφο Word](./how-to-use-aspose-to-insert-image-and-hide-it-in-a-word-docu/)
 
-### [Πώς να κρύψετε εικόνα Word σε έγγραφο Word χρησιμοποιώντας Java](./how-to-hide-image-word-in-a-word-document-using-java/)
+### [Πώς να προσθέσετε σχήμα σε έγγραφα Word με το Aspose.Words για Java](./how-to-add-shape-to-word-documents-with-aspose-words-for-jav/)
 
 ## Πρόσθετοι Πόροι
 
@@ -131,6 +135,12 @@
 
 ### [Δημιουργία εγγράφου Word με κρυφή εικόνα σε Java χρησιμοποιώντας το Aspose.Words](./create-word-document-with-a-hidden-image-in-java-using-aspos/)
 Μάθετε πώς να ενσωματώσετε κρυφή εικόνα σε έγγραφο Word χρησιμοποιώντας το Aspose.Words για Java.
+
+### [Πώς να κρύψετε τη λέξη εικόνας σε ένα έγγραφο Word χρησιμοποιώντας Java](./how-to-hide-image-word-in-a-word-document-using-java/)
+Απόκρυψη λέξης εικόνας σε έγγραφο Word με Java – οδηγός βήμα‑βήμα που περιλαμβάνει κώδικα απόκρυψης εικόνας, πώς να κρύψετε την εικόνα, να αφαιρέσετε τη λέξη εικόνας και να κάνετε το σχήμα αόρατο.
+
+### [Πώς να εισάγετε σχήμα χρησιμοποιώντας το DocumentBuilder σε C#](./how-to-insert-shape-using-documentbuilder-in-c/)
+Εισαγωγή σχήματος χρησιμοποιώντας το DocumentBuilder σε C# για τη δημιουργία ομαδοποιημένων σχημάτων σε αρχείο DOCX. Ακολουθήστε αυτόν τον οδηγό Aspose.Words βήμα‑βήμα με πλήρη κώδικα.
 
 ## Πρόσθετοι Πόροι
 - [Aspose.Words για τεκμηρίωση Java](https://reference.aspose.com/words/java/)

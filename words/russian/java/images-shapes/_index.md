@@ -30,11 +30,9 @@
 
 ### [How to hide shape in a Word document using Java](./how-to-hide-shape-in-a-word-document-using-java/)
 
+### [Как скрыть фигуру в Word с помощью Aspose.Words](./how-to-hide-shape-in-word-using-aspose-words/)
 
 ### [How to group shapes in Word with C# and DocumentBuilder](./how-to-group-shapes-in-word-with-c-and-documentbuilder/)
-
-
-### [How to insert shape using DocumentBuilder in C#](./how-to-insert-shape-using-documentbuilder-in-c/)
 
 
 ### [Сохранение пользовательских страниц и изображений в Java с помощью обратных вызовов Aspose.Words](./aspose-words-java-callback-custom-savings/)
@@ -124,14 +122,14 @@
 ### [Создание прямоугольной фигуры в Word с помощью Java – Полное руководство](./create-rectangle-shape-in-word-with-java-full-guide/)
 Подробное руководство по созданию и настройке прямоугольных фигур в документах Word с использованием Aspose.Words для Java.
 
-### [Группировка фигур в Word и добавление прямоугольника с помощью Aspose.Words](./group-shapes-in-word-and-add-a-rectangle-with-aspose-words/)
+### [Группировка фигур в Word и добавление прямоугольника с Aspose.Words](./group-shapes-in-word-and-add-a-rectangle-with-aspose-words/)
 Узнайте, как группировать фигуры и добавлять прямоугольник в документ Word с Aspose.Words для Java.
 
 ### [Как скрыть фигуру в Word с помощью C# и Aspose.Words](./how-to-hide-shape-in-word-with-c-and-aspose-words/)
 Узнайте, как скрыть фигуру в документе Word, используя C# и библиотеку Aspose.Words.
 
 ### [Как создать пустой документ Word и сгруппировать фигуры в Java](./how-to-create-blank-word-document-and-group-shapes-in-java/)
-Узнайте, как создать пустой документ Word и объединить фигуры в один объект с помощью Aspose.Words для Java.
+Узнайте, как создать пустый документ Word и объединить фигуры в один объект с помощью Aspose.Words для Java.
 
 ### [Создание нового документа Word с скрытой картинкой – пошаговое руководство](./create-new-word-document-with-a-hidden-picture-step-by-step/)
 Узнайте, как добавить скрытую картинку в новый документ Word с помощью Aspose.Words для Java.
@@ -195,7 +193,7 @@
 ### [Как создать кольцевую диаграмму в документе Word с помощью Java](./how-to-create-doughnut-chart-in-a-word-document-with-java/)
 Узнайте, как программно добавить кольцевую диаграмму в документ Word с использованием Aspose.Words для Java.
 
-### [Как создать пустой документ Word и сгруппировать фигуры в Java](./how-to-create-blank-word-document-and-group-shapes-in-java/)
+### [Как создать пустой документ и сгруппировать фигуры в Java](./how-to-create-blank-word-document-and-group-shapes-in-java/)
 Узнайте, как создать пустой документ Word и сгруппировать фигуры с помощью Aspose.Words для Java.
 
 ### [Создать документ Word с скрытым изображением в Java с использованием Aspose.Words](./create-word-document-with-a-hidden-image-in-java-using-aspos/)
@@ -209,19 +207,32 @@
 - [Бесплатная поддержка](https://forum.aspose.com/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
 
-{{< /blocks/products/pf/tutorial-page-section >}}
 
 
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
 
 
-{{< blocks/products/products-backtop-button >}}
+
 
 ### [Как использовать Aspose для вставки изображения и скрытия его в документе Word](./how-to-use-aspose-to-insert-image-and-hide-it-in-a-word-docu/)
 
 Узнайте, как вставить изображение в документ Word и скрыть его с помощью Aspose.Words для Java.
 
-### [Как скрыть изображение в документе Word с помощью Java](./how-to-hide-image-word-in-a-word-document-using-java/)
-Узнайте, как скрыть изображение в документе Word, используя Aspose.Words для Java.
+### [Добавление прямоугольной фигуры и группировка фигур в Java](./add-rectangle-shape-and-group-shapes-in-java/)
+
+### [Как добавить фигуру в документы Word с помощью Aspose.Words для Java](./how-to-add-shape-to-word-documents-with-aspose-words-for-jav/)
+
+Узнайте, как добавить фигуру в документы Word с помощью Aspose.Words для Java.
+
+### [Как группировать фигуры в Word и программно задавать их размеры](./how-to-group-shapes-in-word-and-set-their-dimensions-program/)
+
+### [Как скрыть изображение слова в документе Word с помощью Java](./how-to-hide-image-word-in-a-word-document-using-java/)
+скрыть изображение в документе Word с помощью Java – пошаговое руководство, включающее код скрытия изображения, как скрыть изображение, удалить изображение Word и сделать форму невидимой.
+
+### [Как вставить форму с помощью DocumentBuilder в C#](./how-to-insert-shape-using-documentbuilder-in-c/)
+Вставка фигуры с помощью DocumentBuilder в C# для создания сгруппированных фигур в файле DOCX. Следуйте этому пошаговому руководству Aspose.Words с полным кодом.
+
+{{< /blocks/products/pf/tutorial-page-section >}}
+{{< /blocks/products/pf/main-container >}}
+{{< /blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/products-backtop-button >}}

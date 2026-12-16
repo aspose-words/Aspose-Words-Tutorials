@@ -89,7 +89,7 @@ Aspose.Words for Java 的主要功能之一是能夠 **convert docx to pdf** 以
 
 ### [在 Java 中從 docx 建立 markdown – 完整 Aspose.Words 指南](./create-markdown-from-docx-in-java-full-aspose-words-guide/)
 
-### [如何使用 Aspose.Words for Java 將 Markdown 儲存為 DOCX](./how-to-save-markdown-as-docx-using-java/)
+### [如何使用 Aspose.Words for Java 將 Markdown 儲存為 DOCX](./how-to-save-markdown-as-docx-using-aspose-words-for-java/)
 
 ### [aspose word to pdf – Convert DOCX to PDF in Java](./aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
 
@@ -140,7 +140,7 @@ Aspose.Words for Java 的主要功能之一是能夠 **convert docx to pdf** 以
 ### [使用 Aspose.Words 將 docx 儲存為 pdf – 完整 Java 指南](./save-docx-as-pdf-with-aspose-words-complete-java-guide/)
 了解如何使用 Aspose.Words for Java 將 DOCX 檔案一次性轉換並儲存為 PDF，提供完整步驟與範例程式碼。
 
-### [在 Java 中將 DOCX 轉換為 Markdown 時以 Base64 嵌入圖像](./embed-images-as-base64-when-converting-docx-to-markdown-in-java/)
+### [在 Java 中將 DOCX 轉換為 Markdown 時以 Base64 嵌入圖像](./embed-images-as-base64-when-converting-docx-to-markdown-in-j/)
 在 Aspose.Words for Java 中將 DOCX 轉換為 Markdown，將圖像以 Base64 編碼嵌入，避免外部檔案依賴。
 
 ### [如何從 DOCX 匯出 LaTeX – 完整 Java 指南](./how-to-export-latex-from-docx-complete-java-guide/)
@@ -212,7 +212,7 @@ Aspose.Words for Java 的主要功能之一是能夠 **convert docx to pdf** 以
 ### [使用 Aspose.Words 將 docx 儲存為 pdf – 完整 Java 指南](./save-docx-as-pdf-with-aspose-words-complete-java-guide/)
 了解如何使用 Aspose.Words for Java 將 DOCX 檔案一次性轉換並儲存為 PDF，提供完整步驟與範例程式碼。
 
-### [在 Java 中將 DOCX 轉換為 Markdown 時以 Base64 嵌入圖像](./embed-images-as-base64-when-converting-docx-to-markdown-in-java/)
+### [在 Java 中將 DOCX 轉換為 Markdown 時以 Base64 嵌入圖像](./embed-images-as-base64-when-converting-docx-to-markdown/)
 
 ### [將文件另存為 PDF – Aspose.Words Java 完整可存取指南](./save-document-as-pdf-with-aspose-words-java-full-accessibili/)
 
@@ -283,7 +283,8 @@ Aspose.Words for Java 的主要功能之一是能夠 **convert docx to pdf** 以
 
 ### [如何在 Java 中將 Markdown 檔案儲存為 docx 文件](./how-to-save-document-as-docx-from-a-markdown-file-in-java/)
 
-### [如何使用 Java 將 Markdown 儲存為 DOCX](./how-to-save-markdown-as-docx-using-java/)
+### [如何使用 Java 將 Markdown 儲存為 docx 檔](./how-to-save-markdown-as-docx-using-java/)
+學習如何使用 Java 將 Markdown 儲存為 docx。這一步一步的指南會教你如何將 Markdown 轉換為 Word、匯出 Markdown 為 docx，並保持格式完整。
 
 ## 常見問題
 

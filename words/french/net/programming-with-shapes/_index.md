@@ -56,13 +56,12 @@ En utilisant Aspose.Words pour .NET et en suivant ces tutoriels, vous maîtriser
 | [Comment créer un docx avec forme cachée avec Aspose.Words en C#](./how-to-create-hidden-shape-docx-with-aspose-words-in-c/) | Apprenez à créer un document Word contenant une forme cachée à l'aide d'Aspose.Words pour .NET en C#. |
 | [Comment créer un document Word vierge et regrouper des formes en C#](./how-to-create-blank-word-document-and-group-shapes-in-c/) | Apprenez à créer un document Word vierge et à regrouper des formes en C# avec Aspose.Words. |
 | [Créer un document Word vierge et ajouter une forme rectangulaire](./create-a-blank-word-document-and-add-a-rectangle-shape/) | Apprenez à créer un document Word vierge et y insérer une forme rectangulaire avec Aspose.Words pour .NET. |
+| [Créer un document Word programmatique avec des formes en C#](./programmatically-create-word-document-with-shapes-in-c/) | Apprenez à créer un document Word contenant des formes en C# à l'aide d'Aspose.Words pour .NET. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
-
 
 {{< /blocks/products/pf/main-container >}}
 
 {{< /blocks/products/pf/main-wrap-class >}}
-
 
 {{< blocks/products/products-backtop-button >}}

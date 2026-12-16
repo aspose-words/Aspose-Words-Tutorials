@@ -37,6 +37,7 @@
 | [तालिका में पाठ बदलें](./replace-text-in-table/) | इस विस्तृत, चरण-दर-चरण मार्गदर्शिका के साथ .NET के लिए Aspose.Words का उपयोग करके Word तालिका में पाठ को आसानी से बदलें। |
 | [C# में दस्तावेज़ टेम्प्लेट बनाकर डेटा से भरें](./how-to-generate-document-template-and-fill-it-with-data-in-c/) | C# में दस्तावेज़ टेम्प्लेट बनाकर डेटा से भरने का तरीका सीखें। |
 | [Aspose.Words के साथ docx फ़ाइलों में प्लेसहोल्डर बदलें](./how-to-replace-placeholders-in-docx-files-with-aspose-words/) | Aspose.Words का उपयोग करके docx फ़ाइलों में प्लेसहोल्डर को बदलने की चरण‑दर‑चरण गाइड। |
+| [Aspose.Words के साथ दस्तावेज़ को मेल मर्ज कैसे करें](./how-to-mail-merge-a-document-with-aspose-words/) | Aspose.Words का उपयोग करके दस्तावेज़ में डेटा को मर्ज करने की प्रक्रिया सीखें। |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

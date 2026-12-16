@@ -68,9 +68,6 @@ Então, mergulhe nos tutoriais listados abaixo e desbloqueie todo o potencial do
 Para mais informações, consulte a [Aspose.Words for Java API Documentation](https://reference.aspose.com/words/java/), e para começar, faça o download [aqui](https://releases.aspose.com/words/java/). Se você tiver dúvidas ou precisar de assistência, sinta‑se à vontade para acessar nosso [support forum](https://forum.aspose.com/).
 
 ## Tutoriais de Conversão e Exportação de Documentos
-### [How to save markdown as docx using Java](./how-to-save-markdown-as-docx-using-java/)
-
-
 ### [How to convert docx to markdown with table support in Java](./how-to-convert-docx-to-markdown-with-table-support-in-java/)
 
 ### [Como converter docx para markdown em Java com suporte a tabelas](./how-to-convert-docx-to-markdown-in-java-with-table-support/)
@@ -364,6 +361,9 @@ Aprenda a gerar PDFs acessíveis a partir de documentos DOCX usando Aspose.Words
 
 ### [Como Salvar PNG a partir do Word – Guia Completo Passo a Passo](./how-to-save-png-from-word-complete-step-by-step-guide/)
 Aprenda a extrair e salvar imagens PNG de documentos Word usando Aspose.Words for Java em um guia detalhado passo a passo.
+
+### [Como salvar markdown como docx usando Java](./how-to-save-markdown-as-docx-using-java/)
+Aprenda como salvar markdown como docx com Java. Este guia passo a passo mostra como converter markdown para Word, exportar markdown para docx e manter a formatação intacta.
 
 ## Perguntas Frequentes
 

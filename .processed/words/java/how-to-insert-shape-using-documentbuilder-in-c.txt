@@ -1,0 +1,7 @@
+Title: How to insert shape using DocumentBuilder in C#
+Slug: how-to-insert-shape-using-documentbuilder-in-c
+Category: images-shapes
+ProcessedDate: 2026-11-28T21:32:43.967127
+SourceRepo: AI Search API
+Keywords: insert shape using documentbuilder
+PRNumber: 1218

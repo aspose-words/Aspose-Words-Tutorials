@@ -69,9 +69,6 @@ weight: 22
 Для получения дополнительной информации ознакомьтесь с [Aspose.Words for Java API Documentation](https://reference.aspose.com/words/java/), а чтобы начать, скачайте его [здесь](https://releases.aspose.com/words/java/). Если у вас есть вопросы или нужна помощь, смело обращайтесь к нашему [форуму поддержки](https://forum.aspose.com/).
 
 ## Учебные пособия по конвертации и экспорту документов
-### [How to save markdown as docx using Java](./how-to-save-markdown-as-docx-using-java/)
-
-
 ### [How to convert docx to markdown with table support in Java](./how-to-convert-docx-to-markdown-with-table-support-in-java/)
 
 
@@ -517,6 +514,9 @@ weight: 22
 
 ### [Как сохранить документ как docx из файла Markdown в Java](./how-to-save-document-as-docx-from-a-markdown-file-in-java/)
 Сохраните документ в формате DOCX, преобразовав исходный файл Markdown с помощью Aspose.Words for Java.
+
+### [Как сохранить markdown в формате docx с помощью Java](./how-to-save-markdown-as-docx-using-java/)
+Узнайте, как сохранять markdown в формате docx с помощью Java. Это пошаговое руководство покажет, как конвертировать markdown в Word, экспортировать markdown в docx и сохранить форматирование без изменений.
 
 ## Часто задаваемые вопросы
 

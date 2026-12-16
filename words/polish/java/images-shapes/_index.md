@@ -28,9 +28,6 @@ dziedzinie przetwarzania dokumentów integrowanie obrazów i kształtów jest kl
 
 ## Dostępne samouczki
 
-### [How to hide image word in a Word document using Java](./how-to-hide-image-word-in-a-word-document-using-java/)
-
-
 ### [How to create a doughnut chart and insert a pie chart](./how-to-create-a-doughnut-chart-and-insert-a-pie-chart/)
 
 
@@ -39,10 +36,9 @@ dziedzinie przetwarzania dokumentów integrowanie obrazów i kształtów jest kl
 
 ### [How to hide shape in a Word document using Java](./how-to-hide-shape-in-a-word-document-using-java/)
 
+### [Jak ukryć kształt w Wordzie przy użyciu Aspose.Words](./how-to-hide-shape-in-word-using-aspose-words/)
 
 ### [How to group shapes in Word with C# and DocumentBuilder](./how-to-group-shapes-in-word-with-c-and-documentbuilder/)
-
-### [Jak wstawić kształt przy użyciu DocumentBuilder w C#](./how-to-insert-shape-using-documentbuilder-in-c/)
 
 ### [Jak utworzyć prostokątny kształt i grupować kształty w Wordzie przy użyciu C#](./how-to-create-rectangle-shape-and-group-shapes-in-word-using/)
 
@@ -90,7 +86,8 @@ Dowiedz się, jak dodać kształt z efektem cienia do dokumentu Word przy użyci
 Kompletny przewodnik pokazujący, jak w Javie utworzyć prostokątny kształt przy użyciu Aspose.Words.
 
 ### [Jak wstawić grupowy kształt w Javie – kompletny przewodnik](./how-to-insert-group-shape-in-java-complete-guide/)
-Dowiedz się, jak dodać i zarządzać grupowymi kształtami w dokumentach Word przy użyciu Aspose.Words dla Java.
+
+### [Dodaj prostokątny kształt i grupuj kształty w Javie](./add-rectangle-shape-and-group-shapes-in-java/)
 
 ### [Utwórz pusty dokument Word z grupowanymi prostokątami – przewodnik C#](./create-blank-word-document-with-grouped-rectangles-c-guide/)
 Dowiedz się, jak utworzyć pusty dokument Word i dodać grupowane prostokąty przy użyciu Aspose.Words w C#.
@@ -144,7 +141,6 @@ Dowiedz się, jak dodać cień do kształtu w dokumentach Word przy użyciu Aspo
 Dowiedz się, jak utworzyć pusty dokument Word i dodać do niego grupowany kształt przy użyciu Aspose.Words dla Java.
 
 ### [Utwórz dokument Word w Javie – Wstaw i ukryj obrazy](./create-word-document-java-insert-and-hide-images-with-aspose/)
-Dowiedz się, jak wstawiać obrazy do dokumentu Word i ukrywać je, korzystając z Aspose.Words dla Java.
 
 ### [Jak wstawić elipsę i prostokąt wewnątrz grupy kształtów przy użyciu Aspose.Words](./how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
 Instrukcja dodawania elipsy i prostokąta do grupy kształtów w dokumentach Word przy użyciu Aspose.Words dla Java.
@@ -159,7 +155,7 @@ Dowiedz się, jak w Javie utworzyć pusty dokument Word i dodać do niego grupow
 Dowiedz się, jak dodać przycisk CommandButton przy użyciu ActiveX w aplikacji Java z Aspose.Words.
 
 ### [Utwórz dokument Word w Javie – ukryj kształt i ustaw kolor wypełnienia](./create-word-document-java-hide-shape-and-set-fill-color/)
-Dowiedz się, jak ukryć kształt i ustawić jego kolor wypełnienia w dokumencie Word przy użyciem Aspose.Words dla Java.
+Dowiedz się, jak ukryć kształt i ustawić jego kolor wypełnienia w dokumencie Word przy użyciu Aspose.Words dla Java.
 
 ### [Jak utworzyć pusty dokument Word z grupowanymi kształtami](./how-to-create-blank-word-document-with-grouped-shapes/)
 Dowiedz się, jak stworzyć pusty dokument Word i dodać do niego grupowane kształty przy użyciu Aspose.Words dla Java.
@@ -174,6 +170,9 @@ Dowiedz się, jak programowo utworzyć dokument Word i dodać do niego kształt 
 
 ### [Jak używać Aspose do wstawiania obrazu i ukrywania go w dokumencie Word](./how-to-use-aspose-to-insert-image-and-hide-it-in-a-word-docu/)
 
+### [Jak dodać kształt do dokumentów Word przy użyciu Aspose.Words dla Java](./how-to-add-shape-to-word-documents-with-aspose-words-for-jav/)
+### [Jak grupować kształty w Wordzie i programowo ustawiać ich wymiary](./how-to-group-shapes-in-word-and-set-their-dimensions-program/)
+Dowiedz się, jak grupować kształty w Wordzie i ustawiać ich wymiary programowo przy użyciu Aspose.Words dla Java.
 
 ## Dodatkowe zasoby
 
@@ -198,7 +197,13 @@ Dowiedz się, jak generować wykresy pierścieniowe w dokumentach Word przy uży
 Dowiedz się, jak w Javie utworzyć pusty dokument Word oraz grupować kształty w jednym pliku.
 
 ### [Utwórz dokument Word z ukrytym obrazem w Javie przy użyciu Aspose.Words](./create-word-document-with-a-hidden-image-in-java-using-aspos/)
-Dowiedz się, jak w Javie utworzyć dokument Word zawierający ukryty obraz przy użyciem Aspose.Words.
+Dowiedz się, jak w Javie utworzyć dokument Word zawierający ukryty obraz przy użyciu Aspose.Words.
+
+### [Jak ukryć słowo‑obraz w dokumencie Word przy użyciu Javy](./how-to-hide-image-word-in-a-word-document-using-java/)
+ukryj obraz w dokumencie Word przy użyciu Javy – przewodnik krok po kroku, zawierający kod ukrywania obrazu, jak ukryć obraz, usunąć słowo obraz i uczynić kształt niewidzialnym.
+
+### [Jak wstawić kształt przy użyciu DocumentBuilder w C#](./how-to-insert-shape-using-documentbuilder-in-c/)
+Wstaw kształt przy użyciu DocumentBuilder w C#, aby utworzyć grupowane kształty w pliku DOCX. Postępuj zgodnie z tym szczegółowym przewodnikiem Aspose.Words z pełnym kodem.
 
 ## Dodatkowe zasoby
 - [Aspose.Words dla dokumentacji Java](https://reference.aspose.com/words/java/)

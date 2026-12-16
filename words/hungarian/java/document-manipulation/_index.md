@@ -139,10 +139,14 @@ Ismerje meg, hogyan hozhat létre üres Word dokumentumot egyszerű szöveges ta
 
 ### [Üres Word dokumentum létrehozása és ActiveX gomb hozzáadása C#-ban](./create-a-blank-word-document-and-add-an-activex-button-in-c/)
 Ismerje meg, hogyan hozhat létre üres Word dokumentumot, és adhat hozzá ActiveX gombot C#-ban az Aspose.Words segítségével.
-### [ActiveX vezérlők hozzáadása Word dokumentumhoz C#-ban](./how-to-add-activex-controls-to-a-word-document-with-c/)
-Ismerd meg, hogyan adhat hozzá ActiveX vezérlőket Word dokumentumokhoz C#-ban az Aspose.Words segítségével.
+
 ### [Hogyan szúrjunk be egyszerű szöveges tartalomvezérlőt egy Word dokumentumba C#-ban](./how-to-insert-plain-text-content-control-in-a-word-document/)
 Egyszerű szöveges tartalomvezérlő hozzáadása Word dokumentumhoz C#-ban.
+
+### [Hogyan hozzunk létre kördiagramot, szúrjuk be, és testre szabjuk a tájolását Java-ban](./how-to-create-a-pie-chart-insert-it-and-customize-orientatio/)
+
+### [Hogyan adhatunk hozzá ActiveX vezérlőket egy Word-dokumentumhoz C#-ban](./how-to-add-activex-controls-to-a-word-document-with-c/)
+Tanulja meg, hogyan adjon hozzá ActiveX vezérlőket C#-ban — ActiveX vezérlő beszúrása, parancsgomb hozzáadása, és a dokumentum mentése DOCX formátumban. Lépésről lépésre útmutató interaktív Word fájlokhoz.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

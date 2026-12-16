@@ -28,6 +28,9 @@ Belge işleme alanında, görsel olarak çekici ve bilgilendirici içerik oluşt
 
 ## Mevcut Eğitimler
 
+### [How to group shapes in Word and set their dimensions programmatically](./how-to-group-shapes-in-word-and-set-their-dimensions-program/)
+
+
 ### [How to use Aspose to insert image and hide it in a Word document](./how-to-use-aspose-to-insert-image-and-hide-it-in-a-word-docu/)
 
 
@@ -36,7 +39,7 @@ Belge işleme alanında, görsel olarak çekici ve bilgilendirici içerik oluşt
 
 ### [How to hide shape in a Word document using Java](./how-to-hide-shape-in-a-word-document-using-java/)
 
-### [How to hide image word in a Word document using Java](./how-to-hide-image-word-in-a-word-document-using-java/)
+### [Aspose.Words kullanarak Word'de şekli gizleme](./how-to-hide-shape-in-word-using-aspose-words/)
 
 
 ### [How to group shapes in Word with C# and DocumentBuilder](./how-to-group-shapes-in-word-with-c-and-documentbuilder/)
@@ -142,7 +145,6 @@ Java kullanarak Word belgelerinde şekilleri nasıl gruplayacağınızı adım a
 
 ### [Java’da Şekle Gölge Ekle – Tam Programlama Kılavuzu](./add-shadow-to-shape-in-java-complete-programming-guide/)
 Java kullanarak Word belgelerinde şekillere gölge eklemeyi adım adım öğrenin.
-
 ### [Gruplandırılmış Şekilli Boş Word Belgesi Oluşturma – Java Rehberi](./create-blank-word-document-with-grouped-shape-java-guide/)
 Java ile grup içinde şekil içeren boş bir Word belgesi oluşturmayı adım adım öğrenin.
 
@@ -158,14 +160,12 @@ Java kullanarak bir Word belgesi oluşturun ve içinde birden fazla şekli grupl
 Java kullanarak ActiveX kontrolü ekleyerek bir CommandButton oluşturmayı öğrenin.
 
 ### [Java ile Word belgesi oluştur – şekli gizle ve dolgu rengini ayarla](./create-word-document-java-hide-shape-and-set-fill-color/)
-Java kullanarak bir Word belgesine şekli gizleyip dolgu rengini ayarlamayı öğrenin.
+Java kullanarak bir Word belgesine şekli gizleyip dolgu rengini ayarlayın.
 ### [Gruplanmış Şekillerle Boş Word Belgesi Oluşturma](./how-to-create-blank-word-document-with-grouped-shapes/)
 Java kullanarak grup halinde şekiller içeren boş bir Word belgesi oluşturmayı öğrenin.
 
 ### [Java ile Word belgesinde halka grafik oluşturma](./how-to-create-doughnut-chart-in-a-word-document-with-java/)
 Java ve Aspose.Words kullanarak bir Word belgesine halka grafik eklemeyi öğrenin.
-
-### [Döner grafik oluşturma ve pasta grafiği ekleme](./how-to-create-a-doughnut-chart-and-insert-a-pie-chart/)
 
 ### [Java'da Boş Word Belgesi Oluşturma ve Şekilleri Gruplama](./how-to-create-a-blank-word-document-and-group-shapes-in-java/)
 Java kullanarak boş bir Word belgesi oluşturmayı ve şekilleri gruplanmayı öğrenin.
@@ -180,9 +180,9 @@ Java kullanarak programlı bir şekilde Word belgesine şekil eklemeyi öğrenin
 
 ### [C# ile Word'de dikdörtgen şekil oluşturma ve şekilleri gruplama](./how-to-create-rectangle-shape-and-group-shapes-in-word-using/)
 
-### [Java ile Word'de Şekilleri Gruplama – Tam Kılavuz](./how-to-group-shapes-in-word-with-java-complete-guide/)
+### [Java'da Dikdörtgen Şekil Ekle ve Şekilleri Grupla](./add-rectangle-shape-and-group-shapes-in-java/)
 
-### [DocumentBuilder kullanarak C#'ta şekil ekleme](./how-to-insert-shape-using-documentbuilder-in-c/)
+### [Aspose.Words for Java ile Word belgelerine şekil ekleme](./how-to-add-shape-to-word-documents-with-aspose-words-for-jav/)
 
 ## Ek Kaynaklar
 
@@ -209,6 +209,12 @@ Java kullanarak boş bir Word belgesi oluşturmayı ve şekilleri gruplanmayı �
 ### [Aspose.Words kullanarak Java'da gizli bir resimle Word belgesi oluşturma](./create-word-document-with-a-hidden-image-in-java-using-aspos/)
 Aspose.Words for Java ile gizli bir resim ekleyerek Word belgesi oluşturmayı öğrenin.
 
+### [Java kullanarak bir Word belgesinde resim kelimesini gizleme](./how-to-hide-image-word-in-a-word-document-using-java/)
+Java ile bir Word belgesinde görsel kelimesini gizleme – görseli gizleme kodu, görseli nasıl gizleyeceğiniz, görsel kelimesini kaldırma ve şekli görünmez yapma adım adım rehberi.
+
+### [C#'ta DocumentBuilder kullanarak şekil nasıl eklenir](./how-to-insert-shape-using-documentbuilder-in-c/)
+C#'ta DocumentBuilder kullanarak şekil ekleyin ve bir DOCX dosyasında gruplanmış şekiller oluşturun. Tam kodlu bu adım adım Aspose.Words rehberini izleyin.
+
 ## Ek Kaynaklar
 - [Java Belgeleri için Aspose.Words](https://reference.aspose.com/words/java/)
 - [Aspose.Words for Java API Referansı](https://reference.aspose.com/words/java/)
@@ -219,8 +225,10 @@ Aspose.Words for Java ile gizli bir resim ekleyerek Word belgesi oluşturmayı �
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
+
 {{< /blocks/products/pf/main-container >}}
 
 {{< /blocks/products/pf/main-wrap-class >}}
+
 
 {{< blocks/products/products-backtop-button >}}

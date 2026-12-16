@@ -56,13 +56,11 @@ Usando o Aspose.Words para .NET e seguindo estes tutoriais, você dominará a ma
 | [Criar um Documento Word em Branco com uma Forma Elipse Oculta – Guia Completo em C#](./create-a-blank-word-document-with-a-hidden-ellipse-shape-ful/) | Aprenda a criar um documento Word em branco com uma forma elipse oculta usando Aspose.Words para .NET em C#. |
 | [Como ocultar forma no Word usando C# – guia passo a passo](./how-to-hide-shape-in-word-using-c-step-by-step-guide/) | Aprenda a ocultar formas em documentos do Word usando C# com este tutorial passo a passo. |
 | [Criar documento Word em branco e adicionar forma retangular](./create-a-blank-word-document-and-add-a-rectangle-shape/) | Aprenda a criar um documento Word vazio e inserir uma forma retangular usando Aspose.Words para .NET. |
-
+| [Criar documento Word programaticamente com formas em C#](./programmatically-create-word-document-with-shapes-in-c/) | Aprenda a criar programaticamente um documento Word contendo formas usando C# e Aspose.Words para .NET. |
 {{< /blocks/products/pf/tutorial-page-section >}}
-
 
 {{< /blocks/products/pf/main-container >}}
 
 {{< /blocks/products/pf/main-wrap-class >}}
-
 
 {{< blocks/products/products-backtop-button >}}

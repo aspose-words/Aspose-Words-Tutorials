@@ -30,11 +30,9 @@ Aspose.Words for Java를 사용하여 이미지 및 도형 작업에 대한 포�
 
 ### [How to hide shape in a Word document using Java](./how-to-hide-shape-in-a-word-document-using-java/)
 
+### [Aspose.Words를 사용해 Word에서 도형 숨기기](./how-to-hide-shape-in-word-using-aspose-words/)
 
 ### [How to group shapes in Word with C# and DocumentBuilder](./how-to-group-shapes-in-word-with-c-and-documentbuilder/)
-
-
-### [DocumentBuilder를 사용하여 C#에서 도형 삽입하는 방법](./how-to-insert-shape-using-documentbuilder-in-c/)
 
 
 ### [Aspose.Words 콜백을 사용한 Java에서 사용자 정의 페이지 및 이미지 저장](./aspose-words-java-callback-custom-savings/)
@@ -92,10 +90,6 @@ Aspose.Words for Java를 사용하여 Word 문서에 이미지를 삽입하는 �
 ### [Aspose를 사용하여 Word 문서에 이미지를 삽입하고 숨기는 방법](./how-to-use-aspose-to-insert-image-and-hide-it-in-a-word-docu/)
 
 Aspose.Words for Java를 사용해 이미지 삽입 후 숨기는 방법을 단계별로 안내합니다.
-
-### [Java를 사용하여 Word 문서에서 이미지를 숨기는 방법](./how-to-hide-image-word-in-a-word-document-using-java/)
-
-Java와 Aspose.Words를 사용해 Word 문서에서 이미지를 숨기는 방법을 단계별로 안내합니다.
 
 ### [C#를 사용해 Word에 사각형 도형 삽입 – 완전 가이드](./insert-rectangle-shape-in-word-using-c-complete-guide/)
 C#를 활용해 Word 문서에 사각형 도형을 삽입하고 속성을 설정하는 방법을 단계별로 안내합니다.
@@ -164,11 +158,12 @@ Java를 사용해 Word 문서에서 도형을 숨기고 채우기 색상을 설�
 Aspose.Words for Java를 사용해 그룹화된 도형이 포함된 빈 Word 문서를 생성하는 방법을 단계별로 안내합니다.
 
 ### [Aspose.Words를 사용하여 Java에서 숨겨진 이미지를 포함한 Word 문서 만들기](./create-word-document-with-a-hidden-image-in-java-using-aspos/)
+
 Aspose.Words for Java를 활용해 숨겨진 이미지를 포함한 Word 문서를 생성하는 방법을 단계별로 안내합니다.
 
 ### [Java로 Word 문서에 도넛 차트 만들기](./how-to-create-doughnut-chart-in-a-word-document-with-java/)
 
-### [Java에서 빈 Word 문서를 만들고 도형을 그룹화하는 방법](./how-to-create-a-blank-word-document-and-group-shapes-in-java/)
+### [Java에서 그룹화된 도형이 포함된 빈 Word 문서 만들기](./create-blank-word-document-with-grouped-shapes-in-java/)
 
 ### [Aspose.Words를 사용하여 Java에서 숨겨진 이미지를 포함한 Word 문서 만들기](./create-word-document-with-a-hidden-image-in-java-using-aspos/)
 
@@ -182,7 +177,21 @@ Aspose.Words for Java를 활용해 숨겨진 이미지를 포함한 Word 문서�
 
 ### [Java를 사용하여 Word 문서에 사각형 도형 만들기](./create-rectangle-shape-in-a-word-document-using-java/)
 
+### [Java에서 사각형 도형 추가 및 도형 그룹화](./add-rectangle-shape-and-group-shapes-in-java/)
+
+Java를 사용해 사각형 도형을 삽입하고 그룹화하는 방법을 단계별로 안내합니다.
+
 ### [C#를 사용하여 Word에서 사각형 도형을 만들고 도형을 그룹화하는 방법](./how-to-create-rectangle-shape-and-group-shapes-in-word-using/)
+
+### [Aspose.Words for Java를 사용하여 Word 문서에 도형 추가하는 방법](./how-to-add-shape-to-word-documents-with-aspose-words-for-jav/)
+### [Java에서 그룹 도형을 삽입하고 차원 설정하기](./how-to-group-shapes-in-word-and-set-their-dimensions-program/)
+
+### [Java를 사용하여 Word 문서에서 이미지 단어를 숨기는 방법](./how-to-hide-image-word-in-a-word-document-using-java/)
+Java를 사용하여 Word 문서에서 이미지(그림) 단어 숨기기 – 숨기기 코드, 그림을 숨기는 방법, 이미지 단어 제거 및 도형을 보이지 않게 만드는 단계별 가이드.
+
+### [C#에서 DocumentBuilder를 사용하여 도형 삽입하는 방법](./how-to-insert-shape-using-documentbuilder-in-c/)
+C#에서 DocumentBuilder를 사용하여 도형을 삽입하고 DOCX 파일에 그룹화된 도형을 만듭니다. 전체 코드가 포함된 단계별 Aspose.Words 가이드를 따라하세요.
+
 
 ## 추가 자료
 

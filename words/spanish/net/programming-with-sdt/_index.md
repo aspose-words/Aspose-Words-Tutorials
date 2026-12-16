@@ -43,6 +43,7 @@ Los ejemplos de código de los tutoriales te ayudarán a comprender los concepto
 | [Cómo agregar un control de contenido en un documento Word usando Aspose.Words](./how-to-add-content-control-word-in-a-word-document-using-asp/) | Aprenda a insertar un control de contenido en un documento Word mediante Aspose.Words paso a paso. |
 | [Crear nuevo documento Word e insertar control de contenido en C#](./create-new-word-document-and-insert-content-control-in-c/) | Aprenda a crear un nuevo documento Word e insertar un control de contenido usando C# y Aspose.Words para .NET. |
 | [Cómo crear un documento Word con controles de contenido en C#](./how-to-create-word-document-with-content-controls-in-c/) | Aprenda a crear un documento Word con controles de contenido mediante C# y Aspose.Words para .NET. |
+| [Crear documento Word con un control de texto sin formato en C# usando Aspose.Words](./create-word-document-with-a-plain-text-control-in-c-using-as/) | Aprenda a crear un documento Word con un control de texto plano en C# usando Aspose.Words paso a paso. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

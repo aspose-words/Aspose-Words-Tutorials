@@ -66,6 +66,9 @@ Aspose.Words for Python을 사용하여 Word 문서를 PostScript 형식으로 �
     ### [Aspose.Words for Python을 사용하여 손상된 DOCX 파일 복구하기](./how-to-recover-corrupted-docx-files-using-aspose-words-for-p/)
 Aspose.Words for Python을 활용해 손상된 DOCX 파일을 복구하고 열 수 있는 단계별 가이드.
 
+### [Aspose.Words for Python을 사용하여 손상된 docx 복구](./recover-corrupted-docx-with-aspose-words-for-python/)
+Aspose.Words for Python을 사용하여 손상된 docx 파일을 자동으로 복구합니다. 손상된 워드 파일을 열고 복구 모드를 활성화하며 몇 분 안에 손상된 docx를 수정하는 방법을 배워보세요.
+
 ## 추가 자료
 
 - [Python-net 문서용 Aspose.Words](https://docs.aspose.com/words/python-net/)

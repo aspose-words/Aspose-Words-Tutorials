@@ -36,7 +36,7 @@ Quer você precise substituir palavras específicas, atualizar modelos de texto 
 | [Substituir por string](./replace-with-string/) | Aprenda a substituir strings em documentos do Word usando o Aspose.Words para .NET com este guia passo a passo. Perfeito para desenvolvedores que buscam automatizar a edição de documentos. |
 | [Substituir texto na tabela](./replace-text-in-table/) | Substitua facilmente o texto na tabela do Word usando o Aspose.Words para .NET com este guia detalhado passo a passo. |
 | [Como substituir marcadores de posição em arquivos docx com Aspose.Words](./how-to-replace-placeholders-in-docx-files-with-aspose-words/) | Aprenda a substituir marcadores de posição em arquivos DOCX usando o Aspose.Words para .NET. Guia passo a passo detalhado. |
-
+| [Como mesclar correspondência em um documento com Aspose.Words](./how-to-mail-merge-a-document-with-aspose-words/) | Aprenda a usar mesclagem de correspondência para gerar documentos personalizados com Aspose.Words para .NET. |
 | [Como gerar modelo de documento e preenchê-lo com dados em C#](./how-to-generate-document-template-and-fill-it-with-data-in-c/) | Aprenda a criar um modelo de documento Word e preenchê-lo com dados usando C# e Aspose.Words para .NET. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}

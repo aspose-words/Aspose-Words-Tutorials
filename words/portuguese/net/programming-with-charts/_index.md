@@ -45,9 +45,7 @@ Com estes tutoriais, você poderá aprimorar seus documentos do Word adicionando
 
 {{< tutorial-card link="./update-chart-title/" title="Atualizar o Título do Gráfico e Alternar a Visibilidade da Legenda no Word usando Aspose.Words for .NET" imgSrc="./update-chart-title/images/thumb.png" >}}
 
-
-
-
+{{< tutorial-card link="./create-pie-chart-in-word-with-aspose-words/" title="Criar gráfico de pizza no Word com Aspose.Words" imgSrc="./create-pie-chart-in-word-with-aspose-words/images/thumb.png" >}}
 
 
 | Título | Descrição |

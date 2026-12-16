@@ -28,12 +28,17 @@ oblasti zpracování dokumentů je integrace obrázků a tvarů klíčová pro v
 
 ## Dostupné tutoriály
 
+### [Add rectangle shape and group shapes in Java](./add-rectangle-shape-and-group-shapes-in-java/)
+
+### [Jak přidat tvar do dokumentů Word pomocí Aspose.Words pro Javu](./how-to-add-shape-to-word-documents-with-aspose-words-for-jav/)
+
 ### [How to hide shape in a Word document using Java](./how-to-hide-shape-in-a-word-document-using-java/)
 
+### [Jak skrýt tvar ve Wordu pomocí Aspose.Words](./how-to-hide-shape-in-word-using-aspose-words/)
 
 ### [How to group shapes in Word with C# and DocumentBuilder](./how-to-group-shapes-in-word-with-c-and-documentbuilder/)
 
-### [Jak vložit tvar pomocí DocumentBuilder v C#](./how-to-insert-shape-using-documentbuilder-in-c/)
+### [Jak seskupit tvary ve Wordu a nastavit jejich rozměry programově](./how-to-group-shapes-in-word-and-set-their-dimensions-program/)
 
 ### [Jak vytvořit obdélníkový tvar a seskupit tvary ve Wordu pomocí C#](./how-to-create-rectangle-shape-and-group-shapes-in-word-using/)
 
@@ -100,8 +105,6 @@ Kompletní návod, jak seskupovat tvary ve Word dokumentu pomocí Aspose.Words p
 
 ### [Skrýt obrázek ve Wordu – podrobný průvodce v Javě s Aspose](./hide-picture-in-word-step-by-step-java-guide-with-aspose/)
 Naučte se, jak pomocí Aspose.Words pro Javu skrýt obrázek v dokumentu Word.
-### [Jak skrýt obrázek ve Word dokumentu pomocí Javy](./how-to-hide-image-word-in-a-word-document-using-java/)
-
 ### [Jak seskupit tvary v dokumentu Word pomocí Aspose.Words](./how-to-group-shapes-in-a-word-document-using-aspose-words/)
 
 ### [Jak vložit eliptické a obdélníkové tvary do skupinového tvaru pomocí Aspose.Words](./how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
@@ -196,6 +199,12 @@ Naučte se, jak vytvořit prázdný dokument Word a seskupit tvary pomocí Aspos
 
 ### [Vytvoření dokumentu Word s skrytým obrázkem v Javě pomocí Aspose.Words](./create-word-document-with-a-hidden-image-in-java-using-aspos/)
 Naučte se, jak vložit skrytý obrázek do dokumentu Word v Javě pomocí Aspose.Words.
+
+### [Jak skrýt obrázek slova v dokumentu Word pomocí Javy](./how-to-hide-image-word-in-a-word-document-using-java/)
+Skrýt obrázek ve Word dokumentu pomocí Javy – krok za krokem průvodce, který obsahuje kód pro skrytí obrázku, jak obrázek skrýt, odstranit slovo obrázek a učinit tvar neviditelným.
+
+### [Jak vložit tvar pomocí DocumentBuilder v C#](./how-to-insert-shape-using-documentbuilder-in-c/)
+Vložte tvar pomocí DocumentBuilder v C# pro vytvoření seskupených tvarů v souboru DOCX. Postupujte podle tohoto podrobného návodu Aspose.Words s kompletním kódem.
 
 ## Další zdroje
 - [Dokumentace k Aspose.Words pro Javu](https://reference.aspose.com/words/java/)

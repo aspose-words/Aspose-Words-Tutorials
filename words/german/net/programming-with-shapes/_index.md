@@ -58,12 +58,11 @@ Mit Aspose.Words für .NET und diesen Tutorials meistern Sie die Bearbeitung von
 | [Rechteckform in Word mit C# einfügen – vollständige Anleitung](./insert-rectangle-shape-in-word-with-c-complete-guide/) | Erfahren Sie in dieser Schritt‑für‑Schritt‑Anleitung, wie Sie mit Aspose.Words für .NET ein Rechteck in ein Word‑Dokument einfügen. |
 | [Leeres Word-Dokument erstellen und Rechteckform hinzufügen](./create-a-blank-word-document-and-add-a-rectangle-shape/) | Erfahren Sie, wie Sie mit Aspose.Words für .NET ein leeres Word-Dokument erstellen und eine Rechteckform hinzufügen. |
 
+| [Programmgesteuert ein Word-Dokument mit Formen in C# erstellen](./programmatically-create-word-document-with-shapes-in-c/) | Erfahren Sie, wie Sie mit Aspose.Words für .NET programmgesteuert ein Word-Dokument mit Formen in C# erstellen. |
 {{< /blocks/products/pf/tutorial-page-section >}}
-
 
 {{< /blocks/products/pf/main-container >}}
 
 {{< /blocks/products/pf/main-wrap-class >}}
-
 
 {{< blocks/products/products-backtop-button >}}

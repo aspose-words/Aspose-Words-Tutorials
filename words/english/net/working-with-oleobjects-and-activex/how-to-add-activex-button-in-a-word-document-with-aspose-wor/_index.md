@@ -38,7 +38,7 @@ schemas:
   - name: What if I need a different size or position?
     text: '`InsertForms2OleControl` places the control at the current builder cursor.
       To move it, adjust the cursor with `builder.MoveTo` before insertion, or modify
-      the control’s `Left` and `Top` properties after creation:'
+      the shape’s `Left` and `Top` properties after creation:'
   - name: Can I add other ActiveX types?
     text: Yes. The `Forms2OleControlType` enumeration includes `CheckBox`, `OptionButton`,
       `ListBox`, and more. Replace `CommandButton` with the desired enum value and
@@ -46,8 +46,7 @@ schemas:
   - name: Is a macro required for the button to do something?
     text: The button itself does nothing until you attach VBA code. In Word, press
       **Alt+F11** to open the VBA editor, locate `btnSubmit_Click`, and write the
-      desired logic. The generated document will retain the VBA project if you enable
-      the **SaveFormat.Doc** (legacy `.doc`) format, but `.docx` files cannot
+      desired logic.
   type: HowTo
 tags:
 - Aspose.Words
@@ -74,7 +73,7 @@ Before you start, make sure you have:
 
 * .NET 6.0 (or later) SDK installed.
 * Visual Studio 2022 or any C#‑compatible IDE.
-* Aspose.Words for .NET NuGet package (`Aspose.Words` version 24.9 or newer).  
+* Aspose.Words for .NET NuGet package (`Aspose.Words`).  
   Install it with:
   ```bash
   dotnet add package Aspose.Words
@@ -108,27 +107,28 @@ The builder maintains a cursor position; anything you insert after this line app
 
 ## Step 3: Insert an ActiveX CommandButton control
 
-Aspose.Words exposes the `InsertForms2OleControl` method for adding legacy form controls, including ActiveX. The method requires the control type and its size in points.
+Aspose.Words exposes the `InsertForms2OleControl` method for adding legacy form controls, including ActiveX. First create a `CommandButtonControl`, then insert it.
 
 ```csharp
-// Insert an ActiveX CommandButton (150x30 points).
-Forms2OleControl cmdBtn = builder.InsertForms2OleControl(
-    Forms2OleControlType.CommandButton, 150, 30);
+using Aspose.Words.Drawing.Ole;
+// Create the CommandButton control.
+CommandButtonControl button = new CommandButtonControl();
+button.Name = "btnSubmit";
+button.Caption = "Submit";
+
+// Insert the control into the document. The method returns the Shape that contains the control.
+Shape shape = builder.InsertForms2OleControl(button);
 ```
 
-The returned `Forms2OleControl` object lets you configure properties such as the control’s name and caption.
+## Step 4: Position the button (optional)
 
-## Step 4: Configure the button’s properties
-
-Setting a meaningful `Name` enables you to reference the control from VBA code later. The `Caption` is the text the user sees on the button.
+If you need to adjust the location of the button, set the `Left` and `Top` properties on the returned `Shape`.
 
 ```csharp
-// Set the button’s programmatic name (used in VBA) and displayed caption.
-cmdBtn.Name = "btnSubmit";
-cmdBtn.Caption = "Submit";
+// Position the button 100 points from the left margin and 200 points from the top.
+shape.Left = 100;   // points
+shape.Top = 200;    // points
 ```
-
-> **Pro tip:** Keep the name short and alphanumeric; Word will reject names that contain spaces or special characters.
 
 ## Step 5: Save the document
 
@@ -146,6 +146,7 @@ When you open `ActiveXButton.docx` in Microsoft Word, you’ll see a clickable *
 Putting all the pieces together gives you a self‑contained program that you can copy, paste, and run.
 
 ```csharp
+using Aspose.Words.Drawing.Ole;
 using System;
 using Aspose.Words;
 using Aspose.Words.Drawing;
@@ -162,13 +163,16 @@ namespace ActiveXDemo
             // Step 2: Initialise DocumentBuilder.
             DocumentBuilder builder = new DocumentBuilder(doc);
 
-            // Step 3: Insert an ActiveX CommandButton control.
-            Forms2OleControl cmdBtn = builder.InsertForms2OleControl(
-                Forms2OleControlType.CommandButton, 150, 30);
+            // Step 3: Create and insert an ActiveX CommandButton control.
+            CommandButtonControl button = new CommandButtonControl();
+            button.Name = "btnSubmit";
+            button.Caption = "Submit";
 
-            // Step 4: Set button properties.
-            cmdBtn.Name = "btnSubmit";
-            cmdBtn.Caption = "Submit";
+            Shape shape = builder.InsertForms2OleControl(button);
+
+            // Step 4: (Optional) Position the button.
+            shape.Left = 100; // points from the left margin
+            shape.Top = 200;  // points from the top margin
 
             // Step 5: Save the document.
             string outputPath = @"C:\Temp\ActiveXButton.docx";
@@ -180,7 +184,7 @@ namespace ActiveXDemo
 }
 ```
 
-**Expected output** – After running the program, the console prints the save location, and opening the generated file in Word shows a button labeled **Submit** positioned at the top of the first page.
+**Expected output** – After running the program, the console prints the save location, and opening the generated file in Word shows a button labeled **Submit** positioned near the top of the first page.
 
 ## Handling common questions and edge cases
 
@@ -190,11 +194,11 @@ ActiveX controls are supported in the desktop version of Word on Windows. They a
 
 ### What if I need a different size or position?
 
-`InsertForms2OleControl` places the control at the current builder cursor. To move it, adjust the cursor with `builder.MoveTo` before insertion, or modify the control’s `Left` and `Top` properties after creation:
+`InsertForms2OleControl` places the control at the current builder cursor. To move it, adjust the cursor with `builder.MoveTo` before insertion, or modify the shape’s `Left` and `Top` properties after creation:
 
 ```csharp
-cmdBtn.Left = 100;   // points from the left margin
-cmdBtn.Top = 200;    // points from the top margin
+shape.Left = 100; // points from the left margin
+shape.Top = 200;  // points from the top margin
 ```
 
 ### Can I add other ActiveX types?
@@ -203,7 +207,7 @@ Yes. The `Forms2OleControlType` enumeration includes `CheckBox`, `OptionButton`,
 
 ### Is a macro required for the button to do something?
 
-The button itself does nothing until you attach VBA code. In Word, press **Alt+F11** to open the VBA editor, locate `btnSubmit_Click`, and write the desired logic. The generated document will retain the VBA project if you enable the **SaveFormat.Doc** (legacy `.doc`) format, but `.docx` files cannot store VBA macros. Use the `.doc` format if you need embedded VBA.
+The button itself does nothing until you attach VBA code. In Word, press **Alt+F11** to open the VBA editor, locate `btnSubmit_Click`, and write the desired logic.
 
 ## Conclusion
 
