@@ -1,6 +1,6 @@
 ---
-title: Aspose.Words for .NET – Shape Programming Tutorial
-linktitle: Aspose.Words for .NET – Shape Programming Tutorial
+title: Master Shape Programming with Aspose.Words for .NET
+linktitle: Master Shape Programming with Aspose.Words for .NET
 second_title: Aspose.Words Document Processing API
 description: Explore shape programming in Aspose.Words for .NET. Learn how to manipulate and customize shapes in your Word documents with step-by-step tutorials and sample code in C#.
 weight: 1560
@@ -13,9 +13,9 @@ url: /net/programming-with-shapes/
 
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Words Processing with Shapes
+# Word Processing with Shapes
 
-The Aspose.Words for .NET tutorials on Words Processing with shapes offer a comprehensive guide to manipulating and managing shapes in Word documents. These tutorials explain step by step how to create, modify and delete shapes, as well as how to customize them in terms of color, size, position and other attributes. Tutorials include clear code examples and step-by-step explanations for easy understanding and implementation.
+The Aspose.Words for .NET tutorials on Word Processing with shapes offer a comprehensive guide to manipulating and managing shapes in Word documents. These tutorials explain step by step how to create, modify and delete shapes, as well as how to customize them in terms of color, size, position and other attributes. Tutorials include clear code examples and step-by-step explanations for easy understanding and implementation.
 
 Through these tutorials, you will learn how to add shapes to your documents, such as rectangles, circles, lines, and arrows, to improve layout and information visualization. You'll also learn how to manipulate shape properties, such as rotation, transparency, and fill, to suit your specific needs.
 
