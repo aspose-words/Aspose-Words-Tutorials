@@ -90,14 +90,10 @@ Aspose.Words for Java هي واجهة برمجة تطبيقات قوية ومت�
 تعلّم كيفية إنشاء جدول المحتويات (TOC) وتخصيصه باستخدام Aspose.Words لجافا. أنشئ مستندات منظمة واحترافية بكل سهولة.
 ### [إنشاء زر ActiveX في مستند docx باستخدام Java – دليل برمجة كامل](./create-docx-activex-button-in-java-complete-programming-guid/)
 
-### [إدراج زر أمر في مستند باستخدام عناصر تحكم ActiveX](./insert-command-button-into-a-document-using-activex-controls/)
-
 ### [إنشاء مستند Word فارغ وإضافة زر ActiveX في C#](./create-a-blank-word-document-and-add-an-activex-button-in-c/)
 
 ### [إنشاء مستند Word فارغ باستخدام Aspose.Words لـ Java](./how-to-create-blank-word-document-with-aspose-words-for-java/)
-
-### [إنشاء مستند Word فارغ باستخدام Aspose.Words لـ Java](./how-to-create-blank-word-document-with-aspose-words-for-java/)
-
+تعلم كيفية إنشاء مستند Word فارغ من الصفر باستخدام Aspose.Words لجافا وإعداد الخصائص الأساسية.
 ### [حماية المستندات في Aspose.Words لـ Java](./protecting-documents/)
 تعرّف على كيفية تأمين مستندات جافا وورد باستخدام Aspose.Words لجافا. احمِ بياناتك بكلمة مرور، وغير ذلك الكثير.
 ### [تقسيم المستندات إلى صفحات في Aspose.Words لـ Java](./splitting-documents-into-pages/)
@@ -141,6 +137,15 @@ Aspose.Words for Java هي واجهة برمجة تطبيقات قوية ومت�
 ### [كيفية إدراج عنصر تحكم محتوى وتعيين نص العنصر النائب في Word باستخدام Java](./how-to-insert-content-control-set-placeholder-text-word-in-j/)
 
 ### [تحرير مستند Word برمجيًا وإضافة زر أمر](./edit-word-document-programmatically-and-add-a-command-button/)
+
+### [كيفية إنشاء مخطط دائري، إدراجه، وتخصيص الاتجاه في Java](./how-to-create-a-pie-chart-insert-it-and-customize-orientatio/)
+تعلم كيفية إنشاء مخطط دائري في مستند Word باستخدام Aspose.Words لجافا وتخصيص اتجاهه.
+
+### [كيفية إضافة عناصر تحكم ActiveX إلى مستند Word باستخدام C#](./how-to-add-activex-controls-to-a-word-document-with-c/)
+تعلم كيفية إضافة عناصر تحكم ActiveX في C# — إدراج عنصر تحكم ActiveX، إضافة زر أمر، وحفظ المستند بصيغة DOCX. دليل خطوة بخطوة لإنشاء ملفات Word تفاعلية.
+
+### [إدراج زر أمر في مستند باستخدام عناصر تحكم ActiveX](./insert-command-button-into-a-document-using-activex-controls/)
+إدراج زر أمر في مستند باستخدام ActiveX. تعلّم كيفية إضافة زر تفاعلي، تعيين نص الزر، وإضافة عنصر تحكم ActiveX في بضع خطوات.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

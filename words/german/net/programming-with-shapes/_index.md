@@ -27,6 +27,7 @@ Mit Aspose.Words für .NET und diesen Tutorials meistern Sie die Bearbeitung von
 | [Gruppenform hinzufügen](./add-group-shape/) | Erfahren Sie in diesem umfassenden Schritt-für-Schritt-Tutorial, wie Sie mit Aspose.Words für .NET Gruppenformen zu Word-Dokumenten hinzufügen. |
 | [Rechteckform erstellen und mehrere Formen gruppieren in C#](./create-rectangle-shape-and-group-multiple-shapes-in-c/) | Erfahren Sie, wie Sie mit Aspose.Words für .NET ein Rechteck erstellen und mehrere Formen zu einer Gruppe zusammenfassen. |
 | [Wie man Formen in Word mit C# und Aspose.Words gruppiert](./how-to-group-shapes-in-word-using-c-and-aspose-words/) | Erfahren Sie, wie Sie mit Aspose.Words für .NET mehrere Formen in einem Word-Dokument zu einer Gruppe zusammenfassen. |
+| [Wie man Formen in Word mit Aspose.Words C# gruppiert](./how-to-group-shapes-in-word-using-aspose-words-c/) | Erfahren Sie, wie Sie mit Aspose.Words für .NET Formen in Word per C# gruppieren. |
 | [Wie man ein leeres Word-Dokument und Gruppenformen in C# erstellt](./how-to-create-blank-word-document-and-group-shapes-in-c/) | Erfahren Sie, wie Sie mit Aspose.Words für .NET ein leeres Word-Dokument erstellen und Gruppenformen hinzufügen. |
 | [Gruppenformen in Word mit C# – vollständiger Programmierleitfaden](./group-shapes-in-word-using-c-complete-programming-guide/) | Erfahren Sie, wie Sie mit Aspose.Words für .NET Gruppenformen in Word per C# programmieren – vollständige Schritt‑für‑Schritt‑Anleitung. |
 | [Form einfügen](./insert-shape/) | Erfahren Sie in unserer Schritt-für-Schritt-Anleitung, wie Sie mit Aspose.Words für .NET Formen in Word-Dokumente einfügen und bearbeiten. |
@@ -58,12 +59,11 @@ Mit Aspose.Words für .NET und diesen Tutorials meistern Sie die Bearbeitung von
 | [Rechteckform in Word mit C# einfügen – vollständige Anleitung](./insert-rectangle-shape-in-word-with-c-complete-guide/) | Erfahren Sie in dieser Schritt‑für‑Schritt‑Anleitung, wie Sie mit Aspose.Words für .NET ein Rechteck in ein Word‑Dokument einfügen. |
 | [Leeres Word-Dokument erstellen und Rechteckform hinzufügen](./create-a-blank-word-document-and-add-a-rectangle-shape/) | Erfahren Sie, wie Sie mit Aspose.Words für .NET ein leeres Word-Dokument erstellen und eine Rechteckform hinzufügen. |
 
+| [Programmgesteuert ein Word-Dokument mit Formen in C# erstellen](./programmatically-create-word-document-with-shapes-in-c/) | Erfahren Sie, wie Sie mit Aspose.Words für .NET programmgesteuert ein Word-Dokument mit Formen in C# erstellen. |
 {{< /blocks/products/pf/tutorial-page-section >}}
-
 
 {{< /blocks/products/pf/main-container >}}
 
 {{< /blocks/products/pf/main-wrap-class >}}
-
 
 {{< blocks/products/products-backtop-button >}}

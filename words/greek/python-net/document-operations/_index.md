@@ -47,6 +47,9 @@
     ### [Πώς να ανακτήσετε κατεστραμμένα αρχεία docx με το Aspose.Words για Python](./how-to-recover-corrupted-docx-files-with-aspose-words-for-py/)
     Μάθετε πώς να επαναφέρετε και να ανοίξετε κατεστραμμένα αρχεία DOCX χρησιμοποιώντας το Aspose.Words για Python.
 
+### [Ανάκτηση κατεστραμμένου docx με το Aspose.Words για Python](./recover-corrupted-docx-with-aspose-words-for-python/)
+Ανακτήστε αυτόματα κατεστραμμένα αρχεία docx χρησιμοποιώντας το Aspose.Words για Python. Μάθετε πώς να ανοίγετε ένα κατεστραμμένο αρχείο Word, να ενεργοποιείτε τη λειτουργία ανάκτησης και να διορθώνετε κατεστραμμένα docx σε λίγα λεπτά.
+
 ## Πρόσθετοι Πόροι
 
 - [Aspose.Words για τεκμηρίωση Python-net](https://docs.aspose.com/words/python-net/)

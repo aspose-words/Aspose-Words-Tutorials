@@ -45,9 +45,7 @@ Med dessa handledningar kommer du att kunna förbättra dina Word-dokument genom
 
 {{< tutorial-card link="./update-chart-title/" title="Uppdatera diagramtitel och växla legendens synlighet i Word med Aspose.Words för .NET" imgSrc="./update-chart-title/images/thumb.png" >}}
 
-
-
-
+{{< tutorial-card link="./create-pie-chart-in-word-with-aspose-words/" title="Skapa cirkeldiagram i Word med Aspose.Words" imgSrc="./create-pie-chart-in-word-with-aspose-words/images/thumb.png" >}}
 
 | Titel | Beskrivning |
 | --- | --- |
@@ -79,6 +77,7 @@ Med dessa handledningar kommer du att kunna förbättra dina Word-dokument genom
 | [Hur du skapar Word-dokument C# med ett stapeldiagram och formaterade etiketter](./how-to-create-word-document-c-with-a-column-chart-and-format/) | Lär dig hur du skapar ett Word-dokument med ett stapeldiagram och anpassade etiketter i C# med Aspose.Words för .NET. |
 | [Hur man skapar ett Word-dokument med ett anpassat cirkeldiagram i C#](./how-to-create-word-document-with-a-customized-pie-chart-in-c/) | Lär dig hur du skapar ett Word-dokument med ett anpassat cirkeldiagram i C# med Aspose.Words för .NET. |
 | [Hur man skapar radardiagram och lägger till diagram i Word med C#](./how-to-create-radar-chart-and-add-chart-to-word-with-c/) | Lär dig skapa ett radardiagram och infoga det i ett Word-dokument med Aspose.Words för .NET och C#. |
+| [Skapa cirkeldiagram i Word med Aspose.Words](./create-pie-chart-in-word-with-aspose-words/) | Lär dig hur du skapar ett cirkeldiagram i ett Word-dokument med Aspose.Words för .NET i denna steg‑för‑steg‑guide. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -1,0 +1,7 @@
+Title: How to convert docx to pdf with accessibility using Python
+Slug: how-to-convert-docx-to-pdf-with-accessibility-using-python
+Category: document-conversion
+ProcessedDate: 2026-12-02T04:23:16.644279
+SourceRepo: AI Search API
+Keywords: convert docx to pdf, export word document as pdf, convert word to accessible pdf, save docx as pdf file, save document as accessible pdf
+PRNumber: 1258

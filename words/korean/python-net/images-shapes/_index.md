@@ -72,6 +72,9 @@ Python을 사용해 Word 문서의 도형에 그림자를 적용하는 방법을
 ### [Aspose.Words로 PNG 저장 및 도형에 그림자 추가하기](./how-to-save-png-and-add-shadow-to-shape-with-aspose-words/)
 Aspose.Words를 사용하여 PNG 형식으로 저장하고 도형에 그림자를 적용하는 방법을 단계별로 안내합니다.
 
+### [Python에서 Aspose.Words 모양 그림자 예제](./aspose-words-shape-shadow-example-in-python/)
+Python에서 Aspose.Words를 사용해 도형에 그림자를 적용하는 방법을 단계별로 안내합니다.
+
 ### [Python과 Aspose.Words로 컬럼 차트 만들기](./how-to-create-column-chart-python-with-aspose-words/)
 Aspose.Words를 사용하여 Python에서 컬럼 차트를 생성하고 문서에 삽입하는 방법을 단계별로 안내합니다.
 ### [Aspose.Words를 사용하여 Word 도형에 그림자 효과 적용하기](./how-to-apply-shadow-effect-to-a-word-shape-with-aspose-words/)
@@ -89,6 +92,12 @@ Python을 사용해 빈 Word 문서를 만들고 도형에 그림자를 적용�
 
 ### [Python에서 사각형 모양 및 그림자를 사용하여 문서 만들기](./how-to-create-document-with-a-rectangle-shape-and-shadow-in/)
 Python을 사용해 사각형 모양과 그림자를 문서에 삽입하고 속성을 설정하는 방법을 단계별로 안내합니다.
+
+### [Python을 사용하여 Word 문서의 도형에 그림자 추가하는 방법](./how-to-add-shadow-to-shape-in-a-word-document-using-python/)
+Python을 사용하여 Word 문서의 도형에 그림자를 추가합니다. Word에 사각형 도형을 삽입하고 Aspose.Words를 사용해 투명 그림자를 적용하는 방법을 배워보세요.
+
+### [Python을 사용하여 Word에서 도형에 그림자 추가하는 방법](./how-to-add-shadow-to-shape-in-word-using-python/)
+Aspose.Words for Python을 사용하여 Word에서 도형에 그림자를 추가하는 방법을 배우세요 – 단계별 코드, 설명 및 모범 사례.
 
 ## 추가 자료
 

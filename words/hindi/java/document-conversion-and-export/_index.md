@@ -578,6 +578,9 @@ Aspose.Words for Java का उपयोग करके docx फ़ाइल �
 **Tested With:** Aspose.Words for Java 24.12  
 **Author:** Aspose  
 
+### [जावा का उपयोग करके मार्कडाउन को DOCX के रूप में कैसे सहेजें](./how-to-save-markdown-as-docx-using-java/)
+जावा के साथ मार्कडाउन को DOCX के रूप में सहेजना सीखें। यह चरण‑दर‑चरण गाइड आपको दिखाता है कि मार्कडाउन को वर्ड में कैसे बदलें, मार्कडाउन को DOCX में निर्यात करें, और फ़ॉर्मेटिंग को बरकरार रखें।
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

@@ -84,6 +84,15 @@ Lernen Sie, wie Sie mit Aspose.Words für Python ein leeres Word-Dokument erzeug
 ### [Wie man ein Dokument mit einer Rechteckform und Schatten in Python erstellt](./how-to-create-document-with-a-rectangle-shape-and-shadow-in/)
 Erfahren Sie, wie Sie mit Aspose.Words für Python ein Dokument mit Rechteckform und Schatten erstellen.
 
+### [Aspose.Words-Beispiel für Formschatten in Python](./aspose-words-shape-shadow-example-in-python/)
+Erfahren Sie, wie Sie mit Aspose.Words für Python Schatten zu Formen hinzufügen.
+
+### [Wie man in einem Word‑Dokument mit Python einer Form Schatten hinzufügt](./how-to-add-shadow-to-shape-in-a-word-document-using-python/)
+Fügen Sie einer Form in einem Word‑Dokument mit Python einen Schatten hinzu. Erfahren Sie, wie Sie eine Rechteckform in Word einfügen und mithilfe von Aspose.Words einen transparenten Schatten anwenden.
+
+### [Wie man in Word mit Python einer Form Schatten hinzufügt](./how-to-add-shadow-to-shape-in-word-using-python/)
+Erfahren Sie, wie Sie einer Form in Word mit Aspose.Words für Python Schatten hinzufügen – Schritt‑für‑Schritt‑Code, Erklärungen und bewährte Methoden.
+
 ## Weitere Ressourcen
 
 - [Aspose.Words für die Python-Net-Dokumentation](https://docs.aspose.com/words/python-net/)

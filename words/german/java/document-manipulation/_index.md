@@ -119,10 +119,6 @@ Erstellen Sie ein leeres Word‑Dokument mit einer interaktiven Schaltfläche pe
 
 Erfahren Sie, wie Sie ein Word‑Dokument programmgesteuert bearbeiten und einen Befehlsbutton hinzufügen.
 
-### [ActiveX‑Steuerung: Befehls‑Schaltfläche in ein Dokument einfügen](./insert-command-button-into-a-document-using-activex-controls/)
-
-Erfahren Sie, wie Sie mit ActiveX‑Steuerelementen eine Befehls‑Schaltfläche in ein Word‑Dokument einfügen.
-
 ### [Vergleichen von Dokumenten in Aspose.Words für Java](./comparing-documents/)
 Erfahren Sie, wie Sie Dokumente in Aspose.Words für Java vergleichen, einer leistungsstarken Java‑Bibliothek für effiziente Dokumentanalyse. 
 ### [Formatieren von Dokumenten in Aspose.Words für Java](./formatting-documents/)
@@ -152,7 +148,17 @@ Speichern Sie ein DOCX mit DocumentBuilder und fügen Sie Text unmittelbar nach 
 
 ### [Erstellen eines leeren Word-Dokuments und Hinzufügen einer ActiveX-Schaltfläche in C#](./create-a-blank-word-document-and-add-an-activex-button-in-c/)
 
- zur Dokumentbearbeitung
+zur Dokumentbearbeitung
+
+### [Wie man ein Kreisdiagramm erstellt, einfügt und die Ausrichtung in Java anpasst](./how-to-create-a-pie-chart-insert-it-and-customize-orientatio/)
+
+Erfahren Sie, wie Sie ein Kreisdiagramm in Java erstellen, einfügen und die Ausrichtung anpassen.
+
+### [Wie man ActiveX‑Steuerelemente zu einem Word‑Dokument mit C# hinzufügt](./how-to-add-activex-controls-to-a-word-document-with-c/)
+Erfahren Sie, wie Sie ActiveX‑Steuerelemente in C# hinzufügen – ActiveX‑Steuerelement einfügen, Befehls‑Schaltfläche hinzufügen und das Dokument als DOCX speichern. Schritt‑für‑Schritt‑Anleitung für interaktive Word‑Dateien.
+
+### [Befehlsschaltfläche in ein Dokument einfügen mit ActiveX‑Steuerelementen](./insert-command-button-into-a-document-using-activex-controls/)
+Fügen Sie eine Befehls-Schaltfläche mit ActiveX in ein Dokument ein. Erfahren Sie, wie Sie eine interaktive Schaltfläche hinzufügen, den Schaltflächentext festlegen und ein ActiveX-Steuerelement in wenigen Schritten einbinden.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

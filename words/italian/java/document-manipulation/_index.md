@@ -49,7 +49,7 @@ Approfondisci argomenti avanzati come l'utilizzo di intestazioni e piè di pagin
 
 ## Dove trovare i tutorial di Aspose.Words per Java
 
-Pronti a intraprendere il vostro viaggio nella manipolazione dei documenti? Potete accedere ai nostri tutorial e risorse su [Documentazione API di Aspose.Words](https://reference.aspose.com/words/java/)Che tu sia un principiante o uno sviluppatore esperto, i nostri tutorial passo passo sono adatti a tutti i livelli di competenza.
+Pronti a intraprendere il vostro viaggio nella manipolazione dei documenti? Potete accedere ai nostri tutorial e risorse su [Documentazione API di Aspose.Words](https://reference.aspose.com/words/java/)Che tu sia un principiante o un sviluppatore esperto, i nostri tutorial passo passo sono adatti a tutti i livelli di competenza.
 
 La manipolazione di documenti con Aspose.Words per Java è una competenza preziosa per sviluppatori e aziende. Con i nostri tutorial e la potenza di Aspose.Words, puoi semplificare le attività relative ai documenti, aumentare la produttività e creare documenti straordinari senza sforzo.
 
@@ -121,8 +121,6 @@ Impara a creare PDF accessibili aggiungendo tag di struttura con Aspose.Words pe
 Impara a inserire un pulsante ActiveX in un documento DOCX usando Aspose.Words per Java con esempi di codice passo passo.
 ### [Creare un documento Word vuoto e aggiungere un pulsante ActiveX in C#](./create-a-blank-word-document-and-add-an-activex-button-in-c/)
 Impara a creare un documento Word vuoto e aggiungere un pulsante ActiveX usando C# con Aspose.Words.
-### [Inserire un pulsante di comando in un documento utilizzando controlli ActiveX](./insert-command-button-into-a-document-using-activex-controls/)
-Impara a inserire un pulsante di comando in un documento Word usando controlli ActiveX con Aspose.Words per Java.
 ### [Come creare un documento Word in Java con Aspose.Words](./how-to-create-a-word-document-in-java-with-aspose-words/)
 Crea documenti Word in Java usando Aspose.Words con esempi pratici.
 ### [Aggiungere un controllo di contenuto in un documento Word con Aspose.Words](./add-content-control-in-word-document-with-aspose-words/)
@@ -140,7 +138,14 @@ Impara a generare un documento Word vuoto usando Aspose.Words per Java con pochi
 ### [Come impostare il nome del tag e aggiungere SDT in un documento Word con C#](./how-to-set-tag-name-and-add-sdt-in-a-word-document-with-c/)
 
 ### [Modifica documento Word programmaticamente e aggiungi un pulsante di comando](./edit-word-document-programmatically-and-add-a-command-button/)
-Modifica un documento Word tramite codice Java e inserisci un pulsante di comando.
+
+### [Come creare un grafico a torta, inserirlo e personalizzare l'orientamento in Java](./how-to-create-a-pie-chart-insert-it-and-customize-orientatio/)
+
+### [Come aggiungere controlli ActiveX a un documento Word con C#](./how-to-add-activex-controls-to-a-word-document-with-c/)
+Scopri come aggiungere controlli ActiveX in C# — inserisci un controllo ActiveX, aggiungi un pulsante di comando e salva il documento come DOCX. Guida passo‑passo per file Word interattivi.
+
+### [Inserire un pulsante di comando in un documento usando i controlli ActiveX](./insert-command-button-into-a-document-using-activex-controls/)
+Inserisci un pulsante di comando in un documento con ActiveX. Scopri come aggiungere un pulsante interattivo, impostare il testo del pulsante e aggiungere il controllo ActiveX in pochi passaggi.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

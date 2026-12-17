@@ -49,6 +49,7 @@ W tych samouczkach nauczysz się, jak używać LoadOptions do ładowania dokumen
 | [Otwórz uszkodzony plik Word w C# – Kompletny przewodnik](./open-corrupted-word-file-in-c-complete-guide/) | Dowiedz się, jak otworzyć uszkodzony plik Word w C# i przywrócić jego zawartość przy użyciu Aspose.Words. |
 | [Jak przechwytywać ostrzeżenia – skonfiguruj LoadOptions dla brakujących czcionek](./how-to-capture-warnings-configure-load-options-for-missing-f/) | Dowiedz się, jak przechwytywać ostrzeżenia o brakujących czcionkach, konfigurując LoadOptions w Aspose.Words dla .NET. |
 | [Odzyskaj uszkodzony DOCX – Kompletny przewodnik C# naprawy i zapisu plików](./recover-corrupted-docx-complete-c-guide-to-fix-and-save-file/) | Dowiedz się, jak naprawić uszkodzone pliki DOCX i zapisać je ponownie przy użyciu C# i Aspose.Words w kilku prostych krokach. |
+| [Jak przekonwertować markdown do docx w C# – przewodnik krok po kroku](./how-to-convert-markdown-to-docx-in-c-step-by-step-guide/) | Dowiedz się, jak w C# zamienić pliki markdown na docx przy użyciu Aspose.Words – szczegółowy przewodnik krok po kroku. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -26,6 +26,7 @@
 | --- | --- |
 | [Добавить групповую форму](./add-group-shape/) | Узнайте, как добавлять групповые фигуры в документы Word с помощью Aspose.Words для .NET с помощью этого всеобъемлющего пошагового руководства. |
 | [Как группировать фигуры в Word с помощью C# и Aspose.Words](./how-to-group-shapes-in-word-using-c-and-aspose-words/) | Узнайте, как группировать фигуры в документах Word с помощью Aspose.Words для .NET и C#. |
+| [Как группировать фигуры в Word с помощью Aspose.Words C#](./how-to-group-shapes-in-word-using-aspose-words-c/) | Узнайте, как группировать фигуры в документах Word с помощью Aspose.Words и C#. |
 | [Групповые фигуры в Word с использованием C# – полное руководство по программированию](./group-shapes-in-word-using-c-complete-programming-guide/) | Узнайте, как группировать фигуры в документах Word с помощью C# с полным пошаговым руководством. |
 | [Вставить форму](./insert-shape/) | Узнайте, как вставлять и изменять фигуры в документах Word с помощью Aspose.Words для .NET с помощью нашего пошагового руководства. |
 | [Вставить прямоугольную форму в C# с Aspose.Words – пошаговое руководство](./insert-rectangle-shape-in-c-with-aspose-words-step-by-step-g/) | Узнайте, как вставить прямоугольную форму в документ Word с помощью C# и Aspose.Words, следуя пошаговому руководству. |
@@ -56,6 +57,7 @@
 | [Создать документ Word программно и сгруппировать фигуры в C#](./create-word-document-programmatically-and-group-shapes-in-c/) | Узнайте, как программно создать документ Word и объединить фигуры в одну группу с помощью Aspose.Words для .NET. |
 | [Вставить прямоугольную форму в Word с C# – полное руководство](./insert-rectangle-shape-in-word-with-c-complete-guide/) | Узнайте, как вставить прямоугольную форму в документ Word с помощью C# в этом полном пошаговом руководстве. |
 | [Создать пустой документ Word с фигурой прямоугольника](./create-a-blank-word-document-and-add-a-rectangle-shape/) | Узнайте, как создать пустой документ Word и добавить в него прямоугольную фигуру с помощью Aspose.Words для .NET. |
+| [Программно создать документ Word с фигурами в C#](./programmatically-create-word-document-with-shapes-in-c/) | Узнайте, как программно создать документ Word с фигурами, используя C# и Aspose.Words. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

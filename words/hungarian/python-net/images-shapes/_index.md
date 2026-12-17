@@ -87,6 +87,14 @@ Tanuld meg, hogyan hozz létre üres Word dokumentumot, és adj árnyékot az al
 ### [Üres Word dokumentum létrehozása és árnyék hozzáadása alakzathoz – Teljes útmutató](./create-blank-word-document-and-add-shadow-to-shape-full-tuto/)
 Tanuld meg, hogyan hozz létre üres Word dokumentumot, és adj árnyékot az alakzatokhoz a Python‑net és az Aspose.Words segítségével.
 
+### [Aspose.Words alakzat árnyék példája Pythonban](./aspose-words-shape-shadow-example-in-python/)
+
+### [Hogyan adjunk árnyékot egy alakzathoz egy Word-dokumentumban Python használatával](./how-to-add-shadow-to-shape-in-a-word-document-using-python/)
+Adj árnyékot a formához egy Word dokumentumban Python segítségével. Tanulja meg, hogyan szúrjon be téglalap alakzatot a Wordben, és hogyan alkalmazzon átlátszó árnyékot az Aspose.Words használatával.
+
+### [Hogyan adjunk árnyékot egy alakzathoz a Wordben Python segítségével](./how-to-add-shadow-to-shape-in-word-using-python/)
+Tanulja meg, hogyan adhat árnyékot alakzatnak a Wordben az Aspose.Words for Python segítségével – lépésről‑lépésre kód, magyarázatok és legjobb gyakorlatok.
+
 ## További források
 
 - [Aspose.Words Python-net dokumentációhoz](https://docs.aspose.com/words/python-net/)

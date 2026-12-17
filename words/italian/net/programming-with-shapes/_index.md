@@ -26,6 +26,7 @@ Utilizzando Aspose.Words per .NET e seguendo questi tutorial, imparerai a manipo
 | --- | --- |
 | [Aggiungi forma di gruppo](./add-group-shape/) | Scopri come aggiungere forme di gruppo ai documenti Word utilizzando Aspose.Words per .NET con questo tutorial completo e dettagliato. |
 | [Come raggruppare le forme in Word usando C# e Aspose.Words](./how-to-group-shapes-in-word-using-c-and-aspose-words/) | Scopri come raggruppare più forme in un documento Word con C# e Aspose.Words. |
+| [Come raggruppare le forme in Word usando Aspose.Words C#](./how-to-group-shapes-in-word-using-aspose-words-c/) | Scopri come raggruppare più forme in un documento Word con Aspose.Words per .NET usando C#. |
 | [Inserisci forma](./insert-shape/) | Scopri come inserire e manipolare forme nei documenti Word utilizzando Aspose.Words per .NET con la nostra guida dettagliata. |
 | [Proporzioni bloccate](./aspect-ratio-locked/) | Scopri come bloccare le proporzioni delle forme nei documenti Word utilizzando Aspose.Words per .NET. Segui questa guida passo passo per mantenere le proporzioni di immagini e forme. |
 | [Layout nella cella](./layout-in-cell/) | Scopri come impostare il layout nelle celle utilizzando Aspose.Words per .NET con questa guida completa. Perfetta per gli sviluppatori che desiderano personalizzare i documenti Word. |
@@ -56,13 +57,11 @@ Utilizzando Aspose.Words per .NET e seguendo questi tutorial, imparerai a manipo
 | [Raggruppa forme in Word usando C# – guida completa di programmazione](./group-shapes-in-word-using-c-complete-programming-guide/) | Scopri come raggruppare forme in Word con C# usando Aspose.Words, passo dopo passo con esempi di codice. |
 | [Crea documento Word programmaticamente e raggruppa forme in C#](./create-word-document-programmatically-and-group-shapes-in-c/) | Scopri come creare un documento Word e raggruppare le forme programmaticamente usando C# con Aspose.Words. |
 | [Crea un documento Word vuoto e aggiungi una forma rettangolare](./create-a-blank-word-document-and-add-a-rectangle-shape/) | Scopri come creare un documento Word vuoto e inserire una forma rettangolare usando Aspose.Words per .NET. |
-
+| [Crea programmaticamente un documento Word con forme in C#](./programmatically-create-word-document-with-shapes-in-c/) | Scopri come creare programmaticamente un documento Word contenente forme usando Aspose.Words per .NET con C#. |
 {{< /blocks/products/pf/tutorial-page-section >}}
-
 
 {{< /blocks/products/pf/main-container >}}
 
 {{< /blocks/products/pf/main-wrap-class >}}
-
 
 {{< blocks/products/products-backtop-button >}}

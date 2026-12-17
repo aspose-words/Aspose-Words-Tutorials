@@ -406,6 +406,9 @@ Apprenez à convertir des fichiers DOCX en Markdown en Java avec Aspose.Words, i
 
 ### [Comment enregistrer un document en DOCX à partir d'un fichier Markdown en Java](./how-to-save-document-as-docx-from-a-markdown-file-in-java/)
 
+### [Comment enregistrer du markdown au format docx avec Java](./how-to-save-markdown-as-docx-using-java/)
+Apprenez à enregistrer le markdown au format docx avec Java. Ce guide étape par étape vous montre comment convertir le markdown en Word, exporter le markdown en docx et conserver la mise en forme intacte.
+
 ## Questions fréquentes
 
 **Q : Comment ajouter un filigrane à un PDF existant avec Aspose.Words ?**  

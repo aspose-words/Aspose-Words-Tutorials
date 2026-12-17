@@ -117,8 +117,6 @@ Aspose.Words for Java 是一個功能強大且用途廣泛的 API，可讓開發
 示範如何使用 DocumentBuilder 儲存 docx 檔案，並在內容控制項之後插入文字。
 ### [以程式方式編輯 Word 文件並新增指令按鈕](./edit-word-document-programmatically-and-add-a-command-button/)
 
-### [在文件中使用 ActiveX 控制項插入指令按鈕](./insert-command-button-into-a-document-using-activex-controls/)
-
 ### [在 Aspose.Words for Java 中複製和合併文檔](./cloning-and-combining-documents/)
 了解如何在 Aspose.Words for Java 中複製和合併文件。帶有原始程式碼範例的分步指南。
 
@@ -162,7 +160,16 @@ Aspose.Words for Java 是一個功能強大且用途廣泛的 API，可讓開發
 ### [在 C# 中於 Word 文件插入純文字內容控制](./how-to-insert-plain-text-content-control-in-a-word-document/)
 
 ### [在 C# 中建立空白 Word 文件並加入 ActiveX 按鈕](./create-a-blank-word-document-and-add-an-activex-button-in-c/)
-示篕如何在 C# 使用 Aspose.Words 建立空白 Word 文件，並添加可點擊的 ActiveX 按鈕。
+示範如何在 C# 使用 Aspose.Words 建立空白 Word 文件，並添加可點擊的 ActiveX 按鈕。
+
+### [在 Java 中建立餅圖、插入並自訂方向](./how-to-create-a-pie-chart-insert-it-and-customize-orientatio/)
+示範如何使用 Aspose.Words for Java 建立餅圖、將其插入文件，並調整圖表方向。
+
+### [如何使用 C# 向 Word 文件加入 ActiveX 控制項](./how-to-add-activex-controls-to-a-word-document-with-c/)
+學習如何在 C# 中加入 ActiveX 控制項——插入 ActiveX 控制項、加入指令按鈕，並將文件儲存為 DOCX。一步一步的互動式 Word 檔案教學指南。
+
+### [使用 ActiveX 控制項在文件中插入命令按鈕](./insert-command-button-into-a-document-using-activex-controls/)
+使用 ActiveX 在文件中插入命令按鈕。學習如何新增互動按鈕、設定按鈕文字，以及在幾個步驟內加入 ActiveX 控制項。
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

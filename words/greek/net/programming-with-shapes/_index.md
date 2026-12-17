@@ -26,6 +26,7 @@
 | --- | --- |
 | [Προσθήκη σχήματος ομάδας](./add-group-shape/) | Μάθετε πώς να προσθέτετε σχήματα ομάδας σε έγγραφα του Word χρησιμοποιώντας το Aspose.Words για .NET με αυτό το ολοκληρωμένο, βήμα προς βήμα σεμινάριο. |
 | [Πώς να ομαδοποιήσετε σχήματα στο Word χρησιμοποιώντας C# και Aspose.Words](./how-to-group-shapes-in-word-using-c-and-aspose-words/) | Μάθετε πώς να ομαδοποιείτε σχήματα σε έγγραφα Word με C# και Aspose.Words σε βήμα‑βήμα οδηγό. |
+| [Πώς να ομαδοποιήσετε σχήματα στο Word χρησιμοποιώντας Aspose.Words C#](./how-to-group-shapes-in-word-using-aspose-words-c/) | Μάθετε πώς να ομαδοποιήσετε σχήματα σε έγγραφα Word με Aspose.Words C# σε βήμα‑βήμα οδηγό. |
 | [Ομαδοποίηση σχημάτων στο Word με C# – πλήρης οδηγός προγραμματισμού](./group-shapes-in-word-using-c-complete-programming-guide/) | Μάθετε πώς να ομαδοποιείτε σχήματα σε έγγραφα Word χρησιμοποιώντας C# με αυτόν τον πλήρη οδηγό. |
 | [Εισαγωγή σχήματος](./insert-shape/) | Μάθετε πώς να εισάγετε και να χειρίζεστε σχήματα σε έγγραφα Word χρησιμοποιώντας το Aspose.Words για .NET με τον αναλυτικό μας οδηγό. |
 | [Αναλογία διαστάσεων κλειδωμένη](./aspect-ratio-locked/) | Μάθετε πώς να κλειδώνετε την αναλογία διαστάσεων των σχημάτων σε έγγραφα Word χρησιμοποιώντας το Aspose.Words για .NET. Ακολουθήστε αυτόν τον αναλυτικό οδηγό για να διατηρήσετε τις εικόνες και τα σχήματά σας αναλογικά. |
@@ -57,13 +58,11 @@
 | [Πώς να δημιουργήσετε κενό έγγραφο Word και σχήματα ομάδας σε C#](./how-to-create-blank-word-document-and-group-shapes-in-c/) |  |
 | [Δημιουργία ορθογωνίου σχήματος στο Word με C# – πλήρης οδηγός](./insert-rectangle-shape-in-word-with-c-complete-guide/) | Οδηγός βήμα‑βήμα για την προσθήκη ορθογωνίου σχήματος σε έγγραφο Word με C#. |
 | [Δημιουργία κενής εγγράφου Word και προσθήκη σχήματος ορθογωνίου](./create-a-blank-word-document-and-add-a-rectangle-shape/) | Μάθετε πώς να δημιουργήσετε ένα κενό έγγραφο Word και να προσθέσετε σχήμα ορθογωνίου χρησιμοποιώντας Aspose.Words για .NET. |
-
+| [Προγραμματιστική δημιουργία εγγράφου Word με σχήματα σε C#](./programmatically-create-word-document-with-shapes-in-c/) | Μάθετε πώς να δημιουργήσετε προγραμματιστικά ένα έγγραφο Word με σχήματα χρησιμοποιώντας C# και Aspose.Words. |
 {{< /blocks/products/pf/tutorial-page-section >}}
-
 
 {{< /blocks/products/pf/main-container >}}
 
 {{< /blocks/products/pf/main-wrap-class >}}
-
 
 {{< blocks/products/products-backtop-button >}}

@@ -113,9 +113,6 @@ Optimalizálja a dokumentumkezelést az Aspose.Words for Java segítségével. T
 ### [Webbővítmények használata az Aspose.Words Java-ban](./using-web-extensions/)
 Dokumentumok fejlesztése webbővítményekkel az Aspose.Words for Java programban. Tanulja meg, hogyan integrálja zökkenőmentesen a webes tartalmakat. 
 ### [Docx ActiveX gomb létrehozása Java-ban – teljes programozási útmutató](./create-docx-activex-button-in-java-complete-programming-guid/)
-
-### [ActiveX vezérlőkkel parancsgomb beszúrása egy dokumentumba](./insert-command-button-into-a-document-using-activex-controls/)
-
 ### [Word dokumentum létrehozása Java-ban az Aspose.Words segítségével](./how-to-create-a-word-document-in-java-with-aspose-words/)
 ### [Tartalomvezérlő hozzáadása Word dokumentumba az Aspose.Words segítségével](./add-content-control-in-word-document-with-aspose-words/)
 Tanulja meg, hogyan adhat hozzá tartalomvezérlőket Word dokumentumokhoz az Aspose.Words Java használatával.
@@ -145,6 +142,14 @@ Ismerje meg, hogyan hozhat létre üres Word dokumentumot, és adhat hozzá Acti
 
 ### [Hogyan szúrjunk be egyszerű szöveges tartalomvezérlőt egy Word dokumentumba C#-ban](./how-to-insert-plain-text-content-control-in-a-word-document/)
 Egyszerű szöveges tartalomvezérlő hozzáadása Word dokumentumhoz C#-ban.
+
+### [Hogyan hozzunk létre kördiagramot, szúrjuk be, és testre szabjuk a tájolását Java-ban](./how-to-create-a-pie-chart-insert-it-and-customize-orientatio/)
+
+### [Hogyan adhatunk hozzá ActiveX vezérlőket egy Word-dokumentumhoz C#-ban](./how-to-add-activex-controls-to-a-word-document-with-c/)
+Tanulja meg, hogyan adjon hozzá ActiveX vezérlőket C#-ban — ActiveX vezérlő beszúrása, parancsgomb hozzáadása, és a dokumentum mentése DOCX formátumban. Lépésről lépésre útmutató interaktív Word fájlokhoz.
+
+### [Parancsgomb beszúrása egy dokumentumba ActiveX vezérlők használatával](./insert-command-button-into-a-document-using-activex-controls/)
+Parancsgomb beszúrása egy dokumentumba ActiveX-szel. Tanulja meg, hogyan adjon hozzá interaktív gombot, állítsa be a gomb szövegét, és néhány lépésben helyezzen el ActiveX vezérlőt.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

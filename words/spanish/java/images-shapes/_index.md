@@ -33,6 +33,7 @@ En el ámbito del procesamiento de documentos, la integración de imágenes y fo
 
 ### [How to hide shape in a Word document using Java](./how-to-hide-shape-in-a-word-document-using-java/)
 
+### [Cómo ocultar una forma en Word usando Aspose.Words](./how-to-hide-shape-in-word-using-aspose-words/)
 
 ### [How to group shapes in Word with C# and DocumentBuilder](./how-to-group-shapes-in-word-with-c-and-documentbuilder/)
 
@@ -173,7 +174,10 @@ Aprenda a insertar una imagen oculta en un documento Word mediante Aspose.Words 
 
 ### [How to create rectangle shape and group shapes in Word using C#](./how-to-create-rectangle-shape-and-group-shapes-in-word-using/)
 
-### [Cómo trabajar con formas personalizadas en Word con C#](./how-to-work-with-custom-shapes-word-in-c/)
+### [Agregar forma rectangular y agrupar formas en Java](./add-rectangle-shape-and-group-shapes-in-java/)
+
+### [Cómo agregar una forma a documentos Word con Aspose.Words para Java](./how-to-add-shape-to-word-documents-with-aspose-words-for-jav/)
+### [Cómo agrupar formas en Word y establecer sus dimensiones programáticamente](./how-to-group-shapes-in-word-and-set-their-dimensions-program/)
 
 ## Recursos adicionales
 
@@ -199,6 +203,15 @@ Aprenda a crear un documento Word vacío y agrupar varias formas usando Aspose.W
 
 ### [Crear documento Word con una imagen oculta en Java usando Aspose.Words](./create-word-document-with-a-hidden-image-in-java-using-aspos/)
 Aprenda a insertar una imagen oculta en un documento Word mediante Aspose.Words para Java.
+
+### [Cómo ocultar la palabra “imagen” en un documento de Word usando Java](./how-to-hide-image-word-in-a-word-document-using-java/)
+ocultar la palabra “image” en un documento Word con Java – guía paso a paso que incluye el código para ocultar la imagen, cómo ocultar la imagen, eliminar la palabra “image” y hacer invisible la forma.
+
+### [Cómo insertar una forma usando DocumentBuilder en C#](./how-to-insert-shape-using-documentbuilder-in-c/)
+Insertar forma usando DocumentBuilder en C# para crear formas agrupadas en un archivo DOCX. Sigue esta guía paso a paso de Aspose.Words con código completo.
+
+### [Cómo trabajar con formas personalizadas en Word con C#](./how-to-work-with-custom-shapes-word-in-c/)
+Aprende a usar formas personalizadas de Word en C# para insertar una forma rectangular, agrupar varias formas y ocultar la forma de Word en un documento de Word.
 
 ## Recursos adicionales
 - [Documentación de Aspose.Words para Java](https://reference.aspose.com/words/java/)

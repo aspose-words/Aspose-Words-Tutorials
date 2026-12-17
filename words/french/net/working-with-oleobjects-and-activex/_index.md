@@ -30,11 +30,13 @@ Ces tutoriels vous proposent une approche pratique et étape par étape du trait
 | [Lire les propriétés Active XControl à partir d'un fichier Word](./read-active-xcontrol-properties/) | Apprenez à lire les propriétés des contrôles ActiveX dans des fichiers Word avec Aspose.Words pour .NET grâce à un guide étape par étape. Améliorez vos compétences en automatisation de documents. |
 | [Créer un document Word avec un bouton ActiveX – Guide C#](./create-word-document-with-activex-button-c-guide/) | Apprenez à créer un document Word contenant un bouton ActiveX en C# avec Aspose.Words pour .NET, étape par étape. |
 | [Comment ajouter un bouton ActiveX dans un document Word avec Aspose.Words](./how-to-add-activex-button-in-a-word-document-with-aspose-wor/) | Apprenez à insérer un bouton ActiveX dans un document Word à l'aide d'Aspose.Words pour .NET. |
+| [Comment insérer un bouton ActiveX dans un document Word (C#)](./how-to-insert-activex-button-in-a-word-document-c/) | Apprenez à insérer un bouton ActiveX dans un document Word en C# avec Aspose.Words pour .NET. |
 | [Créer un bouton de commande ActiveX dans Word avec C#](./how-to-create-activex-command-button-in-word-using-c/) | Apprenez à créer un bouton de commande ActiveX dans un document Word en C# avec Aspose.Words pour .NET. |
 | [Comment ajouter un contrôle ActiveX dans Word avec C#](./how-to-add-an-activex-control-word-in-word-with-c/) | Apprenez à insérer un contrôle ActiveX dans un document Word à l'aide de C# et Aspose.Words pour .NET. |
 | [Créer un document Word programmatique et ajouter un bouton ActiveX](./create-word-document-programmatically-and-add-activex-button/) | Apprenez à créer un document Word par programmation et à y ajouter un bouton ActiveX avec Aspose.Words pour .NET. |
 | [Créer un document vierge, ajouter un contrôle ActiveX avec résumé IA](./create-blank-document-add-activex-control-with-ai-summary/) | Apprenez à créer un document vierge et y ajouter un contrôle ActiveX générant un résumé à l'aide de l'IA avec Aspose.Words pour .NET. |
 | [Comment créer un document Word C# avec un bouton de commande ActiveX](./how-to-create-word-document-c-with-an-activex-command-button/) | Apprenez à créer un document Word avec un bouton de commande ActiveX en C# grâce à Aspose.Words pour .NET. |
+| [Comment insérer le contrôle Forms2Ole dans Word avec C# et Aspose.Words](./how-to-insert-forms2ole-control-in-word-using-c-and-aspose-w/) | Apprenez à insérer le contrôle Forms2Ole dans un document Word en C# avec Aspose.Words. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

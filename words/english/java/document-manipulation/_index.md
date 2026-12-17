@@ -125,8 +125,6 @@ Learn how to compare documents in Aspose.Words for Java, a powerful Java library
 Learn how to create a new Word document and add a Structured Document Tag (SDT) using Aspose.Words for Java with clear code examples.
 ### [Formatting Documents in Aspose.Words for Java]({{< relref "formatting-documents" >}})
 Learn the art of formatting documents in Aspose.Words for Java with our comprehensive guide. Explore powerful features and enhance your document processing skills.
-### [Insert command button into a document using ActiveX controls](./insert-command-button-into-a-document-using-activex-controls/)
-
 ### [Joining and Appending Documents in Aspose.Words for Java]({{< relref "joining-and-appending-documents" >}})
 Learn how to join and append documents effortlessly using Aspose.Words for Java. Preserve formatting, manage headers footers, and more.
 ### [Using Document Options and Settings in Aspose.Words for Java]({{< relref "using-document-options-and-settings" >}})
@@ -148,6 +146,14 @@ Learn to generate Word documents programmatically using Aspose.Words for Java.
 Create a blank Word document using Aspose.Words for Java. Simple step-by-step guide with code examples.
 
 ### [How to insert content control, set placeholder text word in Java](./how-to-insert-content-control-set-placeholder-text-word-in-j/)
+
+### [How to create a pie chart, insert it, and customize orientation in Java](./how-to-create-a-pie-chart-insert-it-and-customize-orientatio/)
+
+### [How to add ActiveX controls to a Word document with C#](./how-to-add-activex-controls-to-a-word-document-with-c/)
+Learn how to add ActiveX controls in C#—insert ActiveX control, add command button, and save document as DOCX. Step‑by‑step guide for interactive Word files.
+
+### [Insert command button into a document using ActiveX controls](./insert-command-button-into-a-document-using-activex-controls/)
+Insert command button into a document with ActiveX. Learn how to add interactive button, set button text, and add activex control in a few steps.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

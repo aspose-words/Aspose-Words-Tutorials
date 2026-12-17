@@ -30,11 +30,14 @@ In de wereld van documentverwerking is het integreren van afbeeldingen en vormen
 
 ### [How to create rectangle shape and group shapes in Word using C#](./how-to-create-rectangle-shape-and-group-shapes-in-word-using/)
 
+### [Rechthoekvorm toevoegen en vormen groeperen in Java](./add-rectangle-shape-and-group-shapes-in-java/)
 
 ### [How to insert ellipse and rectangle shapes inside a group shape with Aspose.Words](./how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
 
 
 ### [How to hide shape in a Word document using Java](./how-to-hide-shape-in-a-word-document-using-java/)
+
+### [Hoe een vorm verbergen in Word met Aspose.Words](./how-to-hide-shape-in-word-using-aspose-words/)
 
 
 ### [How to group shapes in Word with C# and DocumentBuilder](./how-to-group-shapes-in-word-with-c-and-documentbuilder/)
@@ -101,7 +104,7 @@ Leer hoe u vormen groepeert in Word-documenten met Aspose.Words voor Java.
 ### [Afbeelding verbergen in Word – stap‑voor‑stap Java‑handleiding met Aspose](./hide-picture-in-word-step-by-step-java-guide-with-aspose/)
 Leer hoe u een afbeelding in een Word‑document kunt verbergen met Aspose.Words voor Java.
 ### [Hoe vormen groeperen in een Word-document met Aspose.Words](./how-to-group-shapes-in-a-word-document-using-aspose-words/)
-Leer hoe u meerdere vormen in een Word-document groepeert met Aspose.Words voor Java.
+Leer hoe u meerdere vormen in een Word-document groept met Aspose.Words voor Java.
 
 ### [Hoe de verborgen eigenschap van een vorm instellen in Aspose.Words voor C#](./how-to-set-shape-hidden-property-in-aspose-words-for-c/)
 Leer hoe u de verborgen eigenschap van een vorm instelt met Aspose.Words voor C#.
@@ -162,7 +165,8 @@ Leer hoe u een leeg Word-document maakt en meerdere vormen groept met Aspose.Wor
 
 ### [Hoe Aspose te gebruiken om een afbeelding in te voegen en te verbergen in een Word-document](./how-to-use-aspose-to-insert-image-and-hide-it-in-a-word-docu/)
 
-### [Hoe aangepaste vormen in Word te gebruiken met C#](./how-to-work-with-custom-shapes-word-in-c/)
+### [Hoe een vorm toe te voegen aan Word-documenten met Aspose.Words voor Java](./how-to-add-shape-to-word-documents-with-aspose-words-for-jav/)
+### [Hoe vormen groeperen in Word en hun afmetingen programmatisch instellen](./how-to-group-shapes-in-word-and-set-their-dimensions-program/)
 
 ## Aanvullende bronnen
 
@@ -188,6 +192,15 @@ Leer hoe u een leeg Word-document maakt en vormen groept met Aspose.Words voor J
 
 ### [Maak een Word-document met een verborgen afbeelding in Java met Aspose.Words](./create-word-document-with-a-hidden-image-in-java-using-aspos/)
 Leer hoe u een verborgen afbeelding toevoegt aan een Word-document met Aspose.Words voor Java.
+
+### [Hoe een afbeeldingwoord te verbergen in een Word‑document met Java](./how-to-hide-image-word-in-a-word-document-using-java/)
+verberg afbeelding in een Word‑document met Java – stapsgewijze handleiding met code om een afbeelding te verbergen, hoe je een afbeelding verbergt, het woord afbeelding verwijdert en de vorm onzichtbaar maakt.
+
+### [Hoe een vorm in te voegen met DocumentBuilder in C#](./how-to-insert-shape-using-documentbuilder-in-c/)
+Vorm invoegen met DocumentBuilder in C# om gegroepeerde vormen te maken in een DOCX‑bestand. Volg deze stapsgewijze Aspose.Words‑gids met volledige code.
+
+### [Hoe werk je met aangepaste vormen in Word in C#](./how-to-work-with-custom-shapes-word-in-c/)
+Leer hoe je aangepaste Word‑vormen in C# gebruikt om een rechthoekvorm in te voegen, meerdere vormen te groeperen en een Word‑vorm te verbergen in een Word‑document.
 
 ## Aanvullende bronnen
 - [Aspose.Words voor Java-documentatie](https://reference.aspose.com/words/java/)

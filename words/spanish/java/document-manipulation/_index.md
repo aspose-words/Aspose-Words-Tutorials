@@ -125,8 +125,6 @@ Aprenda a crear un documento Word vacío y añadir un botón ActiveX usando C# y
 Aprenda a generar documentos Word desde cero en Java usando Aspose.Words con ejemplos de código paso a paso.
 ### [Crear documento en blanco con un botón de comando interactivo en Word usando Java](./create-blank-document-with-an-interactive-command-button-in/)
 Cree un documento en blanco con un botón de comando interactivo en Word mediante Java.
-### [Insertar botón de comando en un documento usando controles ActiveX](./insert-command-button-into-a-document-using-activex-controls/)
-Insertar un botón de comando en un documento Word mediante controles ActiveX con Aspose.Words para Java.
 ### [Editar documento Word programáticamente y agregar un botón de comando](./edit-word-document-programmatically-and-add-a-command-button/)
 Aprenda a editar programáticamente un documento Word y añadir un botón de comando usando Aspose.Words para Java.
 ### [Cómo crear un documento Word programáticamente con Aspose.Words](./how-to-create-word-document-programmatically-with-aspose-wor/)
@@ -135,8 +133,15 @@ Aprenda a generar documentos Word de forma programática usando Aspose.Words en 
 Aprenda a generar un documento Word vacío usando Aspose.Words para Java con ejemplos de código simples.
 ### [Cómo crear un documento Word en blanco con Aspose.Words para Java](./how-to-create-blank-word-document-with-aspose-words-for-java/)
 Aprenda a crear un documento Word vacío usando Aspose.Words para Java.
+### [Cómo crear un gráfico circular, insertarlo y personalizar la orientación en Java](./how-to-create-a-pie-chart-insert-it-and-customize-orientatio/)
 ### [Cómo establecer el nombre de etiqueta y agregar SDT en un documento Word con C#](./how-to-set-tag-name-and-add-sdt-in-a-word-document-with-c/)
 ### [Cómo crear un documento Word en blanco con un control de contenido de texto sin formato en C#](./how-to-create-blank-word-document-with-a-plain-text-content/)
+
+### [Cómo agregar controles ActiveX a un documento de Word con C#](./how-to-add-activex-controls-to-a-word-document-with-c/)
+Aprende cómo agregar controles ActiveX en C# — insertar un control ActiveX, añadir un botón de comando y guardar el documento como DOCX. Guía paso a paso para archivos Word interactivos.
+
+### [Insertar botón de comando en un documento usando controles ActiveX](./insert-command-button-into-a-document-using-activex-controls/)
+Insertar botón de comando en un documento con ActiveX. Aprende cómo agregar un botón interactivo, establecer el texto del botón y añadir el control ActiveX en unos pocos pasos.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

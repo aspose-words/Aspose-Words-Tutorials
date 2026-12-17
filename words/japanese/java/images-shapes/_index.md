@@ -28,11 +28,15 @@ Aspose.Words for Java を使用した画像と図形の操作方法を、ステ�
 
 ## 利用可能なチュートリアル
 
+### [Add rectangle shape and group shapes in Java](./add-rectangle-shape-and-group-shapes-in-java/)
+
+
 ### [How to create blank Word document and group multiple shapes](./how-to-create-blank-word-document-and-group-multiple-shapes/)
 
 
 ### [How to hide shape in a Word document using Java](./how-to-hide-shape-in-a-word-document-using-java/)
 
+### [Aspose.Words を使用して Word で図形を非表示にする方法](./how-to-hide-shape-in-word-using-aspose-words/)
 
 ### [Aspose.Words コールバックを使用して Java でカスタムページと画像を保存する](./aspose-words-java-callback-custom-savings/)
 Aspose.Words Javaのコードチュートリアル
@@ -128,8 +132,10 @@ C# と DocumentBuilder を使って Word 文書内の図形をグループ化す
 Javaを使用してdocxに画像を挿入し、Word文書内で画像を非表示にする手順を解説します。
 ### [Java で Word の図形をグループ化する方法 – 完全ガイド](./how-to-group-shapes-in-word-with-java-complete-guide/)
 Aspose.Words for Java を使用して、Word 文書内の図形をグループ化し、レイアウトを整理する方法をステップバイステップで解説します。
+
 ### [Javaでシェイプに影を追加 – 完全プログラミングガイド](./add-shadow-to-shape-in-java-complete-programming-guide/)
 Javaでシェイプに影効果を追加し、ドキュメントの視覚的魅力を高める方法を学びます。
+
 ### [空白のWord文書を作成し、グループ化されたシェイプを追加する – Java ガイド](./create-blank-word-document-with-grouped-shape-java-guide/)
 Javaで空白のWord文書を作成し、グループ化されたシェイプを追加する方法を学びます。
 
@@ -159,9 +165,10 @@ JavaでActiveXのCommandButtonを文書に挿入する方法を学びます。
 
 ### [Javaでプログラム的にWord文書を作成し、シェイプを追加する](./create-word-document-programmatically-and-add-a-shape-in-jav/)
 
-### [Aspose を使用して画像を挿入し、Word 文書で非表示にする方法](./how-to-use-aspose-to-insert-image-and-hide-it-in-a-word-docu/)
+### [Aspose.Words for Java を使用して Word 文書にシェイプを追加する方法](./how-to-add-shape-to-word-documents-with-aspose-words-for-jav/)
 
-### [C# でカスタムシェイプを使用する方法](./how-to-work-with-custom-shapes-word-in-c/)
+### [Word でシェイプをグループ化し、プログラムでサイズを設定する方法](./how-to-group-shapes-in-word-and-set-their-dimensions-program/)
+プログラムでシェイプをグループ化し、幅と高さを設定する手順を解説します。
 
 ## 追加リソース
 
@@ -187,6 +194,15 @@ Javaを使用して新しいWord文書を作成し、複数の図形をグルー
 
 ### [Aspose.Words を使用して Java で非表示画像を含む Word 文書を作成する](./create-word-document-with-a-hidden-image-in-java-using-aspos/)
 Aspose.Words for Java を使い、文書内に表示されない画像を埋め込む方法をステップバイステップで解説します。
+
+### [Java を使用して Word 文書内の画像ワードを非表示にする方法](./how-to-hide-image-word-in-a-word-document-using-java/)
+JavaでWord文書内の画像（イメージ）を非表示にする – 画像非表示コード、画像の非表示方法、画像ワードの削除、シェイプを見えなくするステップバイステップガイド
+
+### [C# の DocumentBuilder を使用してシェイプを挿入する方法](./how-to-insert-shape-using-documentbuilder-in-c/)
+C# の DocumentBuilder を使用してシェイプを挿入し、DOCX ファイル内でグループ化されたシェイプを作成します。完全なコード付きのステップバイステップ Aspose.Words ガイドに従ってください。
+
+### [C#でカスタムシェイプのWordを操作する方法](./how-to-work-with-custom-shapes-word-in-c/)
+C#でカスタムシェイプ（Word）を使用して矩形シェイプを挿入し、複数のシェイプをグループ化し、Word文書内のシェイプを非表示にする方法を学びます。
 
 ## 追加リソース
 - [Aspose.Words for Java ドキュメント](https://reference.aspose.com/words/java/)

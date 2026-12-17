@@ -85,7 +85,14 @@ Hướng dẫn chi tiết cách tạo tài liệu Word trống và áp dụng hi
 Hướng dẫn chi tiết cách tạo tài liệu Word trống và áp dụng hiệu ứng bóng đổ cho hình dạng bằng Aspose.Words cho Python-net.
 
 ### [Cách tạo tài liệu với hình chữ nhật và bóng đổ trong Python](./how-to-create-document-with-a-rectangle-shape-and-shadow-in/)
-Hướng dẫn chi tiết cách tạo tài liệu Word với hình chữ nhật và hiệu ứng bóng đổ bằng Aspose.Words cho Python-net.
+
+### [Ví dụ bóng đổ hình dạng Aspose.Words trong Python](./aspose-words-shape-shadow-example-in-python/)
+
+### [Cách thêm bóng cho hình dạng trong tài liệu Word bằng Python](./how-to-add-shadow-to-shape-in-a-word-document-using-python/)
+Thêm bóng cho hình dạng trong tài liệu Word bằng Python. Tìm hiểu cách chèn hình chữ nhật trong Word và áp dụng bóng trong suốt bằng Aspose.Words.
+
+### [Cách thêm bóng cho hình dạng trong Word bằng Python](./how-to-add-shadow-to-shape-in-word-using-python/)
+Học cách thêm bóng cho hình dạng trong Word bằng Aspose.Words cho Python – mã từng bước, giải thích và các thực tiễn tốt nhất.
 
 ## Tài nguyên bổ sung
 

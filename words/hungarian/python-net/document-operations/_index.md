@@ -109,6 +109,9 @@ Ismerje meg, hogyan állíthatja helyre a sérült DOCX fájlokat Python és Asp
 ### [Hogyan állítsuk helyre a docx fájlokat az Aspose.Words for Python segítségével – lépésről‑lépésre útmutató](./how-to-recover-docx-files-with-aspose-words-for-python-step/)
 Ismerje meg, hogyan állíthatja helyre a sérült DOCX fájlokat az Aspose.Words for Python segítségével, lépésről‑lépésre.
 
+### [Sérült docx helyreállítása az Aspose.Words for Python segítségével](./recover-corrupted-docx-with-aspose-words-for-python/)
+Helyreállíthatja a sérült docx fájlokat automatikusan az Aspose.Words for Python használatával. Tanulja meg, hogyan nyisson meg egy sérült Word fájlt, aktiválja a helyreállítási módot, és néhány perc alatt javítsa ki a sérült docx-et.
+
 ## További források
 
 - [Aspose.Words Python-net dokumentációhoz](https://docs.aspose.com/words/python-net/)

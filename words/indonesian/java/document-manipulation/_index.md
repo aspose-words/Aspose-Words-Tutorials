@@ -127,9 +127,6 @@ Pelajari cara menandai PDF untuk aksesibilitas menggunakan Aspose.Words untuk Ja
 ### [Buat tombol ActiveX docx di Java – panduan pemrograman lengkap](./create-docx-activex-button-in-java-complete-programming-guid/)
 Panduan lengkap untuk membuat tombol ActiveX dalam dokumen docx menggunakan Java.
 
-### [Menyisipkan tombol perintah ke dalam dokumen menggunakan kontrol ActiveX](./insert-command-button-into-a-document-using-activex-controls/)
-Pelajari cara menyisipkan tombol perintah ke dalam dokumen Word menggunakan kontrol ActiveX dengan Aspose.Words untuk Java.
-
 ### [Cara membuat dokumen Word di Java dengan Aspose.Words](./how-to-create-a-word-document-in-java-with-aspose-words/)
 Panduan langkah demi langkah untuk membuat dokumen Word menggunakan Aspose.Words di Java. 
 ### [Menambahkan Kontrol Konten dalam Dokumen Word dengan Aspose.Words](./add-content-control-in-word-document-with-aspose-words/)
@@ -146,6 +143,14 @@ Pelajari cara membuat dokumen Word kosong dan menambahkan tombol ActiveX menggun
 Pelajari cara menyisipkan kontrol konten teks biasa ke dalam dokumen Word menggunakan C#.
 ### [Cara menyisipkan kontrol konten, mengatur teks placeholder di Word dengan Java](./how-to-insert-content-control-set-placeholder-text-word-in-j/)
 Pelajari cara menyisipkan kontrol konten dan mengatur teks placeholder dalam dokumen Word menggunakan Aspose.Words untuk Java.
+### [Cara membuat diagram lingkaran, menyisipkannya, dan menyesuaikan orientasi di Java](./how-to-create-a-pie-chart-insert-it-and-customize-orientatio/)
+Pelajari cara membuat diagram lingkaran, menyisipkannya ke dokumen, dan menyesuaikan orientasinya menggunakan Aspose.Words untuk Java.
+
+### [Cara menambahkan kontrol ActiveX ke dokumen Word dengan C#](./how-to-add-activex-controls-to-a-word-document-with-c/)
+Pelajari cara menambahkan kontrol ActiveX di C#—menyisipkan kontrol ActiveX, menambahkan tombol perintah, dan menyimpan dokumen sebagai DOCX. Panduan langkah demi langkah untuk file Word interaktif.
+
+### [Menyisipkan tombol perintah ke dalam dokumen menggunakan kontrol ActiveX](./insert-command-button-into-a-document-using-activex-controls/)
+Masukkan tombol perintah ke dalam dokumen dengan ActiveX. Pelajari cara menambahkan tombol interaktif, mengatur teks tombol, dan menambahkan kontrol ActiveX dalam beberapa langkah.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

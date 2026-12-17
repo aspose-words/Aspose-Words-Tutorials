@@ -87,6 +87,15 @@
 ### [Как создать документ с прямоугольной фигурой и тенью в Python](./how-to-create-document-with-a-rectangle-shape-and-shadow-in/)
 Узнайте, как создать документ с прямоугольником и тенью, используя Aspose.Words для Python.
 
+### [Пример тени фигуры Aspose.Words в Python](./aspose-words-shape-shadow-example-in-python/)
+Узнайте, как добавить тень к фигурам в документе Word с помощью Aspose.Words для Python.
+
+### [Как добавить тень к фигуре в документе Word с помощью Python](./how-to-add-shadow-to-shape-in-a-word-document-using-python/)
+Добавьте тень к фигуре в документе Word с помощью Python. Узнайте, как вставить прямоугольную форму в Word и применить прозрачную тень с использованием Aspose.Words.
+
+### [Как добавить тень к фигуре в Word с помощью Python](./how-to-add-shadow-to-shape-in-word-using-python/)
+Узнайте, как добавить тень к фигуре в Word с помощью Aspose.Words для Python — пошаговый код, объяснения и лучшие практики.
+
 ## Дополнительные ресурсы
 
 - [Документация Aspose.Words для Python-net](https://docs.aspose.com/words/python-net/)

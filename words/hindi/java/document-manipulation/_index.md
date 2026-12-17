@@ -80,8 +80,8 @@ Aspose.Words for Java में दस्तावेज़ श्रेणी �
 Aspose.Words for Java का उपयोग करके Word दस्तावेज़ में कंटेंट कंट्रोल जोड़ने की प्रक्रिया सीखें।
 ### [Java के लिए Aspose.Words में कंटेंट कंट्रोल डालना, प्लेसहोल्डर टेक्स्ट सेट करना](./how-to-insert-content-control-set-placeholder-text-word-in-j/)
 Java में Aspose.Words का उपयोग करके कंटेंट कंट्रोल डालें और प्लेसहोल्डर टेक्स्ट सेट करने का तरीका सीखें।
-### [नया Word दस्तावेज़ बनाएं – संरचित टैग जोड़ने के लिए चरण-दर-स्टेप गाइड](./create-new-word-document-step-by-step-guide-to-adding-a-stru/)
-Aspose.Words for Java का उपयोग करके नया Word दस्तावेज़ बनाएं और संरचित टैग जोड़ें। चरण-दर-स्टेप कोड उदाहरण।
+### [नया Word दस्तावेज़ बनाएं – संरचित टैग जोड़ने के लिए चरण-दर-चरण गाइड](./create-new-word-document-step-by-step-guide-to-adding-a-stru/)
+Aspose.Words for Java का उपयोग करके नया Word दस्तावेज़ बनाएं और संरचित टैग जोड़ें। चरण-दर-चरण कोड उदाहरण।
 ### [Java के लिए Aspose.Words में स्टाइल्स और थीम्स का उपयोग करना](./using-styles-and-themes/)
 Aspose.Words for Java के साथ दस्तावेज़ स्वरूपण को बेहतर बनाने का तरीका जानें। स्रोत कोड उदाहरणों के साथ इस व्यापक गाइड में शैलियों, थीम और बहुत कुछ का अन्वेषण करें।
 ### [Java के लिए Aspose.Words में विषय-सूची तैयार करना](./generating-table-of-contents/)
@@ -113,9 +113,7 @@ Java के लिए Aspose.Words में वेब एक्सटेंश�
 ### [Java में PDF एक्सेसिबिलिटी टैगिंग – सुलभ PDFs बनाना](./pdf-accessibility-tagging-in-java-generate-accessible-pdfs/)
 Java के लिए Aspose.Words के साथ PDF में एक्सेसिबिलिटी टैग जोड़ें और सुलभ PDFs जनरेट करें।
 ### [Java में docx ActiveX बटन बनाना – पूर्ण प्रोग्रामिंग गाइड](./create-docx-activex-button-in-java-complete-programming-guid/)
-Aspose.Words for Java का उपयोग करके docx फ़ाइल में ActiveX बटन जोड़ने की पूरी मार्गदर्शिका।
-### [ActiveX नियंत्रणों का उपयोग करके दस्तावेज़ में कमांड बटन डालना](./insert-command-button-into-a-document-using-activex-controls/)
-ActiveX नियंत्रणों के साथ Word दस्तावेज़ में कमांड बटन जोड़ने की प्रक्रिया सीखें।
+Java में docx फ़ाइल में ActiveX बटन जोड़ने की पूरी मार्गदर्शिका।
 ### [Java में Aspose.Words के साथ Word दस्तावेज़ बनाना](./how-to-create-a-word-document-in-java-with-aspose-words/)
 Aspose.Words for Java का उपयोग करके नया Word दस्तावेज़ बनाने के चरण-दर-स्टेप मार्गदर्शक।
 ### [Java का उपयोग करके Word में एक इंटरैक्टिव कमांड बटन के साथ खाली दस्तावेज़ बनाएं](./create-blank-document-with-an-interactive-command-button-in/)
@@ -141,12 +139,19 @@ C# में Aspose.Words का उपयोग करके Word दस्त�
 C# में Aspose.Words का उपयोग करके एक खाली Word दस्तावेज़ बनाएं और ActiveX बटन जोड़ें।
 ### [C# के साथ Word दस्तावेज़ में साधारण टेक्स्ट कंटेंट कंट्रोल डालना](./how-to-insert-plain-text-content-control-in-a-word-document/)
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+### [Java में पाई चार्ट बनाना, सम्मिलित करना और अभिविन्यास को अनुकूलित करना](./how-to-create-a-pie-chart-insert-it-and-customize-orientatio/)
+Java के लिए Aspose.Words का उपयोग करके पाई चार्ट बनाएं, उसे दस्तावेज़ में डालें और अभिविन्यास को अनुकूलित करें।
 
+### [C# के साथ Word दस्तावेज़ में ActiveX नियंत्रण कैसे जोड़ें](./how-to-add-activex-controls-to-a-word-document-with-c/)
+C# में ActiveX नियंत्रण कैसे जोड़ें सीखें—ActiveX नियंत्रण डालें, कमांड बटन जोड़ें, और दस्तावेज़ को DOCX के रूप में सहेजें। इंटरैक्टिव Word फ़ाइलों के लिए चरण‑दर‑चरण गाइड।
+
+### [ActiveX नियंत्रणों का उपयोग करके दस्तावेज़ में कमांड बटन सम्मिलित करें](./insert-command-button-into-a-document-using-activex-controls/)
+ActiveX के साथ दस्तावेज़ में कमांड बटन डालें। इंटरैक्टिव बटन जोड़ना, बटन टेक्स्ट सेट करना, और कुछ चरणों में ActiveX नियंत्रण जोड़ना सीखें।
+
+{{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}
 
 {{< /blocks/products/pf/main-wrap-class >}}
-
 
 {{< blocks/products/products-backtop-button >}}

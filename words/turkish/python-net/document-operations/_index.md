@@ -100,6 +100,9 @@ Aspose.Words ile bozuk Word belgelerini nasıl kurtaracağınızı adım adım �
 ### [Bozuk DOCX Dosyasını Kurtar – Tam Python Kılavuzu](./recover-corrupted-docx-complete-python-guide/)
 Aspose.Words for Python-net kullanarak bozuk DOCX dosyalarını nasıl açıp kurtaracağınızı öğrenin.
 
+### [Aspose.Words for Python ile bozuk docx dosyasını kurtarın](./recover-corrupted-docx-with-aspose-words-for-python/)
+Aspose.Words for Python kullanarak bozuk docx dosyalarını otomatik olarak kurtarın. Bozuk Word dosyasını nasıl açacağınızı, kurtarma modunu nasıl etkinleştireceğinizi öğrenin ve bozuk docx dosyasını dakikalar içinde düzeltin.
+
 ## Ek Kaynaklar
 
 - [Aspose.Words for Python-net Belgeleri](https://docs.aspose.com/words/python-net/)
