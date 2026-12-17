@@ -52,7 +52,7 @@ tags:
 - Aspose.Words
 - C#
 - Word automation
-title: Programmatically group shapes in Word documents with Aspose.Words for .NET (C#)
+title: How to programmatically group shapes in Word documents using Aspose.Words for .NET (C#)
 url: /net/programming-with-shapes/how-to-group-shapes-in-word-using-aspose-words-c/
 ---
 
@@ -60,7 +60,7 @@ url: /net/programming-with-shapes/how-to-group-shapes-in-word-using-aspose-words
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Programmatically group shapes in Word documents with Aspose.Words for .NET (C#)
+# How to programmatically group shapes in Word documents using Aspose.Words for .NET (C#)
 
 If you need to **how to group shapes in Word** for a report, flyer, or automated document, this guide gives you a ready‑to‑run solution. Using the Aspose.Words C# API you can create any combination of rectangles, ellipses, or custom drawings and then bundle them into a single group shape that behaves like a unit.
 

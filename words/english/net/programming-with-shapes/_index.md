@@ -1,6 +1,6 @@
 ---
-title: Learn to Create and Manipulate Shapes with Aspose.Words for .NET
-linktitle: Learn to Create and Manipulate Shapes with Aspose.Words for .NET
+title: Master Creating and Manipulating Shapes in Word Documents with Aspose.Words for .NET
+linktitle: Master Creating and Manipulating Shapes in Word Documents with Aspose.Words for .NET
 second_title: Aspose.Words Document Processing API
 description: Explore shape programming in Aspose.Words for .NET. Learn how to manipulate and customize shapes in your Word documents with step-by-step tutorials and sample code in C#.
 weight: 1560
