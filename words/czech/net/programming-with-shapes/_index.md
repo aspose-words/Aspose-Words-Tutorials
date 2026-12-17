@@ -29,6 +29,7 @@ Používáním Aspose.Words pro .NET a podle těchto tutoriálů zvládnete mani
 | [Jak seskupit tvary ve Wordu a přidat je do dokumentu Word](./how-to-group-shapes-in-word-and-add-shapes-to-word-document/) | Naučte se, jak seskupit tvary a přidávat je do dokumentu Word pomocí Aspose.Words pro .NET. |
 | [Vytvořit obdélníkový tvar a seskupit více tvarů v C#](./create-rectangle-shape-and-group-multiple-shapes-in-c/) | Naučte se, jak vytvořit obdélníkový tvar a seskupit více tvarů v dokumentech Word pomocí Aspose.Words pro .NET v C#. |
 | [Jak seskupit tvary ve Wordu pomocí C# a Aspose.Words](./how-to-group-shapes-in-word-using-c-and-aspose-words/) | Naučte se, jak seskupit tvary ve Wordu pomocí C# a Aspose.Words v tomto podrobném návodu. |
+| [Jak seskupit tvary ve Wordu pomocí Aspose.Words C#](./how-to-group-shapes-in-word-using-aspose-words-c/) | Naučte se, jak seskupit tvary ve Wordu pomocí Aspose.Words v C#. |
 | [Jak vytvořit prázdný dokument Word a seskupit tvary v C#](./how-to-create-blank-word-document-and-group-shapes-in-c/) | Naučte se, jak pomocí Aspose.Words pro .NET vytvořit prázdný dokument Word a seskupit tvary v C#. |
 | [Vložit tvar](./insert-shape/) | Naučte se, jak vkládat a manipulovat s tvary v dokumentech Wordu pomocí Aspose.Words pro .NET s naším podrobným návodem. |
 | [Poměr stran uzamčen](./aspect-ratio-locked/) | Naučte se, jak uzamknout poměr stran tvarů v dokumentech Wordu pomocí Aspose.Words pro .NET. Postupujte podle tohoto podrobného návodu, abyste zachovali proporce obrázků a tvarů. |
