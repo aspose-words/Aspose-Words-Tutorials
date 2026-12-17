@@ -149,6 +149,9 @@ Pelajari cara membuat diagram lingkaran, menyisipkannya ke dokumen, dan menyesua
 ### [Cara menambahkan kontrol ActiveX ke dokumen Word dengan C#](./how-to-add-activex-controls-to-a-word-document-with-c/)
 Pelajari cara menambahkan kontrol ActiveX di C#—menyisipkan kontrol ActiveX, menambahkan tombol perintah, dan menyimpan dokumen sebagai DOCX. Panduan langkah demi langkah untuk file Word interaktif.
 
+### [Menyisipkan tombol perintah ke dalam dokumen menggunakan kontrol ActiveX](./insert-command-button-into-a-document-using-activex-controls/)
+Masukkan tombol perintah ke dalam dokumen dengan ActiveX. Pelajari cara menambahkan tombol interaktif, mengatur teks tombol, dan menambahkan kontrol ActiveX dalam beberapa langkah.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

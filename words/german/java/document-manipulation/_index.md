@@ -157,6 +157,9 @@ Erfahren Sie, wie Sie ein Kreisdiagramm in Java erstellen, einfügen und die Aus
 ### [Wie man ActiveX‑Steuerelemente zu einem Word‑Dokument mit C# hinzufügt](./how-to-add-activex-controls-to-a-word-document-with-c/)
 Erfahren Sie, wie Sie ActiveX‑Steuerelemente in C# hinzufügen – ActiveX‑Steuerelement einfügen, Befehls‑Schaltfläche hinzufügen und das Dokument als DOCX speichern. Schritt‑für‑Schritt‑Anleitung für interaktive Word‑Dateien.
 
+### [Befehlsschaltfläche in ein Dokument einfügen mit ActiveX‑Steuerelementen](./insert-command-button-into-a-document-using-activex-controls/)
+Fügen Sie eine Befehls-Schaltfläche mit ActiveX in ein Dokument ein. Erfahren Sie, wie Sie eine interaktive Schaltfläche hinzufügen, den Schaltflächentext festlegen und ein ActiveX-Steuerelement in wenigen Schritten einbinden.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 

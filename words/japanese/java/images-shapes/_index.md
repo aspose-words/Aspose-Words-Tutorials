@@ -201,6 +201,9 @@ JavaでWord文書内の画像（イメージ）を非表示にする – 画像�
 ### [C# の DocumentBuilder を使用してシェイプを挿入する方法](./how-to-insert-shape-using-documentbuilder-in-c/)
 C# の DocumentBuilder を使用してシェイプを挿入し、DOCX ファイル内でグループ化されたシェイプを作成します。完全なコード付きのステップバイステップ Aspose.Words ガイドに従ってください。
 
+### [C#でカスタムシェイプのWordを操作する方法](./how-to-work-with-custom-shapes-word-in-c/)
+C#でカスタムシェイプ（Word）を使用して矩形シェイプを挿入し、複数のシェイプをグループ化し、Word文書内のシェイプを非表示にする方法を学びます。
+
 ## 追加リソース
 - [Aspose.Words for Java ドキュメント](https://reference.aspose.com/words/java/)
 - [Aspose.Words for Java API リファレンス](https://reference.aspose.com/words/java/)

@@ -145,6 +145,9 @@ C# में Aspose.Words का उपयोग करके आकृति �
 ### [C# में DocumentBuilder का उपयोग करके आकार कैसे सम्मिलित करें](./how-to-insert-shape-using-documentbuilder-in-c/)
 C# में DocumentBuilder का उपयोग करके DOCX फ़ाइल में समूहित आकार बनाने के लिए आकार सम्मिलित करें। पूर्ण कोड के साथ इस चरण‑दर‑चरण Aspose.Words गाइड का पालन करें।
 
+### [C# में कस्टम शैप्स वर्ड के साथ कैसे काम करें](./how-to-work-with-custom-shapes-word-in-c/)
+C# में कस्टम शेप्स वर्ड का उपयोग करके आयताकार आकार डालना, कई आकारों को समूहित करना, और वर्ड दस्तावेज़ में वर्ड आकार को छिपाना सीखें।
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 

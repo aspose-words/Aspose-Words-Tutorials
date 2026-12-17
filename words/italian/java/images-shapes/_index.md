@@ -399,6 +399,9 @@ nascondere la parola immagine in un documento Word con Java – guida passo‑pa
 ### [Come inserire una forma usando DocumentBuilder in C#](./how-to-insert-shape-using-documentbuilder-in-c/)
 Inserisci una forma usando DocumentBuilder in C# per creare forme raggruppate in un file DOCX. Segui questa guida passo‑passo di Aspose.Words con il codice completo.
 
+### [Come lavorare con forme personalizzate di Word in C#](./how-to-work-with-custom-shapes-word-in-c/)
+Impara come utilizzare le forme personalizzate di Word in C# per inserire una forma rettangolare, raggruppare più forme e nascondere una forma di Word in un documento Word.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

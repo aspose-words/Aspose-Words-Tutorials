@@ -205,6 +205,9 @@ ukryj obraz w dokumencie Word przy użyciu Javy – przewodnik krok po kroku, za
 ### [Jak wstawić kształt przy użyciu DocumentBuilder w C#](./how-to-insert-shape-using-documentbuilder-in-c/)
 Wstaw kształt przy użyciu DocumentBuilder w C#, aby utworzyć grupowane kształty w pliku DOCX. Postępuj zgodnie z tym szczegółowym przewodnikiem Aspose.Words z pełnym kodem.
 
+### [Jak pracować z własnymi kształtami w Wordzie w C#](./how-to-work-with-custom-shapes-word-in-c/)
+Dowiedz się, jak w C# używać niestandardowych kształtów w Wordzie, aby wstawiać prostokąt, grupować wiele kształtów i ukrywać kształt w dokumencie Word.
+
 ## Dodatkowe zasoby
 - [Aspose.Words dla dokumentacji Java](https://reference.aspose.com/words/java/)
 - [Aspose.Words dla Java API Reference](https://reference.aspose.com/words/java/)

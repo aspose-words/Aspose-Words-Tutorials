@@ -176,6 +176,9 @@ Naučte se, jak v Javě vytvořit koláčový graf, vložit jej do dokumentu a u
 ### [Jak přidat ActiveX ovládací prvky do dokumentu Word pomocí C#](./how-to-add-activex-controls-to-a-word-document-with-c/)
 Naučte se, jak přidávat ActiveX ovládací prvky v C# — vložit ActiveX ovládací prvek, přidat tlačítko příkazu a uložit dokument jako DOCX. Podrobný návod krok za krokem pro interaktivní soubory Word.
 
+### [Vložení příkazového tlačítka do dokumentu pomocí ovládacích prvků ActiveX](./insert-command-button-into-a-document-using-activex-controls/)
+Vložte příkazové tlačítko do dokumentu pomocí ActiveX. Naučte se, jak přidat interaktivní tlačítko, nastavit text tlačítka a přidat ActiveX ovládací prvek během několika kroků.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

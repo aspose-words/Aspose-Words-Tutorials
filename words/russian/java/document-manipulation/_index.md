@@ -147,6 +147,9 @@ Aspose.Words для Java — это мощный и универсальный A
 ### [Как добавить элементы управления ActiveX в документ Word с помощью C#](./how-to-add-activex-controls-to-a-word-document-with-c/)
 Узнайте, как добавить элементы управления ActiveX в C# — вставить элемент управления ActiveX, добавить кнопку‑команду и сохранить документ в формате DOCX. Пошаговое руководство по созданию интерактивных файлов Word.
 
+### [Вставка кнопки команды в документ с использованием ActiveX‑элементов управления](./insert-command-button-into-a-document-using-activex-controls/)
+Вставьте кнопку команды в документ с помощью ActiveX. Узнайте, как добавить интерактивную кнопку, установить её текст и добавить элемент управления ActiveX за несколько шагов.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

@@ -173,6 +173,9 @@ Aspose.Words Java 代码教程
 ### [如何在 C# 中使用 DocumentBuilder 插入形状](./how-to-insert-shape-using-documentbuilder-in-c/)
 使用 C# 中的 DocumentBuilder 插入形状，以在 DOCX 文件中创建分组形状。请按照此分步 Aspose.Words 指南进行操作，附带完整代码。
 
+### [如何在 C# 中使用 Word 的自定义形状](./how-to-work-with-custom-shapes-word-in-c/)
+学习如何在 C# 中使用 Word 的自定义形状来插入矩形、对多个形状进行分组以及在 Word 文档中隐藏形状。
+
 ## 其他资源
 - [Aspose.Words for Java 文档](https://reference.aspose.com/words/java/)
 - [Aspose.Words for Java API参考](https://reference.aspose.com/words/java/)

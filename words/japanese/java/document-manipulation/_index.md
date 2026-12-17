@@ -141,6 +141,9 @@ C# を使用して Word 文書にプレーンテキスト コンテンツ コン
 ### [C#でWord文書にActiveXコントロールを追加する方法](./how-to-add-activex-controls-to-a-word-document-with-c/)
 C#でActiveXコントロールを追加する方法を学びましょう—ActiveXコントロールの挿入、コマンドボタンの追加、そして文書をDOCXとして保存します。インタラクティブなWordファイルのためのステップバイステップガイド。
 
+### [ActiveX コントロールを使用してドキュメントにコマンドボタンを挿入する](./insert-command-button-into-a-document-using-activex-controls/)
+ActiveX を使用して文書にコマンドボタンを挿入します。インタラクティブなボタンの追加方法、ボタンテキストの設定、ActiveX コントロールの追加を数ステップで学びましょう。
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

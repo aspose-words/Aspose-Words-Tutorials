@@ -142,6 +142,9 @@
 ### [Πώς να εισάγετε σχήμα χρησιμοποιώντας το DocumentBuilder σε C#](./how-to-insert-shape-using-documentbuilder-in-c/)
 Εισαγωγή σχήματος χρησιμοποιώντας το DocumentBuilder σε C# για τη δημιουργία ομαδοποιημένων σχημάτων σε αρχείο DOCX. Ακολουθήστε αυτόν τον οδηγό Aspose.Words βήμα‑βήμα με πλήρη κώδικα.
 
+### [Πώς να εργαστείτε με προσαρμοσμένα σχήματα Word σε C#](./how-to-work-with-custom-shapes-word-in-c/)
+Μάθετε πώς να χρησιμοποιείτε προσαρμοσμένα σχήματα Word σε C# για να εισάγετε ορθογώνιο σχήμα, να ομαδοποιήσετε πολλαπλά σχήματα και να κρύψετε το σχήμα Word σε ένα έγγραφο Word.
+
 ## Πρόσθετοι Πόροι
 - [Aspose.Words για τεκμηρίωση Java](https://reference.aspose.com/words/java/)
 - [Aspose.Words για αναφορά API Java](https://reference.aspose.com/words/java/)

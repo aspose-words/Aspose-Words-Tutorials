@@ -158,6 +158,9 @@ Lär dig hur du snabbt skapar ett tomt Word-dokument i Java med Aspose.Words.
 ### [Hur man lägger till ActiveX‑kontroller i ett Word‑dokument med C#](./how-to-add-activex-controls-to-a-word-document-with-c/)
 Lär dig hur du lägger till ActiveX‑kontroller i C# — infoga ActiveX‑kontroll, lägga till kommandoknapp och spara dokumentet som DOCX. Steg‑för‑steg‑guide för interaktiva Word‑filer.
 
+### [Infoga kommandoknapp i ett dokument med ActiveX‑kontroller](./insert-command-button-into-a-document-using-activex-controls/)
+Infoga en kommandoknapp i ett dokument med ActiveX. Lär dig hur du lägger till en interaktiv knapp, ställer in knapptexten och lägger till en ActiveX‑kontroll på några få steg.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 

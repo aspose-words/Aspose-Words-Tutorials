@@ -239,6 +239,9 @@ Hướng dẫn tạo tài liệu Word trống và nhóm các hình dạng trong 
 ### [Cách chèn hình dạng bằng DocumentBuilder trong C#](./how-to-insert-shape-using-documentbuilder-in-c/)
 Chèn hình dạng bằng DocumentBuilder trong C# để tạo các hình dạng nhóm trong tệp DOCX. Thực hiện theo hướng dẫn chi tiết từng bước của Aspose.Words kèm mã nguồn đầy đủ.
 
+### [Cách làm việc với các hình dạng tùy chỉnh trong Word bằng C#](./how-to-work-with-custom-shapes-word-in-c/)
+Học cách sử dụng custom shapes trong Word bằng C# để chèn hình chữ nhật, nhóm nhiều hình lại và ẩn hình trong tài liệu Word.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 

@@ -148,6 +148,9 @@ Egyszerű szöveges tartalomvezérlő hozzáadása Word dokumentumhoz C#-ban.
 ### [Hogyan adhatunk hozzá ActiveX vezérlőket egy Word-dokumentumhoz C#-ban](./how-to-add-activex-controls-to-a-word-document-with-c/)
 Tanulja meg, hogyan adjon hozzá ActiveX vezérlőket C#-ban — ActiveX vezérlő beszúrása, parancsgomb hozzáadása, és a dokumentum mentése DOCX formátumban. Lépésről lépésre útmutató interaktív Word fájlokhoz.
 
+### [Parancsgomb beszúrása egy dokumentumba ActiveX vezérlők használatával](./insert-command-button-into-a-document-using-activex-controls/)
+Parancsgomb beszúrása egy dokumentumba ActiveX-szel. Tanulja meg, hogyan adjon hozzá interaktív gombot, állítsa be a gomb szövegét, és néhány lépésben helyezzen el ActiveX vezérlőt.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 

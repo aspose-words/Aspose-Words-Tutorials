@@ -205,6 +205,9 @@ dölj bildord i ett Word-dokument med Java – steg‑för‑steg‑guide som in
 ### [Hur man infogar en form med DocumentBuilder i C#](./how-to-insert-shape-using-documentbuilder-in-c/)
 Infoga form med DocumentBuilder i C# för att skapa grupperade former i en DOCX‑fil. Följ denna steg‑för‑steg Aspose.Words‑guide med fullständig kod.
 
+### [Hur man arbetar med anpassade former i Word i C#](./how-to-work-with-custom-shapes-word-in-c/)
+Lär dig hur du använder anpassade former i Word med C# för att infoga en rektangel, gruppera flera former och dölja en Word-form i ett Word‑dokument.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 

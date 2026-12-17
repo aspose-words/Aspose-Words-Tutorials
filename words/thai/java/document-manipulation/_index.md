@@ -144,6 +144,9 @@ Aspose.Words สำหรับ Java เป็น API ที่มีประ�
 ### [วิธีเพิ่มคอนโทรล ActiveX ลงในเอกสาร Word ด้วย C#](./how-to-add-activex-controls-to-a-word-document-with-c/)
 เรียนรู้วิธีเพิ่มคอนโทรล ActiveX ใน C# — แทรกคอนโทรล ActiveX, เพิ่มปุ่มคำสั่ง, และบันทึกเอกสารเป็น DOCX คู่มือแบบขั้นตอนต่อขั้นตอนสำหรับไฟล์ Word ที่โต้ตอบได้
 
+### [แทรกปุ่มคำสั่งลงในเอกสารด้วยคอนโทรล ActiveX](./insert-command-button-into-a-document-using-activex-controls/)
+แทรกปุ่มคำสั่งลงในเอกสารด้วย ActiveX. เรียนรู้วิธีเพิ่มปุ่มโต้ตอบ ตั้งข้อความบนปุ่ม และเพิ่มคอนโทรล ActiveX ในไม่กี่ขั้นตอน.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 

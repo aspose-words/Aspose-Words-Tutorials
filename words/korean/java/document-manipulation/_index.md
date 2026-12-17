@@ -139,6 +139,9 @@ Aspose.Words for Java를 사용해 빈 Word 문서를 생성하는 방법을 단
 ### [C#를 사용하여 Word 문서에 ActiveX 컨트롤 추가하는 방법](./how-to-add-activex-controls-to-a-word-document-with-c/)
 C#에서 ActiveX 컨트롤을 추가하는 방법을 배우세요—ActiveX 컨트롤 삽입, 명령 버튼 추가, 그리고 문서를 DOCX 형식으로 저장합니다. 인터랙티브 워드 파일을 위한 단계별 가이드.
 
+### [ActiveX 컨트롤을 사용하여 문서에 명령 버튼 삽입](./insert-command-button-into-a-document-using-activex-controls/)
+ActiveX를 사용하여 문서에 명령 버튼을 삽입합니다. 몇 단계만에 인터랙티브 버튼을 추가하고, 버튼 텍스트를 설정하며, ActiveX 컨트롤을 추가하는 방법을 배워보세요.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 

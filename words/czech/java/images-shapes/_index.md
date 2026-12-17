@@ -206,6 +206,9 @@ Skrýt obrázek ve Word dokumentu pomocí Javy – krok za krokem průvodce, kte
 ### [Jak vložit tvar pomocí DocumentBuilder v C#](./how-to-insert-shape-using-documentbuilder-in-c/)
 Vložte tvar pomocí DocumentBuilder v C# pro vytvoření seskupených tvarů v souboru DOCX. Postupujte podle tohoto podrobného návodu Aspose.Words s kompletním kódem.
 
+### [Jak pracovat s vlastními tvary ve Wordu v C#](./how-to-work-with-custom-shapes-word-in-c/)
+Naučte se, jak v C# použít vlastní tvary ve Wordu k vložení obdélníkového tvaru, seskupení více tvarů a skrytí tvaru ve Word dokumentu.
+
 ## Další zdroje
 - [Dokumentace k Aspose.Words pro Javu](https://reference.aspose.com/words/java/)
 - [Referenční příručka k Aspose.Words pro Java API](https://reference.aspose.com/words/java/)

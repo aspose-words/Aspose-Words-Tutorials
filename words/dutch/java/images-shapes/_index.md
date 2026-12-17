@@ -199,6 +199,9 @@ verberg afbeelding in een Word‑document met Java – stapsgewijze handleiding 
 ### [Hoe een vorm in te voegen met DocumentBuilder in C#](./how-to-insert-shape-using-documentbuilder-in-c/)
 Vorm invoegen met DocumentBuilder in C# om gegroepeerde vormen te maken in een DOCX‑bestand. Volg deze stapsgewijze Aspose.Words‑gids met volledige code.
 
+### [Hoe werk je met aangepaste vormen in Word in C#](./how-to-work-with-custom-shapes-word-in-c/)
+Leer hoe je aangepaste Word‑vormen in C# gebruikt om een rechthoekvorm in te voegen, meerdere vormen te groeperen en een Word‑vorm te verbergen in een Word‑document.
+
 ## Aanvullende bronnen
 - [Aspose.Words voor Java-documentatie](https://reference.aspose.com/words/java/)
 - [Aspose.Words voor Java API-referentie](https://reference.aspose.com/words/java/)

@@ -136,6 +136,9 @@ Java'da içerik denetimi ekleyip yer tutucu metni ayarlamayı adım adım öğre
 ### [C# ile bir Word belgesine ActiveX denetimlerini nasıl eklenir?](./how-to-add-activex-controls-to-a-word-document-with-c/)
 C#'de ActiveX denetimlerini eklemeyi öğrenin—ActiveX denetimi ekleyin, komut düğmesi ekleyin ve belgeyi DOCX olarak kaydedin. Etkileşimli Word dosyaları için adım adım rehber.
 
+### [ActiveX denetimlerini kullanarak bir belgeye komut düğmesi ekleme](./insert-command-button-into-a-document-using-activex-controls/)
+ActiveX ile bir belgeye komut düğmesi ekleyin. Etkileşimli düğme eklemeyi, düğme metnini ayarlamayı ve birkaç adımda ActiveX kontrolü eklemeyi öğrenin.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 

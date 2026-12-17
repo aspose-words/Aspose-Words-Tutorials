@@ -231,6 +231,9 @@
 ### [Как вставить форму с помощью DocumentBuilder в C#](./how-to-insert-shape-using-documentbuilder-in-c/)
 Вставка фигуры с помощью DocumentBuilder в C# для создания сгруппированных фигур в файле DOCX. Следуйте этому пошаговому руководству Aspose.Words с полным кодом.
 
+### [Как работать с пользовательскими фигурами Word в C#](./how-to-work-with-custom-shapes-word-in-c/)
+Узнайте, как использовать пользовательские фигуры Word в C# для вставки прямоугольной фигуры, группировки нескольких фигур и скрытия фигур Word в документе Word.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}

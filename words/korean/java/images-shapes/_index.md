@@ -192,6 +192,9 @@ Java를 사용하여 Word 문서에서 이미지(그림) 단어 숨기기 – �
 ### [C#에서 DocumentBuilder를 사용하여 도형 삽입하는 방법](./how-to-insert-shape-using-documentbuilder-in-c/)
 C#에서 DocumentBuilder를 사용하여 도형을 삽입하고 DOCX 파일에 그룹화된 도형을 만듭니다. 전체 코드가 포함된 단계별 Aspose.Words 가이드를 따라하세요.
 
+### [C#에서 Word의 사용자 정의 도형을 사용하는 방법](./how-to-work-with-custom-shapes-word-in-c/)
+C#에서 사용자 정의 도형을 사용하여 사각형 도형을 삽입하고, 여러 도형을 그룹화하며, Word 문서에서 도형을 숨기는 방법을 배워보세요.
+
 
 ## 추가 자료
 

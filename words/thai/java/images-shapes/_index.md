@@ -209,6 +209,9 @@
 ### [วิธีแทรกรูปทรงโดยใช้ DocumentBuilder ใน C#](./how-to-insert-shape-using-documentbuilder-in-c/)
 แทรกรูปร่างโดยใช้ DocumentBuilder ใน C# เพื่อสร้างรูปทรงที่จัดกลุ่มในไฟล์ DOCX ทำตามคู่มือ Aspose.Words แบบขั้นตอนต่อขั้นตอนพร้อมโค้ดเต็ม
 
+### [วิธีทำงานกับรูปทรงกำหนดเองใน Word ด้วย C#](./how-to-work-with-custom-shapes-word-in-c/)
+เรียนรู้วิธีใช้ custom shapes ของ Word ใน C# เพื่อแทรกรูปสี่เหลี่ยม, จัดกลุ่มหลายรูป, และซ่อนรูปในเอกสาร Word.
+
 ## แหล่งข้อมูลเพิ่มเติม
 - [เอกสาร Aspose.Words สำหรับ Java](https://reference.aspose.com/words/java/)
 - [เอกสารอ้างอิง Aspose.Words สำหรับ Java API](https://reference.aspose.com/words/java/)

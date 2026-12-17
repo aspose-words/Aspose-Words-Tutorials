@@ -162,6 +162,9 @@ Dowiedz się, jak w Aspose.Words for Java stworzyć wykres kołowy, wstawić go 
 ### [Jak dodać kontrolki ActiveX do dokumentu Word w C#](./how-to-add-activex-controls-to-a-word-document-with-c/)
 Dowiedz się, jak dodawać kontrolki ActiveX w C# — wstaw kontrolkę ActiveX, dodaj przycisk polecenia i zapisz dokument jako DOCX. Przewodnik krok po kroku po interaktywnych plikach Word.
 
+### [Wstaw przycisk polecenia do dokumentu przy użyciu kontrolek ActiveX](./insert-command-button-into-a-document-using-activex-controls/)
+Wstaw przycisk polecenia do dokumentu za pomocą ActiveX. Dowiedz się, jak dodać interaktywny przycisk, ustawić tekst przycisku i dodać kontrolkę ActiveX w kilku krokach.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 

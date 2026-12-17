@@ -216,6 +216,9 @@ Bildwort in einem Word‑Dokument mit Java ausblenden – Schritt‑für‑Schri
 ### [Wie man mit DocumentBuilder in C# eine Form einfügt](./how-to-insert-shape-using-documentbuilder-in-c/)
 Form mit DocumentBuilder in C# einfügen, um gruppierte Formen in einer DOCX‑Datei zu erstellen. Folgen Sie dieser Schritt‑für‑Schritt‑Anleitung von Aspose.Words mit vollständigem Code.
 
+### [Wie man mit benutzerdefinierten Formen in Word in C# arbeitet](./how-to-work-with-custom-shapes-word-in-c/)
+Erfahren Sie, wie Sie benutzerdefinierte Word‑Formen in C# verwenden, um ein Rechteck einzufügen, mehrere Formen zu gruppieren und Word‑Formen in einem Word‑Dokument auszublenden.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 

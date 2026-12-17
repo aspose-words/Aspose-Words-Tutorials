@@ -1843,6 +1843,9 @@ Kép szó elrejtése egy Word dokumentumban Java-val – lépésről‑lépésre
 ### [Hogyan szúrjunk be alakzatot a DocumentBuilder használatával C#-ban](./how-to-insert-shape-using-documentbuilder-in-c/)
 Alakzat beszúrása a DocumentBuilder segítségével C#-ban, csoportosított alakzatok létrehozása egy DOCX fájlban. Kövesse ezt a lépésről‑lépésre Aspose.Words útmutatót teljes kóddal.
 
+### [Hogyan dolgozzunk egyéni alakzatokkal a Wordben C#-ban](./how-to-work-with-custom-shapes-word-in-c/)
+Tanulja meg, hogyan használja az egyéni Word‑alakzatokat C#‑ban a téglalap alakzat beszúrásához, több alakzat csoportosításához és a Word‑alakzat elrejtéséhez egy Word‑dokumentumban.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}

@@ -191,6 +191,9 @@ menyembunyikan gambar di dokumen Word dengan Java – panduan langkah demi langk
 ### [Cara menyisipkan bentuk menggunakan DocumentBuilder di C#](./how-to-insert-shape-using-documentbuilder-in-c/)
 Sisipkan bentuk menggunakan DocumentBuilder di C# untuk membuat bentuk yang dikelompokkan dalam file DOCX. Ikuti panduan Aspose.Words langkah demi langkah dengan kode lengkap.
 
+### [Cara bekerja dengan custom shapes Word di C#](./how-to-work-with-custom-shapes-word-in-c/)
+Pelajari cara menggunakan custom shapes di Word dengan C# untuk menyisipkan bentuk persegi panjang, mengelompokkan beberapa bentuk, dan menyembunyikan bentuk Word dalam dokumen Word.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

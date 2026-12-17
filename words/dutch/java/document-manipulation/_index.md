@@ -146,6 +146,9 @@ Leer hoe u een cirkeldiagram maakt, invoegt en de oriëntatie aanpast met Aspose
 ### [Hoe ActiveX‑besturingselementen toe te voegen aan een Word‑document met C#](./how-to-add-activex-controls-to-a-word-document-with-c/)
 Leer hoe u ActiveX‑besturingselementen toevoegt in C#—voeg een ActiveX‑besturingselement in, voeg een opdrachtknop toe en sla het document op als DOCX. Stapsgewijze handleiding voor interactieve Word‑bestanden.
 
+### [Opdrachtknop invoegen in een document met ActiveX‑besturingselementen](./insert-command-button-into-a-document-using-activex-controls/)
+Voeg een opdrachtknop toe aan een document met ActiveX. Leer hoe je een interactieve knop toevoegt, de knoptekst instelt en een ActiveX‑besturingselement toevoegt in enkele stappen.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 

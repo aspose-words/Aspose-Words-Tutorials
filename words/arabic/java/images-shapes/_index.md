@@ -198,6 +198,9 @@
 ### [كيفية إدراج شكل باستخدام DocumentBuilder في C#](./how-to-insert-shape-using-documentbuilder-in-c/)
 إدراج شكل باستخدام DocumentBuilder في C# لإنشاء أشكال مجمعة في ملف DOCX. اتبع هذا الدليل خطوة بخطوة من Aspose.Words مع الكود الكامل.
 
+### [كيفية العمل مع الأشكال المخصصة في Word باستخدام C#](./how-to-work-with-custom-shapes-word-in-c/)
+تعلم كيفية استخدام الأشكال المخصصة في Word باستخدام C# لإدراج شكل مستطيل، وتجميع عدة أشكال، وإخفاء شكل Word في مستند Word.
+
 ## موارد إضافية
 - [توثيق Aspose.Words لـ Java](https://reference.aspose.com/words/java/)
 - [مرجع Aspose.Words لواجهة برمجة تطبيقات Java](https://reference.aspose.com/words/java/)

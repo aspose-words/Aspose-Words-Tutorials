@@ -211,6 +211,9 @@ Aspose.Words Java 程式碼教程
 ### [如何在 C# 中使用 DocumentBuilder 插入形狀](./how-to-insert-shape-using-documentbuilder-in-c/)
 使用 C# 中的 DocumentBuilder 插入圖形，以在 DOCX 檔案中建立群組圖形。請參考此一步一步的 Aspose.Words 教學，內含完整程式碼。
 
+### [如何在 C# 中使用 Word 的自訂形狀](./how-to-work-with-custom-shapes-word-in-c/)
+學習如何在 C# 中使用 Word 的自訂形狀來插入矩形形狀、將多個形狀分組，以及在 Word 文件中隱藏形狀。
+
 ## 其他資源
 - [Aspose.Words for Java 文檔](https://reference.aspose.com/words/java/)
 - [Aspose.Words for Java API參考](https://reference.aspose.com/words/java/)

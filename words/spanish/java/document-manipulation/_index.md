@@ -140,6 +140,9 @@ Aprenda a crear un documento Word vacío usando Aspose.Words para Java.
 ### [Cómo agregar controles ActiveX a un documento de Word con C#](./how-to-add-activex-controls-to-a-word-document-with-c/)
 Aprende cómo agregar controles ActiveX en C# — insertar un control ActiveX, añadir un botón de comando y guardar el documento como DOCX. Guía paso a paso para archivos Word interactivos.
 
+### [Insertar botón de comando en un documento usando controles ActiveX](./insert-command-button-into-a-document-using-activex-controls/)
+Insertar botón de comando en un documento con ActiveX. Aprende cómo agregar un botón interactivo, establecer el texto del botón y añadir el control ActiveX en unos pocos pasos.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 

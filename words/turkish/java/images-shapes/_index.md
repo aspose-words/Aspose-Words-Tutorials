@@ -215,6 +215,9 @@ Java ile bir Word belgesinde görsel kelimesini gizleme – görseli gizleme kod
 ### [C#'ta DocumentBuilder kullanarak şekil nasıl eklenir](./how-to-insert-shape-using-documentbuilder-in-c/)
 C#'ta DocumentBuilder kullanarak şekil ekleyin ve bir DOCX dosyasında gruplanmış şekiller oluşturun. Tam kodlu bu adım adım Aspose.Words rehberini izleyin.
 
+### [C#'ta Word'te özel şekillerle nasıl çalışılır](./how-to-work-with-custom-shapes-word-in-c/)
+C#'ta Word'te özel şekilleri kullanarak dikdörtgen şekli eklemeyi, birden fazla şekli gruplamayı ve bir Word belgesinde şekli gizlemeyi öğrenin.
+
 ## Ek Kaynaklar
 - [Java Belgeleri için Aspose.Words](https://reference.aspose.com/words/java/)
 - [Aspose.Words for Java API Referansı](https://reference.aspose.com/words/java/)

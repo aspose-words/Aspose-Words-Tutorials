@@ -145,6 +145,9 @@ Java के लिए Aspose.Words का उपयोग करके पाई
 ### [C# के साथ Word दस्तावेज़ में ActiveX नियंत्रण कैसे जोड़ें](./how-to-add-activex-controls-to-a-word-document-with-c/)
 C# में ActiveX नियंत्रण कैसे जोड़ें सीखें—ActiveX नियंत्रण डालें, कमांड बटन जोड़ें, और दस्तावेज़ को DOCX के रूप में सहेजें। इंटरैक्टिव Word फ़ाइलों के लिए चरण‑दर‑चरण गाइड।
 
+### [ActiveX नियंत्रणों का उपयोग करके दस्तावेज़ में कमांड बटन सम्मिलित करें](./insert-command-button-into-a-document-using-activex-controls/)
+ActiveX के साथ दस्तावेज़ में कमांड बटन डालें। इंटरैक्टिव बटन जोड़ना, बटन टेक्स्ट सेट करना, और कुछ चरणों में ActiveX नियंत्रण जोड़ना सीखें।
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

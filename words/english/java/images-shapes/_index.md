@@ -243,6 +243,9 @@ hide image word in a Word document with Java – step‑by‑step guide that inc
 ### [How to insert shape using DocumentBuilder in C#](./how-to-insert-shape-using-documentbuilder-in-c/)
 Insert shape using DocumentBuilder in C# to create grouped shapes in a DOCX file. Follow this step‑by‑step Aspose.Words guide with full code.
 
+### [How to work with custom shapes word in C#](./how-to-work-with-custom-shapes-word-in-c/)
+Learn how to use custom shapes word in C# to insert rectangle shape, group multiple shapes, and hide word shape in a Word document.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}
