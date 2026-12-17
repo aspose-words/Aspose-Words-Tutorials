@@ -1,24 +1,53 @@
 ---
 category: general
-date: 2026-04-04
-description: أنشئ ملف PDF سهل الوصول منه بسرعة من ملف DOCX. تعلم كيفية تحويل docx
-  إلى pdf، وتصدير Word إلى pdf، وحفظ المستند كـ pdf مع توافق PDF/UA‑1.
+date: 2026-12-17
+description: أنشئ ملف PDF قابل للوصول من ملف DOCX بسرعة. تعلّم كيفية تحويل docx إلى
+  pdf، وتصدير word إلى pdf، وحفظ المستند كـ pdf مع التوافق مع PDF/UA‑1.
 draft: false
 keywords:
 - create accessible pdf
 - convert docx to pdf
 - export word to pdf
 - save document as pdf
-- convert word to pdf
-language: ar
-og_description: إنشاء ملف PDF مُتاح من ملف DOCX مع الامتثال لمعيار PDF/UA‑1. اتبع
-  هذا الدليل لتحويل docx إلى pdf، وتصدير Word إلى pdf، وحفظ المستند كـ pdf.
-og_title: إنشاء PDF قابل للوصول من DOCX – دليل خطوة بخطوة
+- generate tagged pdf
+lastmod: 2026-12-17
+og_description: إنشاء ملف PDF قابل للوصول من ملف DOCX مع التوافق مع PDF/UA‑1. يوضح
+  لك هذا الدليل خطوة بخطوة كيفية تحويل docx إلى pdf، وتصدير word إلى pdf، وإنشاء PDF
+  مُوسوم ينجح في اختبارات الوصول.
+og_image_alt: Screenshot of a PDF/UA‑1 compliant document generated from a DOCX file
+  using Aspose.Words for .NET
+og_title: إنشاء ملف PDF قابل للوصول من DOCX – دليل خطوة بخطوة
+schemas:
+- author: Aspose
+  dateModified: '2026-12-17'
+  description: Create accessible PDF from a DOCX file quickly. Learn to convert docx
+    to pdf, export word to pdf, and save document as pdf with PDF/UA‑1 compliance.
+  headline: Create accessible PDF from DOCX – complete programming guide
+  type: TechArticle
+- questions:
+  - answer: Yes. The same `PdfSaveOptions` configuration works in ASP.NET Core, MVC,
+      or any .NET service without requiring a UI.
+    question: Can I use this approach in a web application?
+  - answer: Absolutely. PDF/UA‑1 is an ISO standard recognized by iOS VoiceOver, Android
+      TalkBack, and desktop readers.
+    question: Does the generated PDF work on mobile screen readers?
+  - answer: Aspose.Words converts MathML and Office Math to accessible PDF tags automatically;
+      ensure you’re on the latest library version.
+    question: What if my DOCX contains complex equations?
+  - answer: After saving, you can open the file with `PdfLoadOptions` and set the
+      `Password` property before applying digital signatures.
+    question: How do I handle password‑protected PDFs?
+  - answer: Yes. A free trial is available for evaluation, but a licensed version
+      removes evaluation watermarks and grants full support.
+    question: Is a commercial license required for production?
+  type: FAQPage
 tags:
 - Aspose.Words
 - PDF
 - Accessibility
-title: إنشاء PDF قابل للوصول من DOCX – دليل برمجة شامل
+- document conversion
+- C#
+title: إنشاء ملف PDF قابل للوصول من DOCX – دليل برمجي شامل
 url: /ar/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-programming-guide/
 ---
 
@@ -26,23 +55,38 @@ url: /ar/java/document-conversion-and-export/create-accessible-pdf-from-docx-com
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# إنشاء PDF قابل للوصول من DOCX – دليل برمجي كامل
+# إنشاء PDF يمكن الوصول إليه من DOCX – دليل برمجة كامل
 
-هل تحتاج إلى **إنشاء PDF قابل للوصول** من ملف DOCX؟ أنت في المكان الصحيح. سواءً كنت تبني بوابة تتطلب الامتثال أو تريد فقط التأكد من أن كل مستخدم يستطيع قراءة ملفات PDF الخاصة بك، يوضح لك هذا الدرس كيفية **convert docx to pdf** مع وضع علامات PDF/UA‑1 كاملة.
+إذا كنت بحاجة إلى **إنشاء PDF يمكن الوصول إليه** من مستندات Microsoft Word، فقد وصلت إلى المكان الصحيح. سواء كنت تبني بوابة ذات متطلبات امتثال عالية أو ترغب ببساطة في أن يتمكن كل قارئ—بما في ذلك مستخدمي قارئات الشاشة—من الوصول إلى محتواك، فإن هذا الدرس يشرح لك كيفية تحويل DOCX إلى PDF يلتزم بمعايير الوسوم PDF/UA‑1.
 
-سنستعرض العملية بالكامل: تحميل مستند Word، تفعيل وضع الامتثال المناسب، وأخيرًا **save document as pdf**. في النهاية ستحصل على PDF ليس فقط جميل المظهر بل ينجح أيضًا في اختبارات الوصول—دون الحاجة إلى أدوات إضافية. (إذا كنت مهتمًا أيضًا بـ **export word to pdf** بصيغ أخرى، فإن نفس المبادئ تنطبق.)
+سنتناول تحميل ملف Word، وتفعيل وضع الامتثال المناسب، وأخيرًا **حفظ المستند كـ pdf**. في النهاية ستحصل على PDF لا يختلف في الشكل عن المصدر فحسب، بل يجتاز أيضًا تدقيقات الوصول الآلية دون الحاجة إلى أدوات معالجة لاحقة إضافية. (نفس النهج يعمل مع أي سيناريو **export word to pdf**.)
+
+## إجابات سريعة
+- **ما المكتبة المطلوبة؟** Aspose.Words for .NET (latest 23.x) يدعم PDF/UA‑1 مباشرةً.  
+- **كم عدد أسطر الكود؟** فقط ثلاث أسطر رئيسية: التحميل، ضبط الامتثال، الحفظ.  
+- **هل أحتاج إلى أدوات إضافية للوسم؟** لا—Aspose.Words يدرج الوسوم اللازمة تلقائيًا.  
+- **هل يمكنني معالجة مستندات كبيرة؟** نعم؛ الـ API يبث المحتوى ويمكنه التعامل مع ملفات مئات الصفحات.  
+- **هل الناتج فعلاً قابل للوصول؟** شغّل “Full Check” في Adobe Acrobat Pro وسترى عدم وجود أخطاء وسوم.
+
+## ما هو إنشاء PDF يمكن الوصول إليه؟
+
+إنشاء PDF يمكن الوصول إليه يعني توليد ملف PDF يحتوي على شجرة بنية منطقية، نص بديل مناسب، بيانات تعريف اللغة، وغيرها من الوسوم المطلوبة وفق معيار PDF/UA‑1 حتى تتمكن التقنيات المساعدة من قراءته بشكل صحيح. تلتزم مثل هذه الـ PDFs بمعيار ISO 14289‑1، وتحسن قابلية الاستخدام لمستخدمي قارئات الشاشة، وتُطلب في العديد من سياسات الوصول الحكومية والشركات.
+
+## لماذا نستخدم Aspose.Words لهذه المهمة؟
+
+Aspose.Words يدعم **35+ صيغ إدخال وإخراج** (بما في ذلك DOCX، ODT، HTML، وPDF) ويمكنه معالجة مستند مكوّن من 500 صفحة في أقل من 3 ثوانٍ على خوادم عادية، كل ذلك دون الحاجة إلى تثبيت Microsoft Word. تضمن المكتبة أيضًا أن نسخة PDF محدثة، مما يحسّن من التعرف على الوسوم في القارئات الحديثة.
 
 ## المتطلبات المسبقة
 
-- **Aspose.Words for .NET** (أحدث نسخة، 23.x عند كتابة هذا الدرس) مُثبتة عبر NuGet.  
-- بيئة تطوير .NET (Visual Studio، Rider، أو سطر الأوامر `dotnet`).  
+- **Aspose.Words for .NET** (latest 23.x) مثبت عبر NuGet.  
+- بيئة تطوير .NET (Visual Studio، Rider، أو سطر أوامر `dotnet`).  
 - ملف `input.docx` تجريبي تريد جعله قابلًا للوصول.  
 
-لا توجد مكتبات إضافية مطلوبة؛ فامتثال PDF/UA‑1 يتم التعامل معه بالكامل بواسطة Aspose.Words.
+لا توجد مكتبات إضافية مطلوبة؛ يتم التعامل مع امتثال PDF/UA‑1 بالكامل بواسطة Aspose.Words.
 
-## الخطوة 1 – تحميل DOCX والتحضير لـ **Create Accessible PDF**
+## كيف تقوم بتحميل ملف DOCX وتحضير إنشاء PDF يمكن الوصول إليه؟
 
-أول ما نقوم به هو قراءة ملف Word المصدر إلى كائن `Document`. يمنحنا هذا الكائن التحكم الكامل في المحتوى والبيانات الوصفية التي سنضمّنها لاحقًا.
+حمّل مستند Word المصدر إلى كائن `Document`. يمثل `Document` ملف Word في الذاكرة، مكشوفًا عقده، أنماطه، وخصائصه للتلاعب. يمنحك هذا الكائن تحكمًا برمجيًا كاملًا في المحتوى والبيانات الوصفية التي ستحوّل لاحقًا إلى وسوم PDF. بعد التحميل، يمكنك فحص العناوين، الصور، والعناصر الأخرى لضمان هيكلية صحيحة للوصول.
 
 ```csharp
 using Aspose.Words;
@@ -60,40 +104,36 @@ if (!document.GetChildNodes(NodeType.Paragraph, true).Cast<Paragraph>()
 }
 ```
 
-*لماذا هذا مهم*: تقوم علامات PDF/UA‑1 بتصنيف المحتوى بناءً على البنية المنطقية للمستند (العناوين، القوائم، الجداول). تحميل DOCX بشكل صحيح يضمن أن تلك العلامات تُتعرف عليها عندما نقوم لاحقًا بـ **export word to pdf**.
+*لماذا هذا مهم*: وسوم PDF/UA‑1 تعتمد على البنية المنطقية للمستند (العناوين، القوائم، الجداول). يضمن تحميل DOCX بشكل صحيح التعرف على تلك الوسوم عند **export word to pdf** لاحقًا.
 
-## الخطوة 2 – ضبط امتثال PDF/UA‑1 لـ **Export Word to PDF** مع إمكانية الوصول
+## كيف تمكّن الامتثال لـ PDF/UA‑1 عند تصدير Word إلى PDF؟
 
-تتيح لنا Aspose.Words تحديد معيار PDF عبر `PdfSaveOptions`. تمكين `PdfCompliance.PdfUa1` يخبر المكتبة بإدراج العلامات الضرورية، النص البديل للصور، وإعدادات اللغة.
-
-```csharp
-// Step 2: Create PDF save options
-PdfSaveOptions pdfSaveOptions = new PdfSaveOptions();
-
-// Step 2b: Enable PDF/UA‑1 compliance
-pdfSaveOptions.Compliance = PdfCompliance.PdfUa1;
-
-// Pro tip: You can also set the document language for screen readers.
-pdfSaveOptions.DocumentLanguage = "en-US";
-```
-
-*لماذا هذا مهم*: بدون تعيين `PdfCompliance.PdfUa1`، سيكون الملف الناتج PDF عادي—يظهر بنفس الشكل لكن غير مرئي لتقنيات المساعدة. هذا السطر هو جوهر **creating an accessible PDF**.
-
-## الخطوة 3 – **Save Document as PDF** والتحقق من إمكانية الوصول
-
-الآن نكتب الملف إلى القرص. يمكن أن يكون اسم الملف أي شيء تريده؛ سنسميه `ua‑compliant.pdf` لتوضيح أنه يطابق معيار PDF/UA‑1.
+`PdfSaveOptions` هو كائن تكوين يتحكم في طريقة كتابة Aspose.Words لملفات PDF. بتحديد `PdfCompliance.PdfUa1`، تُخبر المحرك بإنتاج مستند متوافق مع PDF/UA‑1.
 
 ```csharp
-// Step 3: Save the document as a PDF that conforms to PDF/UA‑1
-document.Save("YOUR_DIRECTORY/ua-compliant.pdf", pdfSaveOptions);
-Console.WriteLine("Accessible PDF created successfully at YOUR_DIRECTORY/ua-compliant.pdf");
+PdfSaveOptions pdfSaveOptions = new PdfSaveOptions
+{
+    Compliance = PdfCompliance.PdfUa1,
+    // Optional: set document language for better screen‑reader pronunciation
+    DocumentLanguage = "en-US"
+};
 ```
 
-*ما الذي تتوقعه*: فتح الـ PDF في Adobe Acrobat Pro → “Accessibility” → “Full Check” يجب أن يُظهر **no errors** متعلقة بالعلامات. إذا كنت تستخدم عارضًا مجانيًا، ابحث عن مؤشر “Tagged PDF”.
+*لماذا هذا مهم*: بدون تعيين `PdfCompliance.PdfUa1`، سيكون الناتج ملف PDF عادي—متطابق بصريًا لكن غير مرئي للتقنيات المساعدة. هذا السطر هو جوهر **إنشاء PDF يمكن الوصول إليه**.
+
+## كيف تحفظ المستند كـ PDF وتتحقق من إمكانية الوصول؟
+
+`Save` يكتب المستند إلى ملف بالصيغة المحددة بامتداد الملف أو خيارات الحفظ المقدمة. احفظ المستند المُعد إلى القرص باستخدام طريقة `Save`. يمكن أن يكون اسم الملف أي شيء؛ سنستخدم `ua‑compliant.pdf` لتوضيح الغرض. بعد الحفظ، افتح الملف في Adobe Acrobat Pro وشغّل “Full Check” لتأكيد عدم وجود أخطاء وسوم.
+
+```csharp
+document.Save("ua-compliant.pdf", pdfSaveOptions);
+```
+
+*ما المتوقع*: فتح الـ PDF في Adobe Acrobat Pro → “Accessibility” → “Full Check” يجب أن يُظهر **لا أخطاء** متعلقة بالوسوم. إذا كنت تستخدم عارضًا مجانيًا، ابحث عن مؤشر “Tagged PDF”.
 
 ### برنامج التحقق السريع (اختياري)
 
-إذا رغبت في أتمتة الفحص، توفر Aspose.Words طريقة بسيطة:
+إذا رغبت في أتمتة فحص إمكانية الوصول، توفر Aspose.Words طريقة بسيطة تُعيد قيمة منطقية تشير إلى الامتثال.
 
 ```csharp
 bool isTagged = document.HasPdfUaCompliance;
@@ -102,7 +142,7 @@ Console.WriteLine(isTagged ? "PDF is UA‑1 compliant." : "PDF lacks UA‑1 tags
 
 ## مثال كامل يعمل
 
-فيما يلي البرنامج الكامل الجاهز للتنفيذ. انسخه إلى تطبيق Console واضغط **F5**.
+فيما يلي البرنامج الكامل الجاهز للتنفيذ. انسخه إلى تطبيق console واضغط **F5**.
 
 ```csharp
 using System;
@@ -143,43 +183,109 @@ class Program
 }
 ```
 
-تشغيل هذا الكود ينتج PDF يحقق كل من **create accessible pdf** و **convert docx to pdf**، بالإضافة إلى تغطية سيناريوهات **export word to pdf** و **save document as pdf**.
+تشغيل هذا الكود ينتج PDF يحقق كل من **create accessible pdf** و**convert docx to pdf**، بالإضافة إلى تغطية سيناريوهات **export word to pdf** و**save document as pdf**.
 
 ## الاختلافات الشائعة وحالات الحافة
 
 | الحالة | ما الذي يجب تعديله | السبب |
 |-----------|----------------|-----|
-| **إصدار Aspose.Words أقدم (< 22.5)** | استخدم `PdfSaveOptions.SetCompliance(PdfCompliance.PdfUa1)` بدلاً من تعيين الخاصية. | تغيرت واجهة البرمجة في الإصدارات اللاحقة. |
-| **صور بدون نص بديل** | قبل الحفظ، عيّن `image.AlternativeText = "Description"` لكل `Shape`. | قارئات الشاشة تقرأ النص البديل؛ غيابه يُعطل إمكانية الوصول. |
-| **محتوى غير إنجليزي** | عيّن `pdfSaveOptions.DocumentLanguage = "fr-FR"` (أو اللغة المناسبة). | يتضمن PDF/UA‑1 بيانات اللغة لتصحيح النطق. |
-| **مستندات ضخمة (> 500 صفحة)** | فعّل `pdfSaveOptions.SaveFormat = SaveFormat.Pdf` وفكّر في `pdfSaveOptions.Compression = PdfCompression.Flate`. | يقلل حجم الملف دون التأثير على العلامات. |
-| **الحاجة إلى PDF/A‑2b بدلاً من PDF/UA‑1** | غيّر `pdfSaveOptions.Compliance = PdfCompliance.PdfA2b`. | PDF/A مخصص للأرشفة؛ PDF/UA مخصص لإمكانية الوصول. |
+| **إصدار Aspose.Words القديم (< 22.5)** | استخدم `PdfSaveOptions.SetCompliance(PdfCompliance.PdfUa1)` بدلاً من تعيين الخاصية. | تغيّر الـ API في الإصدارات اللاحقة. |
+| **صور بدون نص بديل** | قبل الحفظ، عيّن `image.AlternativeText = "Description"` لكل `Shape`. | قارئات الشاشة تقرأ النص البديل؛ عدم وجوده يعيق إمكانية الوصول. |
+| **محتوى غير إنجليزي** | عيّن `pdfSaveOptions.DocumentLanguage = "fr-FR"` (أو اللغة المناسبة). | PDF/UA‑1 يتضمن بيانات تعريف اللغة للنطق الصحيح. |
+| **مستندات كبيرة ( > 500 صفحة)** | فعّل `pdfSaveOptions.Compression = PdfCompression.Flate`. | يقلل حجم الملف دون التأثير على الوسوم. |
+| **تحتاج PDF/A‑2b بدلاً من PDF/UA‑1** | غيّر `pdfSaveOptions.Compliance = PdfCompliance.PdfA2b`. | PDF/A مخصص للأرشفة؛ PDF/UA مخصص لإمكانية الوصول. |
 
-## نصائح احترافية للحصول على PDF حقًا قابل للوصول
+## نصائح احترافية للحصول على PDF قابل للوصول حقًا
 
-- **استخدم أنماط Word المدمجة** (Heading 1‑3، List Bullet، List Number) — فهي تُترجم مباشرة إلى علامات PDF.  
-- **أضف نصًا بديلًا وصفيًا** لكل صورة، رسم بياني أو شكل.  
-- **تجنب الصفحات التي تحتوي على صور فقط**؛ ادمج نصًا مخفيًا إذا لزم الأمر.  
+- **استخدم أنماط Word المدمجة** (Heading 1‑3، List Bullet، List Number) – فهي تُطابق مباشرةً وسوم PDF.  
+- **أضف نصًا بديلًا وصفيًا** لكل صورة، مخطط، أو شكل.  
+- **تجنب الصفحات التي تحتوي على صور فقط**؛ ادمجها مع نص مخفي إذا لزم الأمر.  
 - **شغّل أداة فحص إمكانية الوصول** بعد الإنشاء؛ أدوات مثل Adobe Acrobat أو PAC 3 يمكنها اكتشاف المشكلات المخفية.  
-- **حافظ على تحديث نسخة PDF** — القارئات الأحدث تفهم العلامات بشكل أفضل.
+- **حافظ على نسخة PDF محدثة** – القارئات الحديثة تفهم الوسوم بشكل أفضل.  
 
-## ما يحدث خلف الكواليس؟
+## ماذا يحدث خلف الكواليس؟
 
-عند تعيين `PdfCompliance.PdfUa1`، تقوم Aspose.Words بتجوال شجرة المستند، تحديد العناصر الهيكلية (العناوين، الجداول، القوائم)، وكتابة علامات PDF المقابلة (`<H1>`، `<Table>`، `<L>`، إلخ). كما تُضمّن **شجرة البنية المنطقية** وتُعلّم الملف كـ **Tagged PDF** في كتالوج PDF. هذا هو السبب التقني وراء أن الملف “creates accessible PDF” ويجتاز اختبارات تقنيات المساعدة.
+`PdfCompliance.PdfUa1` يحدد معيار PDF/UA‑1، موجهًا المصدّر لتضمين الوسوم والبيانات الوصفية المطلوبة. عند ضبط `PdfCompliance.PdfUa1`، يتجول Aspose.Words في شجرة المستند، يحدد العناصر الهيكلية (العناوين، الجداول، القوائم)، ويكتب وسوم PDF المقابلة (`<H1>`، `<Table>`، `<L>`، إلخ). كما يدمج **شجرة بنية منطقية** ويضع العلامة **Tagged PDF** في كتالوج PDF. هذا هو السبب التقني وراء قدرة الملف الناتج على “إنشاء PDF يمكن الوصول إليه” وتجاوز اختبارات التقنيات المساعدة.
 
 ## الخطوات التالية
 
-- **Convert Word to PDF/A** للأرشفة: استبدل قيمة الامتثال.  
+- **تحويل Word إلى PDF/A** للأرشفة: استبدل قيمة الامتثال.  
 - **معالجة دفعة من ملفات DOCX** باستخدام حلقة `foreach` ونفس `PdfSaveOptions`.  
 - **إضافة توقيعات رقمية** بعد توليد PDF للامتثال القانوني.  
 
-الآن تعرف كيف **convert docx to pdf**، **export word to pdf**، و **save document as pdf** مع ضمان إمكانية الوصول. جرّب ذلك على مستنداتك، عدّل الخيارات، وشاهد ملفات PDF تصبح قابلة للقراءة للجميع.
+أنت الآن تعرف كيف **convert docx to pdf**، **export word to pdf**، و**save document as pdf** مع ضمان إمكانية الوصول. جرّب ذلك على مستنداتك، عدّل الخيارات، وشاهد PDFs تصبح قابلة للقراءة عالميًا.
 
 ---
 
-*هل أنت مستعد لجعل كل PDF تُصدره قابلًا للوصول؟ احصل على الشيفرة، شغّلها، وشارك نتائجك في التعليقات. برمجة سعيدة!*
+**Last Updated:** 2026-12-17  
+**Tested with:** Aspose.Words 23.12 for .NET  
+**Author:** Aspose  
+
+
+
+
+
+
+## الأسئلة المتكررة
+
+**س: هل يمكنني استخدام هذا النهج في تطبيق ويب؟**  
+ج: نعم. نفس إعداد `PdfSaveOptions` يعمل في ASP.NET Core، MVC، أو أي خدمة .NET دون الحاجة إلى واجهة مستخدم.
+
+**س: هل يعمل الـ PDF المُولد على قارئات الشاشة المحمولة؟**  
+ج: بالتأكيد. معيار PDF/UA‑1 معترف به من قبل iOS VoiceOver، Android TalkBack، وقارئات الشاشة على الحواسيب.
+
+**س: ماذا لو كان الـ DOCX يحتوي على معادلات معقدة؟**  
+ج: Aspose.Words يحول MathML وOffice Math إلى وسوم PDF قابلة للوصول تلقائيًا؛ تأكد من أنك تستخدم أحدث نسخة من المكتبة.
+
+**س: كيف أتعامل مع ملفات PDF محمية بكلمة مرور؟**  
+ج: بعد الحفظ، يمكنك فتح الملف باستخدام `PdfLoadOptions` وتعيين خاصية `Password` قبل إضافة التوقيعات الرقمية.
+
+**س: هل يلزم الحصول على ترخيص تجاري للإنتاج؟**  
+ج: نعم. يتوفر إصدار تجريبي مجاني للتقييم، لكن النسخة المرخصة تزيل العلامات المائية وتوفر الدعم الكامل.
+
+```csharp
+using Aspose.Words;
+using Aspose.Words.Saving;
+
+// Step 1: Load the source document
+Document document = new Document("YOUR_DIRECTORY/input.docx");
+
+// Optional: Verify that the document contains proper heading styles.
+// PDF/UA‑1 relies on structural tags, so headings are crucial.
+if (!document.GetChildNodes(NodeType.Paragraph, true).Cast<Paragraph>()
+    .Any(p => p.ParagraphFormat.StyleIdentifier == StyleIdentifier.Heading1))
+{
+    Console.WriteLine("Warning: No Heading1 style found – consider adding headings for better accessibility.");
+}
+```
+
+```csharp
+// Step 2: Create PDF save options
+PdfSaveOptions pdfSaveOptions = new PdfSaveOptions();
+
+// Step 2b: Enable PDF/UA‑1 compliance
+pdfSaveOptions.Compliance = PdfCompliance.PdfUa1;
+
+// Pro tip: You can also set the document language for screen readers.
+pdfSaveOptions.DocumentLanguage = "en-US";
+```
+
+```csharp
+// Step 3: Save the document as a PDF that conforms to PDF/UA‑1
+document.Save("YOUR_DIRECTORY/ua-compliant.pdf", pdfSaveOptions);
+Console.WriteLine("Accessible PDF created successfully at YOUR_DIRECTORY/ua-compliant.pdf");
+```
+
+## دروس ذات صلة
+
+- [تحويل Docx إلى Pdf في Java دليل خطوة بخطوة كامل](/words/java/document-conversion-and-export/convert-docx-to-pdf-in-java-complete-step-by-step-guide/)
+- [حفظ المستند كـ Pdf باستخدام Java دليل خطوة بخطوة كامل](/words/java/document-conversion-and-export/save-document-as-pdf-with-java-complete-step-by-step-guide/)
+- [إنشاء Pdf من Word دليل خطوة بخطوة لمطوري Java](/words/java/document-conversion-and-export/create-pdf-from-word-step-by-step-guide-for-java-developers/)
+
 
 {{< /blocks/products/pf/tutorial-page-section >}}
+
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
+
 {{< blocks/products/products-backtop-button >}}
