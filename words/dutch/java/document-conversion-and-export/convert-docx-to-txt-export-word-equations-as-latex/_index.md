@@ -1,24 +1,60 @@
 ---
 category: general
-date: 2026-02-15
-description: Leer hoe je docx naar txt converteert en het document opslaat als platte
-  tekst terwijl je LaTeX uit Word‑vergelijkingen haalt. Snelle C#‑gids.
+date: 2026-12-05
+description: Leer hoe je Aspose gebruikt om docx naar txt te converteren en LaTeX
+  uit Word‑vergelijkingen te halen in C#. Deze stapsgewijze gids behandelt vereisten,
+  code en tips.
 draft: false
 keywords:
+- how to use aspose
+- how to convert docx
 - convert docx to txt
-- save document as plain text
-- convert word equations latex
+- convert word to markdown
 - save word as txt
-- extract latex from word
-language: nl
-og_description: Converteer docx naar txt en extraheer LaTeX uit Word‑vergelijkingen.
-  Volledige C#‑tutorial voor het opslaan van een document als platte tekst.
-og_title: Converteer docx naar txt – Exporteer Word‑vergelijkingen als LaTeX
+- convert word equations latex
+lastmod: 2026-12-05
+og_description: Leer hoe je Aspose gebruikt om docx naar txt te converteren en Word‑vergelijkingen
+  te exporteren als LaTeX. Deze gids toont de exacte C#‑stappen, benodigde instellingen
+  en veelvoorkomende valkuilen.
+og_image_alt: 'Developer guide: Convert docx to txt with LaTeX equations using Aspose.Words'
+og_title: Hoe je Aspose gebruikt om docx naar txt te converteren met LaTeX‑vergelijkingen
+schemas:
+- author: Aspose
+  dateModified: '2026-12-05'
+  description: Learn how to use Aspose to convert docx to txt and extract LaTeX from
+    Word equations in C#. This step‑by‑step guide covers prerequisites, code, and
+    tips.
+  headline: How to use Aspose to convert docx to txt with LaTeX equations
+  type: TechArticle
+- description: Learn how to use Aspose to convert docx to txt and extract LaTeX from
+    Word equations in C#. This step‑by‑step guide covers prerequisites, code, and
+    tips.
+  name: How to use Aspose to convert docx to txt with LaTeX equations
+  steps:
+  - name: Load the `.docx` with `Document`.
+    text: Load the `.docx` with `Document`.
+  - name: Configure `TxtSaveOptions` to use `OfficeMathExportMode.Latex`.
+    text: Configure `TxtSaveOptions` to use `OfficeMathExportMode.Latex`.
+  - name: Save the result with `doc.Save`.
+    text: Save the result with `doc.Save`.
+  type: HowTo
+- questions:
+  - answer: Aspose.Words for .NET.
+    question: What library does the conversion?
+  - answer: .NET 6.0 or later (works on .NET Framework 4.7+ as well).
+    question: Which .NET version is required?
+  - answer: By setting `OfficeMathExportMode` to `Latex`.
+    question: How are equations exported?
+  - answer: Yes – Aspose streams the file, keeping memory low.
+    question: Can I process large documents?
+  - answer: A commercial license is required; a free trial is available.
+    question: Do I need a license for production?
+  type: FAQPage
 tags:
 - Aspose.Words
 - C#
-- Document Conversion
-title: Converteer docx naar txt – Exporteer Word‑vergelijkingen als LaTeX
+- Document conversion
+title: Hoe je Aspose gebruikt om docx naar txt te converteren met LaTeX‑vergelijkingen
 url: /nl/java/document-conversion-and-export/convert-docx-to-txt-export-word-equations-as-latex/
 ---
 
@@ -26,38 +62,39 @@ url: /nl/java/document-conversion-and-export/convert-docx-to-txt-export-word-equ
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Docx naar txt converteren – Word‑vergelijkingen exporteren als LaTeX
+# Hoe gebruik je Aspose om docx naar txt te converteren met LaTeX‑vergelijkingen
 
-Heb je ooit **docx naar txt moeten converteren** maar liep je vast op die vervelende Office Math‑vergelijkingen? Je bent niet de enige. In veel projecten—denk aan data‑analyse‑pijplijnen of static‑site‑generators—wil je een platte‑tekst versie van een Word‑bestand, en wil je ook dat de vergelijkingen worden gerenderd als LaTeX zodat ze hergebruikt kunnen worden in Markdown of wetenschappelijke artikelen.
+Als je **hoe je Aspose gebruikt** zoekt om een Word .docx‑bestand om te zetten naar platte tekst terwijl elke vergelijking behouden blijft als nette LaTeX, ben je hier aan het juiste adres. Deze tutorial leidt je stap‑voor‑stap door de exacte C#‑stappen, legt uit waarom elke instelling belangrijk is, en geeft praktische tips voor real‑world projecten zoals data‑analyse‑pipelines of static‑site generators.
 
-Het goede nieuws? Met een paar regels C# kun je **document opslaan als platte tekst** *en* elke ingesloten vergelijking omzetten naar nette LaTeX‑markup. Geen handmatig kopiëren‑plakken, geen geknoei met converters van derden, gewoon een betrouwbare API‑aanroep.
-
-In deze tutorial lopen we alles door wat je nodig hebt: vereisten, een stap‑voor‑stap implementatie, waarom elke instelling belangrijk is, en een reeks tips voor randgevallen waar je tegenaan kunt lopen. Aan het einde kun je **word‑vergelijkingen latex converteren**, **word opslaan als txt**, en zelfs **latex uit word extraheren** zonder moeite.
-
----
+## Snelle antwoorden
+- **Welke bibliotheek voert de conversie uit?** Aspose.Words for .NET.  
+- **Welke .NET‑versie is vereist?** .NET 6.0 of later (werkt ook op .NET Framework 4.7+).  
+- **Hoe worden vergelijkingen geëxporteerd?** Door `OfficeMathExportMode` in te stellen op `Latex`.  
+- **Kan ik grote documenten verwerken?** Ja – Aspose streamt het bestand, waardoor het geheugenverbruik laag blijft.  
+- **Heb ik een licentie nodig voor productie?** Een commerciële licentie is vereist; een gratis proefversie is beschikbaar.
 
 ## Wat je nodig hebt
 
-Before we dive in, make sure you have the following on your machine:
+- **.NET 6.0** (of een recente .NET‑runtime).  
+- **Aspose.Words for .NET** NuGet‑pakket — versie 24.9 (de nieuwste stabiele versie op het moment van schrijven).  
+- Een **Word‑document** (`.docx`) dat zowel gewone tekst als Office‑Math‑vergelijkingen bevat.  
+- Je favoriete IDE (Visual Studio, Rider, of VS Code met de C#‑extensie).
 
-- **.NET 6.0** (of een recente .NET‑versie). De code werkt ook op .NET Framework 4.7+, maar .NET 6 is de ideale keuze.
-- **Aspose.Words for .NET** NuGet‑pakket (laatste stabiele versie op het moment van schrijven, 24.9). Deze bibliotheek verzorgt de conversie.
-- Een **Word‑document** (`.docx`) dat gewone tekst *en* enkele Office Math‑vergelijkingen bevat.  
-- Een IDE naar keuze—Visual Studio, Rider, of zelfs VS Code met de C#‑extensie.
-
-Als je het NuGet‑pakket mist, voer dan uit:
+Als het NuGet‑pakket ontbreekt, voer dan uit:
 
 ```bash
 dotnet add package Aspose.Words
 ```
 
-Dat is alles—geen extra DLL's, geen COM‑interop, gewoon een schone, beheerde bibliotheek.
+Dat is alles wat je nodig hebt—geen extra DLL’s of COM‑interop.
 
----
+## Hoe werkt de Document‑klasse?
 
-## Stap 1: Laad het bron‑document
+De `Document`‑klasse is het top‑level object van Aspose.Words dat een enkel Word‑bestand in het geheugen vertegenwoordigt. Het biedt toegang tot de volledige inhoudboom, inclusief alinea’s, tabellen en de Office‑Math‑objecten die later als LaTeX worden geëxporteerd.
 
-Het eerste wat we moeten doen is het `.docx`‑bestand in het geheugen lezen. Aspose.Words representeert een Word‑bestand met de `Document`‑klasse.
+## Stap 1: Laad het bron‑document
+
+Laad de `.docx` in een `Document`‑instantie zodat je met de interne structuur kunt werken.
 
 ```csharp
 using Aspose.Words;
@@ -66,13 +103,12 @@ using Aspose.Words;
 Document doc = new Document(@"C:\MyFiles\input.docx");
 ```
 
-> **Waarom dit belangrijk is:** Het laden van het bestand geeft je volledige toegang tot de inhoudsboom—paragrafen, tabellen en, cruciaal, de Office Math‑objecten die we later als LaTeX exporteren. Als het bestand niet wordt gevonden, gooit Aspose een `FileNotFoundException`, dus controleer het pad nogmaals.
+> **Waarom dit belangrijk is:** Het laden van het bestand geeft je volledige toegang tot de inhoudboom—alinea’s, tabellen en, cruciaal, de Office‑Math‑objecten die we later als LaTeX exporteren. Als het bestand niet wordt gevonden, gooit Aspose een `FileNotFoundException`, dus controleer het pad dubbel.
 
----
+## Hoe configureer je TXT‑opslaan‑opties voor LaTeX?
 
-## Stap 2: Configureer TXT‑opslaan‑opties
-
-Standaard verwijdert het opslaan van een document als platte tekst alles wat geen eenvoudige tekens zijn. We willen de vergelijkingen behouden, dus moeten we de `TxtSaveOptions` aanpassen.
+`TxtSaveOptions` specificeert instellingen voor het opslaan van een document als platte tekst.  
+De `TxtSaveOptions`‑klasse bepaalt hoe platte‑tekstoutput wordt gegenereerd. Door de eigenschap `OfficeMathExportMode` in te stellen op `Latex`, wordt elk Office‑Math‑object omgezet naar LaTeX‑markup, waardoor de wiskundige inhoud behouden blijft in het resulterende .txt‑bestand. Dit zorgt ervoor dat vergelijkingen verschijnen als standaard LaTeX‑commando’s zoals `\frac{a}{b}` in plaats van weggelaten te worden.
 
 ```csharp
 // Step 2: Create TXT save options
@@ -82,20 +118,18 @@ TxtSaveOptions txtOptions = new TxtSaveOptions();
 txtOptions.OfficeMathExportMode = TxtSaveOptions.OfficeMathExportMode.Latex;
 ```
 
-> **Waarom dit belangrijk is:** `OfficeMathExportMode` vertelt Aspose hoe wiskunde‑objecten moeten worden gerenderd. De `Latex`‑optie zet elke vergelijking om in zijn LaTeX‑representatie (bijv. `\frac{a}{b}`), wat precies is wat je nodig hebt als je later **latex uit word wilt extraheren**.
+> **Waarom dit belangrijk is:** Zonder deze optie zou de converter elke vergelijking laten vallen. De `Latex`‑modus behoudt de wiskundige intentie, zodat je de vergelijkingen kunt hergebruiken in Markdown, Jupyter‑notebooks of academische papers.
 
----
+## Stap 2: Sla het document op als platte tekst
 
-## Stap 3: Sla het document op als platte tekst
-
-Nu combineren we het document en de opties, en schrijven we het resultaat naar een `.txt`‑bestand.
+Combineer het geladen `Document` met de geconfigureerde opties en schrijf het uitvoerbestand.
 
 ```csharp
 // Step 3: Save the document as plain‑text
 doc.Save(@"C:\MyFiles\Math.txt", txtOptions);
 ```
 
-Op dit punt heb je een `Math.txt`‑bestand dat er ongeveer zo uitziet:
+Op dit moment heb je een `Math.txt`‑bestand dat er ongeveer zo uitziet:
 
 ```
 This is a regular paragraph.
@@ -104,13 +138,11 @@ Here is an equation in LaTeX:
 \int_{0}^{\infty} e^{-x^2} dx = \frac{\sqrt{\pi}}{2}
 ```
 
-Merk op dat de vergelijking niet langer een Word‑specifiek object is, maar nette LaTeX die je kunt plakken in een Markdown‑bestand, een Jupyter‑notebook, of een LaTeX‑artikel.
-
----
+Merk op dat de vergelijking verschijnt als nette LaTeX in plaats van een Word‑specifiek object.
 
 ## Volledig werkend voorbeeld
 
-Hieronder staat het volledige, kant‑klaar programma. Plak het in een nieuw console‑project en druk op **F5**.
+Hieronder staat het complete, kant‑klaar programma. Plak het in een nieuw console‑project en druk op **F5**.
 
 ```csharp
 using System;
@@ -145,87 +177,92 @@ namespace DocxToTxtExample
 }
 ```
 
-**Verwachte uitvoer (console):**
+**Verwachte console‑output:**
 
 ```
 Successfully converted 'C:\MyFiles\input.docx' to plain text with LaTeX equations.
 Output file: C:\MyFiles\Math.txt
 ```
 
-Open `Math.txt` en je ziet je oorspronkelijke tekst plus LaTeX‑geformatteerde vergelijkingen. Dat is de volledige **docx naar txt**‑pipeline in minder dan 30 regels code.
+Open `Math.txt` en je ziet je oorspronkelijke proza plus LaTeX‑geformatteerde vergelijkingen. Dat is de volledige **convert docx to txt**‑pipeline in minder dan 30 regels code.
 
----
-
-## Omgaan met veelvoorkomende randgevallen
+## Veelvoorkomende randgevallen behandelen
 
 ### 1. Documenten zonder vergelijkingen
-
-Als het bronbestand geen Office Math bevat, is de `OfficeMathExportMode`‑instelling in feite een no‑op. De converter werkt nog steeds, en je krijgt gewoon platte tekst—er verschijnen geen extra LaTeX‑fragmenten. Geen speciale afhandeling nodig.
+Als het bronbestand geen Office‑Math bevat, doet de instelling `OfficeMathExportMode` simpelweg niets. Je krijgt nog steeds nette platte tekst, dus er is geen extra verwerking nodig.
 
 ### 2. Grote bestanden (honderden MB)
-
-Aspose.Words streamt het document, dus het geheugenverbruik blijft redelijk. Als je echter veel grote bestanden in één batch verwerkt, overweeg dan om dezelfde `TxtSaveOptions`‑instantie te hergebruiken om herhaalde allocaties te vermijden.
+Aspose.Words streamt het document, waardoor het geheugenverbruik bescheiden blijft. Voor batchverwerking kun je dezelfde `TxtSaveOptions`‑instantie hergebruiken om herhaalde allocaties te vermijden.
 
 ### 3. Coderingsoverwegingen
-
-Standaard is de uitvoer UTF‑8. Als je een andere code‑pagina nodig hebt (bijv. Windows‑1252), stel dan in:
+De standaardoutput is UTF‑8. Als je een andere code‑page nodig hebt (bijv. Windows‑1252), stel dan in:
 
 ```csharp
 txtOptions.Encoding = Encoding.GetEncoding("windows-1252");
 ```
 
 ### 4. Regelscheiding behouden
-
-Soms voegt Word zachte regeleinden in (`Shift+Enter`). Om ze te behouden, schakel in:
+Om zachte regeleinden (`Shift+Enter`) te behouden kun je inschakelen:
 
 ```csharp
 txtOptions.SaveFormat = SaveFormat.Txt;
 txtOptions.PreserveTableLayout = true; // Keeps table structures in plain text
 ```
 
-Deze aanpassingen helpen je **document opslaan als platte tekst** precies zoals je verwacht.
-
----
+Deze aanpassingen laten je **save word as txt** precies doen zoals je verwacht.
 
 ## Pro‑tips & valkuilen
 
-- **Pro tip:** Als je alleen het LaTeX‑deel nodig hebt, kun je het `.txt`‑bestand naverwerken met een eenvoudige regex om regels te extraheren die beginnen met een backslash (`\`).  
-- **Let op:** Aangepaste vergelijkingsnummering. Aspose rendert de vergelijking zelf maar niet de automatisch gegenereerde nummers. Als je op die nummers vertrouwt, moet je ze handmatig toevoegen na extractie.  
-- **Performance tip:** Hergebruik het `Document`‑object als je hetzelfde bestand naar meerdere formaten converteert (PDF, HTML, TXT). De bibliotheek cachet de interne lay-out, wat tijd bespaart.  
-- **Versie‑check:** De `OfficeMathExportMode.Latex`‑functie werd geïntroduceerd in Aspose.Words 22.5. Als je een oudere versie gebruikt, upgrade dan om een `NotSupportedException` te voorkomen.
-
----
+De `OfficeMathExportMode`‑enumeratie bepaalt hoe Office‑Math‑objecten worden geëxporteerd.  
+- **Pro‑tip:** Om alleen de LaTeX‑delen te extraheren, voer een eenvoudige regex uit op het `.txt`‑bestand voor regels die beginnen met een backslash (`\`).  
+- **Let op:** Aangepaste vergelijkingsnummering. Aspose rendert de vergelijking zelf, maar niet de automatisch gegenereerde nummers; je moet ze handmatig toevoegen indien nodig.  
+- **Prestatie‑tip:** Her‑gebruik het `Document`‑object bij het converteren van hetzelfde bestand naar meerdere formaten (PDF, HTML, TXT). De bibliotheek cachet de layout, wat tijd bespaart.  
+- **Versie‑check:** `OfficeMathExportMode.Latex` werd geïntroduceerd in Aspose.Words 22.5. Upgrade als je een `NotSupportedException` tegenkomt.
 
 ## Visueel overzicht
 
-![voorbeeld van docx naar txt](https://example.com/images/convert-docx-to-txt.png "voorbeeld van docx naar txt")
+![convert docx to txt example](https://example.com/images/convert-docx-to-txt.png "convert docx to txt example")
 
-*Alt‑tekst:* “voorbeeld van docx naar txt die een Word‑bestand toont dat wordt opgeslagen als platte tekst met LaTeX‑vergelijkingen”
+[convert docx to txt example](https://example.com/images/convert-docx-to-txt.png "convert docx to txt example")
 
----
+*Alt‑tekst:* “convert docx to txt example die een Word‑bestand toont dat wordt opgeslagen als platte tekst met LaTeX‑vergelijkingen”
 
 ## Samenvatting
 
-We hebben je laten zien hoe je **docx naar txt kunt converteren**, **document kunt opslaan als platte tekst**, en tegelijkertijd **word‑vergelijkingen naar latex kunt converteren** zodat je **latex uit word kunt extraheren** zonder moeite. De belangrijkste stappen zijn:
+We hebben laten zien hoe je **convert docx to txt**, **save document as plain text**, en tegelijkertijd **convert word equations latex** kunt uitvoeren zodat je **extract latex from word** moeiteloos kunt doen. De essentiële stappen zijn:
 
-1. Laad de `.docx` met `Document`.
-2. Configureer `TxtSaveOptions` om `OfficeMathExportMode.Latex` te gebruiken.
+1. Laad de `.docx` met `Document`.  
+2. Configureer `TxtSaveOptions` om `OfficeMathExportMode.Latex` te gebruiken.  
 3. Sla het resultaat op met `doc.Save`.
 
 Dat is de volledige workflow—niet meer, niet minder.
 
----
-
 ## Wat kun je hierna proberen?
 
-- **Batchconversie:** Loop over een map met `.docx`‑bestanden en genereer een overeenkomstige set `.txt`‑bestanden.  
-- **Combineer met Markdown:** Voeg een front‑matter‑blok (`---\ntitle: …\n---`) toe aan elk gegenereerd bestand zodat je ze direct kunt invoeren in een static‑site‑generator zoals Hugo.  
-- **Exporteren naar andere formaten:** Hetzelfde `Document`‑object kan worden opgeslagen als HTML, PDF, of zelfs EPUB—handig als je een multi‑formaat publicatie‑pipeline nodig hebt.  
-- **Geavanceerde LaTeX‑verwerking:** Gebruik een bibliotheek zoals `TexSoup` (Python) of `latex2mathml` (Node) om de geëxtraheerde LaTeX verder te verwerken voor weergave op het web.
+Hier zijn enkele ideeën om de conversiepipeline uit te breiden. Je kunt de verwerking van meerdere bestanden automatiseren, de output integreren met static‑site generators, of de geëxtraheerde LaTeX verder transformeren voor webrendering. Bijvoorbeeld, je zou een YAML front‑matter‑blok kunnen voorvoegen zodat Hugo de bestanden direct kan verwerken, of de LaTeX invoeren in een MathJax‑renderer voor HTML‑pagina’s.
 
-Voel je vrij om te experimenteren en laat ons weten wat je bouwt. Als je tegen een probleem aanloopt, laat dan een reactie achter—veel plezier met coderen!
+- **Batch‑conversie:** Loop over een map met `.docx`‑bestanden en genereer automatisch bijbehorende `.txt`‑bestanden.  
+- **Combineren met Markdown:** Voeg een YAML front‑matter‑blok (`---\ntitle: …\n---`) toe aan elk gegenereerd bestand zodat static‑site generators zoals Hugo ze direct kunnen verwerken.  
+- **Exporteren naar andere formaten:** Hetzelfde `Document`‑object kan worden opgeslagen als HTML, PDF of EPUB—ideaal voor multi‑format publicatie‑pipelines.  
+- **Geavanceerde LaTeX‑verwerking:** Gebruik een bibliotheek zoals `TexSoup` (Python) of `latex2mathml` (Node) om de geëxtraheerde LaTeX verder te verwerken voor webrendering.
+
+Voel je vrij om te experimenteren en je resultaten te delen. Als je tegen een probleem aanloopt, laat dan een reactie achter—happy coding!
+
+---
+
+**Laatst bijgewerkt:** 2026-12-05  
+**Getest met:** Aspose.Words 24.9 for .NET  
+**Auteur:** Aspose
+
+## Gerelateerde tutorials
+
+- [Convert Docx naar Markdown met Aspose Words volledige gids](/words/java/document-conversion-and-export/convert-docx-to-markdown-with-aspose-words-complete-guide/)
+- [Document opslaan als Docx, Markdown naar Word converteren met Java](/words/java/document-conversion-and-export/save-document-as-docx-convert-markdown-to-word-with-java/)
+- [Word exporteren naar Markdown Java‑gids met gebruik van Aspose Words](/words/java/document-conversion-and-export/export-word-to-markdown-java-guide-using-aspose-words/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
+
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
+
 {{< blocks/products/products-backtop-button >}}
