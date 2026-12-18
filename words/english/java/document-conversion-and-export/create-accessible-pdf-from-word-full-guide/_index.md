@@ -1,9 +1,7 @@
 ---
 category: general
 date: 2026-12-11
-description: Learn how to make accessible PDF from Word documents using Aspose.Words
-  for Java. Convert word to PDF, save docx as PDF, embed fonts, and achieve PDF/UA
-  compliance.
+description: Learn how to create an accessible PDF from Word documents using Aspose.Words for Java. Convert Word to PDF, save DOCX as PDF, embed fonts, and achieve PDF/UA compliance.
 draft: false
 images:
 - /java/document-conversion-and-export/create-accessible-pdf-from-word-full-guide/og-image.png
@@ -15,10 +13,9 @@ keywords:
 - pdf ua compliance
 language: en
 lastmod: 2026-12-11
-og_description: Learn how to make accessible PDF from Word with Aspose.Words for Java.
-  Convert, embed fonts, and meet PDF/UA compliance in minutes.
+og_description: Learn how to create an accessible PDF from Word with Aspose.Words for Java. Convert, embed fonts, and meet PDF/UA compliance in minutes.
 og_image_alt: Diagram showing DOCX to accessible PDF conversion with Aspose.Words
-og_title: How to make accessible PDF from Word using Aspose.Words
+og_title: How to create an accessible PDF from Word using Aspose.Words for Java
 schemas:
 - author: Aspose
   dateModified: '2026-12-11'
@@ -61,7 +58,7 @@ tags:
 - Accessibility
 - Aspose.Words
 - Java
-title: How to make accessible PDF from Word using Aspose.Words
+title: How to create an accessible PDF from Word using Aspose.Words for Java
 url: /java/document-conversion-and-export/create-accessible-pdf-from-word-full-guide/
 ---
 
