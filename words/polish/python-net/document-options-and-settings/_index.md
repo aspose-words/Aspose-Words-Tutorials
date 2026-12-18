@@ -71,8 +71,9 @@ Dowiedz się, jak obsługiwać ostrzeżenia o brakujących czcionkach i dostosow
 Dowiedz się, jak włączyć tryb odzyskiwania w Aspose.Words, aby naprawić uszkodzony plik Word. Praktyczny przewodnik z przykładami kodu.
 ### [Jak odzyskać uszkodzone pliki docx przy użyciu Pythona](./how-to-recover-corrupted-docx-files-using-python/)
 Dowiedz się, jak naprawić uszkodzone pliki docx przy użyciu Pythona i Aspose.Words.
+
 ### [Jak odzyskać uszkodzone pliki docx w Pythonie przy użyciu Aspose.Words](./how-to-recover-corrupted-docx-files-in-python-with-aspose-wo/)
-Dowiedz się, jak naprawić uszkodzone pliki docx w Pythonie przy pomocy Aspose.Words. Praktyczny przewodnik krok po kroku.
+Dowiedz się, jak odzyskać uszkodzone pliki docx w Pythonie przy użyciu Aspose.Words. Ten przewodnik pokazuje również, jak odzyskać uszkodzony plik Word oraz wczytać dokument Word z opcjami odzyskiwania.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -37,6 +37,7 @@ Ob Sie bestimmte Wörter ersetzen, Textvorlagen aktualisieren oder den Inhalt vo
 | [Text in Tabelle ersetzen](./replace-text-in-table/) | Ersetzen Sie mit Aspose.Words für .NET mühelos Text in Word-Tabellen mit dieser detaillierten Schritt-für-Schritt-Anleitung. |
 | [Wie man eine Dokumentvorlage erstellt und mit Daten füllt in C#](./how-to-generate-document-template-and-fill-it-with-data-in-c/) | Erfahren Sie, wie Sie mit Aspose.Words für .NET eine Dokumentvorlage erzeugen und mit Daten in C# füllen. |
 | [Platzhalter in DOCX-Dateien mit Aspose.Words ersetzen](./how-to-replace-placeholders-in-docx-files-with-aspose-words/) | Erfahren Sie, wie Sie Platzhalter in DOCX-Dateien mithilfe von Aspose.Words automatisch ersetzen. |
+| [Wie man ein Dokument per Seriendruck mit Aspose.Words verarbeitet](./how-to-mail-merge-a-document-with-aspose-words/) | Erfahren Sie, wie Sie mit Aspose.Words für .NET Seriendruck in Word-Dokumenten automatisieren. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

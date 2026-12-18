@@ -406,6 +406,9 @@ Lär dig hur du extraherar och sparar bilder som PNG från Word‑dokument med A
 
 Lär dig hur du konverterar en Markdown‑fil till ett DOCX‑dokument i Java med Aspose.Words.
 
+### [Hur man sparar markdown som docx med Java](./how-to-save-markdown-as-docx-using-java/)
+Lär dig hur du sparar markdown som docx med Java. Denna steg‑för‑steg‑guide visar dig hur du konverterar markdown till Word, exporterar markdown till docx och behåller formateringen intakt.
+
 ## Vanliga frågor
 
 **Q: Hur lägger jag till en vattenstämpel i en befintlig PDF med Aspose.Words?**  

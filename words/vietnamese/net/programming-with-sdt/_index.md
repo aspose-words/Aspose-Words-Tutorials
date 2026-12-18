@@ -38,12 +38,12 @@ Các mẫu mã được cung cấp trong hướng dẫn sẽ giúp bạn hiểu 
 | [Nhiều phần](./multi-section/) Tìm hiểu cách làm việc với các thẻ tài liệu có cấu trúc nhiều phần trong Aspose.Words cho .NET với hướng dẫn từng bước này. Lý tưởng cho thao tác tài liệu động. |
 | [Phạm vi thẻ tài liệu có cấu trúc Bắt đầu ánh xạ Xml](./structured-document-tag-range-start-xml-mapping/) | Tìm hiểu cách liên kết dữ liệu XML động với các thẻ tài liệu có cấu trúc trong Word bằng Aspose.Words cho .NET. Làm theo hướng dẫn từng bước của chúng tôi. |
 | [Cách Thêm Điều Khiển Nội Dung và Tạo Tài Liệu Word với Aspose – Hướng Dẫn Toàn Diện](./how-to-add-content-control-and-create-word-document-with-asp/) | Tìm hiểu cách thêm điều khiển nội dung và tạo tài liệu Word bằng Aspose.Words trong hướng dẫn chi tiết. |
-
 | [Tạo tài liệu Word bằng lập trình – thêm điều khiển nội dung và placeholder](./create-word-document-programmatically-add-content-control-an/) | Hướng dẫn tạo tài liệu Word mới bằng mã, chèn điều khiển nội dung và placeholder để người dùng nhập dữ liệu. |
 | [Cách tạo điều khiển nội dung trong C# với Aspose.Words](./how-to-create-content-control-in-c-with-aspose-words/) | Hướng dẫn tạo và cấu hình điều khiển nội dung trong tài liệu Word bằng C# và Aspose.Words. |
 | [Cách lưu tài liệu Word với SDT bằng Aspose.Words trong C#](./how-to-save-word-document-with-sdt-using-aspose-words-in-c/) | Hướng dẫn lưu tài liệu Word có chứa Structured Document Tag (SDT) bằng Aspose.Words trong C#. |
 | [Cách thêm kiểm soát nội dung từ trong tài liệu Word bằng Aspose.Words](./how-to-add-content-control-word-in-a-word-document-using-asp/) | Hướng dẫn chi tiết cách chèn kiểm soát nội dung vào tài liệu Word bằng Aspose.Words. |
 | [Cách tạo tài liệu Word với các điều khiển nội dung trong C#](./how-to-create-word-document-with-content-controls-in-c/) | Hướng dẫn tạo tài liệu Word có các điều khiển nội dung bằng C#. |
+| [Tạo tài liệu Word với điều khiển văn bản thuần trong C# sử dụng Aspose.Words](./create-word-document-with-a-plain-text-control-in-c-using-as/) | Hướng dẫn tạo tài liệu Word với điều khiển văn bản thuần bằng C# và Aspose.Words. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

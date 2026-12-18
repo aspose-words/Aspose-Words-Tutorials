@@ -84,6 +84,7 @@
 Μάθετε πώς να βελτιώσετε τη μορφοποίηση εγγράφων με το Aspose.Words για Java. Εξερευνήστε στυλ, θέματα και πολλά άλλα σε αυτόν τον ολοκληρωμένο οδηγό με παραδείγματα πηγαίου κώδικα.
 ### [Δημιουργία Πίνακα Περιεχομένων στο Aspose.Words για Java](./generating-table-of-contents/)
 Μάθετε πώς να δημιουργείτε και να προσαρμόζετε Πίνακα Περιεχομένων (TOC) χρησιμοποιώντας το Aspose.Words για Java. Δημιουργήστε οργανωμένα και επαγγελματικά έγγραφα χωρίς κόπο.
+### [Πώς να δημιουργήσετε διάγραμμα πίτας, να το εισάγετε και να προσαρμόσετε τον προσανατολισμό σε Java](./how-to-create-a-pie-chart-insert-it-and-customize-orientatio/)
 ### [Δημιουργία κουμπιού ActiveX σε docx με Java – πλήρης προγραμματιστικός οδηγός](./create-docx-activex-button-in-java-complete-programming-guid/)
 Μάθετε πώς να ενσωματώσετε κουμπί ActiveX σε έγγραφα docx χρησιμοποιώντας Java.
 ### [Δημιουργία κενής Word εγγράφου και προσθήκη κουμπιού ActiveX σε C#](./create-a-blank-word-document-and-add-an-activex-button-in-c/)
@@ -136,11 +137,17 @@
 ### [Δημιουργία εγγράφου Word με έλεγχο απλού κειμένου](./create-word-document-with-a-plain-text-content-control/)
 Μάθετε πώς να δημιουργήσετε ένα έγγραφο Word που περιέχει έναν έλεγχο απλού κειμένου χρησιμοποιώντας το Aspose.Words για Java.
 ### [Πώς να εισάγετε έλεγχο απλού κειμένου σε έγγραφο Word με C#](./how-to-insert-plain-text-content-control-in-a-word-document/)
-Μάθετε πώς να προσθέσετε έλεγχο απλού κειμένου σε έγγραφο Word με C# χρησιμοποιώντας το Aspose.Words.
+Μάθετε πώς να προσθέσετε έλεγχο απλού κειμένου σε έγγραφο Word με C# χρησιμοποιώντας Aspose.Words.
 ### [Πώς να δημιουργήσετε κενό έγγραφο Word με Aspose.Words για Java](./how-to-create-blank-word-document-with-aspose-words-for-java/)
 Μάθετε πώς να δημιουργήσετε ένα κενό έγγραφο Word χρησιμοποιώντας το Aspose.Words για Java.
 ### [Δημιουργία κενής Word εγγράφου με έλεγχο απλού κειμένου σε C#](./how-to-create-blank-word-document-with-a-plain-text-content/)
 Μάθετε πώς να δημιουργήσετε ένα κενό έγγραφο Word με έλεγχο απλού κειμένου χρησιμοποιώντας C# και Aspose.Words.
+
+### [Πώς να προσθέσετε ελέγχους ActiveX σε ένα έγγραφο Word με C#](./how-to-add-activex-controls-to-a-word-document-with-c/)
+Μάθετε πώς να προσθέτετε ελέγχους ActiveX σε C# — εισάγετε έλεγχο ActiveX, προσθέστε κουμπί εντολής και αποθηκεύστε το έγγραφο ως DOCX. Οδηγός βήμα‑προς‑βήμα για διαδραστικά αρχεία Word.
+
+### [Εισαγωγή κουμπιού εντολής σε έγγραφο χρησιμοποιώντας ελέγχους ActiveX](./insert-command-button-into-a-document-using-activex-controls/)
+Εισαγάγετε κουμπί εντολής σε ένα έγγραφο με ActiveX. Μάθετε πώς να προσθέσετε διαδραστικό κουμπί, να ορίσετε το κείμενο του κουμπιού και να προσθέσετε έλεγχο ActiveX σε λίγα βήματα.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

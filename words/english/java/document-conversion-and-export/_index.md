@@ -282,6 +282,9 @@ Learn how to generate fully tagged, accessible PDFs in Java with Aspose.Words, c
 ### [Export docx to txt with Java – Complete Programming Guide]({{< relref "export-docx-to-txt-with-java-complete-programming-guide/_index.md" >}})
 Learn how to export DOCX files
 
+### [How to save markdown as docx using Java](./how-to-save-markdown-as-docx-using-java/)
+Learn how to save markdown as docx with Java. This step‑by‑step guide shows you how to convert markdown to Word, export markdown to docx, and keep formatting intact.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}

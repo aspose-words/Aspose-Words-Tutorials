@@ -70,7 +70,9 @@ Python kullanarak Word belgelerindeki şekillere gölge eklemeyi adım adım ö�
 ### [Python ile Word Şekline Gölge Ekleme](./how-to-add-shadow-to-a-word-shape-using-python/)
 Python kullanarak Word belgelerinde şekillere gölge eklemeyi adım adım öğrenin.
 ### [Aspose.Words ile PNG kaydetme ve şekle gölge ekleme](./how-to-save-png-and-add-shadow-to-shape-with-aspose-words/)
-Aspose.Words kullanarak PNG olarak kaydedip şekle gölge eklemeyi öğrenin.
+
+### [Python'da Aspose.Words şekil gölge örneği](./aspose-words-shape-shadow-example-in-python/)
+Python'da Aspose.Words kullanarak şekil gölgesi eklemeyi gösteren örnek kod.
 
 ### [Python ile Aspose.Words kullanarak Sütun Grafik Oluşturma](./how-to-create-column-chart-python-with-aspose-words/)
 Python ve Aspose.Words ile sütun grafik oluşturmayı adım adım öğrenin.
@@ -87,9 +89,17 @@ Python ile Aspose.Words kullanarak boş bir Word belgesi oluşturun ve şekiller
 ### [Boş Word Belgesi Oluşturma ve Şekle Gölge Ekleme – Tam Kılavuz](./create-blank-word-document-and-add-shadow-to-shape-full-tuto/)
 Python ile Aspose.Words kullanarak boş bir Word belgesi oluşturun ve şekillere gölge eklemeyi adım adım öğrenin.
 
-### [Python'da Boş Word Belgesi Oluşturma ve Şekle Gölge Ekleme](./create-blank-word-document-and-add-shadow-to-shape-in-python/)
-
 ### [Python'da Dikdörtgen Şekil ve Gölge ile Belge Oluşturma](./how-to-create-document-with-a-rectangle-shape-and-shadow-in/)
+Python kullanarak Word belgesine dikdörtgen şekil ve gölge eklemeyi öğrenin.
+
+### [Python kullanarak bir Word belgesindeki şekle gölge ekleme](./how-to-add-shadow-to-shape-in-a-word-document-using-python/)
+Python ile bir Word belgesindeki şekle gölge ekleyin. Word’de dikdörtgen şekli nasıl ekleyeceğinizi ve Aspose.Words kullanarak şeffaf gölgeyi nasıl uygulayacağınızı öğrenin.
+
+### [Python kullanarak Word'de şekle gölge ekleme](./how-to-add-shadow-to-shape-in-word-using-python/)
+Aspose.Words for Python ile Word'de şekle gölge eklemeyi öğrenin – adım adım kod, açıklamalar ve en iyi uygulamalar.
+
+### [Python'da boş Word belgesi oluştur ve şekle gölge ekle](./create-blank-word-document-and-add-shadow-to-shape-in-python/)
+Python'da boş bir Word belgesi oluşturun, ardından bir şekle gölge eklemeyi, gölge efektini uygulamayı ve şık belgeler için gölge opaklığını değiştirmeyi öğrenin.
 
 ## Ek Kaynaklar
 

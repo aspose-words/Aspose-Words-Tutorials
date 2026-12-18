@@ -558,6 +558,9 @@ Aspose.Words for Java를 사용해 DOCX 파일을 markdown 형식으로 변환�
 Java에서 Aspose.Words를 사용해 표를 유지하면서 docx를 markdown으로 변환하는 단계별 가이드.
 Aspose.Words for Java를 사용해 docx 파일을 markdown 형식으로 변환하고 표를 유지하는 전체 단계별 방법을 안내합니다.
 
+### [Java를 사용하여 마크다운을 docx로 저장하는 방법](./how-to-save-markdown-as-docx-using-java/)
+Java를 사용하여 마크다운을 docx로 저장하는 방법을 배워보세요. 이 단계별 가이드는 마크다운을 Word로 변환하고, 마크다운을 docx로 내보내며, 서식을 그대로 유지하는 방법을 보여줍니다.
+
 ## 자주 묻는 질문
 
 **Q: Aspose.Words를 사용해 기존 PDF에 워터마크를 어떻게 추가하나요?**  

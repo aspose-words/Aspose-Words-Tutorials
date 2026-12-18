@@ -132,8 +132,15 @@ Aspose.Words for Java를 사용하여 빈 Word 문서를 생성하고 저장하�
 ### [Java용 Aspose.Words에서 빈 워드 문서 만들기](./how-to-create-blank-word-document-with-aspose-words-for-java/)
 Aspose.Words for Java를 사용해 빈 Word 문서를 생성하는 방법을 단계별로 안내합니다.
 ### [Java에서 콘텐츠 컨트롤 삽입 및 자리 표시자 텍스트 설정 방법](./how-to-insert-content-control-set-placeholder-text-word-in-j/)
+### [Java에서 파이 차트를 만들고 삽입하며 방향을 사용자 지정하는 방법](./how-to-create-a-pie-chart-insert-it-and-customize-orientatio/)
 ### [C#용 Aspose.Words에서 태그 이름 설정 및 SDT 추가](./how-to-set-tag-name-and-add-sdt-in-a-word-document-with-c/)
 ### [C#에서 일반 텍스트 콘텐츠 컨트롤이 있는 빈 Word 문서 만들기](./how-to-create-blank-word-document-with-a-plain-text-content/)
+
+### [C#를 사용하여 Word 문서에 ActiveX 컨트롤 추가하는 방법](./how-to-add-activex-controls-to-a-word-document-with-c/)
+C#에서 ActiveX 컨트롤을 추가하는 방법을 배우세요—ActiveX 컨트롤 삽입, 명령 버튼 추가, 그리고 문서를 DOCX 형식으로 저장합니다. 인터랙티브 워드 파일을 위한 단계별 가이드.
+
+### [ActiveX 컨트롤을 사용하여 문서에 명령 버튼 삽입](./insert-command-button-into-a-document-using-activex-controls/)
+ActiveX를 사용하여 문서에 명령 버튼을 삽입합니다. 몇 단계만에 인터랙티브 버튼을 추가하고, 버튼 텍스트를 설정하며, ActiveX 컨트롤을 추가하는 방법을 배워보세요.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

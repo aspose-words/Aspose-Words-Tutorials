@@ -29,6 +29,7 @@ En utilisant Aspose.Words pour .NET et en suivant ces tutoriels, vous maîtriser
 | [Comment regrouper des formes dans Word avec C# et Aspose.Words](./how-to-group-shapes-in-word-using-c-and-aspose-words/) | Apprenez à regrouper des formes dans des documents Word à l'aide d'Aspose.Words pour .NET avec ce guide étape par étape. |
 | [Regrouper des formes dans Word avec C# – guide complet de programmation](./group-shapes-in-word-using-c-complete-programming-guide/) | Apprenez à regrouper des formes dans Word en C# avec ce guide complet étape par étape. |
 | [Créer un document Word programmatique et regrouper des formes en C#](./create-word-document-programmatically-and-group-shapes-in-c/) | Apprenez à créer un document Word et à regrouper des formes en C# avec Aspose.Words. |
+| [Comment regrouper des formes dans Word avec Aspose.Words C#](./how-to-group-shapes-in-word-using-aspose-words-c/) | Apprenez à regrouper des formes dans des documents Word en C# avec Aspose.Words, guide étape par étape. |
 | [Insérer une forme](./insert-shape/) | Apprenez à insérer et à manipuler des formes dans des documents Word à l'aide d'Aspose.Words pour .NET avec notre guide étape par étape. |
 | [Rapport hauteur/largeur verrouillé](./aspect-ratio-locked/) | Apprenez à verrouiller les proportions des formes dans vos documents Word avec Aspose.Words pour .NET. Suivez ce guide étape par étape pour conserver les proportions d'images et formes. |
 | [Disposition dans la cellule](./layout-in-cell/) | Apprenez à définir la disposition des cellules avec Aspose.Words pour .NET grâce à ce guide complet. Idéal pour les développeurs souhaitant personnaliser leurs documents Word. |
@@ -56,13 +57,12 @@ En utilisant Aspose.Words pour .NET et en suivant ces tutoriels, vous maîtriser
 | [Comment créer un docx avec forme cachée avec Aspose.Words en C#](./how-to-create-hidden-shape-docx-with-aspose-words-in-c/) | Apprenez à créer un document Word contenant une forme cachée à l'aide d'Aspose.Words pour .NET en C#. |
 | [Comment créer un document Word vierge et regrouper des formes en C#](./how-to-create-blank-word-document-and-group-shapes-in-c/) | Apprenez à créer un document Word vierge et à regrouper des formes en C# avec Aspose.Words. |
 | [Créer un document Word vierge et ajouter une forme rectangulaire](./create-a-blank-word-document-and-add-a-rectangle-shape/) | Apprenez à créer un document Word vierge et y insérer une forme rectangulaire avec Aspose.Words pour .NET. |
+| [Créer un document Word programmatique avec des formes en C#](./programmatically-create-word-document-with-shapes-in-c/) | Apprenez à créer un document Word contenant des formes en C# à l'aide d'Aspose.Words pour .NET. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
-
 
 {{< /blocks/products/pf/main-container >}}
 
 {{< /blocks/products/pf/main-wrap-class >}}
-
 
 {{< blocks/products/products-backtop-button >}}

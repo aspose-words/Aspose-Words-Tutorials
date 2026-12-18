@@ -84,8 +84,19 @@ Dowiedz się, jak utworzyć pusty dokument Word i dodać cień do kształtu przy
 ### [Utwórz pusty dokument Word i dodaj cień do kształtu – Pełny przewodnik](./create-blank-word-document-and-add-shadow-to-shape-full-tuto/)
 Dowiedz się, jak utworzyć pusty dokument Word i dodać cień do kształtu przy użyciu Aspose.Words w Pythonie.
 
+### [Jak utworzyć dokument z prostokątnym kształtem i cieniem w Pythonie](./how-to-create-document-with-a-rectangle-shape-and-shadow-in/)
+Dowiedz się, jak w Pythonie utworzyć dokument z prostokątnym kształtem i dodać cień, korzystając z Aspose.Words.
+
+### [Przykład cienia kształtu Aspose.Words w Pythonie](./aspose-words-shape-shadow-example-in-python/)
+
+### [Jak dodać cień do kształtu w dokumencie Word przy użyciu Pythona](./how-to-add-shadow-to-shape-in-a-word-document-using-python/)
+Dodaj cień do kształtu w dokumencie Word przy użyciu Pythona. Dowiedz się, jak wstawić prostokątny kształt w Wordzie i zastosować przezroczysty cień przy użyciu Aspose.Words.
+
+### [Jak dodać cień do kształtu w Wordzie przy użyciu Pythona](./how-to-add-shadow-to-shape-in-word-using-python/)
+Dowiedz się, jak dodać cień do kształtu w Wordzie przy użyciu Aspose.Words dla Pythona – kod krok po kroku, wyjaśnienia i najlepsze praktyki.
+
 ### [Utwórz pusty dokument Word i dodaj cień do kształtu w Pythonie](./create-blank-word-document-and-add-shadow-to-shape-in-python/)
-Dowiedz się, jak utworzyć pusty dokument Word i dodać cień do kształtu przy użyciu Aspose.Words w Pythonie.
+Utwórz pusty dokument Word w Pythonie, a następnie dowiedz się, jak dodać cień do kształtu, zastosować efekt cienia i zmienić krycie cienia, aby uzyskać dopracowane dokumenty.
 
 ## Dodatkowe zasoby
 

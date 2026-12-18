@@ -45,8 +45,6 @@ Met deze tutorials kunt u uw Word-documenten verbeteren door visueel aantrekkeli
 
 {{< tutorial-card link="./update-chart-title/" title="Grafiektitel bijwerken en legenda‑zichtbaarheid schakelen in Word met Aspose.Words voor .NET" imgSrc="./update-chart-title/images/thumb.png" >}}
 
-
-
 | Titel | Beschrijving |
 | --- | --- |
 | [Formaat van het aantal gegevenslabels in een grafiek](./format-number-of-data-label/) | Leer hoe u gegevenslabels in grafieken opmaakt met Aspose.Words voor .NET met deze stapsgewijze handleiding. Verbeter uw Word-documenten moeiteloos. |
@@ -76,14 +74,13 @@ Met deze tutorials kunt u uw Word-documenten verbeteren door visueel aantrekkeli
 | [Hoe een Word-document C# te maken met een kolomgrafiek en opgemaakte labels](./how-to-create-word-document-c-with-a-column-chart-and-format/) | Leer hoe u een Word-document met een kolomgrafiek en opgemaakte labels maakt met C#. |
 | [Radar-diagram maken in een Word-document – volledige C#-handleiding](./create-radar-chart-in-a-word-document-complete-c-guide/) | Leer hoe u een radardiagram in een Word-document invoegt met Aspose.Words voor .NET via een volledige C#-stapsgewijze handleiding. |
 | [Maak een taartdiagram in een Word-document met Aspose.Words](./create-pie-chart-word-document-with-aspose-words/) | Leer hoe u een taartdiagram in een Word-document maakt met Aspose.Words voor .NET in deze stapsgewijze handleiding. |
+| [Maak een taartdiagram in Word met Aspose.Words](./create-pie-chart-in-word-with-aspose-words/) | Leer hoe u een taartdiagram in een Word-document maakt met Aspose.Words voor .NET. |
 | [Hoe een radardiagram te maken en een diagram toe te voegen aan Word met C#](./how-to-create-radar-chart-and-add-chart-to-word-with-c/) | Leer hoe u een radardiagram maakt en toevoegt aan een Word-document met Aspose.Words voor .NET en C#. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
-
 {{< /blocks/products/pf/main-container >}}
 
 {{< /blocks/products/pf/main-wrap-class >}}
-
 
 {{< blocks/products/products-backtop-button >}}

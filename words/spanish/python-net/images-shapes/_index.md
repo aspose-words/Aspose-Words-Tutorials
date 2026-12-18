@@ -53,8 +53,17 @@ Aprenda a optimizar la salida SVG con Aspose.Words para Python. Esta guía abarc
     ### [Crear forma de rectángulo en Python – Guía completa para agregar sombras y guardar como PDF](./create-rectangle-shape-in-python-full-guide-to-adding-shadow/)
 Aprenda a crear una forma rectangular, aplicar sombras y exportar el documento como PDF usando Aspose.Words para Python.
 
-### [Crear documento Word en blanco y agregar sombra a una forma en Python](./create-blank-word-document-and-add-shadow-to-shape-in-python/)
-Aprenda a crear un documento Word vacío y aplicar sombra a una forma usando Aspose.Words para Python.
+### [Ejemplo de sombra de forma en Aspose.Words para Python](./aspose-words-shape-shadow-example-in-python/)
+Aprenda a aplicar sombras a formas en documentos Word usando Aspose.Words con Python.
+
+### [Cómo agregar sombra a una forma en un documento de Word usando Python](./how-to-add-shadow-to-shape-in-a-word-document-using-python/)
+Agregar sombra a una forma en un documento de Word con Python. Aprende cómo insertar una forma rectangular en Word y aplicar una sombra transparente usando Aspose.Words.
+
+### [Cómo agregar sombra a una forma en Word usando Python](./how-to-add-shadow-to-shape-in-word-using-python/)
+Aprende a agregar sombra a una forma en Word con Aspose.Words para Python: código paso a paso, explicaciones y buenas prácticas.
+
+### [Crear documento de Word en blanco y agregar sombra a la forma en Python](./create-blank-word-document-and-add-shadow-to-shape-in-python/)
+Crear un documento de Word en blanco en Python, luego aprender cómo agregar sombra a una forma, aplicar el efecto de sombra y cambiar la opacidad de la sombra para documentos pulidos.
 
 ## Recursos adicionales
 

@@ -30,6 +30,7 @@ Dalam bidang pemrosesan dokumen, mengintegrasikan gambar dan bentuk sangat penti
 
 ### [How to hide shape in a Word document using Java](./how-to-hide-shape-in-a-word-document-using-java/)
 
+### [Cara menyembunyikan bentuk di Word menggunakan Aspose.Words](./how-to-hide-shape-in-word-using-aspose-words/)
 
 ### [How to group shapes in Word with C# and DocumentBuilder](./how-to-group-shapes-in-word-with-c-and-documentbuilder/)
 
@@ -149,6 +150,8 @@ Pelajari cara membuat dokumen Word kosong dan menambahkan bentuk yang dikelompok
 ### [Buat Bentuk Persegi Panjang dalam Dokumen Word menggunakan Java](./create-rectangle-shape-in-a-word-document-using-java/)
 Pelajari cara membuat bentuk persegi panjang dalam dokumen Word menggunakan Aspose.Words untuk Java.
 
+### [Cara mengelompokkan bentuk di Word dan mengatur dimensinya secara programatis](./how-to-group-shapes-in-word-and-set-their-dimensions-program/)
+
 ## Sumber Daya Tambahan
 
 ### [Buat dokumen Word kosong dengan bentuk elips tersembunyi](./create-a-blank-word-document-with-a-hidden-ellipse-shape/)
@@ -182,6 +185,15 @@ Pelajari cara menyisipkan gambar tersembunyi ke dalam dokumen Word menggunakan A
 - [Dukungan Gratis](https://forum.aspose.com/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 
+### [Cara menyembunyikan kata gambar dalam dokumen Word menggunakan Java](./how-to-hide-image-word-in-a-word-document-using-java/)
+menyembunyikan gambar di dokumen Word dengan Java – panduan langkah demi langkah yang mencakup kode menyembunyikan gambar, cara menyembunyikan gambar, menghapus gambar, dan membuat bentuk tidak terlihat.
+
+### [Cara menyisipkan bentuk menggunakan DocumentBuilder di C#](./how-to-insert-shape-using-documentbuilder-in-c/)
+Sisipkan bentuk menggunakan DocumentBuilder di C# untuk membuat bentuk yang dikelompokkan dalam file DOCX. Ikuti panduan Aspose.Words langkah demi langkah dengan kode lengkap.
+
+### [Cara bekerja dengan custom shapes Word di C#](./how-to-work-with-custom-shapes-word-in-c/)
+Pelajari cara menggunakan custom shapes di Word dengan C# untuk menyisipkan bentuk persegi panjang, mengelompokkan beberapa bentuk, dan menyembunyikan bentuk Word dalam dokumen Word.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}
@@ -191,3 +203,7 @@ Pelajari cara menyisipkan gambar tersembunyi ke dalam dokumen Word menggunakan A
 {{< blocks/products/products-backtop-button >}}
 
 ### [Buat Dokumen Word kosong dan tambahkan Bentuk Persegi Panjang](./create-a-blank-word-document-and-add-a-rectangle-shape/)
+
+### [Tambahkan bentuk persegi panjang dan kelompokkan bentuk di Java](./add-rectangle-shape-and-group-shapes-in-java/)
+
+### [Cara menambahkan bentuk ke dokumen Word dengan Aspose.Words untuk Java](./how-to-add-shape-to-word-documents-with-aspose-words-for-jav/)

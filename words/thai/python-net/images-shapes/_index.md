@@ -86,8 +86,17 @@
 ### [วิธีสร้างเอกสารพร้อมสี่เหลี่ยมผืนผ้าและเงาใน Python](./how-to-create-document-with-a-rectangle-shape-and-shadow-in/)
 เรียนรู้วิธีสร้างเอกสาร Word ที่มีสี่เหลี่ยมผืนผ้าและเงาโดยใช้ Aspose.Words สำหรับ Python
 
-### [สร้างเอกสาร Word เปล่าและเพิ่มเงาให้รูปทรงใน Python](./create-blank-word-document-and-add-shadow-to-shape-in-python/)
-เรียนรู้วิธีสร้างเอกสาร Word เปล่าและเพิ่มเงาให้รูปทรงด้วย Aspose.Words สำหรับ Python
+### [ตัวอย่างเงารูปร่าง Aspose.Words ใน Python](./aspose-words-shape-shadow-example-in-python/)
+เรียนรู้วิธีเพิ่มเงาให้กับรูปร่างในเอกสาร Word ด้วย Aspose.Words สำหรับ Python
+
+### [วิธีเพิ่มเงาให้กับรูปทรงในเอกสาร Word ด้วย Python](./how-to-add-shadow-to-shape-in-a-word-document-using-python/)
+เพิ่มเงาให้กับรูปร่างในเอกสาร Word ด้วย Python เรียนรู้วิธีแทรกรูปสี่เหลี่ยมใน Word และใช้เงาโปร่งแสงด้วย Aspose.Words.
+
+### [วิธีเพิ่มเงาให้กับรูปร่างใน Word ด้วย Python](./how-to-add-shadow-to-shape-in-word-using-python/)
+เรียนรู้วิธีเพิ่มเงาให้กับรูปทรงใน Word ด้วย Aspose.Words for Python – โค้ดทีละขั้นตอน คำอธิบาย และแนวปฏิบัติที่ดีที่สุด.
+
+### [สร้างเอกสาร Word ว่างและเพิ่มเงาให้รูปทรงใน Python](./create-blank-word-document-and-add-shadow-to-shape-in-python/)
+สร้างเอกสาร Word เปล่าใน Python จากนั้นเรียนรู้วิธีเพิ่มเงาให้กับรูปทรง ใช้เอฟเฟกต์เงา และปรับความทึบของเงาเพื่อให้เอกสารดูเรียบหรู.
 
 ## แหล่งข้อมูลเพิ่มเติม
 

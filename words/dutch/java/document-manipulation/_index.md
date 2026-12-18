@@ -140,6 +140,14 @@ Leer hoe u een leeg Word-document maakt met Aspose.Words voor Java.
 Leer hoe u een leeg Word-document kunt maken met Aspose.Words voor Java, inclusief basisinstellingen en codevoorbeelden.
 ### [Hoe een contentcontrol invoegen en placeholder-tekst instellen in Word met Java](./how-to-insert-content-control-set-placeholder-text-word-in-j/)
 Leer hoe u een inhoudsbesturingselement toevoegt en een placeholder-tekst instelt in een Word-document met Aspose.Words voor Java.
+### [Hoe een cirkeldiagram maken, invoegen en oriëntatie aanpassen in Java](./how-to-create-a-pie-chart-insert-it-and-customize-orientatio/)
+Leer hoe u een cirkeldiagram maakt, invoegt en de oriëntatie aanpast met Aspose.Words voor Java.
+
+### [Hoe ActiveX‑besturingselementen toe te voegen aan een Word‑document met C#](./how-to-add-activex-controls-to-a-word-document-with-c/)
+Leer hoe u ActiveX‑besturingselementen toevoegt in C#—voeg een ActiveX‑besturingselement in, voeg een opdrachtknop toe en sla het document op als DOCX. Stapsgewijze handleiding voor interactieve Word‑bestanden.
+
+### [Opdrachtknop invoegen in een document met ActiveX‑besturingselementen](./insert-command-button-into-a-document-using-activex-controls/)
+Voeg een opdrachtknop toe aan een document met ActiveX. Leer hoe je een interactieve knop toevoegt, de knoptekst instelt en een ActiveX‑besturingselement toevoegt in enkele stappen.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

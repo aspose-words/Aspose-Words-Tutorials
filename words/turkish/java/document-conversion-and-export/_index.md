@@ -471,6 +471,9 @@ Aspose.Words kullanarak Word belgelerini Markdown formatına dönüştürmenin t
 ### [Word'de pasta grafiği oluşturma ve docx'i PDF olarak kaydetme](./how-to-create-pie-chart-in-word-and-save-docx-as-pdf/)
 Word belgesine pasta grafiği ekleyin ve ardından docx dosyasını PDF olarak kaydedin.
 
+### [Java kullanarak markdown'ı docx olarak kaydetme](./how-to-save-markdown-as-docx-using-java/)
+Java ile markdown'ı docx olarak kaydetmeyi öğrenin. Bu adım adım rehber, markdown'ı Word'e nasıl dönüştüreceğinizi, markdown'ı docx'e nasıl dışa aktaracağınızı ve biçimlendirmeyi bozulmadan nasıl koruyacağınızı gösterir.
+
 ## Sık Sorulan Sorular
 
 **S: Aspose.Words kullanarak mevcut bir PDF’e nasıl filigran eklerim?**  

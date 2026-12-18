@@ -38,12 +38,12 @@ Aspose.Words for .NET のチュートリアルでは、ライブラリの機能�
 | [マルチセクション](./multi-section/) このステップバイステップのチュートリアルでは、Aspose.Words for .NET でマルチセクション構造化ドキュメントタグを操作する方法を学びます。動的なドキュメント操作に最適です。 |
 | [構造化ドキュメントのタグ範囲開始 XML マッピング](./structured-document-tag-range-start-xml-mapping/) Aspose.Words for .NET を使用して、XMLデータをWordの構造化ドキュメントタグに動的にバインドする方法を学びましょう。ステップバイステップのガイドに従ってください。 |
 | [Asposeでコンテンツコントロールを追加し、Word文書を作成する方法 – 完全ガイド](./how-to-add-content-control-and-create-word-document-with-asp/) Aspose.Words for .NET を使用して、コンテンツコントロールを追加し、Word 文書を作成する手順を詳しく解説します。 |
-
 | [Word文書をプログラムで作成 – コンテンツコントロールとプレースホルダーを追加](./create-word-document-programmatically-add-content-control-an/) |
 | [Aspose.Words を使用した C# でのコンテンツ コントロールの作成方法](./how-to-create-content-control-in-c-with-aspose-words/) Aspose.Words for .NET を使って C# でコンテンツ コントロールを作成する手順をステップバイステップで解説します。 |
 | [Aspose.Words を使用して SDT 付き Word 文書を C# で保存する方法](./how-to-save-word-document-with-sdt-using-aspose-words-in-c/) Aspose.Words for .NET を使い、構造化コンテンツコントロール (SDT) を含む Word 文書を C# で保存する手順を解説します。 |
 | [Aspose.Words を使用して Word 文書にコンテンツ コントロール ワードを追加する方法](./how-to-add-content-control-word-in-a-word-document-using-asp/) Aspose.Words を使用して Word 文書にコンテンツ コントロールを追加する手順を解説します。 |
 | [C# でコンテンツ コントロールを使用した Word 文書の作成方法](./how-to-create-word-document-with-content-controls-in-c/) Aspose.Words for .NET を使って、C# でコンテンツ コントロール付きの Word 文書を作成する手順を解説します。 |
+| [C# と Aspose.Words を使用してプレーンテキスト コントロール付きの Word 文書を作成する](./create-word-document-with-a-plain-text-control-in-c-using-as/) |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
@@ -51,6 +51,5 @@ Aspose.Words for .NET のチュートリアルでは、ライブラリの機能�
 {{< /blocks/products/pf/main-container >}}
 
 {{< /blocks/products/pf/main-wrap-class >}}
-
 
 {{< blocks/products/products-backtop-button >}}

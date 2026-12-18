@@ -27,6 +27,7 @@ Az Aspose.Words for .NET használatával és az alábbi oktatóanyagok követés
 | [Csoport alakzat hozzáadása](./add-group-shape/) | Tanulja meg, hogyan adhat hozzá csoportos alakzatokat Word-dokumentumokhoz az Aspose.Words for .NET használatával ezzel az átfogó, lépésről lépésre szóló oktatóanyaggal. |
 | [Alakzatok csoportosítása és hozzáadása Word dokumentumhoz](./how-to-group-shapes-in-word-and-add-shapes-to-word-document/) | Ismerje meg, hogyan csoportosíthatja az alakzatokat és adhat hozzá újakat a Word dokumentumokhoz az Aspose.Words for .NET segítségével. |
 | [Alakzatok csoportosítása Wordben C# és Aspose.Words használatával](./how-to-group-shapes-in-word-using-c-and-aspose-words/) | Tanulja meg, hogyan csoportosíthatja az alakzatokat Word dokumentumokban C# és Aspose.Words segítségével lépésről lépésre. |
+| [Alakzatok csoportosítása Wordben Aspose.Words C#-al](./how-to-group-shapes-in-word-using-aspose-words-c/) | Tanulja meg, hogyan csoportosíthatja az alakzatokat Wordben az Aspose.Words C# API-val. |
 | [Üres Word dokumentum létrehozása és csoportos alakzatok hozzáadása C#-ban](./how-to-create-blank-word-document-and-group-shapes-in-c/) | Tanulja meg, hogyan hozhat létre üres Word dokumentumot és csoportos alakzatokat C#-ban az Aspose.Words for .NET használatával. |
 | [Word dokumentum létrehozása programozottan és alakzatok csoportosítása C#-ban](./create-word-document-programmatically-and-group-shapes-in-c/) | Tanulja meg, hogyan hozhat létre Word dokumentumot programozottan, és csoportosíthatja az alakzatokat C#-ban az Aspose.Words for .NET segítségével. |
 | [Alakzat beszúrása](./insert-shape/) | Tanulja meg, hogyan szúrhat be és manipulálhat alakzatokat Word-dokumentumokban az Aspose.Words for .NET segítségével lépésről lépésre bemutató útmutatónkkal. |
@@ -56,6 +57,7 @@ Az Aspose.Words for .NET használatával és az alábbi oktatóanyagok követés
 | [Csoport alakzatok Word-ben C#-ban – teljes programozási útmutató](./group-shapes-in-word-using-c-complete-programming-guide/) | Tanulja meg, hogyan hozhat létre és kezelhet csoportos alakzatokat Word dokumentumokban C#-ban az Aspose.Words segítségével. |
 | [Téglalap alakzat beszúrása Wordben C#-ban – teljes útmutató](./insert-rectangle-shape-in-word-with-c-complete-guide/) | Tanulja meg, hogyan szúrjon be téglalap alakzatot Word dokumentumba C#-ban lépésről lépésre útmutatóval. |
 | [Üres Word dokumentum létrehozása és téglalap alakzat hozzáadása](./create-a-blank-word-document-and-add-a-rectangle-shape/) | Tanulja meg, hogyan hozhat létre üres Word dokumentumot és adjon hozzá téglalap alakzatot C#-ban az Aspose.Words segítségével. |
+| [Programozott módon Word-dokumentum létrehozása alakzatokkal C#-ban](./programmatically-create-word-document-with-shapes-in-c/) | Ismerje meg, hogyan hozhat létre Word-dokumentumot alakzatokkal C#-ban programozott módon. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

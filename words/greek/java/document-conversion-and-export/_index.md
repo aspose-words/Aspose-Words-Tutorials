@@ -136,6 +136,9 @@ weight: 22
 ### [Πώς να αποθηκεύσετε Markdown από το Word – Οδηγός βήμα‑βήμα για Java](./how-to-save-markdown-from-word-step-by-step-java-guide/)
 Μάθετε πώς να αποθηκεύσετε περιεχόμενο Markdown από έγγραφα Word χρησιμοποιώντας Aspose.Words for Java.
 
+### [Πώς να αποθηκεύσετε markdown ως docx χρησιμοποιώντας Java](./how-to-save-markdown-as-docx-using-java/)
+Μάθετε πώς να αποθηκεύετε markdown ως docx με τη Java. Αυτός ο οδηγός βήμα‑βήμα σας δείχνει πώς να μετατρέψετε markdown σε Word, να εξάγετε markdown σε docx και να διατηρήσετε τη μορφοποίηση ανέπαφη.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

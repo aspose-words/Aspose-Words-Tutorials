@@ -26,6 +26,7 @@ Dengan menggunakan Aspose.Words untuk .NET dan mengikuti tutorial ini, Anda akan
 Bahasa Indonesia: --- | --- Bahasa Indonesia:
 | [Tambahkan Bentuk Grup](./add-group-shape/) | Pelajari cara menambahkan bentuk grup ke dokumen Word menggunakan Aspose.Words untuk .NET dengan tutorial langkah demi langkah yang komprehensif ini. Bahasa Indonesia:
 | [Cara mengelompokkan bentuk di Word dan menambahkan bentuk ke dokumen Word](./how-to-group-shapes-in-word-and-add-shapes-to-word-document/) | Pelajari cara mengelompokkan bentuk dan menambahkannya ke dokumen Word menggunakan Aspose.Words untuk .NET. Bahasa Indonesia:
+| [Cara mengelompokkan bentuk di Word menggunakan Aspose.Words C#](./how-to-group-shapes-in-word-using-aspose-words-c/) | Pelajari cara mengelompokkan bentuk di dokumen Word menggunakan Aspose.Words untuk .NET dengan contoh kode C# langkah demi langkah. |
 | [Sisipkan Bentuk](./insert-shape/) | Pelajari cara menyisipkan dan memanipulasi bentuk dalam dokumen Word menggunakan Aspose.Words untuk .NET dengan panduan langkah demi langkah kami. Bahasa Indonesia:
 | [Rasio Aspek Terkunci](./aspect-ratio-locked/) | Pelajari cara mengunci rasio aspek bentuk dalam dokumen Word menggunakan Aspose.Words untuk .NET. Ikuti panduan langkah demi langkah ini untuk menjaga gambar dan bentuk Anda tetap proporsional. Bahasa Indonesia:
 | [Tata Letak Dalam Sel](./layout-in-cell/) | Pelajari cara mengatur tata letak dalam sel menggunakan Aspose.Words untuk .NET dengan panduan lengkap ini. Sempurna bagi pengembang yang ingin menyesuaikan dokumen Word. Bahasa Indonesia:
@@ -56,6 +57,7 @@ Bahasa Indonesia: --- | --- Bahasa Indonesia:
 | [Buat dokumen Word secara programatis dan grupkan bentuk di C#](./create-word-document-programmatically-and-group-shapes-in-c/) | Pelajari cara membuat dokumen Word secara programatis dan mengelompokkan bentuk menggunakan Aspose.Words untuk .NET dengan C#. |
 | [Sisipkan bentuk persegi panjang di Word dengan C# – panduan lengkap](./insert-rectangle-shape-in-word-with-c-complete-guide/) | Pelajari cara menyisipkan bentuk persegi panjang ke dokumen Word menggunakan C# dengan panduan lengkap ini. |
 | [Buat dokumen Word kosong dan tambahkan bentuk persegi panjang](./create-a-blank-word-document-and-add-a-rectangle-shape/) | Pelajari cara membuat dokumen Word kosong dan menambahkan bentuk persegi panjang menggunakan Aspose.Words untuk .NET. |
+| [Membuat Dokumen Word secara Programatik dengan Bentuk di C#](./programmatically-create-word-document-with-shapes-in-c/) | Pelajari cara membuat dokumen Word secara programatik dan menambahkan bentuk menggunakan Aspose.Words untuk .NET dengan C#. Bahasa Indonesia: |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

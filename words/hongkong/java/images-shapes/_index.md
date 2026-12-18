@@ -30,6 +30,7 @@
 
 ### [Create rectangle shape in a Word document using Java](./create-rectangle-shape-in-a-word-document-using-java/)
 
+### [在 Java 中添加矩形形狀並分組形狀](./add-rectangle-shape-and-group-shapes-in-java/)
 
 ### [How to create blank Word document and group multiple shapes](./how-to-create-blank-word-document-and-group-multiple-shapes/)
 
@@ -39,9 +40,12 @@
 
 ### [How to hide shape in a Word document using Java](./how-to-hide-shape-in-a-word-document-using-java/)
 
+### [如何在 Word 中使用 Aspose.Words 隱藏形狀](./how-to-hide-shape-in-word-using-aspose-words/)
+
 
 ### [How to group shapes in Word with C# and DocumentBuilder](./how-to-group-shapes-in-word-with-c-and-documentbuilder/)
 
+### [如何在 Word 中以程式方式將形狀分組並設定其尺寸](./how-to-group-shapes-in-word-and-set-their-dimensions-program/)
 
 ### [使用 Aspose.Words 回呼在 Java 中儲存自訂頁面和映像](./aspose-words-java-callback-custom-savings/)
 Aspose.Words Java 程式碼教程
@@ -173,6 +177,8 @@ Aspose.Words Java 程式碼教程
 
 示範如何在 Word 文檔中插入圖像並將其隱藏，以實現靈活的內容呈現。
 
+### [如何使用 Aspose.Words for Java 向 Word 文檔添加形狀](./how-to-add-shape-to-word-documents-with-aspose-words-for-jav/)
+
 ## 其他資源
 
 ### [建立帶隱藏橢圓形的空白 Word 文件](./create-a-blank-word-document-with-a-hidden-ellipse-shape/)
@@ -198,6 +204,15 @@ Aspose.Words Java 程式碼教程
 
 ### [在 Java 中使用 Aspose.Words 建立隱藏圖像的 Word 文件](./create-word-document-with-a-hidden-image-in-java-using-aspos/)
 示範如何在 Java 中使用 Aspose.Words 建立包含隱藏圖像的 Word 文件
+
+### [如何使用 Java 在 Word 文件中隱藏圖片文字](./how-to-hide-image-word-in-a-word-document-using-java/)
+在 Word 文件中使用 Java 隱藏圖片文字 – 包括隱藏圖片程式碼、如何隱藏圖片、移除圖片文字以及使形狀隱形的逐步指南。
+
+### [如何在 C# 中使用 DocumentBuilder 插入形狀](./how-to-insert-shape-using-documentbuilder-in-c/)
+使用 C# 中的 DocumentBuilder 插入圖形，以在 DOCX 檔案中建立群組圖形。請參考此一步一步的 Aspose.Words 教學，內含完整程式碼。
+
+### [如何在 C# 中使用 Word 的自訂形狀](./how-to-work-with-custom-shapes-word-in-c/)
+學習如何在 C# 中使用 Word 的自訂形狀來插入矩形形狀、將多個形狀分組，以及在 Word 文件中隱藏形狀。
 
 ## 其他資源
 - [Aspose.Words for Java 文檔](https://reference.aspose.com/words/java/)

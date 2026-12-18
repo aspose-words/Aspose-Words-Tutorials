@@ -55,9 +55,6 @@ Aspose.Words के साथ Word फ़ाइलों को LaTeX फ़ॉ�
 ### [Word को पुनर्प्राप्त करें और LaTeX के साथ Markdown में परिवर्तित करें](./how-to-recover-word-and-convert-to-markdown-with-latex/)
 Word फ़ाइलों को ठीक करके उन्हें LaTeX‑सहायक Markdown में बदलने का चरण‑दर‑स्टेप मार्गदर्शन।
 
-### [Word समीकरणों को LaTeX में निर्यात करें – पायथन का उपयोग करके](./export-word-equations-to-latex-using-python/)
-Word दस्तावेज़ के समीकरणों को LaTeX फ़ॉर्मेट में निर्यात करने के लिए पायथन कोड और चरण‑दर‑स्टेप मार्गदर्शन।
-
 ### [वर्ड से PDF बनाएं – Aspose.Words के साथ पूर्ण पायथन गाइड](./create-pdf-from-word-complete-python-guide-with-aspose-words/)
 Aspose.Words का उपयोग करके पायथन में वर्ड दस्तावेज़ को PDF में बदलने के चरण‑दर‑स्टेप मार्गदर्शन।
 
@@ -121,14 +118,44 @@ DOCX फ़ाइलों को TXT में बदलें और वर्
 ### [दोषग्रस्त DOCX को पुनर्प्राप्त करें और Aspose.Words (Python) के साथ PDF में परिवर्तित करें](./recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/)
 दोषग्रस्त DOCX फ़ाइलों को ठीक करें और उन्हें Aspose.Words for Python का उपयोग करके PDF में बदलें। चरण‑दर‑स्टेप मार्गदर्शन।
 
+### [Aspose.Words के साथ मार्कडाउन निर्यात और भ्रष्ट DOCX पुनर्प्राप्ति](./how-to-export-markdown-and-recover-a-corrupted-docx-with-asp/)
+Aspose.Words का उपयोग करके मार्कडाउन निर्यात करें और भ्रष्ट DOCX फ़ाइल को पुनर्प्राप्त करने के चरण‑दर‑स्टेप मार्गदर्शन।
+
 ### [वर्ड को सुलभ PDF बनाएं – पूर्ण प्रोग्रामिंग गाइड](./create-accessible-pdf-from-word-complete-programming-guide/)
 Aspose.Words का उपयोग करके वर्ड दस्तावेज़ को सुलभ PDF में बदलें। चरण‑बद्ध कोड और सर्वोत्तम प्रथाओं के साथ।
 
 ### [वर्ड को सुलभ PDF बनाएं – Aspose.Words for Python के साथ](./create-accessible-pdf-from-word-with-aspose-words-for-python/)
 Aspose.Words का उपयोग करके पायथन में Word फ़ाइल को सुलभ PDF में बदलें। चरण‑दर‑स्टेप मार्गदर्शन।
 
-### [Python का उपयोग करके docx को PDF में सुलभता के साथ कैसे बदलें](./how-to-convert-docx-to-pdf-with-accessibility-using-python/)
-Aspose.Words के साथ docx को सुलभ PDF में बदलने के चरण‑दर‑स्टेप मार्गदर्शन।
+### [Aspose.Words for Python का उपयोग करके DOCX फ़ाइल से मार्कडाउन सहेजें](./how-to-save-markdown-from-a-docx-file-using-aspose-words-for/)
+DOCX फ़ाइल को मार्कडाउन में बदलने के लिए Aspose.Words for Python के साथ चरण‑दर‑स्टेप मार्गदर्शन।
+
+### [Aspose.Words for Python का उपयोग करके docx को txt में कैसे बदलें](./how-to-convert-docx-to-txt-using-aspose-words-for-python/)
+Aspose.Words के साथ docx फ़ाइल को txt फ़ॉर्मेट में बदलने के चरण‑दर‑स्टेप मार्गदर्शन।
+
+### [कैसे भ्रष्ट .docx फ़ाइल को पुनर्प्राप्त करें और इसे मार्कडाउन में परिवर्तित करें](./how-to-recover-corrupted-docx-and-convert-to-markdown/)
+Aspose.Words for Python का उपयोग करके भ्रष्ट docx फ़ाइलों को पुनर्प्राप्त करें और उन्हें markdown में परिवर्तित करें। एक चरण‑दर‑चरण गाइड का पालन करें जो यह भी दिखाता है कि PDF को इनलाइन कैसे सहेजा जाए।
+
+### [Aspose.Words का उपयोग करके दस्तावेज़ को एक्सेसिबिलिटी के साथ PDF के रूप में कैसे सहेजें](./how-to-save-document-as-pdf-with-accessibility-using-aspose/)
+Python में दस्तावेज़ को PDF के रूप में सहेजना और एक सुलभ PDF/UA फ़ाइल बनाना सीखें। इसमें चरण‑दर‑चरण कोड, टिप्स और सत्यापन शामिल हैं।
+
+### [Aspose.Words के साथ शैप्स को निर्यात करते हुए docx को PDF के रूप में कैसे सहेजें](./how-to-save-docx-as-pdf-with-aspose-words-while-exporting-sh/)
+Aspose.Words का उपयोग करके docx को pdf के रूप में सहेजना, docx को pdf में बदलना, और एक ही चरण में फ्लोटिंग शैप्स को इनलाइन टैग्स के रूप में निर्यात करना सीखें।
+
+### [डॉक्‍स को सादा टेक्स्ट के रूप में कैसे सहेजें और समीकरणों को LaTeX में निर्यात करें – चरण‑दर‑चरण मार्गदर्शिका](./how-to-save-docx-as-plain-text-and-export-equations-to-latex/)
+जानिए कैसे docx को txt में सहेँ, Word समीकरणों को LaTeX में बदलें, और Aspose.Words के साथ मिनटों में प्लेन‑टेक्स्ट फ़ाइलें निर्यात करें।
+
+### [Aspose.Words for Python का उपयोग करके Word को LaTeX समीकरणों के साथ Markdown में कैसे सहेजें](./how-to-save-word-as-markdown-with-latex-equations-using-aspo/)
+Word को Markdown के रूप में सहेजना और Word समीकरणों को LaTeX में निर्यात करना सीखें। यह चरण‑दर‑चरण गाइड docx को Markdown में बदलने और LaTeX के साथ गणित को संभालने को कवर करता है।
+
+### [Python में docx को markdown और अन्य फ़ॉर्मैट्स में बदलें](./convert-docx-to-markdown-and-other-formats-in-python/)
+Aspose.Words का उपयोग करके Python में docx को markdown में बदलें, और सरल कोड उदाहरणों के साथ सीखें कि docx को PDF या साधारण टेक्स्ट में कैसे बदलें।
+
+### [Python का उपयोग करके Word समीकरणों को LaTeX में निर्यात करें](./export-word-equations-to-latex-using-python/)
+Python का उपयोग करके Word समीकरणों को LaTeX में निर्यात करें। यह गाइड दिखाता है कि Word को txt के रूप में कैसे सहेजें और Word गणित को LaTeX में प्रभावी ढंग से कैसे परिवर्तित करें।
+
+### [Python का उपयोग करके एक्सेसिबिलिटी के साथ docx को PDF में कैसे बदलें](./how-to-convert-docx-to-pdf-with-accessibility-using-python/)
+डॉक्‍स को पीडीएफ में परिवर्तित करें जबकि पहुँचनीयता को बनाए रखें। पाइथन में पीडीएफ/यूए अनुपालन के साथ वर्ड दस्तावेज़ को पीडीएफ के रूप में निर्यात करना सीखें।
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

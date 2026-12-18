@@ -28,6 +28,7 @@ Usando o Aspose.Words para .NET e seguindo estes tutoriais, você dominará a ma
 | [Como agrupar formas no Word e adicionar formas ao documento Word](./how-to-group-shapes-in-word-and-add-shapes-to-word-document/) | Aprenda a agrupar formas e adicioná‑las a documentos Word usando Aspose.Words para .NET. |
 | [Criar forma retangular e agrupar várias formas em C#](./create-rectangle-shape-and-group-multiple-shapes-in-c/) | Aprenda a criar uma forma retangular e agrupar várias formas em documentos do Word usando Aspose.Words para .NET com este guia passo a passo. |
 | [Como agrupar formas no Word usando C# e Aspose.Words](./how-to-group-shapes-in-word-using-c-and-aspose-words/) | Aprenda a agrupar formas em documentos do Word usando C# e Aspose.Words com este tutorial passo a passo. |
+| [Como agrupar formas no Word usando Aspose.Words C#](./how-to-group-shapes-in-word-using-aspose-words-c/) | Aprenda a agrupar formas em documentos Word usando Aspose.Words para .NET com C#. |
 | [Agrupar formas no Word usando C# – guia completo de programação](./group-shapes-in-word-using-c-complete-programming-guide/) | Aprenda a agrupar várias formas em documentos Word usando C# com este guia completo passo a passo. |
 | [Criar documento Word programaticamente e agrupar formas em C#](./create-word-document-programmatically-and-group-shapes-in-c/) | Aprenda a criar documentos Word programaticamente e agrupar formas usando Aspose.Words para .NET em C#. |
 | [Inserir forma](./insert-shape/) | Aprenda a inserir e manipular formas em documentos do Word usando o Aspose.Words para .NET com nosso guia passo a passo. |
@@ -56,13 +57,11 @@ Usando o Aspose.Words para .NET e seguindo estes tutoriais, você dominará a ma
 | [Criar um Documento Word em Branco com uma Forma Elipse Oculta – Guia Completo em C#](./create-a-blank-word-document-with-a-hidden-ellipse-shape-ful/) | Aprenda a criar um documento Word em branco com uma forma elipse oculta usando Aspose.Words para .NET em C#. |
 | [Como ocultar forma no Word usando C# – guia passo a passo](./how-to-hide-shape-in-word-using-c-step-by-step-guide/) | Aprenda a ocultar formas em documentos do Word usando C# com este tutorial passo a passo. |
 | [Criar documento Word em branco e adicionar forma retangular](./create-a-blank-word-document-and-add-a-rectangle-shape/) | Aprenda a criar um documento Word vazio e inserir uma forma retangular usando Aspose.Words para .NET. |
-
+| [Criar documento Word programaticamente com formas em C#](./programmatically-create-word-document-with-shapes-in-c/) | Aprenda a criar programaticamente um documento Word contendo formas usando C# e Aspose.Words para .NET. |
 {{< /blocks/products/pf/tutorial-page-section >}}
-
 
 {{< /blocks/products/pf/main-container >}}
 
 {{< /blocks/products/pf/main-wrap-class >}}
-
 
 {{< blocks/products/products-backtop-button >}}

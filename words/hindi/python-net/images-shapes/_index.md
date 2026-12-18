@@ -84,14 +84,25 @@ Python के साथ Aspose.Words का उपयोग करके Word �
 Python में आकृति में शैडो जोड़ने की पूरी प्रक्रिया सीखें और अपने दस्तावेज़ों को आकर्षक बनाएं।
 
 ### [खाली वर्ड दस्तावेज़ बनाएं और आकृति में छाया जोड़ें – पूर्ण पायथन गाइड](./create-blank-word-document-and-add-shadow-to-shape-full-pyth/)
+Python में Aspose.Words का उपयोग करके खाली Word फ़ाइल बनाना और आकृति पर छाया प्रभाव लागू करना सीखें।
 
 ### [खाली Word दस्तावेज़ बनाएं और आकृति में छाया जोड़ें – पूर्ण ट्यूटोरियल](./create-blank-word-document-and-add-shadow-to-shape-full-tuto/)
-
-### [Python में खाली Word दस्तावेज़ बनाएं और आकृति में छाया जोड़ें](./create-blank-word-document-and-add-shadow-to-shape-in-python/)
-
+Python में Aspose.Words का उपयोग करके खाली Word फ़ाइल बनाना और आकृति पर छाया प्रभाव लागू करना सीखें।
 ### [Aspose.Words for Python में आकृति पर छाया सेट करना](./how-to-set-shadow-on-a-shape-in-aspose-words-for-python/)
 
 ### [Python में आयत आकार और शैडो के साथ दस्तावेज़ कैसे बनाएं](./how-to-create-document-with-a-rectangle-shape-and-shadow-in/)
+Python के लिए Aspose.Words का उपयोग करके आयत आकार और शैडो के साथ दस्तावेज़ बनाने की चरण‑दर‑चरण प्रक्रिया सीखें।
+
+### [Python में Aspose.Words shape shadow example in Python](./aspose-words-shape-shadow-example-in-python/)
+
+### [Python का उपयोग करके Word दस्तावेज़ में आकृति पर छाया कैसे जोड़ें](./how-to-add-shadow-to-shape-in-a-word-document-using-python/)
+Python के साथ Word दस्तावेज़ में आकृति पर छाया जोड़ें। Word में आयताकार आकृति डालना और Aspose.Words का उपयोग करके पारदर्शी छाया लागू करना सीखें।
+
+### [Python का उपयोग करके Word में आकृति में छाया कैसे जोड़ें](./how-to-add-shadow-to-shape-in-word-using-python/)
+Aspose.Words for Python के साथ Word में आकृति पर छाया कैसे जोड़ें, सीखें – चरण‑दर‑चरण कोड, व्याख्याएँ और सर्वोत्तम प्रथाएँ।
+
+### [Python में खाली Word दस्तावेज़ बनाएं और आकार में छाया जोड़ें](./create-blank-word-document-and-add-shadow-to-shape-in-python/)
+Python में एक खाली Word दस्तावेज़ बनाएं, फिर सीखें कि कैसे किसी आकार में छाया जोड़ें, छाया प्रभाव लागू करें, और परिष्कृत दस्तावेज़ों के लिए छाया की अपारदर्शिता बदलें।
 
 ## अतिरिक्त संसाधन
 

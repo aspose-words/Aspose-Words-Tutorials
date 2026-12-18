@@ -42,9 +42,6 @@ Scopri come creare un documento Word vuoto e applicare un'ombra a una forma usan
 ### [Crea documento Word vuoto e aggiungi ombra alla forma – Guida completa](./create-blank-word-document-and-add-shadow-to-shape-full-tuto/)
 Scopri come creare un documento Word vuoto e aggiungere un'ombra a una forma con Aspose.Words per Python-net, con esempi pratici passo passo.
 
-### [Crea documento Word vuoto e aggiungi ombra alla forma in Python](./create-blank-word-document-and-add-shadow-to-shape-in-python/)
-Scopri come creare un documento Word vuoto e aggiungere un'ombra a una forma usando Aspose.Words per Python.
-
 ### [Come aggiungere l'ombra in C# – Guida completa alla programmazione](./how-to-add-shadow-in-c-complete-programming-guide/)
 Scopri come aggiungere ombre agli oggetti in C# usando Aspose.Words, con esempi completi e passaggi dettagliati.
 
@@ -91,6 +88,16 @@ Scopri come aggiungere ombre alle forme in Python usando Aspose.Words, con esemp
 
 ### [Come creare un documento con una forma rettangolare e ombra in Python](./how-to-create-document-with-a-rectangle-shape-and-shadow-in/)
 Scopri come creare un documento Word con una forma rettangolare e un'ombra usando Aspose.Words per Python.
+### [Esempio di ombra su forma Aspose.Words in Python](./aspose-words-shape-shadow-example-in-python/)
+
+### [Come aggiungere l'ombra a una forma in un documento Word usando Python](./how-to-add-shadow-to-shape-in-a-word-document-using-python/)
+Aggiungi un'ombra alla forma in un documento Word con Python. Scopri come inserire una forma rettangolare in Word e applicare un'ombra trasparente usando Aspose.Words.
+
+### [Come aggiungere l'ombra a una forma in Word usando Python](./how-to-add-shadow-to-shape-in-word-using-python/)
+Scopri come aggiungere l'ombra a una forma in Word con Aspose.Words per Python – codice passo‑passo, spiegazioni e migliori pratiche.
+
+### [Crea un documento Word vuoto e aggiungi l'ombra alla forma in Python](./create-blank-word-document-and-add-shadow-to-shape-in-python/)
+Crea un documento Word vuoto in Python, poi impara come aggiungere un'ombra a una forma, applicare l'effetto ombra e modificare l'opacità dell'ombra per documenti rifiniti.
 
 ## Risorse aggiuntive
 

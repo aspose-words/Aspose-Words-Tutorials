@@ -408,6 +408,9 @@ Tanulja meg, hogyan ágyazz be képeket a Markdownba a DOCX konvertálásakor az
 
 ### [Hogyan készítsünk kördiagramot Wordben, és mentsük a docx-et PDF‑ként](./how-to-create-pie-chart-in-word-and-save-docx-as-pdf/)
 
+### [Hogyan menthetünk markdownot docx formátumba Java-val](./how-to-save-markdown-as-docx-using-java/)
+Tanulja meg, hogyan mentse a markdown-t docx formátumban Java-val. Ez a lépésről‑lépésre útmutató megmutatja, hogyan konvertálja a markdown-t Word-re, exportálja a markdown-t docx‑be, és hogyan tartsa meg a formázást változatlanul.
+
 ## Gyakran Ismételt Kérdések
 
 **K:** Hogyan adhatok hozzá vízjelet egy meglévő PDF-hez az Aspose.Words használatával?  

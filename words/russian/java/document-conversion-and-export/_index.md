@@ -515,6 +515,9 @@ weight: 22
 ### [Как сохранить документ как docx из файла Markdown в Java](./how-to-save-document-as-docx-from-a-markdown-file-in-java/)
 Сохраните документ в формате DOCX, преобразовав исходный файл Markdown с помощью Aspose.Words for Java.
 
+### [Как сохранить markdown в формате docx с помощью Java](./how-to-save-markdown-as-docx-using-java/)
+Узнайте, как сохранять markdown в формате docx с помощью Java. Это пошаговое руководство покажет, как конвертировать markdown в Word, экспортировать markdown в docx и сохранить форматирование без изменений.
+
 ## Часто задаваемые вопросы
 
 **Q: Как добавить водяной знак в существующий PDF с помощью Aspose.Words?**  

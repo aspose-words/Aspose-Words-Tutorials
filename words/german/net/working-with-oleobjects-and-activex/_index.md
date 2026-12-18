@@ -30,11 +30,13 @@ Diese Tutorials bieten Ihnen eine praktische Schritt-für-Schritt-Anleitung zur 
 | [Active XControl-Eigenschaften aus Word-Datei lesen](./read-active-xcontrol-properties/) | Erfahren Sie in einer Schritt-für-Schritt-Anleitung, wie Sie mit Aspose.Words für .NET ActiveX-Steuerelementeigenschaften aus Word-Dateien lesen. Verbessern Sie Ihre Fähigkeiten zur Dokumentenautomatisierung. |
 | [Word-Dokument mit ActiveX-Button erstellen – C#-Leitfaden](./create-word-document-with-activex-button-c-guide/) | Erfahren Sie, wie Sie mit Aspose.Words für .NET ein Word-Dokument mit einem ActiveX-Button in C# erstellen. |
 | [ActiveX-Schaltfläche in Word-Dokument hinzufügen](./how-to-add-activex-button-in-a-word-document-with-aspose-wor/) | Erfahren Sie, wie Sie mit Aspose.Words für .NET eine ActiveX-Schaltfläche in ein Word-Dokument einfügen. |
+| [ActiveX-Schaltfläche in ein Word-Dokument einfügen (C#)](./how-to-insert-activex-button-in-a-word-document-c/) | Erfahren Sie, wie Sie mit Aspose.Words für .NET eine ActiveX-Schaltfläche in ein Word-Dokument per C# einfügen. |
 | [ActiveX-Befehlsschaltfläche in Word mit C# erstellen](./how-to-create-activex-command-button-in-word-using-c/) | Erfahren Sie, wie Sie mit Aspose.Words für .NET eine ActiveX-Befehlsschaltfläche in Word mithilfe von C# einfügen. |
 | [Wie man ein ActiveX-Steuerelement in Word mit C# hinzufügt](./how-to-add-an-activex-control-word-in-word-with-c/) | Erfahren Sie in dieser Schritt-für-Schritt-Anleitung, wie Sie mit Aspose.Words für .NET ein ActiveX-Steuerelement in ein Word-Dokument mit C# einfügen. |
 | [Leeres Dokument erstellen, ActiveX-Steuerelement mit KI-Zusammenfassung hinzufügen](./create-blank-document-add-activex-control-with-ai-summary/) | Erfahren Sie, wie Sie mit Aspose.Words für .NET ein leeres Dokument erstellen und ein ActiveX-Steuerelement mit KI-generierter Zusammenfassung einfügen. |
 | [Word-Dokument programmgesteuert erstellen und ActiveX-Schaltfläche hinzufügen](./create-word-document-programmatically-and-add-activex-button/) | Erfahren Sie, wie Sie mit Aspose.Words für .NET ein Word-Dokument programmgesteuert erstellen und eine ActiveX-Schaltfläche hinzufügen. |
 | [Wie man ein Word-Dokument in C# mit einer ActiveX-Befehlsschaltfläche erstellt](./how-to-create-word-document-c-with-an-activex-command-button/) | Erfahren Sie, wie Sie mit Aspose.Words für .NET ein Word-Dokument in C# erstellen und eine ActiveX-Befehlsschaltfläche hinzufügen. |
+| [Wie man das Forms2Ole-Steuerelement in Word mit C# und Aspose.Words einfügt](./how-to-insert-forms2ole-control-in-word-using-c-and-aspose-w/) | Erfahren Sie, wie Sie mit Aspose.Words für .NET das Forms2Ole-Steuerelement in ein Word-Dokument einfügen. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

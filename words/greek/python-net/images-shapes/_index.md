@@ -38,8 +38,6 @@
 ### [Δημιουργία Κενής Εγγράφου Word και Προσθήκη Σκιάς σε Σχήμα – Πλήρης Οδηγός](./create-blank-word-document-and-add-shadow-to-shape-full-tuto/)
 Μάθετε πώς να δημιουργήσετε ένα κενό έγγραφο Word και να προσθέσετε σκιά σε σχήμα χρησιμοποιώντας Aspose.Words για Python‑net.
 
-### [Δημιουργία κενής εγγράφου Word και προσθήκη σκιάς σε σχήμα με Python](./create-blank-word-document-and-add-shadow-to-shape-in-python/)
-
 Μάθετε πώς να προσθέσετε ένα ορθογώνιο σχήμα σε PDF χρησιμοποιώντας το Aspose.Words για Python‑net, βήμα προς βήμα.
 ### [Δημιουργία σχήματος ορθογωνίου σε Python – Πλήρης Οδηγός για Προσθήκη Σκιών & Αποθήκευση ως PDF](./create-rectangle-shape-in-python-full-guide-to-adding-shadow/)
 Μάθετε πώς να δημιουργήσετε σχήμα ορθογωνίου, να προσθέσετε σκιές και να αποθηκεύσετε το έγγραφο ως PDF χρησιμοποιώντας Aspose.Words για Python-net.
@@ -50,7 +48,7 @@
 ### [Προσθήκη Σκιάς σε Σχήμα σε Python – Πλήρης Οδηγός Aspose.Words](./add-shadow-to-shape-in-python-complete-aspose-words-tutorial/)
 Μάθετε πώς να προσθέσετε σκιά σε σχήματα χρησιμοποιώντας Aspose.Words για Python, βελτιώνοντας την εμφάνιση των εγγράφων σας.
 ### [Πώς να Αποθηκεύσετε Έγγραφο με Σκιά σε Ορθογώνιο – Πλήρης Οδηγός Python](./how-to-save-document-with-a-shadowed-rectangle-full-python-g/)
-Μάθετε πώς να αποθηκεύσετε ένα έγγραφο Word με ορθογώνιο που έχει σκιά, χρησιμοποιώντας το Aspose.Words για Python‑net.
+Μάθετε πώς να αποθηκεύσετε ένα έγγραφο Word με ορθογώνιο που έχει σκιά, χρησιμοποιώντας Aspose.Words για Python‑net.
 ### [Δημιουργία σχήματος ορθογωνίου σε Python – Οδηγός Aspose.Words](./create-rectangle-shape-in-python-aspose-words-tutorial/)
 Μάθετε πώς να δημιουργήσετε και να προσαρμόσετε σχήμα ορθογωνίου σε έγγραφα Word χρησιμοποιώντας Aspose.Words για Python.
 ### [Δημιουργία Σχήματος Ορθογωνίου σε Python – Πλήρης Οδηγός Aspose.Words](./create-rectangle-shape-in-python-complete-aspose-words-guide/)
@@ -74,7 +72,7 @@
 ### [Πώς να δημιουργήσετε γράφημα στήλης με Python και Aspose.Words](./how-to-create-column-chart-python-with-aspose-words/)
 Μάθετε πώς να δημιουργήσετε και να προσαρμόσετε γράφημα στήλης σε έγγραφα Word χρησιμοποιώντας Aspose.Words για Python.
 ### [Πώς να εφαρμόσετε εφέ σκιά σε σχήμα Word με Aspose.Words](./how-to-apply-shadow-effect-to-a-word-shape-with-aspose-words/)
-Μάθετε πώς να προσθέσετε εφέ σκιά σε σχήματα Word χρησιμοποιώντας το Aspose.Words για Python-net.
+Μάθετε πώς να προσθέσετε εφέ σκιά σε σχήματα Word χρησιμοποιώντας το Aspose.Words για Python‑net.
 ### [Πώς να ορίσετε σκιά σε σχήμα στο Aspose.Words για Python](./how-to-set-shadow-on-a-shape-in-aspose-words-for-python/)
 Μάθετε πώς να προσθέσετε σκιά σε σχήματα χρησιμοποιώντας το Aspose.Words για Python, βελτιώνοντας την εμφάνιση των εγγράφων σας.
 
@@ -85,6 +83,18 @@
 
 ### [Πώς να δημιουργήσετε έγγραφο με σχήμα ορθογωνίου και σκιά σε Python](./how-to-create-document-with-a-rectangle-shape-and-shadow-in/)
 Μάθετε πώς να δημιουργήσετε έγγραφο Word με σχήμα ορθογωνίου και εφέ σκιά χρησιμοποιώντας Aspose.Words για Python‑net.
+
+### [Παράδειγμα σκιάς σχήματος Aspose.Words σε Python](./aspose-words-shape-shadow-example-in-python/)
+Μάθετε πώς να εφαρμόσετε σκιά σε σχήμα χρησιμοποιώντας Aspose.Words για Python‑net.
+
+### [Πώς να προσθέσετε σκιά σε σχήμα σε έγγραφο Word χρησιμοποιώντας Python](./how-to-add-shadow-to-shape-in-a-word-document-using-python/)
+Προσθέστε σκιά σε σχήμα σε έγγραφο Word με Python. Μάθετε πώς να εισάγετε σχήμα ορθογωνίου στο Word και να εφαρμόσετε διαφανή σκιά χρησιμοποιώντας το Aspose.Words.
+
+### [Πώς να προσθέσετε σκιά σε σχήμα στο Word χρησιμοποιώντας Python](./how-to-add-shadow-to-shape-in-word-using-python/)
+Μάθετε πώς να προσθέτετε σκιά σε σχήμα στο Word με το Aspose.Words for Python – βήμα‑βήμα κώδικας, εξηγήσεις και βέλτιστες πρακτικές.
+
+### [Δημιουργήστε κενό έγγραφο Word και προσθέστε σκιά σε σχήμα με Python](./create-blank-word-document-and-add-shadow-to-shape-in-python/)
+Δημιουργήστε ένα κενό έγγραφο Word με Python, στη συνέχεια μάθετε πώς να προσθέσετε σκιά σε ένα σχήμα, να εφαρμόσετε το εφέ σκιάς και να αλλάξετε τη διαφάνεια της σκιάς για πιο επαγγελματικά έγγραφα.
 
 ## Πρόσθετοι Πόροι
 

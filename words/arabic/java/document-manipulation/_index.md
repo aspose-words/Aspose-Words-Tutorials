@@ -138,6 +138,15 @@ Aspose.Words for Java هي واجهة برمجة تطبيقات قوية ومت�
 
 ### [تحرير مستند Word برمجيًا وإضافة زر أمر](./edit-word-document-programmatically-and-add-a-command-button/)
 
+### [كيفية إنشاء مخطط دائري، إدراجه، وتخصيص الاتجاه في Java](./how-to-create-a-pie-chart-insert-it-and-customize-orientatio/)
+تعلم كيفية إنشاء مخطط دائري في مستند Word باستخدام Aspose.Words لجافا وتخصيص اتجاهه.
+
+### [كيفية إضافة عناصر تحكم ActiveX إلى مستند Word باستخدام C#](./how-to-add-activex-controls-to-a-word-document-with-c/)
+تعلم كيفية إضافة عناصر تحكم ActiveX في C# — إدراج عنصر تحكم ActiveX، إضافة زر أمر، وحفظ المستند بصيغة DOCX. دليل خطوة بخطوة لإنشاء ملفات Word تفاعلية.
+
+### [إدراج زر أمر في مستند باستخدام عناصر تحكم ActiveX](./insert-command-button-into-a-document-using-activex-controls/)
+إدراج زر أمر في مستند باستخدام ActiveX. تعلّم كيفية إضافة زر تفاعلي، تعيين نص الزر، وإضافة عنصر تحكم ActiveX في بضع خطوات.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 

@@ -71,8 +71,9 @@ Aprenda a detectar fuentes faltantes y personalizar la carga de documentos con e
 Aprenda a habilitar el modo de recuperación para reparar documentos de Word corruptos con Aspose.Words para Python. Guía paso a paso con código fuente.
 ### [Cómo recuperar archivos docx corruptos usando Python](./how-to-recover-corrupted-docx-files-using-python/)
 Aprenda a reparar archivos DOCX dañados usando Aspose.Words para Python. Guía paso a paso con ejemplos de código.
+
 ### [Cómo recuperar archivos docx corruptos en Python con Aspose.Words](./how-to-recover-corrupted-docx-files-in-python-with-aspose-wo/)
-Aprenda a reparar archivos DOCX dañados usando Aspose.Words para Python. Guía paso a paso con ejemplos de código.
+Aprende cómo recuperar archivos docx corruptos en Python usando Aspose.Words. Esta guía también muestra cómo recuperar un archivo de Word corrupto y cargar un documento de Word con opciones de recuperación.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

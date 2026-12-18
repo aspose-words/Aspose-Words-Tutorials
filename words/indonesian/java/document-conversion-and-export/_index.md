@@ -382,6 +382,9 @@ Simpan file Markdown sebagai DOCX menggunakan Aspose.Words for Java dengan pandu
 
 ### [Cara menyimpan dokumen sebagai docx dari file Markdown di Java](./how-to-save-document-as-docx-from-a-markdown-file-in-java/)
 
+### [Cara menyimpan markdown sebagai docx menggunakan Java](./how-to-save-markdown-as-docx-using-java/)
+Pelajari cara menyimpan markdown sebagai docx dengan Java. Panduan langkah demi langkah ini menunjukkan cara mengonversi markdown ke Word, mengekspor markdown ke docx, dan menjaga format tetap utuh.
+
 ## Pertanyaan yang Sering Diajukan
 
 **Q: Bagaimana cara menambahkan watermark ke PDF yang sudah ada menggunakan Aspose.Words?**  

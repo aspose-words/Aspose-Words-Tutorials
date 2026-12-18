@@ -71,8 +71,9 @@ Apprenez à gérer les avertissements de police, détecter les polices manquante
 Apprenez à activer le mode de récupération afin de restaurer un document Word corrompu avec Aspose.Words pour Python. Guide pas à pas avec code source.
 ### [Comment récupérer des fichiers docx corrompus avec Python](./how-to-recover-corrupted-docx-files-using-python/)
 Apprenez à restaurer des fichiers DOCX endommagés en utilisant Aspose.Words pour Python. Guide étape par étape avec exemples de code.
+
 ### [Comment récupérer des fichiers docx corrompus en Python avec Aspose.Words](./how-to-recover-corrupted-docx-files-in-python-with-aspose-wo/)
-Apprenez à restaurer des fichiers DOCX endommagés en Python avec Aspose.Words. Guide étape par étape avec exemples de code.
+Apprenez à récupérer des fichiers docx corrompus en Python avec Aspose.Words. Ce guide montre également comment récupérer un fichier Word corrompu et charger un document Word avec des options de récupération.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

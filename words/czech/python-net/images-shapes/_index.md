@@ -81,10 +81,24 @@ Naučte se, jak pomocí Aspose.Words pro Python vytvořit obdélníkový tvar ve
 Naučte se, jak pomocí Aspose.Words v Pythonu přidat stín do tvarů a vylepšit vizuální vzhled dokumentů.
 ### [Vytvoření prázdného dokumentu Word a přidání stínu k tvaru – Kompletní průvodce v Pythonu](./create-blank-word-document-and-add-shadow-to-shape-full-pyth/)
 Naučte se, jak vytvořit prázdný dokument Word a přidat stín k tvaru pomocí Aspose.Words v Pythonu.
+
 ### [Vytvoření prázdného dokumentu Word a přidání stínu k tvaru – Kompletní průvodce](./create-blank-word-document-and-add-shadow-to-shape-full-tuto/)
 Naučte se, jak vytvořit prázdný dokument Word a přidat stín k tvaru pomocí Aspose.Words.
-### [Vytvoření prázdného dokumentu Word a přidání stínu k tvaru v Pythonu](./create-blank-word-document-and-add-shadow-to-shape-in-python/)
-Naučte se, jak v Pythonu pomocí Aspose.Words vytvořit prázdný dokument Word a přidat stín k tvaru.
+
+### [Jak vytvořit dokument s obdélníkovým tvarem a stínem v Pythonu](./how-to-create-document-with-a-rectangle-shape-and-shadow-in/)
+Naučte se, jak v Pythonu pomocí Aspose.Words vytvořit dokument s obdélníkovým tvarem a stínem.
+
+### [Příklad stínu tvaru v Aspose.Words pro Python](./aspose-words-shape-shadow-example-in-python/)
+Ukázka, jak přidat stín k tvaru v dokumentu Word pomocí Aspose.Words v Pythonu.
+
+### [Jak přidat stín k tvaru ve Word dokumentu pomocí Pythonu](./how-to-add-shadow-to-shape-in-a-word-document-using-python/)
+Přidejte stín k tvaru v dokumentu Word pomocí Pythonu. Naučte se, jak vložit obdélníkový tvar do Wordu a aplikovat průhledný stín pomocí Aspose.Words.
+
+### [Jak přidat stín k tvaru ve Wordu pomocí Pythonu](./how-to-add-shadow-to-shape-in-word-using-python/)
+Naučte se, jak přidat stín do tvaru ve Wordu pomocí Aspose.Words pro Python – krok za krokem kód, vysvětlení a osvědčené postupy.
+
+### [Vytvořte prázdný dokument Word a přidejte stín k tvaru v Pythonu](./create-blank-word-document-and-add-shadow-to-shape-in-python/)
+Vytvořte prázdný dokument Word v Pythonu, poté se naučte, jak přidat stín k tvaru, aplikovat efekt stínu a změnit neprůhlednost stínu pro vylepšené dokumenty.
 
 ## Další zdroje
 
