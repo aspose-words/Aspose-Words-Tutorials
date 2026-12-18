@@ -71,6 +71,9 @@ Pelajari cara menangani peringatan font, mendeteksi font yang hilang, dan menyes
 ### [Aktifkan mode pemulihan untuk memulihkan dokumen Word yang rusak](./enable-recovery-mode-to-recover-a-corrupted-word-document/)
 Pelajari cara mengaktifkan mode pemulihan di Aspose.Words untuk memperbaiki dokumen Word yang rusak secara otomatis.
 
+### [Cara memulihkan file docx yang rusak di Python dengan Aspose.Words](./how-to-recover-corrupted-docx-files-in-python-with-aspose-wo/)
+Pelajari cara memulihkan file docx yang rusak di Python menggunakan Aspose.Words. Panduan ini juga menunjukkan cara memulihkan file Word yang rusak dan memuat dokumen Word dengan opsi pemulihan.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 

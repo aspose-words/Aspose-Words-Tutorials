@@ -336,6 +336,12 @@ Word を Markdown として保存し、Word の数式を LaTeX にエクスポ�
 ### [PythonでdocxをMarkdownや他のフォーマットに変換する](./convert-docx-to-markdown-and-other-formats-in-python/)
 Aspose.Words を使用して Python で docx を markdown に変換し、シンプルなコード例で docx を pdf やプレーンテキストに変換する方法を学びましょう。
 
+### [Pythonを使ってWordの数式をLaTeXにエクスポートする](./export-word-equations-to-latex-using-python/)
+Python を使用して Word の数式を LaTeX にエクスポートします。このガイドでは、Word を txt として保存し、Word の数式を効率的に LaTeX に変換する方法を示します。
+
+### [Pythonでアクセシビリティ対応のdocxをPDFに変換する方法](./how-to-convert-docx-to-pdf-with-accessibility-using-python/)
+アクセシビリティを保ったまま docx を PDF に変換する。Python で PDF/UA に準拠した Word 文書の PDF エクスポート方法を学ぶ。
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

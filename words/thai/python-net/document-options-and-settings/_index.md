@@ -76,6 +76,9 @@
 ### [วิธีกู้คืนไฟล์ docx ที่เสียหายโดยใช้ Python](./how-to-recover-corrupted-docx-files-using-python/)
 เรียนรู้วิธีกู้คืนไฟล์ docx ที่เสียหายใน Python ด้วยขั้นตอนละเอียดและโค้ดตัวอย่าง
 
+### [วิธีกู้คืนไฟล์ docx ที่เสียหายใน Python ด้วย Aspose.Words](./how-to-recover-corrupted-docx-files-in-python-with-aspose-wo/)
+เรียนรู้วิธีกู้คืนไฟล์ docx ที่เสียหายใน Python ด้วย Aspose.Words คู่มือนี้ยังแสดงวิธีกู้คืนไฟล์ Word ที่เสียหายและโหลดเอกสาร Word พร้อมตัวเลือกการกู้คืน.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 

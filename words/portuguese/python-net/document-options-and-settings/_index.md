@@ -72,6 +72,9 @@ Aprenda a detectar fontes ausentes e personalizar o carregamento de documentos c
 ### [Habilitar modo de recuperação para restaurar um documento Word corrompido](./enable-recovery-mode-to-recover-a-corrupted-word-document/)
 Aprenda a habilitar o modo de recuperação para restaurar documentos Word corrompidos usando Aspose.Words para Python. Guia passo a passo com código-fonte.
 
+### [Como recuperar arquivos docx corrompidos em Python com Aspose.Words](./how-to-recover-corrupted-docx-files-in-python-with-aspose-wo/)
+Aprenda como recuperar arquivos docx corrompidos em Python usando Aspose.Words. Este guia também mostra como recuperar um arquivo Word corrompido e carregar o documento Word com opções de recuperação.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 

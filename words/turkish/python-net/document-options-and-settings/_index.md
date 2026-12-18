@@ -71,6 +71,9 @@ Python için Aspose.Words kullanarak bozulmuş bir Word belgesini kurtarmak içi
 ### [Python kullanarak bozuk docx dosyalarını kurtarma](./how-to-recover-corrupted-docx-files-using-python/)
 Python ve Aspose.Words ile bozuk docx dosyalarını nasıl kurtaracağınızı adım adım öğrenin.
 
+### [Python'da Aspose.Words kullanarak bozuk docx dosyalarını nasıl kurtarılır](./how-to-recover-corrupted-docx-files-in-python-with-aspose-wo/)
+Aspose.Words kullanarak Python’da bozuk docx dosyalarını nasıl kurtaracağınızı öğrenin. Bu kılavuz ayrıca bozuk Word dosyasını nasıl kurtaracağınızı ve kurtarma seçenekleriyle Word belgesini nasıl yükleyeceğinizi gösterir.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 

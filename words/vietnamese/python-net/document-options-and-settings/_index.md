@@ -72,6 +72,9 @@ Hướng dẫn cách bật chế độ khôi phục trong Aspose.Words để s�
 ### [Cách khôi phục tệp docx bị hỏng bằng Python](./how-to-recover-corrupted-docx-files-using-python/)
 Hướng dẫn chi tiết cách khôi phục các tệp docx bị hỏng bằng Python.
 
+### [Cách khôi phục các tệp docx bị hỏng trong Python bằng Aspose.Words](./how-to-recover-corrupted-docx-files-in-python-with-aspose-wo/)
+Học cách khôi phục các tệp docx bị hỏng trong Python bằng Aspose.Words. Hướng dẫn này cũng chỉ cách khôi phục tệp Word bị hỏng và tải tài liệu Word với các tùy chọn khôi phục.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 

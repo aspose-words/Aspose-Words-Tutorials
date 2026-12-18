@@ -94,6 +94,9 @@ Thêm bóng cho hình dạng trong tài liệu Word bằng Python. Tìm hiểu c
 ### [Cách thêm bóng cho hình dạng trong Word bằng Python](./how-to-add-shadow-to-shape-in-word-using-python/)
 Học cách thêm bóng cho hình dạng trong Word bằng Aspose.Words cho Python – mã từng bước, giải thích và các thực tiễn tốt nhất.
 
+### [Tạo tài liệu Word trống và thêm bóng cho hình dạng trong Python](./create-blank-word-document-and-add-shadow-to-shape-in-python/)
+Tạo tài liệu Word trống bằng Python, sau đó học cách thêm bóng cho một hình dạng, áp dụng hiệu ứng bóng và thay đổi độ trong suốt của bóng để có tài liệu hoàn thiện.
+
 ## Tài nguyên bổ sung
 
 - [Aspose.Words cho Tài liệu Python-net](https://docs.aspose.com/words/python-net/)

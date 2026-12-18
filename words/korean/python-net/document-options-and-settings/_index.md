@@ -72,6 +72,9 @@ Aspose.Words for Python에서 글꼴 경고를 처리하고 누락된 글꼴을 
 ### [손상된 Word 문서 복구를 위한 복구 모드 활성화](./enable-recovery-mode-to-recover-a-corrupted-word-document/)
 Aspose.Words for Python을 사용하여 손상된 Word 문서를 복구 모드로 복구하는 방법을 단계별로 안내합니다.
 
+### [Python과 Aspose.Words를 사용하여 손상된 docx 파일 복구 방법](./how-to-recover-corrupted-docx-files-in-python-with-aspose-wo/)
+Aspose.Words를 사용하여 Python에서 손상된 docx 파일을 복구하는 방법을 배웁니다. 이 가이드는 손상된 워드 파일을 복구하고 복구 옵션으로 워드 문서를 로드하는 방법도 보여줍니다.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 

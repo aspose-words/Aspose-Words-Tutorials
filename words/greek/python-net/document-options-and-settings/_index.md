@@ -71,6 +71,9 @@
 ### [Ενεργοποίηση λειτουργίας ανάκτησης για την αποκατάσταση ενός κατεστραμμένου εγγράφου Word](./enable-recovery-mode-to-recover-a-corrupted-word-document/)
 Μάθετε πώς να ενεργοποιήσετε τη λειτουργία ανάκτησης για την αποκατάσταση κατεστραμμένων εγγράφων Word με το Aspose.Words.
 
+### [Πώς να ανακτήσετε κατεστραμμένα αρχεία docx σε Python με το Aspose.Words](./how-to-recover-corrupted-docx-files-in-python-with-aspose-wo/)
+Μάθετε πώς να ανακτήσετε κατεστραμμένα αρχεία docx στην Python χρησιμοποιώντας το Aspose.Words. Αυτός ο οδηγός δείχνει επίσης πώς να ανακτήσετε ένα κατεστραμμένο αρχείο Word και να φορτώσετε ένα έγγραφο Word με επιλογές ανάκτησης.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 

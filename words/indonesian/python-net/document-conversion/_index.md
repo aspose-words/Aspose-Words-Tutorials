@@ -187,6 +187,12 @@ Pelajari cara menyimpan Word sebagai Markdown dan mengekspor persamaan Word ke L
 ### [Konversi docx ke markdown dan format lain di Python](./convert-docx-to-markdown-and-other-formats-in-python/)
 Konversi docx ke markdown dalam Python menggunakan Aspose.Words, dan pelajari cara mengonversi docx ke PDF atau teks biasa dengan contoh kode sederhana.
 
+### [Ekspor persamaan Word ke LaTeX menggunakan Python](./export-word-equations-to-latex-using-python/)
+Ekspor persamaan Word ke LaTeX menggunakan Python. Panduan ini menunjukkan cara menyimpan Word sebagai txt dan mengonversi matematika Word ke LaTeX secara efisien.
+
+### [Cara mengonversi docx ke pdf dengan aksesibilitas menggunakan Python](./how-to-convert-docx-to-pdf-with-accessibility-using-python/)
+Konversi docx ke pdf sambil mempertahankan aksesibilitas. Pelajari cara mengekspor dokumen Word sebagai pdf dengan kepatuhan PDF/UA di Python.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

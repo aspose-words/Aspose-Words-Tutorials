@@ -98,6 +98,9 @@ Schaduw toevoegen aan een vorm in een Word‑document met Python. Leer hoe je ee
 ### [Hoe voeg je een schaduw toe aan een vorm in Word met Python](./how-to-add-shadow-to-shape-in-word-using-python/)
 Leer hoe je een schaduw aan een vorm in Word toevoegt met Aspose.Words voor Python – stapsgewijze code, uitleg en beste praktijken.
 
+### [Maak een leeg Word‑document en voeg een schaduw toe aan een vorm in Python](./create-blank-word-document-and-add-shadow-to-shape-in-python/)
+Maak een leeg Word‑document in Python, leer vervolgens hoe je een schaduw aan een vorm toevoegt, een schaduweffect toepast en de schaduw‑opaciteit wijzigt voor gepolijste documenten.
+
 ## Aanvullende bronnen
 
 - [Aspose.Words voor Python-net-documentatie](https://docs.aspose.com/words/python-net/)

@@ -72,6 +72,9 @@
 ### [啟用復原模式以恢復損壞的 Word 文件](./enable-recovery-mode-to-recover-a-corrupted-word-document/)
 了解如何在 Aspose.Words for Python 中啟用復原模式，以修復受損的 Word 文件並恢復內容。
 
+### [如何在 Python 中使用 Aspose.Words 恢復損壞的 docx 檔案](./how-to-recover-corrupted-docx-files-in-python-with-aspose-wo/)
+學習如何使用 Aspose.Words 在 Python 中修復損壞的 docx 檔案。本指南亦示範如何修復損壞的 Word 檔案，並以復原選項載入 Word 文件。
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 

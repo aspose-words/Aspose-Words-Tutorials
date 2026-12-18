@@ -174,6 +174,12 @@
 ### [تحويل ملفات docx إلى markdown وغيرها من الصيغ باستخدام بايثون](./convert-docx-to-markdown-and-other-formats-in-python/)
 حوّل ملفات docx إلى markdown في بايثون باستخدام Aspose.Words، وتعلم كيفية تحويل ملفات docx إلى PDF أو نص عادي مع أمثلة شفرة بسيطة.
 
+### [تصدير معادلات Word إلى LaTeX باستخدام بايثون](./export-word-equations-to-latex-using-python/)
+تصدير معادلات Word إلى LaTeX باستخدام Python. يوضح هذا الدليل كيفية حفظ ملف Word كملف txt وتحويل معادلات Word إلى LaTeX بكفاءة.
+
+### [كيفية تحويل ملف docx إلى pdf مع إمكانية الوصول باستخدام بايثون](./how-to-convert-docx-to-pdf-with-accessibility-using-python/)
+تحويل docx إلى pdf مع الحفاظ على إمكانية الوصول. تعلم كيفية تصدير مستند Word كملف pdf مع التوافق مع PDF/UA باستخدام Python.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 

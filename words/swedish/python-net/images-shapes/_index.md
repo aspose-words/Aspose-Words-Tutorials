@@ -97,6 +97,9 @@ Lägg till skugga på en form i ett Word‑dokument med Python. Lär dig hur du 
 ### [Hur man lägger till skugga på en form i Word med Python](./how-to-add-shadow-to-shape-in-word-using-python/)
 Lär dig hur du lägger till skugga på en form i Word med Aspose.Words för Python – steg‑för‑steg‑kod, förklaringar och bästa praxis.
 
+### [Skapa ett tomt Word‑dokument och lägg till skugga på en form i Python](./create-blank-word-document-and-add-shadow-to-shape-in-python/)
+Skapa ett tomt Word‑dokument i Python, lär dig sedan hur du lägger till skugga på en form, applicerar skuggeffekt och ändrar skuggans opacitet för polerade dokument.
+
 ## Ytterligare resurser
 
 - [Aspose.Words för Python-net-dokumentation](https://docs.aspose.com/words/python-net/)

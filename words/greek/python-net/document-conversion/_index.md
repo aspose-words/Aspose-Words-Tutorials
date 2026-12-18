@@ -192,6 +192,12 @@
 ### [Μετατροπή docx σε markdown και άλλες μορφές σε Python](./convert-docx-to-markdown-and-other-formats-in-python/)
 Μετατρέψτε το docx σε markdown σε Python χρησιμοποιώντας το Aspose.Words και μάθετε πώς να μετατρέπετε το docx σε pdf ή απλό κείμενο με απλά παραδείγματα κώδικα.
 
+### [Εξαγωγή εξισώσεων Word σε LaTeX χρησιμοποιώντας Python](./export-word-equations-to-latex-using-python/)
+Εξαγωγή εξισώσεων Word σε LaTeX με τη χρήση Python. Αυτός ο οδηγός δείχνει πώς να αποθηκεύσετε το Word ως αρχείο txt και να μετατρέψετε τα μαθηματικά του Word σε LaTeX αποδοτικά.
+
+### [Πώς να μετατρέψετε το docx σε pdf με προσβασιμότητα χρησιμοποιώντας την Python](./how-to-convert-docx-to-pdf-with-accessibility-using-python/)
+Μετατρέψτε docx σε pdf διατηρώντας την προσβασιμότητα. Μάθετε πώς να εξάγετε έγγραφο Word ως pdf με συμμόρφωση PDF/UA σε Python.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

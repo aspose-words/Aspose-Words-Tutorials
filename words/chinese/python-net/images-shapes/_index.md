@@ -85,6 +85,9 @@ Aspose.Words Python-net 教程中的“图像和形状”类别旨在帮助开�
 ### [如何使用 Python 为 Word 中的形状添加阴影](./how-to-add-shadow-to-shape-in-word-using-python/)
 学习如何使用 Aspose.Words for Python 在 Word 中为形状添加阴影——一步一步的代码、解释和最佳实践。
 
+### [在 Python 中创建空白 Word 文档并为形状添加阴影](./create-blank-word-document-and-add-shadow-to-shape-in-python/)
+在 Python 中创建空白 Word 文档，然后学习如何为形状添加阴影、应用阴影效果，并更改阴影不透明度，以制作精美文档。
+
 ## 其他资源
 
 - [Aspose.Words for Python-net 文档](https://docs.aspose.com/words/python-net/)

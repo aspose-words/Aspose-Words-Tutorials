@@ -96,6 +96,9 @@ PythonでWord文書の図形に影を追加する。Wordに長方形の図形を
 ### [PythonでWordの図形に影を付ける方法](./how-to-add-shadow-to-shape-in-word-using-python/)
 Aspose.Words for Python を使用して Word の図形に影を追加する方法を学びましょう – ステップバイステップのコード、解説、ベストプラクティス。
 
+### [Pythonで空白のWord文書を作成し、図形に影を追加する](./create-blank-word-document-and-add-shadow-to-shape-in-python/)
+Pythonで空白のWord文書を作成し、次に図形に影を追加する方法、影効果を適用する方法、そして影の不透明度を変更して洗練された文書を作成する方法を学びます。
+
 ## 追加リソース
 
 - [Aspose.Words for Python-net ドキュメント](https://docs.aspose.com/words/python-net/)

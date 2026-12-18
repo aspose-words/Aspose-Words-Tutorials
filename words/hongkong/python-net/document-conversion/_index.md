@@ -130,6 +130,12 @@
 ### [使用 Python 將 docx 轉換為 markdown 及其他格式](./convert-docx-to-markdown-and-other-formats-in-python/)
 使用 Aspose.Words 在 Python 中將 docx 轉換為 Markdown，並學習如何使用簡單的程式範例將 docx 轉換為 PDF 或純文字。
 
+### [使用 Python 匯出 Word 方程式至 LaTeX](./export-word-equations-to-latex-using-python/)
+使用 Python 匯出 Word 方程式為 LaTeX。本指南說明如何將 Word 另存為 txt，並高效地將 Word 數學公式轉換為 LaTeX。
+
+### [如何使用 Python 將 docx 轉換為具無障礙功能的 PDF](./how-to-convert-docx-to-pdf-with-accessibility-using-python/)
+將 docx 轉換為 pdf，同時保留無障礙功能。學習如何在 Python 中將 Word 文件匯出為符合 PDF/UA 標準的 pdf。
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 

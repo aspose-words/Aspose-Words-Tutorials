@@ -151,6 +151,12 @@ Word को Markdown के रूप में सहेजना और Word �
 ### [Python में docx को markdown और अन्य फ़ॉर्मैट्स में बदलें](./convert-docx-to-markdown-and-other-formats-in-python/)
 Aspose.Words का उपयोग करके Python में docx को markdown में बदलें, और सरल कोड उदाहरणों के साथ सीखें कि docx को PDF या साधारण टेक्स्ट में कैसे बदलें।
 
+### [Python का उपयोग करके Word समीकरणों को LaTeX में निर्यात करें](./export-word-equations-to-latex-using-python/)
+Python का उपयोग करके Word समीकरणों को LaTeX में निर्यात करें। यह गाइड दिखाता है कि Word को txt के रूप में कैसे सहेजें और Word गणित को LaTeX में प्रभावी ढंग से कैसे परिवर्तित करें।
+
+### [Python का उपयोग करके एक्सेसिबिलिटी के साथ docx को PDF में कैसे बदलें](./how-to-convert-docx-to-pdf-with-accessibility-using-python/)
+डॉक्‍स को पीडीएफ में परिवर्तित करें जबकि पहुँचनीयता को बनाए रखें। पाइथन में पीडीएफ/यूए अनुपालन के साथ वर्ड दस्तावेज़ को पीडीएफ के रूप में निर्यात करना सीखें।
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

@@ -101,6 +101,9 @@ Python के साथ Word दस्तावेज़ में आकृत�
 ### [Python का उपयोग करके Word में आकृति में छाया कैसे जोड़ें](./how-to-add-shadow-to-shape-in-word-using-python/)
 Aspose.Words for Python के साथ Word में आकृति पर छाया कैसे जोड़ें, सीखें – चरण‑दर‑चरण कोड, व्याख्याएँ और सर्वोत्तम प्रथाएँ।
 
+### [Python में खाली Word दस्तावेज़ बनाएं और आकार में छाया जोड़ें](./create-blank-word-document-and-add-shadow-to-shape-in-python/)
+Python में एक खाली Word दस्तावेज़ बनाएं, फिर सीखें कि कैसे किसी आकार में छाया जोड़ें, छाया प्रभाव लागू करें, और परिष्कृत दस्तावेज़ों के लिए छाया की अपारदर्शिता बदलें।
+
 ## अतिरिक्त संसाधन
 
 {{< /blocks/products/pf/tutorial-page-section >}}

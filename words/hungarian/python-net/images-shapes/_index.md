@@ -95,6 +95,9 @@ Adj árnyékot a formához egy Word dokumentumban Python segítségével. Tanulj
 ### [Hogyan adjunk árnyékot egy alakzathoz a Wordben Python segítségével](./how-to-add-shadow-to-shape-in-word-using-python/)
 Tanulja meg, hogyan adhat árnyékot alakzatnak a Wordben az Aspose.Words for Python segítségével – lépésről‑lépésre kód, magyarázatok és legjobb gyakorlatok.
 
+### [Üres Word-dokumentum létrehozása és árnyék hozzáadása alakzathoz Pythonban](./create-blank-word-document-and-add-shadow-to-shape-in-python/)
+Hozzon létre üres Word-dokumentumot Pythonban, majd tanulja meg, hogyan adjon árnyékot egy alakzathoz, alkalmazzon árnyékhatást, és változtassa meg az árnyék átlátszóságát a kifinomult dokumentumokhoz.
+
 ## További források
 
 - [Aspose.Words Python-net dokumentációhoz](https://docs.aspose.com/words/python-net/)

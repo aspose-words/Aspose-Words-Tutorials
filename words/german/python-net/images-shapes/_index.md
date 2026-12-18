@@ -93,6 +93,9 @@ Fügen Sie einer Form in einem Word‑Dokument mit Python einen Schatten hinzu. 
 ### [Wie man in Word mit Python einer Form Schatten hinzufügt](./how-to-add-shadow-to-shape-in-word-using-python/)
 Erfahren Sie, wie Sie einer Form in Word mit Aspose.Words für Python Schatten hinzufügen – Schritt‑für‑Schritt‑Code, Erklärungen und bewährte Methoden.
 
+### [Erstelle ein leeres Word‑Dokument und füge einer Form in Python einen Schatten hinzu](./create-blank-word-document-and-add-shadow-to-shape-in-python/)
+Erstelle ein leeres Word‑Dokument in Python, lerne dann, wie man einer Form einen Schatten hinzufügt, den Schatteneffekt anwendet und die Schatten‑Opazität für professionelle Dokumente ändert.
+
 ## Weitere Ressourcen
 
 - [Aspose.Words für die Python-Net-Dokumentation](https://docs.aspose.com/words/python-net/)

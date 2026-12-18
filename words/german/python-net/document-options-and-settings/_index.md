@@ -77,6 +77,9 @@ Erfahren Sie, wie Sie den Wiederherstellungsmodus aktivieren, um beschädigte Wo
 ### [Wie man beschädigte docx-Dateien mit Python wiederherstellt](./how-to-recover-corrupted-docx-files-using-python/)
 Erfahren Sie, wie Sie beschädigte docx-Dateien mit Python und Aspose.Words wiederherstellen können. Schritt‑für‑Schritt‑Anleitung mit Codebeispielen.
 
+### [Wie man beschädigte docx‑Dateien in Python mit Aspose.Words wiederherstellt](./how-to-recover-corrupted-docx-files-in-python-with-aspose-wo/)
+Erfahren Sie, wie Sie beschädigte docx‑Dateien in Python mit Aspose.Words wiederherstellen. Dieser Leitfaden zeigt außerdem, wie Sie beschädigte Word‑Dateien wiederherstellen und Word‑Dokumente mit Wiederherstellungsoptionen laden.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 

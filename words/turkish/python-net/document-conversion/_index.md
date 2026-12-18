@@ -173,6 +173,12 @@ Word'ü Markdown olarak kaydetmeyi ve Word denklemlerini LaTeX'e aktarmayı öğ
 ### [Python’da docx’i markdown ve diğer formatlara dönüştür](./convert-docx-to-markdown-and-other-formats-in-python/)
 Aspose.Words kullanarak Python’da docx’i markdown’e dönüştürün ve basit kod örnekleriyle docx’i pdf’e veya düz metne nasıl dönüştüreceğinizi öğrenin.
 
+### [Python kullanarak Word denklemlerini LaTeX'e dışa aktar](./export-word-equations-to-latex-using-python/)
+Python kullanarak Word denklemlerini LaTeX'e aktarın. Bu kılavuz, Word'ü txt olarak kaydetmeyi ve Word matematik denklemlerini LaTeX'e verimli bir şekilde dönüştürmeyi gösterir.
+
+### [Python kullanarak erişilebilirlik özellikli docx'i pdf'ye nasıl dönüştürürsünüz](./how-to-convert-docx-to-pdf-with-accessibility-using-python/)
+erişilebilirliği koruyarak docx'i pdf'ye dönüştür. Python'da PDF/UA uyumluluğu ile Word belgesini pdf olarak dışa aktarmayı öğrenin.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

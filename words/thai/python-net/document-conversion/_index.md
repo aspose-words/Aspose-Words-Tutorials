@@ -81,6 +81,12 @@
 ### [แปลง docx เป็น markdown และรูปแบบอื่นใน Python](./convert-docx-to-markdown-and-other-formats-in-python/)
 แปลงไฟล์ docx เป็น markdown ด้วย Python โดยใช้ Aspose.Words และเรียนรู้วิธีแปลงไฟล์ docx เป็น PDF หรือข้อความธรรมดาด้วยตัวอย่างโค้ดง่าย ๆ.
 
+### [ส่งออกสมการ Word ไปยัง LaTeX ด้วย Python](./export-word-equations-to-latex-using-python/)
+ส่งออกสมการ Word ไปยัง LaTeX ด้วย Python คู่มือนี้แสดงวิธีบันทึกไฟล์ Word เป็น txt และแปลงสมการ Word เป็น LaTeX อย่างมีประสิทธิภาพ
+
+### [วิธีแปลง docx เป็น pdf พร้อมการเข้าถึงด้วย Python](./how-to-convert-docx-to-pdf-with-accessibility-using-python/)
+แปลงไฟล์ docx เป็น pdf พร้อมคงความสามารถในการเข้าถึง เรียนรู้วิธีส่งออกเอกสาร Word เป็น pdf ที่สอดคล้องกับ PDF/UA ด้วย Python.
+
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

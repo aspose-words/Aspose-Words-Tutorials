@@ -96,6 +96,9 @@
 ### [Как добавить тень к фигуре в Word с помощью Python](./how-to-add-shadow-to-shape-in-word-using-python/)
 Узнайте, как добавить тень к фигуре в Word с помощью Aspose.Words для Python — пошаговый код, объяснения и лучшие практики.
 
+### [Создать пустой документ Word и добавить тень к фигуре в Python](./create-blank-word-document-and-add-shadow-to-shape-in-python/)
+Создайте пустой документ Word в Python, затем изучите, как добавить тень к фигуре, применить эффект тени и изменить её непрозрачность для отполированных документов.
+
 ## Дополнительные ресурсы
 
 - [Документация Aspose.Words для Python-net](https://docs.aspose.com/words/python-net/)

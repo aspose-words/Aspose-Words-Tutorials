@@ -72,6 +72,9 @@ Aspose.Words में फ़ॉन्ट चेतावनियों को 
 ### [एक भ्रष्ट Word दस्तावेज़ को पुनर्प्राप्त करने के लिए रिकवरी मोड सक्षम करें](./enable-recovery-mode-to-recover-a-corrupted-word-document/)
 पायथन के लिए Aspose.Words का उपयोग करके भ्रष्ट Word दस्तावेज़ को पुनर्प्राप्त करने हेतु रिकवरी मोड सक्षम करने की प्रक्रिया सीखें।
 
+### [Python में Aspose.Words के साथ भ्रष्ट docx फ़ाइलों को कैसे पुनर्प्राप्त करें](./how-to-recover-corrupted-docx-files-in-python-with-aspose-wo/)
+Aspose.Words का उपयोग करके Python में भ्रष्ट docx फ़ाइलों को पुनर्प्राप्त करना सीखें। यह गाइड यह भी दिखाता है कि कैसे भ्रष्ट Word फ़ाइल को पुनर्प्राप्त किया जाए और पुनर्प्राप्ति विकल्पों के साथ Word दस्तावेज़ लोड किया जाए।
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 

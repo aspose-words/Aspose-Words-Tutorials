@@ -77,6 +77,9 @@ Aspose.Words for Python を使用して、欠落フォントを検出し、ド�
 ### [破損したWord文書を復元するためのリカバリモードの有効化](./enable-recovery-mode-to-recover-a-corrupted-word-document/)
 Aspose.Words for Python を使用して、破損した Word 文書をリカバリモードで復元する方法を学びます。コード例付きのステップバイステップガイドです。
 
+### [Python と Aspose.Words を使用して破損した docx ファイルを復元する方法](./how-to-recover-corrupted-docx-files-in-python-with-aspose-wo/)
+Aspose.Words を使用して Python で破損した docx ファイルを復元する方法を学びます。このガイドでは、破損した Word ファイルを復元し、復元オプションを使用して Word ドキュメントを読み込む方法も示しています。
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 

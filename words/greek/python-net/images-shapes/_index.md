@@ -93,6 +93,9 @@
 ### [Πώς να προσθέσετε σκιά σε σχήμα στο Word χρησιμοποιώντας Python](./how-to-add-shadow-to-shape-in-word-using-python/)
 Μάθετε πώς να προσθέτετε σκιά σε σχήμα στο Word με το Aspose.Words for Python – βήμα‑βήμα κώδικας, εξηγήσεις και βέλτιστες πρακτικές.
 
+### [Δημιουργήστε κενό έγγραφο Word και προσθέστε σκιά σε σχήμα με Python](./create-blank-word-document-and-add-shadow-to-shape-in-python/)
+Δημιουργήστε ένα κενό έγγραφο Word με Python, στη συνέχεια μάθετε πώς να προσθέσετε σκιά σε ένα σχήμα, να εφαρμόσετε το εφέ σκιάς και να αλλάξετε τη διαφάνεια της σκιάς για πιο επαγγελματικά έγγραφα.
+
 ## Πρόσθετοι Πόροι
 
 - [Aspose.Words για τεκμηρίωση Python-net](https://docs.aspose.com/words/python-net/)

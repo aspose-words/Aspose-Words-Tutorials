@@ -539,6 +539,12 @@ Leer hoe je Word opslaat als Markdown en Word‑vergelijkingen exporteert naar L
 ### [Converteer docx naar markdown en andere formaten in Python](./convert-docx-to-markdown-and-other-formats-in-python/)
 Converteer docx naar markdown in Python met Aspose.Words, en leer hoe je docx naar pdf of platte tekst kunt converteren met eenvoudige codevoorbeelden.
 
+### [Exporteer Word‑vergelijkingen naar LaTeX met Python](./export-word-equations-to-latex-using-python/)
+Exporteer Word‑vergelijkingen naar LaTeX met Python. Deze gids laat zien hoe je Word als txt opslaat en Word‑wiskunde efficiënt naar LaTeX converteert.
+
+### [Hoe docx naar pdf te converteren met toegankelijkheid met Python](./how-to-convert-docx-to-pdf-with-accessibility-using-python/)
+convert docx naar pdf terwijl de toegankelijkheid behouden blijft. Leer een Word‑document exporteren als pdf met PDF/UA‑conformiteit in Python.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

@@ -324,6 +324,12 @@ Naucz się zapisywać dokumenty Word jako Markdown i eksportować równania Word
 ### [Konwertuj docx na markdown i inne formaty w Pythonie](./convert-docx-to-markdown-and-other-formats-in-python/)
 Konwertuj pliki docx na markdown w Pythonie przy użyciu Aspose.Words i dowiedz się, jak przekształcić docx na PDF lub zwykły tekst za pomocą prostych przykładów kodu.
 
+### [Eksportuj równania z Worda do LaTeXa przy użyciu Pythona](./export-word-equations-to-latex-using-python/)
+Eksportuj równania z Worda do LaTeX przy użyciu Pythona. Ten przewodnik pokazuje, jak zapisać dokument Word jako txt i efektywnie konwertować matematyczne formuły Worda na LaTeX.
+
+### [Jak przekonwertować plik docx na pdf z dostępnością przy użyciu Pythona](./how-to-convert-docx-to-pdf-with-accessibility-using-python/)
+Konwertuj docx na pdf, zachowując dostępność. Dowiedz się, jak wyeksportować dokument Word jako pdf zgodny z PDF/UA w Pythonie.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

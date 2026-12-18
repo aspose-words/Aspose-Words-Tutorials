@@ -99,6 +99,9 @@ Python을 사용하여 Word 문서의 도형에 그림자를 추가합니다. Wo
 ### [Python을 사용하여 Word에서 도형에 그림자 추가하는 방법](./how-to-add-shadow-to-shape-in-word-using-python/)
 Aspose.Words for Python을 사용하여 Word에서 도형에 그림자를 추가하는 방법을 배우세요 – 단계별 코드, 설명 및 모범 사례.
 
+### [Python으로 빈 워드 문서를 만들고 도형에 그림자 추가](./create-blank-word-document-and-add-shadow-to-shape-in-python/)
+Python으로 빈 워드 문서를 만든 다음, 도형에 그림자를 추가하고 그림자 효과를 적용하며 그림자 불투명도를 변경하여 깔끔한 문서를 만들 수 있습니다.
+
 ## 추가 자료
 
 - [Python-net 문서용 Aspose.Words](https://docs.aspose.com/words/python-net/)

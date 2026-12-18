@@ -98,6 +98,9 @@
 
 ### [كيفية إضافة ظل إلى الشكل في Word باستخدام Python](./how-to-add-shadow-to-shape-in-word-using-python/)
 تعلم كيفية إضافة ظل إلى الشكل في Word باستخدام Aspose.Words للغة Python – كود خطوة بخطوة، شروحات، وأفضل الممارسات.
+
+### [إنشاء مستند Word فارغ وإضافة ظل إلى الشكل في Python](./create-blank-word-document-and-add-shadow-to-shape-in-python/)
+إنشاء مستند Word فارغ في بايثون، ثم تعلم كيفية إضافة ظل إلى شكل، وتطبيق تأثير الظل، وتغيير شفافية الظل للحصول على مستندات مصقولة.
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}

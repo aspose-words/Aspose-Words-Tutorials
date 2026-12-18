@@ -95,6 +95,9 @@ Adicionar sombra a uma forma em um documento Word com Python. Aprenda como inser
 ### [Como adicionar sombra a uma forma no Word usando Python](./how-to-add-shadow-to-shape-in-word-using-python/)
 Aprenda a adicionar sombra a formas no Word com Aspose.Words para Python – código passo a passo, explicações e boas práticas.
 
+### [Criar documento Word em branco e adicionar sombra à forma em Python](./create-blank-word-document-and-add-shadow-to-shape-in-python/)
+Crie um documento Word em branco em Python, depois aprenda como adicionar sombra a uma forma, aplicar efeito de sombra e alterar a opacidade da sombra para documentos refinados.
+
 ## Recursos adicionais
 
 - [Aspose.Words para documentação do Python-net](https://docs.aspose.com/words/python-net/)
