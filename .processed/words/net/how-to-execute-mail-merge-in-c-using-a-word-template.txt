@@ -1,0 +1,7 @@
+Title: How to execute mail merge in C# using a Word template
+Slug: how-to-execute-mail-merge-in-c-using-a-word-template
+Category: working-with-fields
+ProcessedDate: 2026-12-20T22:33:24.018248
+SourceRepo: AI Search API
+Keywords: execute mail merge, mail merge word document, load word template, fill word template, automate word merge
+PRNumber: 1263
