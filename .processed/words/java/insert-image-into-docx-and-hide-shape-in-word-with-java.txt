@@ -1,0 +1,7 @@
+Title: Insert image into docx and hide shape in Word with Java
+Slug: insert-image-into-docx-and-hide-shape-in-word-with-java
+Category: images-shapes
+ProcessedDate: 2026-12-20T23:45:40.124476
+SourceRepo: AI Search API
+Keywords: insert image into docx, how to hide picture, how to insert logo, hide shape in word, create word document java
+PRNumber: 1264
