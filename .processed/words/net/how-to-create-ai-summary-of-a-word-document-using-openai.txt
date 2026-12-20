@@ -1,0 +1,7 @@
+Title: How to create AI summary of a Word document using OpenAI
+Slug: how-to-create-ai-summary-of-a-word-document-using-openai
+Category: ai-powered-document-processing
+ProcessedDate: 2026-12-20T22:33:18.321398
+SourceRepo: AI Search API
+Keywords: create ai summary, summarize word document, summarize with openai
+PRNumber: 1263
