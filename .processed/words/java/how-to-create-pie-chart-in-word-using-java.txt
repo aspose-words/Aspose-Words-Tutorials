@@ -1,0 +1,7 @@
+Title: How to create pie chart in Word using Java
+Slug: how-to-create-pie-chart-in-word-using-java
+Category: using-document-elements
+ProcessedDate: 2026-12-20T23:45:42.858484
+SourceRepo: AI Search API
+Keywords: how to create pie chart in word
+PRNumber: 1264
