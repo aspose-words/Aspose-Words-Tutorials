@@ -1,0 +1,7 @@
+Title: Create blank Word document and add ActiveX button in Java
+Slug: create-blank-word-document-and-add-activex-button-in-java
+Category: document-manipulation
+ProcessedDate: 2026-12-20T23:45:37.332477
+SourceRepo: AI Search API
+Keywords: create blank word document, create word document java, how to set button dimensions, how to insert activex button, insert command button word
+PRNumber: 1264
