@@ -67,10 +67,12 @@ Cuối cùng, đừng quên kiểm tra [Làm việc với tùy chọn tóm tắt
 | [Cách lưu tài liệu Word đã dịch trong C# với Google AI](./how-to-save-translated-word-document-in-c-with-google-ai/) | Hướng dẫn lưu tài liệu Word đã dịch bằng C# sử dụng Google AI. |
 | [Cách dịch văn bản bằng Google Translate API trong C# – hướng dẫn từng bước](./how-to-translate-text-with-google-translate-api-in-c-step-by/) | Hướng dẫn chi tiết cách sử dụng Google Translate API trong C# để dịch văn bản từng bước. |
 | [Dịch docx sang tiếng Pháp bằng Aspose.Words AI](./how-to-translate-docx-to-french-with-aspose-words-ai/) | Hướng dẫn sử dụng Aspose.Words AI để dịch tài liệu DOCX sang tiếng Pháp một cách tự động và chính xác. |
+| [Dịch tài liệu Word sang tiếng Pháp với Aspose  Words – hướng dẫn C# đầy đủ](./translate-word-document-to-french-with-aspose-words-complete/) | Hướng dẫn chi tiết cách sử dụng Aspose.Words cho .NET và C# để dịch tài liệu Word sang tiếng Pháp một cách tự động và hiệu quả. |
 | [Tóm tắt tài liệu Word bằng API OpenAI sử dụng C#](./summarize-word-document-with-openai-api-using-c/) | Hướng dẫn sử dụng API OpenAI trong C# để tóm tắt tài liệu Word một cách nhanh chóng và hiệu quả. |
 | [Cách tóm tắt tệp Word bằng Aspose.Words.AI trong C#](./how-to-summarize-a-word-file-with-aspose-words-ai-in-c/) | Hướng dẫn chi tiết cách sử dụng Aspose.Words.AI trong C# để tóm tắt tài liệu Word một cách nhanh chóng và hiệu quả. |
 | [Cách tải docx và dịch sang tiếng Pháp trong C#](./how-to-load-docx-and-translate-it-to-french-in-c/) | Hướng dẫn tải tệp DOCX và dịch nội dung sang tiếng Pháp bằng C# sử dụng Aspose.Words và AI. |
 | [Cách tóm tắt tài liệu Word bằng AI sử dụng Aspose.Words](./how-to-ai-summarize-word-document-using-aspose-words/) | Hướng dẫn chi tiết cách sử dụng Aspose.Words và AI để tóm tắt tài liệu Word trong C#. |
+| [Cách tạo bản tóm tắt AI cho tài liệu Word bằng OpenAI](./how-to-create-ai-summary-of-a-word-document-using-openai/) | Hướng dẫn chi tiết cách sử dụng OpenAI để tạo bản tóm tắt AI cho tài liệu Word bằng Aspose.Words và C#. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -46,7 +46,7 @@
 | [转换文档中的字段](./convert-fields-in-document/) 本指南将指导您如何使用 Aspose.Words for .NET 转换 Word 文档中的字段。按照我们的教程，高效地管理和转换文档中的字段。|
 | [转换正文中的字段](./convert-fields-in-body/) 了解如何使用 Aspose.Words for .NET 将页面字段转换为 Word 文档正文中的文本。|
 | [更改区域设置](./change-locale/) 本指南将指导您如何使用 Aspose.Words for .NET 更改 Word 文档的语言环境。非常适合处理国际客户和项目。|
-
+| [在 C# 中使用 Word 模板执行邮件合并](./how-to-execute-mail-merge-in-c-using-a-word-template/) 通过本指南了解如何使用 Aspose.Words for .NET 在 C# 中使用 Word 模板执行邮件合并，实现自动化文档生成。|
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

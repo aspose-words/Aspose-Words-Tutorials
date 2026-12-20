@@ -61,6 +61,7 @@
 | [C# で docx をフランス語に翻訳する – ステップバイステップ ガイド](./how-to-translate-docx-to-french-in-c-step-by-step-guide/) Aspose.Words for .NET と C# を使用し、docx をフランス語に翻訳する手順をステップバイステップで解説します。 |
 | [C# で Word 文書を要約する – AI を活用したステップバイステップ ガイド](./summarize-word-document-in-c-step-by-step-guide-using-ai/) C# と AI を使用して Word 文書を要約する手順を段階的に学びます。 |
 | [DOCX をフランス語に翻訳し、文書翻訳を自動化する方法](./how-to-translate-docx-to-french-and-automate-document-transl/) Aspose.Words for .NET を使用して DOCX をフランス語に翻訳し、翻訳プロセスを自動化する方法を学びます。 |
+| [Aspose.Words を使用して Word 文書をフランス語に翻訳する – 完全 C# ガイド](./translate-word-document-to-french-with-aspose-words-complete/) Aspose.Words for .NET と C# を使用して、Word 文書をフランス語に自動翻訳する完全な手順をご紹介します。 |
 | [ローカル LLM チュートリアル – ローカル LLM を呼び出して文法チェックを実行する方法](./local-llm-tutorial-how-to-call-a-local-llm-and-run-grammar-c/) Aspose.Words for .NET とローカル LLM を組み合わせ、文書の文法チェックを自動化する手順を学びます。 |
 | [C#で要約レポートを作成 – 完全ステップバイステップガイド](./create-summary-report-in-c-complete-step-by-step-guide/) Aspose.Words for .NET を使用して、C#で文書要約レポートを作成する完全な手順を学びます。 |
 | [カスタム AI モデルの作成 – C# における文法チェックの完全ガイド](./create-custom-ai-model-full-guide-to-grammar-checking-in-c/) Aspose.Words for .NET とカスタム AI モデルを組み合わせ、C# で文法チェックを実装する手順を詳しく解説します。 |
@@ -77,6 +78,7 @@
 | [C# で docx を読み込み、フランス語に翻訳する方法](./how-to-load-docx-and-translate-it-to-french-in-c/) Aspose.Words for .NET と AI を使用して、C# で docx ファイルを読み込みフランス語へ自動翻訳する手順を解説します。 |
 | [Aspose.Words を使用した AI による Word 文書の要約方法](./how-to-ai-summarize-word-document-using-aspose-words/) Aspose.Words と AI を組み合わせて、Word 文書を自動的に要約する方法をステップバイステップで解説します。 |
 | [Aspose.Words AI を使用して docx をフランス語に翻訳する方法](./how-to-translate-docx-to-french-with-aspose-words-ai/) Aspose.Words AI を活用し、docx ファイルをフランス語へ自動翻訳する手順をステップバイステップで解説します。 |
+| [OpenAI を使用して Word 文書の AI 要約を作成する方法](./how-to-create-ai-summary-of-a-word-document-using-openai/) OpenAI のモデルを活用し、Word 文書を自動的に要約する手順を解説します。 |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

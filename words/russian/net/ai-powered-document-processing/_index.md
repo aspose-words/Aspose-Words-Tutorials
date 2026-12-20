@@ -57,7 +57,7 @@
 | [Резюмирование документа Word с помощью Aspose.Words AI – Полное руководство](./summarize-word-document-with-aspose-words-ai-full-guide/) | Полное руководство по использованию Aspose.Words AI для создания резюме Word‑документов. |
 | [AI‑резюмирование документов в C# – полное руководство](./ai-document-summarization-in-c-complete-guide/) | Полное руководство по использованию Aspose.Words для .NET и AI‑моделей для резюмирования документов в C#. |
 | [Создать AI‑резюме в C# – пошаговое руководство](./create-ai-summary-in-c-step-by-step-guide/) | Пошаговое руководство по созданию резюме документов с помощью ИИ в C# с использованием Aspose.Words. |
-| [Перевести docx на французский с помощью ИИ в C#](./translate-docx-to-french-with-ai-in-c/) | Пошаговое руководство по переводу документов DOCX на французский язык с использованием ИИ в C# и Aspose.Words. |
+| [Перевести docx на французский с помощью ИИ в C#](./translate-docx-to-french-with-ai-in-c/) | Пошаговое руководство по переводу DOCX‑файлов на французский язык с использованием ИИ в C# и Aspose.Words. |
 | [Резюмирование документа Word на C# – пошаговое руководство с использованием ИИ](./summarize-word-document-in-c-step-by-step-guide-using-ai/) | Узнайте, как с помощью Aspose.Words и ИИ быстро резюмировать документы Word на C#. |
 | [Как переводить текст с помощью Google Translate API в C# – пошаговое руководство](./how-to-translate-text-with-google-translate-api-in-c-step-by/) | Узнайте, как использовать Google Translate API в C# для автоматического перевода текста шаг за шагом. |
 | [Как переводить DOCX на французский и автоматизировать перевод документов](./how-to-translate-docx-to-french-and-automate-document-transl/) | Узнайте, как с помощью Aspose.Words для .NET переводить DOCX на французский и автоматизировать процесс перевода. |
@@ -76,6 +76,7 @@
 | [Как загрузить docx и перевести его на французский в C#](./how-to-load-docx-and-translate-it-to-french-in-c/) | Узнайте, как загрузить файл docx и автоматически перевести его на французский язык с помощью C# и Aspose.Words. |
 | [Как использовать ИИ для резюмирования Word‑документа с помощью Aspose.Words](./how-to-ai-summarize-word-document-using-aspose-words/) |  |
 | [Как перевести docx на французский с помощью Aspose.Words AI](./how-to-translate-docx-to-french-with-aspose-words-ai/) | Узнайте, как использовать Aspose.Words AI для автоматического перевода DOCX‑файлов на французский язык в C#. |
+| [Перевести документ Word на французский с Aspose Words – полное руководство на C#](./translate-word-document-to-french-with-aspose-words-complete/) | Полное руководство по переводу документа Word на французский язык с помощью Aspose.Words в C#. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

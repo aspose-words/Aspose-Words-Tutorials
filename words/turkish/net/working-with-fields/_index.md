@@ -46,7 +46,7 @@ Bu, Aspose.Words for .NET kitaplığını kullanarak Word belgelerindeki alanlar
 | [Belgedeki Alanları Dönüştür](./convert-fields-in-document/) | Bu kılavuzla Aspose.Words for .NET kullanarak Word belgelerindeki alanları nasıl dönüştüreceğinizi öğrenin. Belgelerinizdeki alanları verimli bir şekilde yönetmek ve dönüştürmek için eğitimimizi izleyin. |
 | [Gövdedeki Alanları Dönüştür](./convert-fields-in-body/) | Word belgesinin gövdesindeki Sayfa alanlarını metne dönüştürmek için Aspose.Words for .NET'in nasıl kullanılacağını öğrenin. |
 | [Yerel Ayarı Değiştir](./change-locale/) Bu kılavuzla Aspose.Words for .NET kullanarak Word belgelerindeki yerel ayarları nasıl değiştireceğinizi öğrenin. Uluslararası müşteriler ve projelerle başa çıkmak için mükemmeldir. |
-
+| [C# ile Word şablonu kullanarak posta birleştirme nasıl yapılır](./how-to-execute-mail-merge-in-c-using-a-word-template/) | C# ve Word şablonu ile posta birleştirmeyi adım adım öğrenin. |
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 

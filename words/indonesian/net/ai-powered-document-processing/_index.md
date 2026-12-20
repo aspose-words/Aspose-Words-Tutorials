@@ -76,6 +76,7 @@ Terakhir, jangan lupa untuk memeriksa [Bekerja Dengan Opsi Ringkasan](./working-
 | [Cara memuat docx dan menerjemahkannya ke bahasa Prancis dalam C#](./how-to-load-docx-and-translate-it-to-french-in-c/) | Pelajari cara memuat file DOCX dan menerjemahkannya ke bahasa Prancis menggunakan C# dengan Aspose.Words. |
 | [Cara Meringkas Dokumen Word dengan AI menggunakan Aspose.Words](./how-to-ai-summarize-word-document-using-aspose-words/) | Pelajari cara meringkas dokumen Word secara otomatis menggunakan AI dengan Aspose.Words dalam C#. |
 | [Cara menerjemahkan docx ke Bahasa Prancis dengan Aspose.Words AI](./how-to-translate-docx-to-french-with-aspose-words-ai/) | Pelajari cara menggunakan Aspose.Words AI untuk menerjemahkan file DOCX ke bahasa Prancis secara otomatis. |
+| [Menerjemahkan dokumen Word ke bahasa Prancis dengan Aspose Words – panduan lengkap C#](./translate-word-document-to-french-with-aspose-words-complete/) | Panduan langkah demi langkah untuk menerjemahkan dokumen Word ke bahasa Prancis menggunakan Aspose.Words dalam C#. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

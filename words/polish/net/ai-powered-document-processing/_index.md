@@ -73,10 +73,11 @@ Na koniec nie zapomnij sprawdzić naszego [Praca z opcjami podsumowania](./worki
 | [Jak zapisać przetłumaczony dokument Word w C# przy użyciu Google AI](./how-to-save-translated-word-document-in-c-with-google-ai/) | Dowiedz się, jak w C# zapisać dokument Word po przetłumaczeniu przy użyciu Google AI. |
 | [Jak podsumować dokument Word przy użyciu OpenAI w C#](./how-to-summarize-word-document-with-openai-in-c/) | Dowiedz się, jak używać OpenAI w C# do automatycznego podsumowywania dokumentów Word przy pomocy Aspose.Words. |
 | [Podsumowanie dokumentu Word przy użyciu API OpenAI w C#](./summarize-word-document-with-openai-api-using-c/) | Dowiedz się, jak używać API OpenAI w C# do podsumowywania dokumentów Word przy pomocy Aspose.Words. |
+| [Jak stworzyć podsumowanie AI dokumentu Word przy użyciu OpenAI](./how-to-create-ai-summary-of-a-word-document-using-openai/) | Dowiedz się, jak używać OpenAI w C# do tworzenia podsumowań dokumentów Word przy pomocy Aspose.Words. |
 | [Jak przetłumaczyć tekst przy użyciu Google Translate API w C# – przewodnik krok po kroku](./how-to-translate-text-with-google-translate-api-in-c-step-by/) | Dowiedz się, jak w C# wykorzystać Google Translate API do tłumaczenia tekstu krok po kroku. |
 | [Jak podsumować plik Word przy użyciu Aspose.Words.AI w C#](./how-to-summarize-a-word-file-with-aspose-words-ai-in-c/) | Dowiedz się, jak używać Aspose.Words.AI w C# do podsumowywania plików Word. |
-
 | [Jak przetłumaczyć docx na francuski przy użyciu Aspose.Words AI](./how-to-translate-docx-to-french-with-aspose-words-ai/) | Dowiedz się, jak używać Aspose.Words AI do tłumaczenia plików DOCX na francuski w C#. |
+| [Przetłumacz dokument Word na francuski przy użyciu Aspose Words – kompletny przewodnik C#](./translate-word-document-to-french-with-aspose-words-complete/) | Pełny przewodnik w C#, jak przetłumaczyć dokument Word na francuski przy użyciu Aspose.Words. |
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

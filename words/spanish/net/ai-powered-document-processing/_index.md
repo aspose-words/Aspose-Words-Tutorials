@@ -76,8 +76,8 @@ Por último, no olvides visitar nuestra [Trabajar con opciones de resumen](./wor
 | [Cómo traducir texto con la API de Google Translate en C# – guía paso a paso](./how-to-translate-text-with-google-translate-api-in-c-step-by/) | Aprenda a traducir texto en C# usando la API de Google Translate con una guía paso a paso. |
 | [Cómo resumir un archivo Word con Aspose.Words.AI en C#](./how-to-summarize-a-word-file-with-aspose-words-ai-in-c/) | Aprenda a generar resúmenes automáticos de archivos Word usando Aspose.Words.AI con C# paso a paso. |
 | [Cómo cargar un docx y traducirlo al francés en C#](./how-to-load-docx-and-translate-it-to-french-in-c/) | Aprenda a cargar un archivo docx y traducirlo al francés usando C# y Aspose.Words. |
-
 | [Cómo resumir un documento Word con IA usando Aspose.Words](./how-to-ai-summarize-word-document-using-aspose-words/) | Aprenda a generar resúmenes automáticos de documentos Word con IA y Aspose.Words en C#. |
+| [Traducir documento Word a francés con Aspose Words – guía completa en C#](./translate-word-document-to-french-with-aspose-words-complete/) | Aprenda a traducir documentos Word al francés usando Aspose.Words en C# con una guía paso a paso completa. |
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

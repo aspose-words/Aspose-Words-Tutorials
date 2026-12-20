@@ -46,6 +46,7 @@
 | [문서의 필드 변환](./convert-fields-in-document/) | 이 가이드를 통해 Aspose.Words for .NET을 사용하여 Word 문서의 필드를 변환하는 방법을 알아보세요. 튜토리얼을 따라 문서의 필드를 효율적으로 관리하고 변환해 보세요. |
 | [본문의 필드 변환](./convert-fields-in-body/) | Aspose.Words for .NET을 사용하여 페이지 필드를 Word 문서 본문의 텍스트로 변환하는 방법을 알아보세요. |
 | [로케일 변경](./change-locale/) 이 가이드를 통해 Aspose.Words for .NET을 사용하여 Word 문서의 로캘을 변경하는 방법을 알아보세요. 해외 고객 및 프로젝트 관리에 적합합니다. |
+| [C#와 Word 템플릿을 사용한 메일 병합 실행 방법](./how-to-execute-mail-merge-in-c-using-a-word-template/) | Word 템플릿을 활용해 C#에서 메일 병합을 수행하는 단계별 가이드. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

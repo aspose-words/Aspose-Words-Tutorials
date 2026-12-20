@@ -76,6 +76,8 @@
 | [Aspose.Words.AI के साथ C# में Word फ़ाइल का सारांश कैसे बनाएं](./how-to-summarize-a-word-file-with-aspose-words-ai-in-c/) | Aspose.Words.AI का उपयोग करके C# में Word फ़ाइल को प्रभावी रूप से सारांशित करने की गाइड। |
 | [C# में docx लोड करके फ्रेंच में अनुवाद कैसे करें](./how-to-load-docx-and-translate-it-to-french-in-c/) | C# और Aspose.Words का उपयोग करके docx फ़ाइल को फ्रेंच में अनुवाद करने की प्रक्रिया सीखें। |
 | [Aspose.Words का उपयोग करके AI से Word दस्तावेज़ का सारांश कैसे बनाएं](./how-to-ai-summarize-word-document-using-aspose-words/) | Aspose.Words और AI के साथ C# में Word दस्तावेज़ को प्रभावी रूप से सारांशित करने की चरण‑दर‑चरण गाइड। |
+| [OpenAI का उपयोग करके Word दस्तावेज़ का AI सारांश कैसे बनाएं](./how-to-create-ai-summary-of-a-word-document-using-openai/) | OpenAI मॉडल के साथ .NET में Aspose.Words का उपयोग करके Word दस्तावेज़ का AI सारांश बनाने की प्रक्रिया सीखें। |
+| [Aspose Words के साथ Word दस्तावेज़ को फ्रेंच में अनुवाद करें – पूर्ण C# गाइड](./translate-word-document-to-french-with-aspose-words-complete/) | Aspose.Words और C# का उपयोग करके Word फ़ाइल को फ्रेंच में अनुवाद करने की पूरी प्रक्रिया सीखें। |
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

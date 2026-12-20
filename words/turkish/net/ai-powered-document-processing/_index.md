@@ -42,6 +42,7 @@ Son olarak, şuraya göz atmayı unutmayın: [Özetleme Seçenekleriyle Çalış
 | [Google AI Modeli ile Çalışma](./working-with-google-ai-model/) | Aspose.Words for .NET ve Google AI ile belge işleme sürecinizi bir üst seviyeye taşıyın ve zahmetsizce özlü özetler oluşturun. |
 | [Açık AI Modeli ile Çalışma](./working-with-open-ai-model/) | OpenAI'nin güçlü modelleriyle Aspose.Words for .NET'i kullanarak verimli belge özetlemenin kilidini açın. Şimdi bu kapsamlı kılavuza dalın. |
 | [Özetleme Seçenekleriyle Çalışma](./working-with-summarize-options/) | Hızlı içgörüler için AI modellerini entegre etmeye yönelik adım adım kılavuzumuzla Aspose.Words for .NET kullanarak Word belgelerini etkili bir şekilde özetlemeyi öğrenin. |
+| [OpenAI kullanarak Word belgesinin AI özetini oluşturma](./how-to-create-ai-summary-of-a-word-document-using-openai/) | OpenAI modelleriyle C# kullanarak Word belgelerini AI destekli özetlemeyi adım adım öğrenin. |
 | [C# ile AI Belge Özetleyicisini Kullanma](./how-to-use-an-ai-document-summarizer-in-c/) | C# kullanarak AI destekli belge özetleyicisini nasıl entegre edip kullanacağınızı adım adım öğrenin. |
 | [Yerel LLM Kullanarak C#'ta Dilbilgisi Kontrolü Nasıl Yapılır](./how-to-check-grammar-in-c-using-a-local-llm/) | Yerel bir büyük dil modeliyle C# kodunuzda dilbilgisi hatalarını otomatik tespit edin ve düzeltin. |
 | [OpenAI ile C#'ta Word Belgesini Özetleme](./how-to-summarize-word-document-with-openai-in-c/) | OpenAI modelleriyle C# kullanarak Word belgelerini etkili bir şekilde özetleyin. |
@@ -78,6 +79,7 @@ Son olarak, şuraya göz atmayı unutmayın: [Özetleme Seçenekleriyle Çalış
 | [C# ile docx'i yükleyip Fransızcaya çevirme](./how-to-load-docx-and-translate-it-to-french-in-c/) | C# kullanarak docx dosyasını yükleyip Fransızcaya çevirin. |
 | [Aspose.Words ile AI Kullanarak Word Belgesini Özetleme](./how-to-ai-summarize-word-document-using-aspose-words/) | AI modelleriyle Word belgelerini hızlıca özetleyin, verimliliği artırın. |
 | [Aspose.Words AI ile docx'i Fransızcaya çevirme](./how-to-translate-docx-to-french-with-aspose-words-ai/) | Aspose.Words AI kullanarak docx dosyalarını Fransızcaya otomatik çevirin ve süreci hızlandırın. |
+| [Aspose Words ile Word belgesini Fransızcaya çevirme – tam C# rehberi](./translate-word-document-to-french-with-aspose-words-complete/) | Aspose.Words ve C# kullanarak Word belgelerini Fransızcaya otomatik çevirmenin adım adım tam rehberi. |
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

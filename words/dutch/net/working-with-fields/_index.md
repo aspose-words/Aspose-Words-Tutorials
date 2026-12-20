@@ -45,9 +45,8 @@ Dit is een uitgebreide bron om te leren werken met velden in Word-documenten met
 | [Velden in alinea converteren](./convert-fields-in-paragraph/) | Leer hoe u IF-velden naar platte tekst in Word-documenten kunt converteren met Aspose.Words voor .NET met deze gedetailleerde, stapsgewijze handleiding. |
 | [Velden in document converteren](./convert-fields-in-document/) | Leer hoe u velden in Word-documenten kunt converteren met Aspose.Words voor .NET met deze handleiding. Volg onze tutorial om velden in uw documenten efficiënt te beheren en te transformeren. |
 | [Velden in het hoofdgedeelte converteren](./convert-fields-in-body/) | Leer hoe u Aspose.Words voor .NET gebruikt om paginavelden om te zetten naar tekst in de hoofdtekst van een Word-document. |
-| [Landinstellingen wijzigen](./change-locale/) Leer hoe u de landinstellingen in Word-documenten kunt wijzigen met Aspose.Words voor .NET met deze handleiding. Perfect voor internationale klanten en projecten.
-
-
+| [Landinstellingen wijzigen](./change-locale/) Leer hoe u de landinstellingen in Word-documenten kunt wijzigen met Aspose.Words voor .NET met deze handleiding. Perfect voor internationale klanten en projecten. |
+| [Mail merge uitvoeren in C# met een Word-sjabloon](./how-to-execute-mail-merge-in-c-using-a-word-template/) | Leer hoe u mail merge uitvoert in C# met een Word-sjabloon met Aspose.Words voor .NET. |
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 

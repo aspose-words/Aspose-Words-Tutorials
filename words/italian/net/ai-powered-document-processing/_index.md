@@ -77,6 +77,9 @@ Infine, non dimenticare di dare un'occhiata al nostro [Lavorare con le opzioni d
 | [Come caricare un file DOCX e tradurlo in francese in C#](./how-to-load-docx-and-translate-it-to-french-in-c/) | Scopri come caricare un file DOCX e tradurlo automaticamente in francese usando C# e Aspose.Words. |
 | [Come riassumere un documento Word con AI usando Aspose.Words](./how-to-ai-summarize-word-document-using-aspose-words/) | Scopri come utilizzare l'intelligenza artificiale per riassumere automaticamente documenti Word con Aspose.Words in C#. |
 | [Come tradurre docx in francese con Aspose.Words AI](./how-to-translate-docx-to-french-with-aspose-words-ai/) | Scopri come tradurre file DOCX in francese usando l'AI di Aspose.Words per .NET. |
+| [Come creare un riepilogo AI di un documento Word usando OpenAI](./how-to-create-ai-summary-of-a-word-document-using-openai/) | Scopri come generare un riepilogo AI per documenti Word con OpenAI e Aspose.Words per .NET in pochi passaggi. |
+| [Come tradurre documento Word in francese con Aspose.Words – guida completa C#](./translate-word-document-to-french-with-aspose-words-complete/) | Scopri come tradurre documenti Word in francese usando Aspose.Words per .NET con una guida completa passo‑passo in C#. |
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

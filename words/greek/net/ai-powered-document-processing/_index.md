@@ -69,6 +69,8 @@
 | [Πώς να φορτώσετε docx και να το μεταφράσετε στα Γαλλικά σε C#](./how-to-load-docx-and-translate-it-to-french-in-c/) | Μάθετε πώς να φορτώσετε αρχεία docx και να τα μεταφράσετε αυτόματα στα Γαλλικά χρησιμοποιώντας C# και Aspose.Words. |
 | [Πώς να συνοψίσετε έγγραφο Word με AI χρησιμοποιώντας το Aspose.Words](./how-to-ai-summarize-word-document-using-aspose-words/) | Μάθετε πώς να δημιουργήσετε αυτόματες περιλήψεις εγγράφων Word με AI μέσω Aspose.Words σε C#. |
 | [Πώς να μεταφράσετε docx στα Γαλλικά με το Aspose.Words AI](./how-to-translate-docx-to-french-with-aspose-words-ai/) | Μάθετε πώς να μεταφράζετε αρχεία docx στα γαλλικά χρησιμοποιώντας το Aspose.Words AI σε C#. |
+| [Πώς να δημιουργήσετε AI σύνοψη ενός εγγράφου Word χρησιμοποιώντας το OpenAI](./how-to-create-ai-summary-of-a-word-document-using-openai/) | Μάθετε πώς να δημιουργήσετε αυτόματη σύνοψη εγγράφων Word με AI χρησιμοποιώντας το OpenAI και Aspose.Words. |
+| [Μετάφραση εγγράφου Word στα Γαλλικά με Aspose Words – πλήρης οδηγός C#](./translate-word-document-to-french-with-aspose-words-complete/) | Μάθετε πώς να μεταφράζετε έγγραφα Word στα Γαλλικά χρησιμοποιώντας Aspose.Words με πλήρη οδηγό C#. |
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

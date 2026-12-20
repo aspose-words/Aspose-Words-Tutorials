@@ -46,7 +46,7 @@ Este é um recurso abrangente para aprender a trabalhar com campos em documentos
 | [Converter campos no documento](./convert-fields-in-document/) | Aprenda a converter campos em documentos do Word usando o Aspose.Words para .NET com este guia. Siga nosso tutorial para gerenciar e transformar campos em seus documentos com eficiência. |
 | [Converter campos no corpo](./convert-fields-in-body/) | Aprenda a usar o Aspose.Words for .NET para converter campos de página em texto no corpo de um documento do Word. |
 | [Alterar localidade](./change-locale/) Aprenda a alterar a localidade em documentos do Word usando o Aspose.Words para .NET com este guia. Perfeito para lidar com clientes e projetos internacionais. |
-
+| [Como executar mesclagem de correspondência em C# usando um modelo do Word](./how-to-execute-mail-merge-in-c-using-a-word-template/) | Aprenda a executar mesclagem de correspondência em C# usando um modelo do Word com Aspose.Words para .NET. |
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 

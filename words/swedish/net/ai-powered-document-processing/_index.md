@@ -61,9 +61,9 @@ Slutligen, glöm inte att kolla in våra [Arbeta med sammanfattningsalternativ](
 | [Hur du översätter text med Google Translate API i C# – steg‑för‑steg‑guide](./how-to-translate-text-with-google-translate-api-in-c-step-by/) | Lär dig att översätta text med Google Translate API i C# med en tydlig steg‑för‑steg‑guide. |
 | [Hur du sammanfattar en Word-fil med Aspose.Words.AI i C#](./how-to-summarize-a-word-file-with-aspose-words-ai-in-c/) | Lär dig att automatiskt sammanfatta Word-filer med Aspose.Words.AI i C# med en steg‑för‑steg‑guide. |
 | [Hur du laddar docx och översätter det till franska i C#](./how-to-load-docx-and-translate-it-to-french-in-c/) | Lär dig att ladda en DOCX-fil och översätta den till franska med C# och Aspose.Words AI. |
-
 | [Hur man AI‑sammanfattar Word‑dokument med Aspose.Words](./how-to-ai-summarize-word-document-using-aspose-words/) | Lär dig att automatiskt sammanfatta Word‑dokument med AI och Aspose.Words i C#. |
 | [Hur du översätter docx till franska med Aspose.Words AI](./how-to-translate-docx-to-french-with-aspose-words-ai/) | Lär dig att översätta DOCX-filer till franska med hjälp av Aspose.Words AI i en steg‑för‑steg‑guide. |
+| [Hur du skapar AI‑sammanfattning av ett Word‑dokument med OpenAI](./how-to-create-ai-summary-of-a-word-document-using-openai/) | Lär dig att automatiskt generera en AI‑sammanfattning av Word‑dokument med OpenAI i C#. |
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}
