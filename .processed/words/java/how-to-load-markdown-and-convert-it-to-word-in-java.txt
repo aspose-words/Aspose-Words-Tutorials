@@ -1,0 +1,7 @@
+Title: How to load markdown and convert it to Word in Java
+Slug: how-to-load-markdown-and-convert-it-to-word-in-java
+Category: document-converting
+ProcessedDate: 2026-12-20T23:45:32.439846
+SourceRepo: AI Search API
+Keywords: how to load markdown, convert markdown to docx, convert markdown to word, markdown to word document, save markdown as word
+PRNumber: 1264
