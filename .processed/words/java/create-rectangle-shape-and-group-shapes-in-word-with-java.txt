@@ -1,0 +1,7 @@
+Title: Create rectangle shape and group shapes in Word with Java
+Slug: create-rectangle-shape-and-group-shapes-in-word-with-java
+Category: images-shapes
+ProcessedDate: 2026-12-20T23:45:27.232971
+SourceRepo: AI Search API
+Keywords: create rectangle shape, group shapes in word, add line shape, set fill color, set line color
+PRNumber: 1264
