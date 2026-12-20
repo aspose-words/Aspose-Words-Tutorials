@@ -1,0 +1,7 @@
+Title: Translate Word document to French with Aspose Words – complete C# guide
+Slug: translate-word-document-to-french-with-aspose-words-complete
+Category: ai-powered-document-processing
+ProcessedDate: 2026-12-20T22:33:21.476573
+SourceRepo: AI Search API
+Keywords: how to use aspose, translate word document, how to translate docx, translate english to french, translate docx to french
+PRNumber: 1263
