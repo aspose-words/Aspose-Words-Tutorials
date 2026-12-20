@@ -1,0 +1,7 @@
+Title: How to insert structured document tag in Java
+Slug: how-to-insert-structured-document-tag-in-java
+Category: using-document-elements
+ProcessedDate: 2026-12-20T23:45:29.990249
+SourceRepo: AI Search API
+Keywords: insert structured document tag
+PRNumber: 1264
