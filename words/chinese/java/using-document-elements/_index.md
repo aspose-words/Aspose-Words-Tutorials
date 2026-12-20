@@ -45,6 +45,8 @@
 ## 使用文档元素教程
 ### [How to create structured document tag in Java using Aspose.Words](./how-to-create-structured-document-tag-in-java-using-aspose-w/)
 
+### [How to insert structured document tag in Java](./how-to-insert-structured-document-tag-in-java/)
+
 ### [How to initialize DocumentBuilder for new document using Aspose.Words](./how-to-initialize-documentbuilder-for-new-document-using-asp/)
 
 
@@ -123,24 +125,24 @@
 ### [在 Aspose.Words for Java 中使用 Java 向 Word 文档添加饼图](./how-to-add-a-pie-chart-to-a-word-document-using-java/)
 
 ### [在 Aspose.Words for Java 中创建 ActiveX 命令按钮](./how-to-create-activex-command-button-in-java/)
-学习如何在 Aspose.Words for Java 中创建 ActiveX 命令按钮，实现交互式文档功能。
+
 ### [在 Aspose.Words for Java 中创建空白 Word 文档并添加 ActiveX 按钮](./create-a-blank-word-document-and-add-an-activex-button-java/)
-学习如何在 Java 中创建空白 Word 文档并添加 ActiveX 按钮。
+
 ### [在 Word 中插入饼图并添加数据标签百分比](./how-to-insert-pie-chart-in-word-add-data-label-percent/)
-学习在 Aspose.Words for Java 中插入饼图并添加显示百分比的数据标签。
 
 ### [在 Aspose.Words for Java 中向 Word 文档添加按钮 – 步骤指南](./how-to-add-button-to-word-document-step-by-step-guide/)
-本教程逐步演示如何使用 Aspose.Words for Java 在 Word 文档中插入按钮并设置其属性。
+
 ### [在 Aspose.Words for Java 中爆炸饼图切片](./how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
-学习如何在 Aspose.Words for Java 中将饼图切片突出显示，实现更具视觉冲击力的图表。
+
 ### [在 Aspose.Words for Java 中设置按钮位置](./how-to-set-button-position-in-a-word-document-with-java/)
-学习如何在 Word 文档中使用 Aspose.Words for Java 将按钮放置在指定位置。
+
 ### [使用 Java 和 Aspose.Words 在 Word 中创建图表](./how-to-create-chart-in-word-with-java-and-aspose-words/)
-学习如何使用 Aspose.Words for Java 在 Word 文档中创建并自定义图表。
+
 ### [在 Aspose.Words for Java 中插入饼图 – 完整指南](./insert-pie-chart-word-in-java-complete-guide/)
-学习如何使用 Aspose.Words for Java 在 Word 文档中插入并自定义饼图，完整步骤指南。
+
+### [在 Word 中使用 Java 创建饼图](./how-to-create-pie-chart-in-word-using-java/)
+
 ### [在 Word 文档中添加 ActiveX 并插入饼图](./how-to-add-activex-and-insert-a-pie-chart-in-a-word-doc/)
-学习如何在 Aspose.Words for Java 中使用 ActiveX 并在 Word 文档中插入饼图。
 
 ### [使用 Aspose.Words for Java 在 Word 文档中创建宏按钮](./how-to-create-macro-button-in-a-word-document-with-aspose-wo/)
 

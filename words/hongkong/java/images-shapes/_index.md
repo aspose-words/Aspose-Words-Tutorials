@@ -30,6 +30,8 @@
 
 ### [Create rectangle shape in a Word document using Java](./create-rectangle-shape-in-a-word-document-using-java/)
 
+### [在 Word 中使用 Java 建立矩形形狀並分組形狀](./create-rectangle-shape-and-group-shapes-in-word-with-java/)
+
 ### [在 Java 中添加矩形形狀並分組形狀](./add-rectangle-shape-and-group-shapes-in-java/)
 
 ### [How to create blank Word document and group multiple shapes](./how-to-create-blank-word-document-and-group-multiple-shapes/)
@@ -42,6 +44,7 @@
 
 ### [如何在 Word 中使用 Aspose.Words 隱藏形狀](./how-to-hide-shape-in-word-using-aspose-words/)
 
+### [使用 Java 在 Word 中插入圖像並隱藏形狀](./insert-image-into-docx-and-hide-shape-in-word-with-java/)
 
 ### [How to group shapes in Word with C# and DocumentBuilder](./how-to-group-shapes-in-word-with-c-and-documentbuilder/)
 

@@ -83,6 +83,9 @@ Exploitez `Document doc = new Document(new ByteArrayInputStream(htmlBytes), new 
 
 ## Tutoriels de conversion de documents
 
+### [How to load markdown and convert it to Word in Java](./how-to-load-markdown-and-convert-it-to-word-in-java/)
+
+
 ### [Utiliser la fonction de conversion de documents](./using-document-converting/)
 Apprenez la conversion efficace de documents avec Aspose.Words for Java. Convertissez, fusionnez et traitez les fichiers sans faille. Simplifiez votre flux de travail avec une bibliothèque puissante.
 

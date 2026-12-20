@@ -54,6 +54,8 @@ Java를 사용해 Word 문서에서 구분 기호를 추출하는 방법을 단�
 Aspose.Words for Java에서 주석을 사용하는 방법을 알아보세요. 문서에 주석을 추가하고 사용자 지정하는 방법을 단계별로 안내합니다.
 ### [Java용 Aspose.Words에서 구조화된 문서 태그 만들기](./how-to-create-structured-document-tag-in-java-using-aspose-w/)
 Java에서 Aspose.Words를 사용해 구조화된 문서 태그(SDT)를 만드는 방법을 단계별로 안내합니다.
+### [Java용 Aspose.Words에서 구조화된 문서 태그 삽입](./how-to-insert-structured-document-tag-in-java/)
+Java를 사용해 구조화된 문서 태그(SDT)를 삽입하는 방법을 단계별로 안내합니다.
 ### [Java용 Aspose.Words에서 필드 사용](./using-fields/)
 이 단계별 튜토리얼을 통해 Aspose.Words for Java 필드를 효과적으로 사용하는 방법을 알아보세요. 동적인 Word 문서를 손쉽게 만들어 보세요.
 ### [Java용 Aspose.Words에서 글꼴 사용](./using-fonts/)
@@ -138,14 +140,14 @@ Java용 Aspose.Words를 사용해 Word 문서에 파이 차트를 삽입하고 �
 ### [Aspose.Words for Java를 사용하여 Word 문서에 매크로 버튼 만들기](./how-to-create-macro-button-in-a-word-document-with-aspose-wo/)
 
 ### [C#로 Word 콘텐츠 컨트롤에 자리 표시자 텍스트 설정](./set-placeholder-text-in-a-word-content-control-with-c/)
-C#를 사용하여 Word 문서의 자리표시자를 관리하기 위해 SDT(구조화된 문서 태그)를 추가하는 방법을 단계별로 안내합니다.
+
+### [Java를 사용해 Word 문서에 파이 차트 만들기](./how-to-create-pie-chart-in-word-using-java/)
+Java와 Aspose.Words를 활용해 Word 문서에 파이 차트를 삽입하고 구성하는 방법을 단계별로 안내합니다.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
-
 
 {{< /blocks/products/pf/main-container >}}
 
 {{< /blocks/products/pf/main-wrap-class >}}
-
 
 {{< blocks/products/products-backtop-button >}}

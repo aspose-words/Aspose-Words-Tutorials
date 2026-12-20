@@ -109,12 +109,16 @@ weight: 14
 
 ### [Αποθήκευση docx ως markdown με Aspose.Words – Πλήρης Οδηγός](./save-docx-as-markdown-with-aspose-words-complete-guide/)
 Μάθετε πώς να μετατρέψετε αρχεία docx σε μορφή markdown χρησιμοποιώντας Aspose.Words for Java, βήμα‑βήμα οδηγίες.
+
 ### [Αποθήκευση DOCX ως PDF με Aspose.Words – Πλήρης Οδηγός Java](./save-docx-as-pdf-with-aspose-words-complete-java-guide/)
 Μάθετε πώς να μετατρέψετε αρχεία DOCX σε PDF χρησιμοποιώντας Aspose.Words for Java με πλήρη βήμα‑βήμα οδηγίες.
+
 ### [Μετατροπή docx σε txt σε Java – Πλήρης Οδηγός Προγραμματισμού](./convert-docx-to-txt-in-java-complete-programming-guide/)
 Μάθετε πώς να μετατρέψετε αρχεία docx σε απλό κείμενο txt χρησιμοποιώντας Aspose.Words for Java, βήμα‑βήμα με παραδείγματα κώδικα.
+
 ### [Μετατροπή docx σε markdown με Aspose.Words Java – Πλήρης Οδηγός](./convert-docx-to-markdown-with-aspose-words-java-full-guide/)
 Μάθετε πώς να μετατρέψετε αρχεία DOCX σε μορφή Markdown με Aspose.Words for Java, βήμα‑βήμα, με παραδείγματα κώδικα.
+
 ### [Μετατροπή DOCX σε PDF σε Java – Απλός Οδηγός Χαμηλού Κώδικα](./convert-docx-to-pdf-in-java-simple-low-code-guide/)
 Μάθετε πώς να μετατρέψετε αρχεία DOCX σε PDF με λίγες γραμμές κώδικα χρησιμοποιώντας Aspose.Words for Java.
 
@@ -139,8 +143,12 @@ weight: 14
 ### [Πώς να μετατρέψετε markdown σε docx με Java και Aspose.Words](./how-to-convert-markdown-to-docx-with-java-and-aspose-words/)
 Μάθετε πώς να μετατρέψετε αρχεία markdown σε docx χρησιμοποιώντας Java και Aspose.Words.
 
+### [Πώς να φορτώσετε markdown και να το μετατρέψετε σε Word σε Java](./how-to-load-markdown-and-convert-it-to-word-in-java/)
+Μάθετε πώς να φορτώσετε αρχεία markdown και να τα μετατρέψετε σε έγγραφα Word χρησιμοποιώντας Aspose.Words for Java.
+
 ### [Αποθήκευση Markdown ως DOCX με Java – πλήρης οδηγός](./how-to-save-markdown-as-docx-using-java-complete-guide/)
-Μάθετε πώς να μετατρέψετε αρχεία Markdown σε DOCX χρησιμοποιώντας Aspose.Words for Java, βήμα‑βήμα οδηγίες.
+Μάθετε πώς να μετατρέψετε αρχεία Markdown σε DOCX χρησιμοποιώντας Aspose.Words for Java, βήμα‑βήμα με παραδείγματα κώδικα.
+
 ### [Μετατροπή markdown σε docx με Aspose.Words for Java – οδηγός βήμα‑βήμα](./convert-markdown-to-docx-with-aspose-words-for-java-step-by/)
 Μάθετε πώς να μετατρέψετε αρχεία markdown σε docx χρησιμοποιώντας Aspose.Words for Java, με οδηγίες βήμα‑βήμα.
 

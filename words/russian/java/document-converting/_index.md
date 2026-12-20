@@ -139,6 +139,9 @@ weight: 14
 ### [Как конвертировать docx в markdown с помощью Aspose.Words для Java](./how-to-convert-docx-to-markdown-using-aspose-words-for-java/)
 Узнайте, как преобразовать файлы DOCX в формат Markdown с помощью Aspose.Words for Java.
 
+### [Как загрузить markdown и конвертировать его в Word на Java](./how-to-load-markdown-and-convert-it-to-word-in-java/)
+Узнайте, как загрузить файл markdown и преобразовать его в документ Word с помощью Aspose.Words for Java.
+
 ## Часто задаваемые вопросы
 
 **Q:** *Можно ли конвертировать Word‑файлы, защищённые паролем, в PDF?*  

@@ -43,6 +43,9 @@ Aspose.Words for Javaを使えば、動的なドキュメントを即座に作�
 練習を重ねれば完璧になります。Aspose.Words for Javaを使えば、あっという間にプロ並みのドキュメントを作成、修正、強化できるようになります。コーディングを楽しみましょう！
 
 ## ドキュメント要素チュートリアルの使用
+### [How to create pie chart in Word using Java](./how-to-create-pie-chart-in-word-using-java/)
+
+
 ### [How to initialize DocumentBuilder for new document using Aspose.Words](./how-to-initialize-documentbuilder-for-new-document-using-asp/)
 
 
@@ -78,6 +81,9 @@ Aspose.Words for Javaでヘッダーとフッターの使い方をステップ�
 ### [Aspose.Words for Java のノードの使用](./using-nodes/)
 ### [Java で Aspose.Words を使用して構造化ドキュメントタグを作成する方法](./how-to-create-structured-document-tag-in-java-using-aspose-w/)
 Aspose.Words for Java で構造化ドキュメントタグ（SDT）を作成し、テンプレート化された文書を生成する手順を解説します。
+
+### [Javaで構造化ドキュメントタグを挿入する方法](./how-to-insert-structured-document-tag-in-java/)
+Javaで構造化ドキュメントタグ（SDT）を挿入し、文書をテンプレート化する手順を解説します。
 
 ### [Aspose.Words for Java で円グラフを挿入し、データ ラベルにパーセンテージを追加](./how-to-insert-pie-chart-in-word-add-data-label-percent/)
 Aspose.Words for Java を使用して、Word 文書に円グラフを挿入し、データ ラベルにパーセンテージを表示する手順を学びます。

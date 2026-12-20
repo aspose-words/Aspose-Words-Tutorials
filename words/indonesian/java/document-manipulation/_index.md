@@ -152,6 +152,9 @@ Pelajari cara menambahkan kontrol ActiveX di C#—menyisipkan kontrol ActiveX, m
 ### [Menyisipkan tombol perintah ke dalam dokumen menggunakan kontrol ActiveX](./insert-command-button-into-a-document-using-activex-controls/)
 Masukkan tombol perintah ke dalam dokumen dengan ActiveX. Pelajari cara menambahkan tombol interaktif, mengatur teks tombol, dan menambahkan kontrol ActiveX dalam beberapa langkah.
 
+### [Buat dokumen Word kosong dan tambahkan tombol ActiveX di Java](./create-blank-word-document-and-add-activex-button-in-java/)
+Pelajari cara membuat dokumen Word kosong dan menambahkan tombol ActiveX menggunakan Aspose.Words untuk Java.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

@@ -94,6 +94,8 @@
 Μάθετε πώς να δημιουργήσετε διάγραμμα πίτας σε έγγραφο Word χρησιμοποιώντας Aspose.Words για Java.
 ### [Πώς να προσθέσετε διάγραμμα πίτας σε έγγραφο Word χρησιμοποιώντας Java](./how-to-add-pie-chart-to-a-word-document-using-java/)
 Μάθετε πώς να προσθέσετε διάγραμμα πίτας σε έγγραφο Word με Aspose.Words για Java.
+### [Πώς να δημιουργήσετε διάγραμμα πίτας σε Word χρησιμοποιώντας Java](./how-to-create-pie-chart-in-word-using-java/)
+Μάθετε πώς να δημιουργήσετε διάγραμμα πίτας σε έγγραφο Word με Aspose.Words για Java.
 ### [Πώς να λάβετε διαχωριστικό σε έγγραφα Word με Java](./how-to-get-separator-in-word-docs-with-java/)
 Μάθετε πώς να αποκτήσετε διαχωριστικό σε έγγραφα Word χρησιμοποιώντας Aspose.Words για Java.
 ### [Πώς να προσθέσετε SDT σε C# – πλήρης οδηγός για placeholders του Word](./how-to-add-sdt-in-c-complete-guide-for-word-placeholders/)
@@ -141,7 +143,10 @@
 Μάθετε πώς να δημιουργήσετε κουμπί macro σε έγγραφο Word χρησιμοποιώντας Aspose.Words για Java.
 
 ### [Πώς να δημιουργήσετε ετικέτα δομημένου εγγράφου σε Java χρησιμοποιώντας το Aspose.Words](./how-to-create-structured-document-tag-in-java-using-aspose-w/)
-Μάθετε πώς να δημιουργήσετε Structured Document Tag σε έγγραφο Word με Java και Aspose.Words.
+Μάθετε πώς να δημιουργήσετε Structured Document Tag σε έγγραφο Word με Java.
+
+### [Πώς να εισάγετε ετικέτα δομημένου εγγράφου σε Java](./how-to-insert-structured-document-tag-in-java/)
+Μάθετε πώς να εισάγετε ετικέτα δομημένου εγγράφου σε έγγραφο Word χρησιμοποιώντας Aspose.Words για Java.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

@@ -104,6 +104,7 @@ Word ドキュメント（DOC、DOCX、RTF など）を PDF ファイルに変�
 - [Java で Markdown を DOCX に保存 – 完全ガイド](./how-to-save-markdown-as-docx-using-java-complete-guide/)
 - [Aspose.Words for Java を使用した Markdown から DOCX への変換 – ステップバイステップガイド](./convert-markdown-to-docx-with-aspose-words-for-java-step-by/)
 - [Aspose.Words for Java で docx を markdown に変換する方法](./how-to-convert-docx-to-markdown-using-aspose-words-for-java/)
+- [Java で Markdown をロードして Word に変換する方法](./how-to-load-markdown-and-convert-it-to-word-in-java/)
 
 ## よくある質問
 

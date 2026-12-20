@@ -83,7 +83,7 @@ Aspose.Words for Java ile belge işlemenizi optimize edin. Bu adım adım kılav
 ### [Java için Aspose.Words'de Belge Aralıklarını Kullanma](./using-document-ranges/)
 Java için Aspose.Words'de belge aralığı düzenlemesini öğrenin. Bu kapsamlı kılavuzla metni silmeyi, çıkarmayı ve biçimlendirmeyi öğrenin.
 ### [Java için Aspose.Words'de Yapılandırılmış Belge Etiketlerini (SDT) Kullanma](./using-structured-document-tags/)
-Bu kapsamlı kılavuzla Aspose.Words for Java'da Yapılandırılmış Belge Etiketlerini (SDT) nasıl kullanacağınızı öğrenin. SDT'leri oluşturun, değiştirin ve özel XML verilerine bağlayın.
+Bu kapsamlı rehberle Aspose.Words for Java'da Yapılandırılmış Belge Etiketlerini (SDT) nasıl kullanacağınızı öğrenin. SDT'leri oluşturun, değiştirin ve özel XML verilerine bağlayın.
 ### [Java için Aspose.Words'de Stiller ve Temalar Kullanma](./using-styles-and-themes/)
 Aspose.Words for Java ile belge biçimlendirmesini nasıl geliştireceğinizi öğrenin. Kaynak kod örneklerinin bulunduğu bu kapsamlı kılavuzda stilleri, temaları ve daha fazlasını keşfedin.
 ### [Java için Aspose.Words'de İçindekiler Tablosu Oluşturma](./generating-table-of-contents/)
@@ -113,6 +113,8 @@ Java için Aspose.Words'ün Gücünü Açın. Kusursuz Belge Yönetimi için Ana
 ### [Java için Aspose.Words'de Belge Özelliklerini Kullanma](./using-document-properties/)
 Aspose.Words for Java ile belge yönetimini optimize edin. Bu kapsamlı eğitimde belge özellikleriyle çalışmayı, özel meta veri eklemeyi ve daha fazlasını öğrenin.
 ### [Java için Aspose.Words'de Web Uzantılarını Kullanma](./using-web-extensions/)
+### [Java'da boş Word belgesi oluşturma ve ActiveX düğmesi ekleme](./create-blank-word-document-and-add-activex-button-in-java/)
+Java ile boş bir Word belgesi oluşturun ve bir ActiveX düğmesi ekleyin.
 ### [Java için PDF erişilebilirlik etiketleme – Erişilebilir PDF'ler Oluşturma](./pdf-accessibility-tagging-in-java-generate-accessible-pdfs/)
 Aspose.Words for Java kullanarak PDF'leri erişilebilir hale getirmek için etiket eklemeyi ve yapılandırmayı öğrenin.
 ### [Java'da docx ActiveX Düğmesi Oluşturma – Tam Programlama Rehberi](./create-docx-activex-button-in-java-complete-programming-guid/)

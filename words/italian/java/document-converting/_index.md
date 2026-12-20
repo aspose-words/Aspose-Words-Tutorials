@@ -78,6 +78,9 @@ Carica ogni documento, chiama `mainDoc.appendDocument(otherDoc, ImportFormatMode
 ### Convertire Word in HTML e tornare indietro
 Prima, `document.save("temp.html", SaveFormat.HTML)`. Per riconvertire l'HTML in Word, carica il file HTML con `new Document("temp.html")` e salva come DOCX.
 
+### Convertire Word in HTML e tornare indietro
+Sfrutta `Document doc = new Document(new ByteArrayInputStream(htmlBytes), new LoadOptions(LoadFormat.HTML));` e poi `doc.save("output.docx")`.
+
 ### Convertire HTML in documenti Word
 Sfrutta `Document doc = new Document(new ByteArrayInputStream(htmlBytes), new LoadOptions(LoadFormat.HTML));` e poi `doc.save("output.docx")`.
 
@@ -138,6 +141,9 @@ Scopri come trasformare file markdown in documenti Word (DOCX) usando Aspose.Wor
 ### [Come convertire docx in markdown con Aspose.Words per Java](./how-to-convert-docx-to-markdown-using-aspose-words-for-java/)
 Scopri come trasformare file DOCX in Markdown mantenendo formattazione e contenuti, usando Aspose.Words per Java.
 
+### [Come caricare markdown e convertirlo in Word con Java](./how-to-load-markdown-and-convert-it-to-word-in-java/)
+Scopri come caricare file markdown e convertirli in documenti Word usando Aspose.Words per Java.
+
 ## Domande frequenti
 
 **D:** *Posso convertire file Word protetti da password in PDF?*  
@@ -150,7 +156,7 @@ Scopri come trasformare file DOCX in Markdown mantenendo formattazione e contenu
 **R:** In generale, sì. Possono comparire piccole differenze a causa delle limitazioni di styling dell'HTML, ma la maggior parte del contenuto viene preservata.
 
 **D:** *Come garantisco che il PDF generato sia conforme agli standard PDF/A?*  
-**R:** Imposta `PdfSaveOptions.setCompliance(PdfCompliance.PDF_A_1B)` prima del salvataggio.
+**R:** Imposta `PdfSaveOptions.setCompliance(PpdfCompliance.PDF_A_1B)` prima del salvataggio.
 
 **D:** *Esiste un limite alla dimensione dei documenti che posso convertire?*  
 **R:** Non c'è un limite rigido, ma file molto grandi possono richiedere più memoria; considera lo streaming o l'elaborazione a blocchi per carichi di lavoro massivi.

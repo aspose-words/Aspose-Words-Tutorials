@@ -115,6 +115,10 @@ Erfahren Sie, wie Sie Dokumente in Aspose.Words für Java klonen und kombinieren
 
 Erstellen Sie ein leeres Word‑Dokument mit einer interaktiven Schaltfläche per Java.
 
+### [Leeres Word-Dokument erstellen und ActiveX-Schaltfläche in Java hinzufügen](./create-blank-word-document-and-add-activex-button-in-java/)
+
+Erstellen Sie ein leeres Word‑Dokument und fügen Sie per Java eine ActiveX‑Schaltfläche hinzu.
+
 ### [Word-Dokument programmgesteuert bearbeiten und einen Befehlsbutton hinzufügen](./edit-word-document-programmatically-and-add-a-command-button/)
 
 Erfahren Sie, wie Sie ein Word‑Dokument programmgesteuert bearbeiten und einen Befehlsbutton hinzufügen.
@@ -158,7 +162,7 @@ Erfahren Sie, wie Sie ein Kreisdiagramm in Java erstellen, einfügen und die Aus
 Erfahren Sie, wie Sie ActiveX‑Steuerelemente in C# hinzufügen – ActiveX‑Steuerelement einfügen, Befehls‑Schaltfläche hinzufügen und das Dokument als DOCX speichern. Schritt‑für‑Schritt‑Anleitung für interaktive Word‑Dateien.
 
 ### [Befehlsschaltfläche in ein Dokument einfügen mit ActiveX‑Steuerelementen](./insert-command-button-into-a-document-using-activex-controls/)
-Fügen Sie eine Befehls-Schaltfläche mit ActiveX in ein Dokument ein. Erfahren Sie, wie Sie eine interaktive Schaltfläche hinzufügen, den Schaltflächentext festlegen und ein ActiveX-Steuerelement in wenigen Schritten einbinden.
+Fügen Sie eine Befehls‑Schaltfläche mit ActiveX in ein Dokument ein. Erfahren Sie, wie Sie eine interaktive Schaltfläche hinzufügen, den Schaltflächentext festlegen und ein ActiveX‑Steuerelement in wenigen Schritten einbinden.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

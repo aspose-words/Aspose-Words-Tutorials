@@ -58,6 +58,8 @@ Kompletní návod, jak vytvořit a použít PFX soubor pro digitální podpisy v
 ### [Jak podepsat soubor docx v Javě – krok za krokem](./how-to-sign-docx-in-java-step-by-step-guide/)
 ### [Jak přidat digitální podpis do dokumentu Word](./how-to-add-a-digital-signature-to-a-word-document/)
 Naučte se, jak pomocí Aspose.Words pro Javu přidat digitální podpis do souboru Word a zajistit integritu dokumentu.
+### [Jak podepsat dokument Word pomocí certifikátu v Javě](./how-to-sign-a-word-document-with-a-certificate-in-java/)
+Naučte se, jak pomocí Aspose.Words pro Javu podepsat dokument Word certifikátem a zajistit jeho pravost.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -136,6 +136,9 @@ Learn how to convert Word documents to images using Aspose.Words for Java. Step-
 ### [如何使用 Aspose.Words for Java 將 docx 轉換為 markdown](./how-to-convert-docx-to-markdown-using-aspose-words-for-java/)
 了解如何使用 Aspose.Words for Java 將 docx 檔案轉換為 markdown 格式的完整步驟與範例。
 
+### [如何在 Java 中載入 Markdown 並轉換為 Word](./how-to-load-markdown-and-convert-it-to-word-in-java/)
+了解如何使用 Aspose.Words for Java 載入 Markdown 並將其轉換為 Word 文件的完整步驟與範例。
+
 ## Frequently Asked Questions
 
 **Q:** *我可以將受密碼保護的 Word 檔案轉換為 PDF 嗎？*  

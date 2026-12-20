@@ -30,6 +30,7 @@ Aspose.Words for Java を使用した画像と図形の操作方法を、ステ�
 
 ### [Add rectangle shape and group shapes in Java](./add-rectangle-shape-and-group-shapes-in-java/)
 
+### [JavaでWordに矩形シェイプを作成し、シェイプをグループ化する](./create-rectangle-shape-and-group-shapes-in-word-with-java/)
 
 ### [How to create blank Word document and group multiple shapes](./how-to-create-blank-word-document-and-group-multiple-shapes/)
 
@@ -87,6 +88,9 @@ Javaで複数のシェイプをグループ化し、空白のWord文書に挿入
 ### [Word に画像を挿入 – Aspose.Words ステップバイステップ ガイド](./insert-image-into-word-aspose-words-step-by-step-guide/)
 Aspose.Words for Java を使用して、Word 文書に画像を挿入する方法をステップバイステップで学びます。
 
+### [Javaでdocxに画像を挿入し、Wordでシェイプを非表示にする](./insert-image-into-docx-and-hide-shape-in-word-with-java/)
+Javaでdocxに画像を挿入し、Word文書内のシェイプを非表示にする手順をステップバイステップで解説します。
+
 ### [C# を使用して Word に長方形シェイプを挿入する – 完全ガイド](./insert-rectangle-shape-in-word-using-c-complete-guide/)
 C# で Word 文書に長方形シェイプを追加し、カスタマイズする方法を学びます。
 ### [Javaで影付きの空白Word文書を作成 – 完全ガイド](./create-blank-word-with-shadow-in-java-full-guide/)
@@ -109,7 +113,7 @@ Java を使用して Word 文書に長方形の図形を挿入し、サイズや
 ### [C# でグループシェイプの docx を作成し、インタラクティブ コントロールを追加する方法](./how-to-create-group-shape-docx-and-add-interactive-controls/)
 C# を使用して docx にグループシェイプを作成し、インタラクティブなコントロールを組み込む手順を解説します。
 ### [Aspose.Words を使用して Word で図形をグループ化し、長方形を追加する](./group-shapes-in-word-and-add-a-rectangle-with-aspose-words/)
-Aspose.Words for Java を使い、Word 文書内で図形をグループ化し、長方形を追加する方法を解説します。
+Aspose.Words for Java を使用して、Word 文書内で図形をグループ化し、長方形を追加する方法を解説します。
 
 ### [C# と Aspose.Words を使用して Word で図形を非表示にする方法](./how-to-hide-shape-in-word-with-c-and-aspose-words/)
 C# と Aspose.Words を使用して Word 文書内の図形を非表示にする手順を解説します。

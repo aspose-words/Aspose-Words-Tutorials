@@ -144,6 +144,9 @@ Apprenez à modifier un document Word via le code Java et à y insérer un bouto
 ### [Créer un document Word vierge et ajouter un bouton ActiveX en C#](./create-a-blank-word-document-and-add-an-activex-button-in-c/)
 Apprenez à créer un document Word vierge et à y ajouter un bouton ActiveX en C# avec Aspose.Words.
 
+### [Créer un document Word vierge et ajouter un bouton ActiveX en Java](./create-blank-word-document-and-add-activex-button-in-java/)
+Apprenez à créer un document Word vierge et y insérer un bouton ActiveX en Java avec Aspose.Words.
+
 ### [Comment créer un diagramme circulaire, l’insérer et personnaliser son orientation](./how-to-create-a-pie-chart-insert-it-and-customize-orientatio/)
 Créez un diagramme circulaire, insérez‑le dans votre document et personnalisez son orientation avec Aspose.Words pour Java.
 

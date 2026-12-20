@@ -106,7 +106,7 @@ Dowiedz się, jak dzielić dokumenty na strony za pomocą Aspose.Words dla Java.
 ### [Dzielenie dokumentów w Aspose.Words dla Java](./splitting-documents/)
 Dowiedz się, jak efektywnie dzielić dokumenty w Aspose.Words dla Java. Poznaj techniki dotyczące nagłówków, sekcji i zakresów stron.
 ### [Dzielenie dokumentów na strony HTML w Aspose.Words dla Java](./splitting-documents-into-html-pages/)
-Dowiedz się, jak dzielić dokumenty na strony HTML za pomocą Aspose.Words dla Java. Postępuj zgodnie z naszym przewodnikiem krok po kroku, aby uzyskać bezproblemową konwersję dokumentów.
+Dowiedz się, jak dzielić dokumenty na strony HTML za pomocą Aspose.Words for Java. Postępuj zgodnie z naszym przewodnikiem krok po kroku, aby uzyskać bezproblemową konwersję dokumentów.
 
 ### [Dodawanie zawartości za pomocą DocumentBuilder w Aspose.Words dla Java](./adding-content-using-documentbuilder/)
 Tworzenie dokumentów głównych z Aspose.Words dla Java. Przewodnik krok po kroku po dodawaniu tekstu, tabel, obrazów i innych. Twórz oszałamiające dokumenty Word bez wysiłku.
@@ -139,12 +139,13 @@ Dowiedz się, jak tworzyć PDF z pełną dostępnością, dodając znaczniki uł
 Krok po kroku pokażemy, jak dodać przycisk ActiveX do dokumentu DOCX w Javie, wraz z pełnym kodem i wyjaśnieniami.
 ### [Utwórz pusty dokument z interaktywnym przyciskiem polecenia w Word przy użyciu Javy](./create-blank-document-with-an-interactive-command-button-in/)
 Tworzy pusty dokument Word i dodaje interaktywny przycisk polecenia przy użyciu Aspose.Words for Java. 
+### [Utwórz pusty dokument Word i dodaj przycisk ActiveX w Javie](./create-blank-word-document-and-add-activex-button-in-java/)
 ### [Edytuj dokument Word programowo i dodaj przycisk polecenia](./edit-word-document-programmatically-and-add-a-command-button/)
 
 ### [Jak utworzyć dokument Word w Javie przy użyciu Aspose.Words](./how-to-create-a-word-document-in-java-with-aspose-words/)
 Dowiedz się, jak w kilku krokach stworzyć dokument Word w Javie przy użyciu Aspose.Words.
 ### [Dodawanie kontrolki zawartości w dokumencie Word przy użyciu Aspose.Words](./add-content-control-in-word-document-with-aspose-words/)
-### [Utwórz pusty dokument z interaktyjnym przyciskiem polecenia w Word przy użyciu Javy](./create-blank-document-with-an-interactive-command-button-in/)
+### [Utwórz pusty dokument z interaktywnym przyciskiem polecenia w Word przy użyciu Javy](./create-blank-document-with-an-interactive-command-button-in/)
 Tworzy pusty dokument Word i dodaje interaktywny przycisk polecenia przy użyciu Aspose.Words for Java. 
 ### [Jak utworzyć pusty dokument Word z kontrolką tekstową](./how-to-create-a-blank-word-document-with-a-text-control/)
 

@@ -141,6 +141,9 @@ Aprenda a transformar arquivos Markdown em documentos Word (DOCX) usando Aspose.
 ### [Como converter docx para markdown usando Aspose.Words para Java](./how-to-convert-docx-to-markdown-using-aspose-words-for-java/)
 Aprenda a transformar arquivos DOCX em Markdown com Aspose.Words para Java, passo a passo e opções avançadas.
 
+### [Como carregar markdown e convertê-lo para Word em Java](./how-to-load-markdown-and-convert-it-to-word-in-java/)
+Aprenda a ler arquivos Markdown e gerar documentos Word (DOCX) usando Aspose.Words para Java em poucos passos.
+
 ## Perguntas frequentes
 
 **Q:** *Posso converter arquivos Word protegidos por senha para PDF?*  

@@ -184,6 +184,11 @@ Java kullanarak programlı bir şekilde Word belgesine şekil eklemeyi öğrenin
 
 ### [Aspose.Words for Java ile Word belgelerine şekil ekleme](./how-to-add-shape-to-word-documents-with-aspose-words-for-jav/)
 
+### [Java ile Word'de Dikdörtgen Şekil Oluşturma ve Şekilleri Gruplama](./create-rectangle-shape-and-group-shapes-in-word-with-java/)
+Java ile Word belgelerinde dikdörtgen şekil oluşturup, şekilleri gruplayarak yönetmeyi öğrenin.
+
+### [Java ile docx dosyasına resim ekleyin ve Word'de şekli gizleyin](./insert-image-into-docx-and-hide-shape-in-word-with-java/)
+
 ## Ek Kaynaklar
 
 ### [Gizli elips şekliyle boş bir Word belgesi oluşturma](./create-a-blank-word-document-with-a-hidden-ellipse-shape/)

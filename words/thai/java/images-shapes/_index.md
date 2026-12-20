@@ -177,6 +177,15 @@
 
 ### [ซ่อนรูปร่างใน Word ด้วย Aspose.Words](./how-to-hide-shape-in-word-using-aspose-words/)
 
+### [วิธีแทรกรูปทรงโดยใช้ DocumentBuilder ใน C#](./how-to-insert-shape-using-documentbuilder-in-c/)
+
+### [สร้างรูปสี่เหลี่ยมผืนผ้าและจัดกลุ่มรูปร่างใน Word ด้วย Java](./create-rectangle-shape-and-group-shapes-in-word-with-java/)
+เรียนรู้วิธีสร้างรูปสี่เหลี่ยมและจัดกลุ่มรูปร่างในเอกสาร Word ด้วย Aspose.Words สำหรับ Java
+
+### [แทรกรูปภาพลงใน docx และซ่อนรูปร่างใน Word ด้วย Java](./insert-image-into-docx-and-hide-shape-in-word-with-java/)
+
+เรียนรู้วิธีแทรกรูปภาพในไฟล์ docx และซ่อนรูปร่างใน Word ด้วย Java
+
 ## แหล่งข้อมูลเพิ่มเติม
 
 ### [สร้างเอกสาร Word ว่างพร้อมรูปร่างวงรีที่ซ่อนอยู่](./create-a-blank-word-document-with-a-hidden-ellipse-shape/)

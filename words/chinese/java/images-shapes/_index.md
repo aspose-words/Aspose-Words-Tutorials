@@ -28,6 +28,9 @@
 
 ## 可用教程
 
+### [Create rectangle shape and group shapes in Word with Java](./create-rectangle-shape-and-group-shapes-in-word-with-java/)
+
+
 ### [How to hide shape in a Word document using Java](./how-to-hide-shape-in-a-word-document-using-java/)
 
 ### [如何在 Word 中使用 Aspose.Words 隐藏形状](./how-to-hide-shape-in-word-using-aspose-words/)

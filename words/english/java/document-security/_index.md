@@ -60,6 +60,8 @@ Learn how to digitally sign Word documents using Aspose.Words for Java with clea
 Learn how to create and use PFX files for digital signatures in Aspose.Words for Java. Step-by-step guide with source code.
 ### [How to sign docx in Java – step‑by‑step guide](./how-to-sign-docx-in-java-step-by-step-guide/)
 Learn how to digitally sign DOCX files in Java using Aspose.Words with a clear step‑by‑step guide and sample code.
+### [How to sign a Word document with a certificate in Java](./how-to-sign-a-word-document-with-a-certificate-in-java/)
+Learn how to sign Word documents using a certificate in Java with Aspose.Words. Step-by-step guide with sample code.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

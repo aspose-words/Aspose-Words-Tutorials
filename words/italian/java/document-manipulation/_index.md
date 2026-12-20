@@ -121,6 +121,8 @@ Impara a creare PDF accessibili aggiungendo tag di struttura con Aspose.Words pe
 Impara a inserire un pulsante ActiveX in un documento DOCX usando Aspose.Words per Java con esempi di codice passo passo.
 ### [Creare un documento Word vuoto e aggiungere un pulsante ActiveX in C#](./create-a-blank-word-document-and-add-an-activex-button-in-c/)
 Impara a creare un documento Word vuoto e aggiungere un pulsante ActiveX usando C# con Aspose.Words.
+### [Crea documento Word vuoto e aggiungi pulsante ActiveX in Java](./create-blank-word-document-and-add-activex-button-in-java/)
+
 ### [Come creare un documento Word in Java con Aspose.Words](./how-to-create-a-word-document-in-java-with-aspose-words/)
 Crea documenti Word in Java usando Aspose.Words con esempi pratici.
 ### [Aggiungere un controllo di contenuto in un documento Word con Aspose.Words](./add-content-control-in-word-document-with-aspose-words/)
