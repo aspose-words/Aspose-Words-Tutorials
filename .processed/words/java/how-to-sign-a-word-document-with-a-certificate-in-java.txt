@@ -1,0 +1,7 @@
+Title: How to sign a Word document with a certificate in Java
+Slug: how-to-sign-a-word-document-with-a-certificate-in-java
+Category: document-security
+ProcessedDate: 2026-12-20T23:45:34.926145
+SourceRepo: AI Search API
+Keywords: sign word document, sign document with certificate, how to sign word file
+PRNumber: 1264
