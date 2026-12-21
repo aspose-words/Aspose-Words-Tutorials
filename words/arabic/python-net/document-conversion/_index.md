@@ -114,11 +114,6 @@
 ### [حفظ Word كـ PDF مع وضع علامات الأشكال – دليل بايثون كامل](./save-word-as-pdf-with-shape-tagging-full-python-guide/)
 تعلم كيفية حفظ مستندات Word كملفات PDF مع إضافة علامات للأشكال باستخدام Aspose.Words لبايثون.
 ### [حفظ Word كـ PDF مع وضع علامات الأشكال – دليل بايثون كامل](./save-word-as-pdf-with-shape-tagging-full-python-guide/)
-### [حفظ Word كـ PDF مع وضع علامات الأشكال – دليل بايثون كامل](./save-word-as-pdf-with-shape-tagging-full-python-guide/)
-تعلم كيفية حفظ مستندات Word كملفات PDF مع إضافة علامات للأشكال باستخدام Aspose.Words لبايثون.
-### [حفظ Word كـ PDF مع وضع علامات الأشكال – دليل بايثون كامل](./save-word-as-pdf-with-shape-tagging-full-python-guide/)
-تعلم كيفية حفظ مستندات Word كملفات PDF مع إضافة علامات للأشكال باستخدام Aspose.Words لبايثون.
-### [حفظ Word كـ PDF مع وضع علامات الأشكال – دليل بايثون كامل](./save-word-as-pdf-with-shape-tagging-full-python-guide/)
 تعلم كيفية حفظ مستندات Word كملفات PDF مع إضافة علامات للأشكال باستخدام Aspose.Words لبايثون.
 ### [حفظ Word كـ PDF مع وضع علامات الأشكال – دليل بايثون كامل](./save-word-as-pdf-with-shape-tagging-full-python-guide/)
 تعلم كيفية حفظ مستندات Word كملفات PDF مع إضافة علامات للأشكال باستخدام Aspose.Words لبايثون.
@@ -178,14 +173,15 @@
 تصدير معادلات Word إلى LaTeX باستخدام Python. يوضح هذا الدليل كيفية حفظ ملف Word كملف txt وتحويل معادلات Word إلى LaTeX بكفاءة.
 
 ### [كيفية تحويل ملف docx إلى pdf مع إمكانية الوصول باستخدام بايثون](./how-to-convert-docx-to-pdf-with-accessibility-using-python/)
-تحويل docx إلى pdf مع الحفاظ على إمكانية الوصول. تعلم كيفية تصدير مستند Word كملف pdf مع التوافق مع PDF/UA باستخدام Python.
+تحويل docx إلى pdf مع الحفاظ على إمكانية الوصول باستخدام بايثون.
+
+### [تحويل docx إلى markdown باستخدام بايثون و Aspose.Words](./convert-docx-to-markdown-with-python-and-aspose-words/)
+تعلم كيفية تحويل ملفات docx إلى صيغة markdown باستخدام بايثون ومكتبة Aspose.Words.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
-
 
 {{< /blocks/products/pf/main-container >}}
 
 {{< /blocks/products/pf/main-wrap-class >}}
-
 
 {{< blocks/products/products-backtop-button >}}

@@ -130,7 +130,7 @@ Aspose を使って破損した DOCX を復元し、Markdown と PDF に変換�
 ### [LaTeX 方程式付き docx を Markdown に保存する方法 – 完全 Python ガイド](./save-docx-as-markdown-with-latex-equations-python-guide/)
 Python で LaTeX 方程式を保持したまま docx を Markdown に変換し保存する手順を解説します。
 
-### [Aspose.Words で Word を PDF に保存する – 完全 Python ガイド](./save-word-as-pdf-with-aspose-words/)
+### [Aspose.Words で Word を PDF に保存 – 完全 Python ガイド](./save-word-as-pdf-with-aspose-words/)
 Aspose.Words を使用して Word 文書を PDF に変換する手順を Python で解説します。簡単に実装可能です！
 
 ### [Word からアクセシブル PDF を作成する – 完全プログラミングガイド](./create-accessible-pdf-from-word-complete-programming-guide/)
@@ -222,6 +222,7 @@ DOCX をアクセシブルな PDF に変換し、PDF/UA 準拠の文書を生成
 
 ### [Aspose.Words (Python) を使用して DOCX から PDF を保存する方法](./how-to-save-pdf-from-docx-using-aspose-words-python/)
 Aspose.Words for Python を使い、DOCX ファイルを PDF に変換して保存する手順を解説します。
+
 ### [Aspose.Words for Python で Word から LaTeX へ方程式をエクスポート](./export-equations-to-latex-from-word-using-aspose-words-for-p/)
 Word 文書内の数式を LaTeX 形式に変換し、エクスポートする方法を解説します。
 
@@ -341,6 +342,8 @@ Python を使用して Word の数式を LaTeX にエクスポートします。
 
 ### [Pythonでアクセシビリティ対応のdocxをPDFに変換する方法](./how-to-convert-docx-to-pdf-with-accessibility-using-python/)
 アクセシビリティを保ったまま docx を PDF に変換する。Python で PDF/UA に準拠した Word 文書の PDF エクスポート方法を学ぶ。
+
+### [Python と Aspose.Words で docx を Markdown に変換する](./convert-docx-to-markdown-with-python-and-aspose-words/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

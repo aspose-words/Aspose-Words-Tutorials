@@ -157,6 +157,9 @@ Python का उपयोग करके Word समीकरणों को 
 ### [Python का उपयोग करके एक्सेसिबिलिटी के साथ docx को PDF में कैसे बदलें](./how-to-convert-docx-to-pdf-with-accessibility-using-python/)
 डॉक्‍स को पीडीएफ में परिवर्तित करें जबकि पहुँचनीयता को बनाए रखें। पाइथन में पीडीएफ/यूए अनुपालन के साथ वर्ड दस्तावेज़ को पीडीएफ के रूप में निर्यात करना सीखें।
 
+### [Python और Aspose.Words के साथ docx को markdown में बदलें](./convert-docx-to-markdown-with-python-and-aspose-words/)
+Python और Aspose.Words का उपयोग करके docx फ़ाइलों को markdown में बदलने का चरण‑दर‑स्टेप मार्गदर्शन।
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

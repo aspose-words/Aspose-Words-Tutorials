@@ -31,13 +31,13 @@
 นักพัฒนาสามารถลดความซับซ้อนของกระบวนการจัดการเอกสารได้ด้วยการฝึกฝนการแปลงเอกสารด้วย Aspose.Words for Python บทช่วยสอนประกอบด้วยคำแนะนำทีละขั้นตอน ตัวอย่างโค้ด และตัวอย่างจริง ช่วยให้นักพัฒนาสามารถนำฟังก์ชันการแปลงเอกสารที่มีประสิทธิภาพไปใช้กับแอปพลิเคชัน Python ได้ ใช้บทช่วยสอนเหล่านี้เพื่อใช้ประโยชน์จากศักยภาพทั้งหมดของ Aspose.Words เพื่อการแปลงและจัดการเอกสารอย่างราบรื่น
 
 ## บทช่วยสอนการแปลงเอกสาร Python
-### [การแปลงเอกสาร Python - คู่มือฉบับสมบูรณ์](./python-document-conversion/)
+### [การแปลงเdocument Python - คู่มือฉบับสมบูรณ์](./python-document-conversion/)
 เรียนรู้การแปลงเdocument...
 ### [วิธีบันทึก Markdown จาก Word – คู่มือฉบับสมบูรณ์สำหรับ Python](./how-to-save-markdown-from-word-complete-python-guide/)
 เรียนรู้วิธีบันทึกไฟล์...
 
 ### [กู้ไฟล์ DOCX ที่เสียหายและแปลง Word เป็น Markdown](./recover-corrupted-docx-convert-word-to-markdown/)
-เรียนรู้...
+เรียน...
 
 ### [แปลงสมการ Word เป็น LaTeX – บันทึกเป็น .md](./convert-word-equations-to-latex-save-as-md/)
 เรียน...
@@ -53,6 +53,9 @@
 
 ### [แปลง docx เป็น markdown – คู่มือเต็มของ Aspose.Words](./convert-docx-to-markdown-complete-aspose-words-guide/)
 เรียนรู้วิธีแปลงไฟล์ DOCX เป็น Markdown อย่างละเอียดด้วย Aspose.Words Guide ที่ครบถ้วน
+### [แปลง docx เป็น markdown ด้วย Python และ Aspose.Words](./convert-docx-to-markdown-with-python-and-aspose-words/)
+เรียนรู้วิธีแปลงไฟล์ DOCX เป็น Markdown ด้วย Python และ Aspose.Words อย่างละเอียด
+
 ### [วิธีบันทึก Markdown จากไฟล์ DOCX ด้วย Aspose.Words สำหรับ Python](./how-to-save-markdown-from-a-docx-file-using-aspose-words-for/)
 เรียนรู้วิธีบันทึกไฟล์ Markdown จาก DOCX ด้วย Aspose.Words for Python
 

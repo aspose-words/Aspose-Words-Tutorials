@@ -176,7 +176,7 @@ Pulihkan file docx yang rusak dan konversi menjadi markdown menggunakan Aspose.W
 Pelajari cara menyimpan dokumen sebagai PDF dan menghasilkan file PDF/UA yang dapat diakses menggunakan Python. Termasuk kode langkah demi langkah, tips, dan verifikasi.
 
 ### [Cara menyimpan docx sebagai PDF dengan Aspose.Words sambil mengekspor shape](./how-to-save-docx-as-pdf-with-aspose-words-while-exporting-sh/)
-Pelajari cara menyimpan docx sebagai pdf menggunakan Aspose.Words, mengonversi docx ke pdf, dan mengekspor bentuk mengambang sebagai tag inline dalam satu langkah.
+Pelajari cara menyimpan docx sebagai pdf menggunakan Aspose.Words, mengonversi docx ke pdf, dan mengekspor shape mengambang sebagai tag inline dalam satu langkah.
 
 ### [Cara menyimpan docx sebagai teks biasa dan mengekspor persamaan ke LaTeX – panduan langkah demi langkah](./how-to-save-docx-as-plain-text-and-export-equations-to-latex/)
 Pelajari cara menyimpan docx sebagai txt, mengonversi persamaan Word ke LaTeX, dan mengekspor file teks biasa dengan Aspose.Words dalam hitungan menit.
@@ -192,6 +192,9 @@ Ekspor persamaan Word ke LaTeX menggunakan Python. Panduan ini menunjukkan cara 
 
 ### [Cara mengonversi docx ke pdf dengan aksesibilitas menggunakan Python](./how-to-convert-docx-to-pdf-with-accessibility-using-python/)
 Konversi docx ke pdf sambil mempertahankan aksesibilitas. Pelajari cara mengekspor dokumen Word sebagai pdf dengan kepatuhan PDF/UA di Python.
+
+### [Mengonversi docx ke markdown dengan Python dan Aspose.Words](./convert-docx-to-markdown-with-python-and-aspose-words/)
+Pelajari cara mengonversi file DOCX menjadi Markdown menggunakan Aspose.Words untuk Python.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

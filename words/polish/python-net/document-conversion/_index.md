@@ -99,7 +99,7 @@ Dowiedz się, jak przy użyciu Aspose.Words for Python zapisać dokument DOCX ja
 Dowiedz się, jak przy użyciu Aspose.Words for Python osadzić obrazy w plikach Markdown podczas konwersji z DOCX.
 
 ### [Jak osadzić obrazy w Markdown z DOCX – Kompletny przewodnik](./how-to-embed-images-in-markdown-from-docx-full-guide/)
-Dowiedz się, jak przy użyciu Aspose.Words for Python osadzić obrazy w plikach Markdown podczas konwersji z DOCX.
+Dowiedz się, jak przy użyciem Aspose.Words for Python osadzić obrazy w plikach Markdown podczas konwersji z DOCX.
 ### [Zapisz Worda jako Markdown – kompletny przewodnik w Pythonie](./save-word-as-markdown-complete-python-guide/)
 Poznaj, jak przy pomocy Aspose.Words for Python zapisać dokument Word w formacie Markdown.
 
@@ -120,7 +120,7 @@ Dowiedz się, jak przy pomocy Aspose.Words for Python przekształcić równania 
 ### [Konwertuj docx do txt i eksportuj równania z Worda jako LaTeX – Kompletny przewodnik](./convert-docx-to-txt-and-export-equations-from-word-as-latex/)
 Dowiedz się, jak przy użyciu Aspose.Words for Python konwertować DOCX do TXT i eksportować równania Worda jako LaTeX.
 
-### [Jak odzyskać DOCX, konwertować na Markdown i PDF przy użyciu Aspose](./how-to-recover-docx-convert-to-markdown-pdf-with-aspose/)
+### [Jak odzyskać DOCX i przekonwertować go na Markdown i PDF przy użyciu Aspose](./how-to-recover-docx-convert-to-markdown-pdf-with-aspose/)
 Dowiedz się, jak przy użyciu Aspose.Words for Python odzyskać uszkodzony plik DOCX i przekonwertować go na Markdown oraz PDF.
 ### [Zapisz docx jako markdown z równaniami LaTeX – przewodnik w Pythonie](./save-docx-as-markdown-with-latex-equations-python-guide/)
 Dowiedz się, jak przy użyciu Aspose.Words for Python zapisać plik DOCX jako Markdown z zachowaniem równań LaTeX.
@@ -135,7 +135,7 @@ Dowiedz się, jak przy użyciu Aspose.Words for Python wygenerować PDF dostępn
 Dowiedz się, jak przy użyciu Aspose.Words for Python wyeksportować plik DOCX jako Markdown w pełnym przewodniku krok po kroku.
 
 ### [Utwórz siatkę PNG z dokumentu Word – kompletny przewodnik krok po kroku](./create-png-grid-from-word-document-complete-step-by-step-gui/)
-Dowiedz się, jak przy użyciu Aspose.Words for Python wygenerować siatkę PNG z dokumentu Word.
+Dowiedz się, jak przy użyciem Aspose.Words for Python wygenerować siatkę PNG z dokumentu Word.
 ### [Zapisz Word jako PDF – konwertuj kształty na wbudowane przy użyciu Aspose.Words](./save-word-as-pdf-convert-shapes-to-inline-with-aspose-words/)
 Dowiedz się, jak przy użyciem Aspose.Words zapisać dokument Word jako PDF, konwertując kształty na wbudowane elementy.
 
@@ -300,9 +300,7 @@ Dowiedz się, jak przy użyciu Aspose.Words for Python odzyskać uszkodzony plik
 
 ### [Konwertuj docx do markdown przy użyciu Aspose.Words w Pythonie](./convert-docx-to-markdown-with-aspose-words-in-python/)
 
-### [Jak zapisać Word jako PDF i przekonwertować DOCX na Markdown](./how-to-save-word-as-pdf-and-convert-docx-to-markdown/)
-
-### [Utwórz dostępny PDF z Worda przy użyciu Aspose.Words dla Pythona](./create-accessible-pdf-from-word-with-aspose-words-for-python/)
+### [Jak zapisać Word jako PDF – Kompletny przewodnik Aspose.Words](./how-to-save-word-as-pdf-complete-aspose-words-guide/)
 
 ### [Jak wyeksportować markdown i odzyskać uszkodzony DOCX przy użyciu Aspose.Words](./how-to-export-markdown-and-recover-a-corrupted-docx-with-asp/)
 
@@ -329,6 +327,9 @@ Eksportuj równania z Worda do LaTeX przy użyciu Pythona. Ten przewodnik pokazu
 
 ### [Jak przekonwertować plik docx na pdf z dostępnością przy użyciu Pythona](./how-to-convert-docx-to-pdf-with-accessibility-using-python/)
 Konwertuj docx na pdf, zachowując dostępność. Dowiedz się, jak wyeksportować dokument Word jako pdf zgodny z PDF/UA w Pythonie.
+
+### [Konwertuj docx do markdown z Pythonem i Aspose.Words](./convert-docx-to-markdown-with-python-and-aspose-words/)
+### [Jak zapisać PDF i przekonwertować DOCX na markdown](./how-to-save-pdf-and-convert-docx-to-markdown/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

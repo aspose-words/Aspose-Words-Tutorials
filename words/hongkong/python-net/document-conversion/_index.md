@@ -136,6 +136,9 @@
 ### [如何使用 Python 將 docx 轉換為具無障礙功能的 PDF](./how-to-convert-docx-to-pdf-with-accessibility-using-python/)
 將 docx 轉換為 pdf，同時保留無障礙功能。學習如何在 Python 中將 Word 文件匯出為符合 PDF/UA 標準的 pdf。
 
+### [使用 Python 與 Aspose.Words 將 docx 轉換為 Markdown](./convert-docx-to-markdown-with-python-and-aspose-words/)
+使用 Aspose.Words for Python 將 docx 檔案轉換為 Markdown 的完整步驟。
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 
