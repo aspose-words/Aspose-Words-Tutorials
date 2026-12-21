@@ -1,0 +1,7 @@
+Title: Convert docx to markdown with Python and Aspose.Words
+Slug: convert-docx-to-markdown-with-python-and-aspose-words
+Category: document-conversion
+ProcessedDate: 2026-12-21T00:04:09.612754
+SourceRepo: AI Search API
+Keywords: convert docx to markdown, save word as markdown, how to convert docx, save document as markdown, convert word equations latex
+PRNumber: 1265
