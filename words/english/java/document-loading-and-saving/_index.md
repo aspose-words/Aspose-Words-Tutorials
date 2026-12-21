@@ -95,226 +95,226 @@ Explore the versatility of Aspose.Words for Java as we delve into saving documen
 
 Document settings are the key to delivering documents tailored to your exact requirements. Learn how to tweak settings such as page size, margins, and fonts to achieve the desired output.
 
-{{< relref "loading-and-saving-html-documents/_index.md" >}}
+[Loading and Saving HTML Documents]({{< relref "loading-and-saving-html-documents/_index.md" >}})
 Learn how to load and save HTML documents in Java using Aspose.Words for Java. Step-by-step guide with code examples for seamless document integration.
 
-{{< relref "using-load-options/_index.md" >}}
+[Using Load Options]({{< relref "using-load-options/_index.md" >}})
 Mastering Load Options in Aspose.Words for Java. Customize document loading, handle encryption, convert shapes, set Word versions, and more for efficient Java document processing.
 
-{{< relref "how-to-specify-encoding-when-loading-a-document-with-aspose/_index.md" >}}
+[How to specify encoding with Aspose.Words for Java using LoadOptions]({{< relref "how-to-specify-encoding-when-loading-a-document-with-aspose/_index.md" >}})
 Learn how to set the correct text encoding when loading documents using Aspose.Words for Java.
 
-{{< relref "create-load-options-in-java-detect-missing-fonts-how-to-load/_index.md" >}}
+[Create Load Options in Java – Detect Missing Fonts & How to Load DOCX]({{< relref "create-load-options-in-java-detect-missing-fonts-how-to-load/_index.md" >}})
 Learn how to create load options in Java, detect missing fonts, and load DOCX files.
 
-{{< relref "configure-loadoptions-for-warnings-complete-java-guide/_index.md" >}}
+[Configure LoadOptions for Warnings – Complete Java Guide]({{< relref "configure-loadoptions-for-warnings-complete-java-guide/_index.md" >}})
 Learn how to configure LoadOptions to capture and handle warnings in Aspose.Words for Java, with full code examples.
 
-{{< relref "configuring-rtf-load-options/_index.md" >}}
+[Configuring RTF Load Options]({{< relref "configuring-rtf-load-options/_index.md" >}})
 Configuring RTF Load Options in Aspose.Words for Java. Learn how to recognize UTF-8 text in RTF documents. Step-by-step guide with code examples.
 
-{{< relref "loading-text-files/_index.md" >}}
+[Loading Text Files with]({{< relref "loading-text-files/_index.md" >}})
 Unlock the Power of Aspose.Words for Java. Learn to Load Text Documents, Manage Lists, Handle Spaces, and Control Text Direction.
 
-{{< relref "how-to-recover-docx-files-with-aspose-words-step-by-step-gui/_index.md" >}}
+[How to Recover DOCX Files with Aspose.Words – Step‑by‑Step Guide]({{< relref "how-to-recover-docx-files-with-aspose-words-step-by-step-gui/_index.md" >}})
 Step‑by‑step guide to recover corrupted DOCX files using Aspose.Words, covering detection, repair options, and saving restored documents.
 
-{{< relref "how-to-recover-docx-save-recovered-document-using-java/_index.md" >}}
+[how to recover docx – save recovered document using Java]({{< relref "how-to-recover-docx-save-recovered-document-using-java/_index.md" >}})
 Learn how to recover a corrupted DOCX file and save the recovered document using Aspose.Words for Java.
 
-{{< relref "how-to-recover-docx-with-aspose-words-enable-recovery-mode/_index.md" >}}
+[How to recover docx with Aspose.Words – Enable Recovery Mode]({{< relref "how-to-recover-docx-with-aspose-words-enable-recovery-mode/_index.md" >}})
 Learn how to enable recovery mode in Aspose.Words for Java to repair corrupted DOCX files and extract content safely.
 
-{{< relref "recover-broken-word-document-complete-java-guide/_index.md" >}}
+[Recover broken word document – Complete Java Guide]({{< relref "recover-broken-word-document-complete-java-guide/_index.md" >}})
 Step‑by‑step guide to recover corrupted DOCX files using Aspose.Words for Java, covering detection, repair, and processing.
 
-{{< relref "how-to-load-markdown-in-java-complete-guide/_index.md" >}}
+[How to Load Markdown in Java – Complete Guide]({{< relref "how-to-load-markdown-in-java-complete-guide/_index.md" >}})
 Learn how to load Markdown files in Java using Aspose.Words for Java. Step‑by‑step guide with code examples.
 
-{{< relref "how-to-read-markdown-file-java-with-aspose-words/_index.md" >}}
+[How to read and load a Markdown file in Java with Aspose.Words]({{< relref "how-to-read-markdown-file-java-with-aspose-words/_index.md" >}})
 Learn how to read markdown files with Aspose.Words for Java.
 
-{{< relref "advance-saving-options/_index.md" >}}
+[Saving Documents in Various Formats with]({{< relref "advance-saving-options/_index.md" >}})
 Learn advanced document manipulation with Aspose.Words for Java. Encrypt, handle metafiles, and more. Your Word documents, your way.
 
-{{< relref "warning-callback-tutorial-load-word-document-in-java/_index.md" >}}
+[Use Aspose.Words IWarningCallback to Load a .docx Word Document in Java]({{< relref "warning-callback-tutorial-load-word-document-in-java/_index.md" >}})
 Learn how to implement a warning callback when loading Word documents in Java using Aspose.Words, handling potential issues during import.
 
-{{< relref "saving-html-documents-with-fixed-layout/_index.md" >}}
+[Saving HTML Documents with Fixed Layout]({{< relref "saving-html-documents-with-fixed-layout/_index.md" >}})
 Learn how to save HTML documents with fixed layout in Aspose.Words for Java. Follow our step-by-step guide for seamless document formatting.
 
-{{< relref "create-blank-word-document-with-java-full-aspose-words-guide/_index.md" >}}
+[Create Blank Word Document with Java – Full Aspose.Words Guide]({{< relref "create-blank-word-document-with-java-full-aspose-words-guide/_index.md" >}})
 Learn how to create a new blank Word document in Java using Aspose.Words, set properties, and save it in various formats.
 
-{{< relref "advance-html-documents-saving-options/_index.md" >}}
+[Saving HTML Documents with]({{< relref "advance-html-documents-saving-options/_index.md" >}})
 In this tutorial, we have covered various advanced HTML document saving options with Aspose.Words for Java. These options empower you to create high-quality HTML.
 
-{{< relref "saving-images-from-documents/_index.md" >}}
+[Saving Images from Documents]({{< relref "saving-images-from-documents/_index.md" >}})
 Learn how to save images from documents using Aspose.Words for Java with our comprehensive step-by-step guide. Customize formats, compression, and more.
 
-{{< relref "saving-documents-as-markdown/_index.md" >}}
+[Saving Documents as Markdown]({{< relref "saving-documents-as-markdown/_index.md" >}})
 Learn how to convert Word documents to Markdown with Aspose.Words for Java. This step-by-step guide covers table alignment, image handling, and more.
 
-{{< relref "saving-documents-as-odt-format/_index.md" >}}
+[Saving Documents as ODT Format]({{< relref "saving-documents-as-odt-format/_index.md" >}})
 Learn how to save documents in ODT format using Aspose.Words for Java. Ensure compatibility with open-source office suites. 
 
-{{< relref "saving-documents-as-ooxml-format/_index.md" >}}
+[Saving Documents as OOXML Format]({{< relref "saving-documents-as-ooxml-format/_index.md" >}})
 Learn how to save documents in OOXML format with Aspose.Words for Java. Secure, optimize, and customize your files effortlessly. 
 
-{{< relref "saving-documents-as-pcl-format/_index.md" >}}
+[Saving Documents as PCL Format]({{< relref "saving-documents-as-pcl-format/_index.md" >}})
 Learn how to save documents in PCL format using Aspose.Words for Java. Step-by-step guide and code examples for efficient document conversion.
 
-{{< relref "how-to-save-docx-file-with-java-insert-content-control-guide/_index.md" >}}
+[How to Save DOCX File with Java – Insert Content Control Guide]({{< relref "how-to-save-docx-file-with-java-insert-content-control-guide/_index.md" >}})
 Learn how to insert content controls and save a DOCX file using Aspose.Words for Java with step‑by‑step examples.
 
-{{< relref "saving-documents-as-pcl-format/_index.md" >}}
+[Saving Documents as PCL Format]({{< relref "saving-documents-as-pcl-format/_index.md" >}})
 Learn how to save documents in PCL format using Aspose.Words for Java. Step-by-step guide and code examples for efficient document conversion.
 
-{{< relref "saving-documents-as-pdf/_index.md" >}}
+[Saving Documents as PDF]({{< relref "saving-documents-as-pdf/_index.md" >}})
 Learn how to save Word documents as PDF using Aspose.Words for Java. Customize fonts, properties, and image quality. A comprehensive guide for PDF conversion.
 
-{{< relref "saving-documents-as-rtf-format/_index.md" >}}
+[Saving Documents as RTF Format]({{< relref "saving-documents-as-rtf-format/_index.md" >}})
 Learn how to save documents as RTF format using Aspose.Words for Java. Step-by-step guide with source code for efficient document conversion.
 
-{{< relref "saving-documents-as-text-files/_index.md" >}}
+[Saving Documents as Text Files]({{< relref "saving-documents-as-text-files/_index.md" >}})
 Learn how to save documents as text files in Aspose.Words for Java. Follow our step-by-step guide with Java code examples.
 
-{{< relref "save-word-document-set-font-settings-handle-missing-fonts/_index.md" >}}
+[Save Word Document – Set Font Settings, Handle Missing Fonts]({{< relref "save-word-document-set-font-settings-handle-missing-fonts/_index.md" >}})
 Learn how to set font settings and handle missing fonts when saving Word documents using Aspose.Words for Java.
 
-{{< relref "determining-document-format/_index.md" >}}
+[Determining Document Format]({{< relref "determining-document-format/_index.md" >}})
 Learn how to detect document formats in Java with Aspose.Words. Identify DOC, DOCX, and more. Organize files efficiently.
 
-{{< relref "how-to-recover-docx-load-corrupted-files-with-recovery-optio/_index.md" >}}
+[How to Recover DOCX – Load Corrupted Files with Recovery Options]({{< relref "how-to-recover-docx-load-corrupted-files-with-recovery-optio/_index.md" >}})
 Learn how to load corrupted DOCX files and recover content using Aspose.Words for Java recovery options.
 
-{{< relref "how-to-recover-docx-complete-guide-to-read-corrupted-word-fi/_index.md" >}}
+[How to recover docx – Complete Guide to Read Corrupted Word Files]({{< relref "how-to-recover-docx-complete-guide-to-read-corrupted-word-fi/_index.md" >}})
 Learn how to recover and read corrupted DOCX files using Aspose.Words for Java with step‑by‑step instructions and code samples.
 
-{{< relref "recover-corrupted-docx-complete-guide-to-fix-and-process-doc/_index.md" >}}
+[Recover corrupted docx – Complete Guide to Fix and Process Documents]({{< relref "recover-corrupted-docx-complete-guide-to-fix-and-process-doc/_index.md" >}})
 Learn how to repair corrupted DOCX files and process them using Aspose.Words for Java.
 
-{{< relref "how-to-recover-docx-files-step-by-step-java-guide/_index.md" >}}
+[How to Recover DOCX Files – Step‑by‑Step Java Guide]({{< relref "how-to-recover-docx-files-step-by-step-java-guide/_index.md" >}})
 Learn how to repair corrupted DOCX files using Aspose.Words for Java with a detailed step‑by‑step guide.
 
-{{< relref "recover-corrupted-docx-with-aspose-words-complete-java-guide/_index.md" >}}
+[Recover corrupted docx with Aspose.Words – Complete Java Guide]({{< relref "recover-corrupted-docx-with-aspose-words-complete-java-guide/_index.md" >}})
 Step‑by‑step guide to recover corrupted DOCX files using Aspose.Words for Java, covering detection, repair, and processing.
 
-{{< relref "capture-font-substitution-warnings-in-java-with-aspose-words/_index.md" >}}
+[Capture Font Substitution Warnings in Java with Aspose.Words – Complete Guide]({{< relref "capture-font-substitution-warnings-in-java-with-aspose-words/_index.md" >}})
 Learn how to capture and handle font substitution warnings in Java using Aspose.Words, ensuring accurate document rendering.
 
-{{< relref "set-recovery-mode-to-recover-broken-word-document/_index.md" >}}
+[set recovery mode to recover broken Word document]({{< relref "set-recovery-mode-to-recover-broken-word-document/_index.md" >}})
 
-{{< relref "how-to-get-missing-fonts-in-java-aspose-words-guide/_index.md" >}}
+[How to Get Missing Fonts in Java – Aspose.Words Guide]({{< relref "how-to-get-missing-fonts-in-java-aspose-words-guide/_index.md" >}})
 Learn how to identify and retrieve missing fonts in Java using Aspose.Words, ensuring proper document rendering.
 
-{{< relref "how-to-recover-docx-enable-recovery-mode-read-warnings/_index.md" >}}
+[How to recover docx – Enable Recovery Mode & Read Warnings]({{< relref "how-to-recover-docx-enable-recovery-mode-read-warnings/_index.md" >}})
 Learn how to recover corrupted DOCX files by enabling recovery mode and reading warnings using Aspose.Words for Java.
 
-{{< relref "capture-font-substitution-warnings-detect-missing-fonts/_index.md" >}}
+[Capture Font Substitution Warnings – Detect Missing Fonts]({{< relref "capture-font-substitution-warnings-detect-missing-fonts/_index.md" >}})
 Learn how to capture font substitution warnings and detect missing fonts using Aspose.Words for Java.
 
-{{< relref "recover-word-document-complete-guide-to-set-recovery-mode-in/_index.md" >}}
+[Recover Word Document – Complete Guide to Set Recovery Mode in Java]({{< relref "recover-word-document-complete-guide-to-set-recovery-mode-in/_index.md" >}})
 Learn how to enable and use recovery mode in Aspose.Words for Java to repair corrupted Word documents and ensure successful processing.
 
-{{< relref "open-corrupted-word-document-set-recovery-mode-in-java/_index.md" >}}
+[Open Corrupted Word Document – Set Recovery Mode in Java]({{< relref "open-corrupted-word-document-set-recovery-mode-in-java/_index.md" >}})
 
-{{< relref "register-warning-callback-in-java-track-missing-fonts/_index.md" >}}
+[Register warning callback in Java – Track missing fonts]({{< relref "register-warning-callback-in-java-track-missing-fonts/_index.md" >}})
 Learn how to register a warning callback in Aspose.Words for Java to track missing font warnings during document processing.
 
-{{< relref "recover-corrupted-docx-using-aspose-words-java/_index.md" >}}
+[recover corrupted docx using Aspose.Words Java]({{< relref "recover-corrupted-docx-using-aspose-words-java/_index.md" >}})
 Learn how to recover corrupted DOCX files using Aspose.Words for Java.
 
-{{< relref "detect-missing-font-substitution-in-java-complete-aspose-wor/_index.md" >}}
+[detect missing font substitution in Java – Complete Aspose.Words Guide]({{< relref "detect-missing-font-substitution-in-java-complete-aspose-wor/_index.md" >}})
 
-{{< relref "recover-corrupted-docx-in-java-complete-programming-guide/_index.md" >}}
+[Recover Corrupted DOCX in Java – Complete Programming Guide]({{< relref "recover-corrupted-docx-in-java-complete-programming-guide/_index.md" >}})
 
-{{< relref "log-font-substitution-warnings-in-java-with-aspose-words/_index.md" >}}
+[Log Font Substitution Warnings in Java with Aspose.Words]({{< relref "log-font-substitution-warnings-in-java-with-aspose-words/_index.md" >}})
 Learn how to capture and log font substitution warnings in Java using Aspose.Words for detailed document processing insights.
 
-{{< relref "load-markdown-underline-in-java-complete-programming-guide/_index.md" >}}
+[Load markdown underline in Java – complete programming guide]({{< relref "load-markdown-underline-in-java-complete-programming-guide/_index.md" >}})
 Learn how to load markdown files with underline formatting in Java using Aspose.Words, with code examples and best practices.
 
-{{< relref "how-to-load-file-from-directory-using-aspose-words-in-c/_index.md" >}}
+[How to load file from directory using Aspose.Words in C#]({{< relref "how-to-load-file-from-directory-using-aspose-words-in-c/_index.md" >}})
 Learn how to load files from a directory using Aspose.Words in C#.
 
-{{< relref "how-to-set-options-in-aspose-words-for-java-complete-guide/_index.md" >}}
+[How to set options in Aspose.Words for Java – complete guide]({{< relref "how-to-set-options-in-aspose-words-for-java-complete-guide/_index.md" >}})
 Comprehensive guide on configuring load and save options in Aspose.Words for Java to control document processing behavior.
 
 ## Frequently asked questions
-### {{< relref "determining-document-format/_index.md" >}}
+### [Determining Document Format]({{< relref "determining-document-format/_index.md" >}})
 Learn how to detect document formats in Java with Aspose.Words. Identify DOC, DOCX, and more. Organize files efficiently.
 
-### {{< relref "recover-corrupted-word-document-using-aspose-words-guide/_index.md" >}}
+### [Recover Corrupted DOCX Word Document Using Aspose.Words LoadOptions – Java Guide]({{< relref "recover-corrupted-word-document-using-aspose-words-guide/_index.md" >}})
 Learn how to recover corrupted Word documents with Aspose.Words. Detailed steps and code examples for restoration.
 
-### {{< relref "loading-and-saving-html-documents/_index.md" >}}
+### [Loading and Saving HTML Documents]({{< relref "loading-and-saving-html-documents/_index.md" >}})
 Learn how to load and save HTML documents with Aspose.Words for Java.
 
-### {{< relref "using-load-options/_index.md" >}}
+### [Using Load Options]({{< relref "using-load-options/_index.md" >}})
 Explore advanced load options for Aspose.Words for Java.
 
-### {{< relref "configuring-rtf-load-options/_index.md" >}}
+### [Configuring RTF Load Options]({{< relref "configuring-rtf-load-options/_index.md" >}})
 Configure RTF load options in Aspose.Words for Java.
 
-### {{< relref "loading-text-files/_index.md" >}}
+### [Loading Text Files with]({{< relref "loading-text-files/_index.md" >}})
 Learn how to load text files using Aspose.Words for Java.
 
-### {{< relref "advance-saving-options/_index.md" >}}
+### [Saving Documents in Various Formats with]({{< relref "advance-saving-options/_index.md" >}})
 Discover advanced saving options in Aspose.Words for Java.
 
-### {{< relref "saving-html-documents-with-fixed-layout/_index.md" >}}
+### [Saving HTML Documents with Fixed Layout]({{< relref "saving-html-documents-with-fixed-layout/_index.md" >}})
 Save HTML documents with fixed layout using Aspose.Words for Java.
 
-### {{< relref "advance-html-documents-saving-options/_index.md" >}}
+### [Saving HTML Documents with]({{< relref "advance-html-documents-saving-options/_index.md" >}})
 Advanced HTML document saving options with Aspose.Words for Java.
 
-### {{< relref "saving-images-from-documents/_index.md" >}}
+### [Saving Images from Documents]({{< relref "saving-images-from-documents/_index.md" >}})
 Save images from documents using Aspose.Words for Java.
 
-### {{< relref "saving-documents-as-markdown/_index.md" >}}
+### [Saving Documents as Markdown]({{< relref "saving-documents-as-markdown/_index.md" >}})
 Convert Word documents to Markdown with Aspose.Words for Java.
 
-### {{< relref "saving-documents-as-odt-format/_index.md" >}}
+### [Saving Documents as ODT Format]({{< relref "saving-documents-as-odt-format/_index.md" >}})
 Save documents as ODT format with Aspose.Words for Java.
 
-### {{< relref "saving-documents-as-ooxml-format/_index.md" >}}
+### [Saving Documents as OOXML Format]({{< relref "saving-documents-as-ooxml-format/_index.md" >}})
 Save documents as OOXML format with Aspose.Words for Java.
 
-### {{< relref "saving-documents-as-pcl-format/_index.md" >}}
+### [Saving Documents as PCL Format]({{< relref "saving-documents-as-pcl-format/_index.md" >}})
 Save documents as PCL format with Aspose.Words for Java.
 
-### {{< relref "saving-documents-as-pdf/_index.md" >}}
+### [Saving Documents as PDF]({{< relref "saving-documents-as-pdf/_index.md" >}})
 Save Word documents as PDF with Aspose.Words for Java.
 
-### {{< relref "saving-documents-as-rtf-format/_index.md" >}}
+### [Saving Documents as RTF Format]({{< relref "saving-documents-as-rtf-format/_index.md" >}})
 Save documents as RTF format with Aspose.Words for Java.
 
-### {{< relref "saving-documents-as-text-files/_index.md" >}}
+### [Saving Documents as Text Files]({{< relref "saving-documents-as-text-files/_index.md" >}})
 Save documents as text files with Aspose.Words for Java.
 
-### {{< relref "determining-document-format/_index.md" >}}
+### [Determining Document Format]({{< relref "determining-document-format/_index.md" >}})
 Detect document formats in Java with Aspose.Words.
 
-### {{< relref "recover-corrupted-docx-complete-guide-to-fix-and-process-doc/_index.md" >}}
+### [Recover corrupted docx – Complete Guide to Fix and Process Documents]({{< relref "recover-corrupted-docx-complete-guide-to-fix-and-process-doc/_index.md" >}})
 Repair corrupted DOCX files and process them with Aspose.Words for Java.
 
-### {{< relref "aspose-words-loadoptions-recover-corrupted-word-docs-in-java/_index.md" >}}
+### [Use Aspose.Words LoadOptions to Recover Corrupted Word Docs in Java]({{< relref "aspose-words-loadoptions-recover-corrupted-word-docs-in-java/_index.md" >}})
 Use loadOptions to recover corrupted Word docs in Java.
 
-### {{< relref "capture-font-substitution-warnings-in-java-with-aspose-words/_index.md" >}}
+### [Capture Font Substitution Warnings in Java with Aspose.Words – Complete Guide]({{< relref "capture-font-substitution-warnings-in-java-with-aspose-words/_index.md" >}})
 Capture font substitution warnings in Java with Aspose.Words.
 
-### {{< relref "aspose-font-substitution-tutorial-handle-missing-fonts/_index.md" >}}
+### [Aspose.Words Font Substitution Tutorial – Handle Missing Fonts in DOCX]({{< relref "aspose-font-substitution-tutorial-handle-missing-fonts/_index.md" >}})
 Handle missing fonts with Aspose.Words font substitution tutorial.
 
-### {{< relref "recover-corrupted-docx-complete-guide-to-fix-and-process-doc/_index.md" >}}
+### [Recover corrupted docx – Complete Guide to Fix and Process Documents]({{< relref "recover-corrupted-docx-complete-guide-to-fix-and-process-doc/_index.md" >}})
 Repair corrupted DOCX files and process them using Aspose.Words for Java.
 
-### {{< relref "recover-corrupted-docx-with-aspose-words-for-java-complete-g/_index.md" >}}
+### [Recover Corrupted DOCX with Aspose.Words for Java LoadOptions – Complete Guide]({{< relref "recover-corrupted-docx-with-aspose-words-for-java-complete-g/_index.md" >}})
 Repair corrupted DOCX files with Aspose.Words for Java.
 
-### {{< relref "capture-font-substitution-warnings-in-java-with-aspose-words/_index.md" >}}
+### [Capture Font Substitution Warnings in Java with Aspose.Words – Complete Guide]({{< relref "capture-font-substitution-warnings-in-java-with-aspose-words/_index.md" >}})
 Capture font substitution warnings in Java with Aspose.Words.
 
 **Q:** How do I programmatically **save images from word** documents?  

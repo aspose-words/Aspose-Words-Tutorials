@@ -206,8 +206,8 @@ If everything is wired correctly, you’ll see the confirmation message and the 
 
 ## Related Tutorials
 
-- {{< relref "../how-to-export-latex-from-word-convert-docx-to-markdown-save/_index.md" >}}
-- {{< relref "../convert-docx-to-markdown-export-math-equations-to-latex-with/_index.md" >}}
+- [How to Export LaTeX from Word: Convert DOCX to Markdown & Save as PDF]({{< relref "../how-to-export-latex-from-word-convert-docx-to-markdown-save/_index.md" >}})
+- [Convert docx to markdown with LaTeX equations using Aspose.Words]({{< relref "../convert-docx-to-markdown-export-math-equations-to-latex-with/_index.md" >}})
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
