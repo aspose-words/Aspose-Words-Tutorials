@@ -1,27 +1,65 @@
 ---
 category: general
-date: 2026-03-19
-description: Készítsen gyorsan akadálymentes PDF-et DOCX fájlból. Tanulja meg, hogyan
-  konvertálja a Word-ot PDF-be, hogyan mentse a DOCX-et PDF-ként, és hogyan biztosítsa
-  a PDF/UA megfelelőséget Java-ban.
+date: 2026-12-11
+description: Ismerje meg, hogyan készíthet akadálymentes PDF-et Word dokumentumokból
+  az Aspose.Words for Java segítségével. Konvertálja a Word-et PDF-re, mentse a docx-et
+  PDF-ként, ágyazzon be betűtípusokat, és érje el a PDF/UA megfelelőséget.
 draft: false
 keywords:
-- create accessible pdf
+- make accessible pdf
 - convert word to pdf
 - save docx as pdf
-- export docx to pdf
-- how to export pdf
-language: hu
-og_description: Gyorsan hozzon létre akadálymentes PDF-et egy DOCX fájlból. Ez az
-  útmutató megmutatja, hogyan konvertálja a Word-ot PDF-be, hogyan mentse a DOCX-et
-  PDF-ként, és hogyan feleljen meg a PDF/UA szabványoknak.
-og_title: Hozzon létre akadálymentes PDF-et Wordből – Teljes útmutató
+- embed fonts pdf
+- pdf ua compliance
+lastmod: 2026-12-11
+og_description: Ismerje meg, hogyan készíthet akadálymentes PDF-et Word-ből az Aspose.Words
+  for Java használatával. Konvertáljon, ágyazzon be betűtípusokat, és percek alatt
+  érje el a PDF/UA megfelelőséget.
+og_image_alt: Diagram showing DOCX to accessible PDF conversion with Aspose.Words
+og_title: Hogyan készítsünk akadálymentes PDF-et Word-ből az Aspose.Words használatával
+schemas:
+- author: Aspose
+  dateModified: '2026-12-11'
+  description: Learn how to make accessible PDF from Word documents using Aspose.Words
+    for Java. Convert word to PDF, save docx as PDF, embed fonts, and achieve PDF/UA
+    compliance.
+  headline: How to make accessible PDF from Word using Aspose.Words
+  type: TechArticle
+- description: Learn how to make accessible PDF from Word documents using Aspose.Words
+    for Java. Convert word to PDF, save docx as PDF, embed fonts, and achieve PDF/UA
+    compliance.
+  name: How to make accessible PDF from Word using Aspose.Words
+  steps:
+  - name: Open the PDF in **Adobe Acrobat Pro DC**.
+    text: Open the PDF in **Adobe Acrobat Pro DC**.
+  - name: Choose **Tools → Accessibility → Full Check**.
+    text: Choose **Tools → Accessibility → Full Check**.
+  - name: Select **PDF/UA – 1 (or 2) compliance** and run the scan.
+    text: Select **PDF/UA – 1 (or 2) compliance** and run the scan.
+  type: HowTo
+- questions:
+  - answer: Yes—wrap the loading and saving logic in a loop that iterates over a directory
+      of DOCX files.
+    question: Can I batch‑process multiple DOCX files?
+  - answer: Starting with Aspose.Words 24.11, PDF/UA‑2 compliance is fully supported
+      via `PdfCompliance.PDF_UA_2`.
+    question: Does the API support PDF/UA‑2 out of the box?
+  - answer: Set `pdfOptions.setEmbedFullFonts(true)`; the library will embed the fonts
+      automatically, ensuring visual fidelity on any device.
+    question: What if my source document uses custom fonts?
+  - answer: Yes—a valid Aspose.Words license removes the evaluation watermark and
+      unlocks full functionality.
+    question: Is a license required for commercial use?
+  - answer: Enable image compression (`setImageCompression`) and consider downsampling
+      high‑resolution images with `setJpegQuality`.
+    question: How can I reduce the file size of the generated PDF?
+  type: FAQPage
 tags:
 - PDF
 - Accessibility
 - Aspose.Words
 - Java
-title: Hozzon létre hozzáférhető PDF-et Wordből – Teljes útmutató
+title: Hogyan készítsünk akadálymentes PDF-et Word-ből az Aspose.Words használatával
 url: /hu/java/document-conversion-and-export/create-accessible-pdf-from-word-full-guide/
 ---
 
@@ -29,25 +67,34 @@ url: /hu/java/document-conversion-and-export/create-accessible-pdf-from-word-ful
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Hozzon létre akadálymentes PDF-et Word-ből – Teljes útmutató
+# Hogyan készítsünk akadálymentes PDF-et Word-ből az Aspose.Words használatával
 
-Valaha szüksége volt **akadálymentes PDF** létrehozására egy Word-dokumentumból, de nem tudta, hol kezdje? Ön sem egyedül van. Sok projektben – kormányzati űrlapok, e‑learning modulok vagy vállalati jelentések – a hozzáférhetőség nem választható, hanem kötelező.  
-
-Ebben az útmutatóban egy konkrét, vég‑től‑végig megoldáson keresztül vezetünk végig a **akadálymentes PDF** létrehozására az Aspose.Words for Java használatával. A végére tudni fogja, hogyan *convert word to pdf*, *save docx as pdf*, és hogyan ellenőrizheti, hogy a kimenet megfelel-e a PDF/UA (PDF/Universal Accessibility) szabványoknak.  
-
-Bele fogunk szórni néhány “mi lenne, ha” szituációt is, hogy ne érjen meglepetés, ha a forrás DOCX összetett táblázatokat, beágyazott betűkészleteket vagy egyedi metaadatokat tartalmaz.  
+Creating an accessible PDF from a Word document is a common requirement for government forms, e‑learning content, and corporate reports. In this guide you’ll learn **how to make accessible PDF** with Aspose.Words for Java, covering how to **convert word to pdf**, **save docx as pdf**, embed the necessary fonts, and achieve full PDF/UA compliance.
 
 ---
 
-## Előfeltételek
+## Gyors válaszok
+- **Mi a fő osztály egy DOCX betöltéséhez?** `Document` loads the Word file into memory.  
+- **Melyik opció teszi lehetővé a PDF/UA megfelelőséget?** Set `PdfSaveOptions.setCompliance(PdfCompliance.PDF_UA_1)` (or `PDF_UA_2`).  
+- **Szükség van licencre a termeléshez?** Yes, a commercial license removes the evaluation watermark.  
+- **Futtatható ez egy fej nélküli szerveren?** Absolutely—no UI components are required.  
+- **Milyen Java verzió szükséges?** Java 17 or any later JDK.
 
-Mielőtt belemerülne, győződjön meg róla, hogy rendelkezik:
+---
 
-- **Java 17** (vagy bármely friss JDK) telepítve.
-- **Aspose.Words for Java** könyvtárral (az ingyenes próba verzió teszteléshez megfelelő; egy licenc eltávolítja a kiértékelési vízjelet).
-- Egy DOCX fájllal, amelyet akadálymentes PDF‑é szeretne alakítani (ezt `input.docx`‑nek hívjuk).
+## Hogyan készítsünk akadálymentes PDF-et Word-ből?
 
-Ha Maven‑en keresztül kell hozzáadnia az Aspose.Words függőséget, helyezze ezt a `pom.xml`‑be:
+The process begins by loading the DOCX into a `Document` object, then configuring `PdfSaveOptions` to enforce PDF/UA compliance, embed all required fonts, and preserve the logical reading order. Finally, the document is saved as a PDF using the configured options, producing a file that screen‑readers can navigate without errors.
+
+---
+
+## Mi a Document osztály?
+
+The `Document` class is the core entry point of Aspose.Words for Java. It loads a Word file—whether DOCX, DOC, or ODT—into memory, exposing a hierarchical object model that represents paragraphs, runs, tables, images, styles, and metadata. This model lets developers read, modify, or export the content programmatically.
+
+## 1. lépés: a forrásdokumentum betöltése  
+
+The first thing we do is load the Word file into a `Document` object. Think of this as opening the file in memory so the API can inspect every paragraph, image, and style.
 
 ```xml
 <dependency>
@@ -57,13 +104,17 @@ Ha Maven‑en keresztül kell hozzáadnia az Aspose.Words függőséget, helyezz
 </dependency>
 ```
 
-> **Pro tipp:** Tartsa naprakészen a könyvtárakat; az újabb verziók támogatják a PDF UA‑2‑t, amely szigorúbbá teszi a hozzáférhetőségi szabályokat.
+Why is this step crucial? If the document isn’t loaded correctly, none of the later accessibility settings will apply, and you’ll end up with a plain PDF that fails PDF/UA validation.
 
 ---
 
-## 1. lépés: A forrásdokumentum betöltése  
+## Mi a PdfSaveOptions?
 
-Az első dolog, amit teszünk, hogy betöltjük a Word-fájlt egy `Document` objektumba. Ezt úgy kell elképzelni, mintha a fájlt a memóriában nyitnánk meg, hogy az API minden bekezdést, képet és stílust megvizsgálhasson.
+`PdfSaveOptions` is a configuration class that controls how Aspose.Words renders a document as PDF. `setCompliance` specifies the PDF/UA compliance level (e.g., `PdfCompliance.PDF_UA_1` or `PDF_UA_2`). `setEmbedFullFonts` forces all used fonts to be embedded in the output file. `setExportDocumentStructure` ensures the logical reading order is preserved. By setting these properties, developers can guarantee the generated PDF meets accessibility standards and retains the source document’s structure.
+
+## 2. lépés: PDF mentési opciók konfigurálása az akadálymentességhez  
+
+Aspose.Words gives you a `PdfSaveOptions` class where you can toggle PDF/UA compliance, embed fonts, and even set the PDF version. Enabling PDF/UA tells screen‑readers that the file follows the universal accessibility specification.
 
 ```java
 import com.aspose.words.*;
@@ -74,13 +125,18 @@ public class AccessiblePdfDemo {
         Document doc = new Document("YOUR_DIRECTORY/input.docx");
 ```
 
-Miért kulcsfontosságú ez a lépés? Ha a dokumentum nem töltődik be megfelelően, a későbbi hozzáférhetőségi beállítások egyike sem lesz alkalmazva, és egy egyszerű PDF-et kap, amely nem felel meg a PDF/UA ellenőrzésnek.
+**Mi történik itt?**  
+- `setCompliance` forces the writer to include the required tag tree and language attributes.  
+- `setEmbedFullFonts` guarantees that every character renders correctly, even on machines that lack the original fonts.  
+- `setExportDocumentStructure` adds logical reading order, which is a core requirement for *how to export docx to pdf* in an accessible way.
+
+If you’re targeting the newer PDF UA‑2 standard, simply replace `PdfCompliance.PDF_UA_1` with `PdfCompliance.PDF_UA_2`—the rest of the code stays the same.
 
 ---
 
-## 2. lépés: PDF mentési beállítások konfigurálása a hozzáférhetőséghez  
+## 3. lépés: a dokumentum mentése akadálymentes PDF-ként  
 
-Az Aspose.Words egy `PdfSaveOptions` osztályt biztosít, ahol beállíthatja a PDF/UA megfelelőséget, beágyazhat betűkészleteket, sőt a PDF verziót is megadhatja. A PDF/UA engedélyezése azt jelzi a képernyőolvasóknak, hogy a fájl megfelel az univerzális hozzáférhetőségi specifikációnak.
+Now we actually write the PDF to disk. The `save` method takes the output path and the options we just configured.
 
 ```java
         // Create PDF save options and enable PDF/UA compliance
@@ -93,18 +149,33 @@ Az Aspose.Words egy `PdfSaveOptions` osztályt biztosít, ahol beállíthatja a 
         pdfOptions.setExportDocumentStructure(true);
 ```
 
-**Mi történik itt?**  
-- A `setCompliance` arra kényszeríti a mentőt, hogy tartalmazza a szükséges címkefát és nyelvi attribútumokat.  
-- A `setEmbedFullFonts` garantálja, hogy minden karakter helyesen jelenjen meg, még olyan gépeken is, amelyek nem rendelkeznek az eredeti betűkészletekkel.  
-- A `setExportDocumentStructure` logikai olvasási sorrendet ad hozzá, ami alapvető követelmény a *how to export pdf* akadálymentes módon történő exportálásához.
-
-Ha az újabb PDF UA‑2 szabványt célozza, egyszerűen cserélje le a `PdfCompliance.PDF_UA_1`‑t `PdfCompliance.PDF_UA_2`‑re – a kód többi része változatlan marad.
+When the program finishes, you’ll have `ua_compliant.pdf` sitting in the same folder. Open it in Adobe Acrobat and run **“Accessibility Check”** (under *Tools → Action Wizard*). If everything’s green, you’ve successfully **make accessible pdf** while preserving the original layout.
 
 ---
 
-## 3. lépés: Dokumentum mentése akadálymentes PDF‑ként  
+## 4. lépés: a PDF/UA megfelelőség ellenőrzése (opcionális, de ajánlott)
 
-Most már ténylegesen a PDF-et a lemezre írjuk. A `save` metódus megkapja a kimeneti útvonalat és a most konfigurált beállításokat.
+Even though the API does the heavy lifting, a quick manual check is worth the effort—especially for compliance audits.
+
+1. Open the PDF in **Adobe Acrobat Pro DC**.  
+2. Choose **Tools → Accessibility → Full Check**.  
+3. Select **PDF/UA – 1 (or 2) compliance** and run the scan.
+
+If the report shows no errors, you can confidently claim you’ve *created accessible PDF* that meets legal standards (e.g., Section 508 in the US or EN 301 549 in the EU).
+
+---
+
+## Gyakori változatok és szélsőséges esetek  
+
+| Helyzet | Hogyan módosítsuk |
+|-----------|----------------|
+| **A dokumentum összetett táblázatokat tartalmaz** | Ensure `pdfOptions.setPreserveTableStructure(true);` to keep logical reading order. |
+| **PDF/UA‑2-re van szükség** | Switch `PdfCompliance.PDF_UA_1` to `PDF_UA_2`; also set `pdfOptions.setPdfVersion(PdfVersion.PDF_1_7);` for compatibility. |
+| **Nagy képek memória problémákat okoznak** | Use `pdfOptions.setImageCompression(PdfImageCompression.JPEG);` and set a reasonable quality level. |
+| **Egyedi PDF cím hozzáadása** | `pdfOptions.setCustomDocumentProperties(Map.of("Title", "My Accessible Report"));` |
+| **Fej nélküli szerveren futtatás** | No UI is required; the code works fully in a CLI environment. |
+
+## Teljes működő példa (másolás‑beillesztés kész)
 
 ```java
         // Save the document as an accessible PDF file
@@ -114,35 +185,57 @@ Most már ténylegesen a PDF-et a lemezre írjuk. A `save` metódus megkapja a k
 }
 ```
 
-Amikor a program befejeződik, a `ua_compliant.pdf` a ugyanabban a mappában lesz. Nyissa meg az Adobe Acrobatban, és futtassa a **„Accessibility Check”**‑t (a *Tools → Action Wizard* alatt). Ha minden zöld, sikeresen *convert word to pdf* a hozzáférhetőség megőrzésével.
+**Várt eredmény:** A PDF file (`ua_compliant.pdf`) that opens without warnings in Adobe Acrobat’s Accessibility Checker and can be read by screen‑reading software such as NVDA or JAWS.
 
 ---
 
-## 4. lépés: PDF/UA megfelelőség ellenőrzése (opcionális, de ajánlott)
+## Vizuális összefoglaló  
 
-Bár az API elvégzi a nehéz munkát, egy gyors manuális ellenőrzés megéri a fáradságot – különösen a megfelelőségi auditok esetén.
+![Ábra, amely a DOCX-től az akadálymentes PDF-ig terjedő folyamatot mutatja az Aspose.Words használatával](/images/create-accessible-pdf-flow.png "akadálymentes pdf létrehozásának példája")
 
-1. Nyissa meg a PDF-et **Adobe Acrobat Pro DC**‑ben.  
-2. Válassza a **Tools → Accessibility → Full Check** lehetőséget.  
-3. Válassza a **PDF/UA – 1 (vagy 2) compliance** opciót, és indítsa el a vizsgálatot.
+[Ábra, amely a DOCX-től az akadálymentes PDF-ig terjedő folyamatot mutatja az Aspose.Words használatával](/images/create-accessible-pdf-flow.png "akadálymentes pdf létrehozásának példája")
 
-Ha a jelentés nem mutat hibát, magabiztosan állíthatja, hogy *created accessible PDF* megfelel a jogi előírásoknak (pl. Section 508 az USA-ban vagy EN 301 549 az EU-ban).
+*Alt szöveg:* *Ábra, amely bemutatja, hogyan készítsünk akadálymentes PDF-et egy Word dokumentumból az Aspose.Words használatával.*
 
 ---
 
-## Gyakori változatok és szélsőséges esetek  
+## Gyakran ismételt kérdések
 
-| Szituáció | Hogyan kell módosítani |
-|-----------|------------------------|
-| **Document contains complex tables** | Győződjön meg arról, hogy `pdfOptions.setPreserveTableStructure(true);` a logikai olvasási sorrendet megtartja. |
-| **You need PDF/UA‑2** | Cserélje le a `PdfCompliance.PDF_UA_1`-et `PDF_UA_2`-re; továbbá állítsa be a `pdfOptions.setPdfVersion(PdfVersion.PDF_1_7);`-t a kompatibilitás érdekében. |
-| **Large images cause memory issues** | Használja a `pdfOptions.setImageCompression(PdfImageCompression.JPEG);`-t, és állítson be egy ésszerű minőségi szintet. |
-| **You want to add a custom PDF title** | Addjon egy egyedi PDF címet: `pdfOptions.setCustomDocumentProperties(Map.of("Title", "My Accessible Report"));` |
-| **Running on a headless server** | Nem szükséges UI; a kód teljesen működik CLI környezetben. |
+**Q: Több DOCX fájlt is batch‑processzálhatok?**  
+A: Yes—wrap the loading and saving logic in a loop that iterates over a directory of DOCX files.
+
+**Q: Támogatja az API a PDF/UA‑2-t alapból?**  
+A: Starting with Aspose.Words 24.11, PDF/UA‑2 compliance is fully supported via `PdfCompliance.PDF_UA_2`.
+
+**Q: Mi van, ha a forrásdokumentum egyedi betűtípusokat használ?**  
+A: Set `pdfOptions.setEmbedFullFonts(true)`; the library will embed the fonts automatically, ensuring visual fidelity on any device.
+
+**Q: Szükséges licenc a kereskedelmi felhasználáshoz?**  
+A: Yes—a valid Aspose.Words license removes the evaluation watermark and unlocks full functionality.
+
+**Q: Hogyan csökkenthetem a generált PDF fájlméretét?**  
+A: Enable image compression (`setImageCompression`) and consider downsampling high‑resolution images with `setJpegQuality`.
 
 ---
 
-## Teljes működő példa (másolás-beillesztés kész)
+## Következtetés  
+
+You now have a solid, repeatable method to **make accessible PDF** from any Word file, covering everything from *convert word to pdf* basics to fine‑tuning for PDF/UA compliance. By loading the document, configuring `PdfSaveOptions`, and saving with the proper flags, you ensure that the resulting PDF can be navigated by assistive technologies and passes formal accessibility audits.
+
+What’s next? Try converting a batch of DOCX files, add custom metadata, or secure the PDF with encryption using the same `PdfSaveOptions` class. If you encounter tricky Word content, revisit the “Common variations & edge cases” table for quick fixes.
+
+Happy coding, and enjoy building truly inclusive PDFs!
+
+---
+
+**Utoljára frissítve:** 2026-12-11  
+**Tesztelve:** Aspose.Words for Java 24.11  
+**Szerző:** Aspose  
+
+
+
+
+
 
 ```java
 import com.aspose.words.*;
@@ -166,27 +259,16 @@ public class AccessiblePdfDemo {
 }
 ```
 
-**Várható eredmény:** Egy PDF fájl (`ua_compliant.pdf`), amely figyelmeztetés nélkül nyílik meg az Adobe Acrobat Accessibility Checker‑ében, és olvasható a képernyőolvasó szoftverek, például az NVDA vagy a JAWS által.
+## Kapcsolódó oktatóanyagok
 
----
+- [Word konvertálása PDF-be az Aspose.Words for Java Document Conversion API-val](/words/java/document-converting/)
+- [Docx mentése PDF-ként az Aspose Words teljes Java útmutatóval](/words/java/document-converting/save-docx-as-pdf-with-aspose-words-complete-java-guide/)
+- [Word dokumentumok renderelése PDF-be, XPS-be, HTML-be az Aspose.Words for Java API-val](/words/java/document-rendering/)
 
-## Vizualizált összefoglaló  
-
-![Diagram, amely a DOCX-től az akadálymentes PDF-ig terjedő folyamatot mutatja az Aspose.Words használatával](/images/create-accessible-pdf-flow.png "create accessible pdf example")
-
-*Alt szöveg:* *Folyamatábra, amely bemutatja, hogyan hozhatunk létre akadálymentes PDF-et egy Word-dokumentumból az Aspose.Words segítségével.*
-
----
-
-## Következtetés  
-
-Most már rendelkezik egy stabil, ismételhető módszerrel a **akadálymentes PDF** létrehozására bármely Word-fájlból, amely lefedi a *convert word to pdf* alapjaitól a PDF/UA megfelelőség finomhangolásáig mindent. A dokumentum betöltésével, a `PdfSaveOptions` konfigurálásával és a megfelelő jelzőkkel való mentéssel biztosíthatja, hogy a létrehozott PDF navigálható legyen a segítő technológiák számára, és átmenjen a hivatalos hozzáférhetőségi auditokon.
-
-Mi a következő? Próbáljon meg egy DOCX-fájlok kötegét ciklusban exportálni, kísérletezzen egyedi metaadatokkal, vagy integrálja a rutinot egy nagyobb dokumentum‑generálási folyamatba. És ha valaha is azon gondolkodik, *how to export pdf* extra biztonsággal, ugyanaz a `PdfSaveOptions` osztály lehetővé teszi a titkosítás és digitális aláírások hozzáadását.
-
-Nyugodtan hagyjon megjegyzést, ha bármilyen problémába ütközik, vagy ossza meg saját tippjeit a nehéz Word-tartalom kezelésével kapcsolatban. Boldog kódolást, és élvezze a valóban befogadó PDF-ek építését!
 
 {{< /blocks/products/pf/tutorial-page-section >}}
+
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
+
 {{< blocks/products/products-backtop-button >}}

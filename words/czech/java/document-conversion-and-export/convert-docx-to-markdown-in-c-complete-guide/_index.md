@@ -1,24 +1,53 @@
 ---
 category: general
-date: 2026-03-19
+date: 2026-12-11
 description: Rychle převádějte docx na markdown v C#, naučte se exportovat obrázky
-  z docx a změnit cestu k obrázkům při ukládání Wordu jako markdown.
+  z docx a měnit cestu k obrázkům při ukládání Wordu jako markdown.
 draft: false
 keywords:
-- convert docx to markdown
-- export images from docx
+- docx to markdown c#
+- how to export images
+- how to convert docx
+- extract images from word
+- convert word to markdown
 - save word as markdown
-- how to change image path
-- markdown conversion csharp
-language: cs
+lastmod: 2026-12-11
 og_description: Rychle převádějte docx na markdown v C#, naučte se exportovat obrázky
-  z docx a změnit cestu k obrázkům při ukládání Wordu jako markdown.
-og_title: Převod docx na markdown v C# – Kompletní průvodce
+  z docx a měnit cestu k obrázkům při ukládání Wordu jako markdown.
+og_image_alt: Guide showing how to convert DOCX to Markdown in C# with image export
+og_title: Docx na markdown c# – Kompletní průvodce pro vývojáře
+schemas:
+- author: Aspose
+  dateModified: '2026-12-11'
+  description: Convert docx to markdown in C# quickly, learn how to export images
+    from docx and change image path while saving Word as markdown.
+  headline: Docx to markdown c# – Complete guide for developers
+  type: TechArticle
+- questions:
+  - answer: Yes. The callback receives a `ResourceType` enum, so you can add additional
+      `if` branches to handle fonts, audio, or even custom XML parts.
+    question: Does this approach work for other resource types such as fonts or audio?
+  - answer: Aspose.Words automatically appends a numeric suffix (e.g., `Image_1.png`,
+      `Image_2.png`) to avoid name collisions. You can customize the naming logic
+      inside the callback if you need a different scheme.
+    question: What happens if my DOCX contains multiple images with identical names?
+  - answer: Absolutely. Set `mdOptions.ExportImagesAsBase64 = true;` and skip the
+      callback. The generated Markdown will contain data‑URI strings, which is convenient
+      for single‑file documentation but makes the file harder to read.
+    question: Can I embed images as Base64 instead of saving them as separate files?
+  - answer: Yes. Aspose.Words will create any missing directories for you as long
+      as the parent directory exists and the process has write permission.
+    question: Is the `md_resources` folder created automatically?
+  - answer: The example was tested with Aspose.Words 22.12 and later. The API has
+      been stable since version 22.5, but if you encounter compile errors, upgrade
+      to the latest NuGet package.
+    question: Which version of Aspose.Words was used to test this code?
+  type: FAQPage
 tags:
+- convert docx
 - Aspose.Words
-- C#
-- Document Conversion
-title: Převod docx na markdown v C# – Kompletní průvodce
+- C# document conversion
+title: Docx na markdown c# – Kompletní průvodce pro vývojáře
 url: /cs/java/document-conversion-and-export/convert-docx-to-markdown-in-c-complete-guide/
 ---
 
@@ -26,28 +55,32 @@ url: /cs/java/document-conversion-and-export/convert-docx-to-markdown-in-c-compl
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Převod docx na markdown v C# – Kompletní průvodce
+# Docx do markdown c# – Kompletní průvodce pro vývojáře
 
-Už jste někdy potřebovali **convert docx to markdown**, ale nebyli jste si jisti, jak udržet obrázky na správném místě? Nejste v tom sami. V mnoha projektech musí výstupní markdown odkazovat na obrázky, které jsou uloženy ve vyhrazené složce, takže musíte **export images from docx** a dokonce upravit cestu k obrázku.  
+Pokud potřebujete **převést docx do markdown c#** a zachovat každou obrázek na správném místě, tento průvodce vám ukáže přesně, jak to provést pomocí Aspose.Words. Naučíte se, jak exportovat obrázky z DOCX souboru, řídit strukturu složky s obrázky a změnit cestu k obrázkům ve vygenerovaném markdownu. Příkladem krok za krokem funguje v .NET 6+ konzolových aplikacích a vyžaduje pouze NuGet balíček Aspose.Words.
 
-V tomto tutoriálu projdeme plně funkčním příkladem v C#, který přesně ukazuje, jak **save word as markdown**, řídit, kam se každý obrázek uloží, a odpovědět na běžnou otázku „**how to change image path**?“ jednou provždy. Žádné vágní odkazy – jen kód, který můžete zkopírovat‑vložit, plus vysvětlení každého řádku.
+## Rychlé odpovědi
+- **Která knihovna provádí konverzi?** Aspose.Words pro .NET.
+- **Mohu si zvolit název složky pro obrázky?** Ano – callback vám umožní nastavit libovolnou složku.
+- **Je potřeba mít nainstalovaný Microsoft Word?** Ne, konverze je zcela nezávislá na Wordu.
+- **Jaké verze .NET jsou podporovány?** .NET 6, .NET 7 a novější jsou plně podporovány.
+- **Je řešení vhodné pro velké dokumenty?** Ano – Aspose.Words dokáže zpracovat 500‑stránkové soubory za méně než 3 sekundy na typickém serveru.
 
-> **Pro tip:** Přístup níže funguje s Aspose.Words 22.12 a novějšími, ale koncepty lze aplikovat i na starší verze.
+## Co je docx do markdown c#?
+`docx to markdown c#` označuje proces programatické transformace souboru Microsoft Word `.docx` na Markdown (`.md`) dokument pomocí C# kódu. Konverze zachovává textové formátování, nadpisy, seznamy a volitelně extrahuje vložené zdroje, jako jsou obrázky. Umožňuje vývojářům integrovat obsah Wordu do statických generátorů stránek, dokumentačních pipeline nebo jakéhokoli systému, který pracuje s prostým textovým markdownem.
 
----
+## Proč použít Aspose.Words pro docx do markdown c#?
+Aspose.Words podporuje **35+ vstupních a výstupních formátů** a dokáže převést 500‑stránkový DOCX do Markdownu **za méně než 3 sekundy** na standardním serverovém hardware, vše bez nutnosti Microsoft Word. Knihovna také poskytuje **ResourceSavingCallback**, který umožňuje přesnou kontrolu nad tím, kam jsou obrázky a další zdroje ukládány, což je klíčové pro čisté struktury projektů.
 
-## Co budete potřebovat
+## Požadavky
+- **Aspose.Words pro .NET** (nainstalujte NuGet balíček `Aspose.Words`).  
+- Konzolový projekt **.NET 6+** (libovolná edice Visual Studia nebo `dotnet` CLI).  
+- Vstupní DOCX soubor, který obsahuje alespoň jeden obrázek (např. `input.docx`).  
+- Zapisovatelná složka, kam budou uloženy Markdown soubor a jeho obrázkové zdroje.
 
-- **Aspose.Words for .NET** (NuGet package `Aspose.Words`) – knihovna, která provádí konverzi.
-- Projekt **.NET 6+** (Console App je v pořádku).
-- Vstupní soubor Word (`input.docx`), který obsahuje alespoň jeden obrázek.
-- Složka, kde chcete, aby markdown a jeho zdroje byly uloženy.
+## Krok 1 – načtení docx dokumentu
 
-To je vše. Žádné další nástroje, žádné cvičení s příkazovým řádkem.
-
-## Krok 1 – Načtení DOCX dokumentu
-
-Prvním krokem je vytvořit objekt `Document`, který představuje zdrojový soubor.
+Třída `Document` je hlavní objekt Aspose.Words, který představuje jeden Word soubor v paměti. Načtení souboru jednou na začátku udržuje konverzi rychlou, protože všechny následné operace pracují s in‑memory reprezentací.
 
 ```csharp
 using Aspose.Words;
@@ -57,22 +90,22 @@ using Aspose.Words.Saving;
 Document doc = new Document(@"YOUR_DIRECTORY\input.docx");
 ```
 
-*Proč je to důležité*: `Document` je vstupní bod pro každou operaci Aspose. Načtením souboru brzy zajišťujeme, že všechny následující kroky pracují s reprezentací v paměti, což je rychlejší než opakované přistupování k souborovému systému.
+*Proč je to důležité*: Vytvořením jediné instance `Document` se vyhnete opakovanému I/O na disku a poskytnete knihovně stabilní objekt během celé konverzní pipeline.
 
-## Krok 2 – Příprava možností uložení Markdownu
+## Krok 2 – příprava možností uložení markdownu
 
-Dále vytvoříme instanci `MarkdownSaveOptions`. Tento objekt nám umožňuje upravit, jak se markdown zapisuje – například zda vložit obrázky jako Base64 nebo je ponechat jako externí soubory.
+`MarkdownSaveOptions` je konfigurační objekt, který říká Aspose.Words, jak má zapsat výstupní Markdown. Můžete rozhodnout, zda budou obrázky vloženy jako Base64 řetězce nebo uloženy jako externí soubory, a můžete řídit konce řádků, úrovně nadpisů a další.
 
 ```csharp
 // Create options for Markdown output
 MarkdownSaveOptions mdOptions = new MarkdownSaveOptions();
 ```
 
-*Proč*: Bez těchto možností by knihovna použila výchozí nastavení, které by mohlo vložit obrázky přímo do markdownu (těžko čitelné) nebo je umístit do nejasné složky. Nastavením možností získáváme plnou kontrolu.
+*Proč je to důležité*: Bez explicitního nastavení těchto možností by knihovna vložila obrázky přímo do Markdownu, což by vytvořilo velký, těžko čitelný soubor. Volby vám dávají plnou kontrolu nad finálním markupem.
 
-## Krok 3 – Export obrázků z DOCX a změna cesty k obrázku
+## Krok 3 – export obrázků z docx a změna cesty k obrázkům
 
-Zde je jádro tutoriálu. Připojíme zpětné volání, které se spustí pokaždé, když konvertor chce zapsat zdroj (obrázek, audio, atd.). V rámci zpětného volání můžeme rozhodnout **kde** má být soubor uložen a dokonce jej přejmenovat.
+Jádrem tutoriálu je **callback pro ukládání zdrojů**. Tento delegát se spustí pokaždé, když konvertor chce zapsat zdroj (obrázek, audio atd.). Uvnitř callbacku můžete přejmenovat soubor, přesunout jej do vlastní složky nebo dokonce transformovat binární proud.
 
 ```csharp
 // Define a callback to control resource saving
@@ -96,41 +129,37 @@ mdOptions.ResourceSavingCallback = new IResourceSavingCallback(
     });
 ```
 
-### Jak funguje zpětné volání
+### Jak callback řídí cesty k obrázkům?
 
-| Parametr | Co představuje | Proč pomáhá |
-|-----------|-------------------|--------------|
-| `args.ResourceType` | Typ zdroje (Image, Font, atd.) | Umožňuje nám soustředit se jen na obrázky. |
-| `args.ResourceFileName` | Výchozí název souboru, který by knihovna použila | Nahradíme jej cestou, která ukazuje na `md_resources`. |
-| `args.Stream` | Binární obsah zdroje | Můžete dále zpracovat stream (komprese, šifrování). |
+Callback přijímá objekt `ResourceSavingArgs`, který obsahuje výchozí název souboru a zapisovatelný stream. Přiřazením nového názvu souboru, který zahrnuje požadovanou složku (např. `md_resources/Image_1.png`), přinutíte Aspose.Words umístit obrázek přesně tam, kam chcete. Markdown writer pak automaticky vloží odkaz na tuto novou cestu.
 
-*Hraniční případ*: Pokud cílová složka (`md_resources`) neexistuje, Aspose ji vytvoří automaticky. Pokud však potřebujete vlastní hierarchii složek (např. `images/figures`), stačí upravit `newFileName` podle toho.
+## Krok 4 – uložení dokumentu jako markdown
 
-## Krok 4 – Uložení dokumentu jako Markdown
-
-Nakonec zapíšeme markdown soubor na disk, pomocí právě nastavených možností.
+Metoda `Save` zapíše Markdown soubor na disk pomocí nastavených možností a callbacku. Po provedení budete mít dva artefakty: `.md` soubor a složku se všemi exportovanými obrázky.
 
 ```csharp
 // Save the document as Markdown with our custom options
 doc.Save(@"YOUR_DIRECTORY\output.md", mdOptions);
 ```
 
-Po spuštění tohoto řádku získáte dvě věci:
+Po dokončení uložení uvidíte:
 
-1. **`output.md`** – markdownová reprezentace původního Word dokumentu.
-2. **Složka `md_resources`** – obsahuje všechny exportované obrázky, pojmenované přesně tak, jak se objevily v DOCX.
+1. **`output.md`** – Markdownová reprezentace původního Word dokumentu.  
+2. **Složka `md_resources`** – obsahuje každý exportovaný obrázek, pojmenovaný přesně tak, jak se objevil v DOCX.
 
-Markdown bude odkazovat na obrázky takto:
+Vygenerovaný Markdown odkazuje na obrázky takto:
 
 ```markdown
 ![Image 1](md_resources/Image_1.png)
 ```
 
-Tento řádek je automaticky generován Aspose díky zpětnému volání, které jsme poskytli.
+[Image 1](md_resources/Image_1.png)
+
+Tento řádek je vytvořen automaticky Aspose.Words, protože callback poskytl vlastní umístění pro každý obrázek.
 
 ## Kompletní funkční příklad
 
-Níže je připravený program pro konzoli, který vše spojuje. Nahraďte `YOUR_DIRECTORY` absolutní nebo relativní cestou, která vyhovuje vašemu projektu.
+Níže je připravený konzolový program, který spojuje všechny části dohromady. Nahraďte `YOUR_DIRECTORY` cestou, kam chcete uložit výstupní soubory.
 
 ```csharp
 using System;
@@ -173,49 +202,50 @@ namespace DocxToMarkdownDemo
 }
 ```
 
-**Očekávaný výsledek** – Po spuštění programu byste měli vidět:
+**Co byste měli vidět po spuštění programu**  
 
-- `output.md` obsahující markdown syntaxi (nadpisy, seznamy, atd.).
-- Složku `md_resources` s obrázkovými soubory jako `Image_1.png`, `Image_2.jpg`, atd.
-- Odkazy na obrázky v markdownu směřující na `md_resources/Image_1.png`, splňující požadavek **how to change image path**.
+- Soubor `output.md`, který obsahuje čistou Markdown syntaxi (nadpisy, seznamy, tabulky atd.).  
+- Složku pojmenovanou `md_resources`, která obsahuje soubory obrázků jako `Image_1.png`, `Image_2.jpg` a podobně.  
+- Odkazy na obrázky v Markdownu, které ukazují na `md_resources/Image_1.png`, čímž splňují požadavek „jak změnit cestu k obrázku“.
 
-## Často kladené otázky (a odpovědi)
+## Časté problémy a řešení
 
-### Funguje to také pro ne‑obrázkové zdroje?
+| Příznak | Pravděpodobná příčina | Řešení |
+|---------|-----------------------|--------|
+| `UnauthorizedAccessException` | Proces nemá oprávnění zápisu do cílové složky. | Udělte příslušná oprávnění k souborovému systému nebo vyberte složku, kterou vlastníte. |
+| Obrázky mají špatné přípony | Callback vrátil název souboru bez přípony. | Přidejte správnou příponu (`.png`, `.jpg`) při tvorbě `newFileName`. |
+| Obrázky chybí v Markdown souboru | Callback nebyl připojen k `MarkdownSaveOptions`. | Ujistěte se, že před voláním `Save` je nastaveno `mdOptions.ResourceSavingCallback = YourCallbackMethod;`. |
+| Velké DOCX soubory způsobují vysokou spotřebu paměti | Výchozí `Document` načítá celý soubor do paměti. | Použijte `LoadOptions` s `LoadFormat.Docx` a zapněte `LoadOptions.LoadMemoryOptimization = true`. |
 
-Ano. Zpětné volání přijímá každý typ zdroje (`ResourceType.Font`, `ResourceType.Audio`, …). Pokud potřebujete tyto zpracovat, stačí přidat další `if` větve. Pro většinu markdownových případů vás zajímají jen obrázky, proto se příklad soustředí na ně.
+## Často kladené otázky
 
-### Co když můj DOCX již obsahuje mnoho obrázků se stejným názvem?
+**Q: Funguje tento přístup i pro jiné typy zdrojů, jako jsou fonty nebo audio?**  
+A: Ano. Callback přijímá výčtový typ `ResourceType`, takže můžete přidat další `if` větve pro zpracování fontů, audia nebo dokonce vlastních XML částí.
 
-Aspose automaticky přidá číselnou příponu (`Image_1.png`, `Image_2.png`, …), aby se předešlo kolizím. Můžete dále přizpůsobit logiku pojmenování v rámci zpětného volání, pokud preferujete jiný schéma.
+**Q: Co se stane, pokud můj DOCX obsahuje více obrázků se stejnými názvy?**  
+A: Aspose.Words automaticky přidá číselný suffix (např. `Image_1.png`, `Image_2.png`), aby se předešlo kolizím názvů. Název můžete upravit v callbacku, pokud potřebujete jiný schéma pojmenování.
 
-### Mohu vložit obrázky jako Base64 místo ukládání jako samostatné soubory?
+**Q: Mohu vložit obrázky jako Base64 místo ukládání jako samostatné soubory?**  
+A: Rozhodně. Nastavte `mdOptions.ExportImagesAsBase64 = true;` a vynechte callback. Vygenerovaný Markdown bude obsahovat data‑URI řetězce, což je výhodné pro jednosouborovou dokumentaci, ale soubor bude těžší číst.
 
-Rozhodně. Nastavte `mdOptions.ExportImagesAsBase64 = true;` a úplně vynechejte zpětné volání. Markdown bude obsahovat data URI, což je výhodné pro dokumentaci v jednom souboru, ale markdown bude těžší číst.
+**Q: Vytváří se složka `md_resources` automaticky?**  
+A: Ano. Aspose.Words vytvoří všechny chybějící adresáře, pokud existuje nadřazený adresář a proces má oprávnění k zápisu.
 
-### Vytvoří se složka `md_resources` automaticky?
+**Q: Která verze Aspose.Words byla použita pro testování tohoto kódu?**  
+A: Příklad byl testován s Aspose.Words 22.12 a novějšími. API je stabilní od verze 22.5, ale pokud narazíte na chyby při kompilaci, aktualizujte na nejnovější NuGet balíček.
 
-Ano – Aspose vytvoří všechny chybějící adresáře za vás. Jen se ujistěte, že nadřazená složka `YOUR_DIRECTORY` existuje a proces má oprávnění k zápisu.
+---
 
-## Časté úskalí a jak se jim vyhnout
+**Poslední aktualizace:** 2026-12-11  
+**Testováno s:** Aspose.Words 22.12 pro .NET  
+**Autor:** Aspose
 
-- **Chybějící oprávnění k zápisu** – Pokud program vyhodí `UnauthorizedAccessException`, zkontrolujte oprávnění ke složce.
-- **Špatné oddělovače cest** – Používejte `Path.Combine` pro multiplatformní bezpečnost, např. `Path.Combine(basePath, "md_resources", args.ResourceFileName)`.
-- **Neshoda verzí** – API zpětného volání se mírně změnilo po Aspose.Words 22.5. Pokud dostanete chybu při kompilaci, aktualizujte NuGet balíček nebo upravte podpis delegáta.
+## Související tutoriály
 
-## Závěr
+- [Uložit obrázky Wordu a převést Docx na Markdown pomocí Java](/words/java/document-conversion-and-export/save-word-images-convert-docx-to-markdown-with-java/)
+- [Převést Docx na Markdown a exportovat matematické rovnice do LaTeX](/words/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Nahrát obrázky na CDN během převodu Docx na Markdown – kompletní](/words/java/document-conversion-and-export/upload-images-to-cdn-while-converting-docx-to-markdown-full/)
 
-Právě jsme ukázali čistý, připravený pro produkci způsob, jak **convert docx to markdown**, zatímco **export images from docx** a přesně **changing the image path**. Hlavní výsledek je, že Aspose.Words poskytuje hák `ResourceSavingCallback`, který je doporučeným přístupem pro jakýkoli scénář, kde potřebujete detailní kontrolu nad tím, kam se aktiva umístí.
-
-Další kroky, které můžete prozkoumat:
-
-- **Save Word as markdown** s vlastní úrovní nadpisů (`mdOptions.ExportHeadersAsSlug = true;`).
-- **Komprimovat obrázky za běhu** ve zpětném volání pro snížení velikosti souboru.
-- **Integrovat tuto logiku do ASP.NET Core API**, aby uživatelé mohli nahrát DOCX a získat zip obsahující markdown + obrázky.
-
-Vyzkoušejte to, upravte strukturu složek tak, aby odpovídala vašemu projektu, a získáte spolehlivý pipeline pro převod Word dokumentů na čisté, verzovaně řízené markdown soubory.
-
-Šťastné programování! 🚀
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

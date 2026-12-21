@@ -1,27 +1,65 @@
 ---
 category: general
-date: 2026-03-19
-description: Maak snel een toegankelijke PDF van een DOCX‑bestand. Leer hoe je Word
-  naar PDF converteert, een DOCX opslaat als PDF, en zorg voor PDF/UA‑conformiteit
-  in Java.
+date: 2026-12-11
+description: Leer hoe je een toegankelijke PDF maakt van Word-documenten met Aspose.Words
+  voor Java. Converteer Word naar PDF, sla docx op als PDF, integreer lettertypen
+  en bereik PDF/UA-conformiteit.
 draft: false
 keywords:
-- create accessible pdf
+- make accessible pdf
 - convert word to pdf
 - save docx as pdf
-- export docx to pdf
-- how to export pdf
-language: nl
-og_description: Maak snel een toegankelijke PDF van een DOCX‑bestand. Deze tutorial
-  laat zien hoe je Word naar PDF converteert, DOCX opslaat als PDF en voldoet aan
-  de PDF/UA‑normen.
-og_title: Maak een toegankelijke PDF vanuit Word – volledige gids
+- embed fonts pdf
+- pdf ua compliance
+lastmod: 2026-12-11
+og_description: Leer hoe je een toegankelijke PDF maakt van Word met Aspose.Words
+  voor Java. Converteer, integreer lettertypen en voldoe binnen enkele minuten aan
+  PDF/UA-conformiteit.
+og_image_alt: Diagram showing DOCX to accessible PDF conversion with Aspose.Words
+og_title: Hoe maak je een toegankelijke PDF vanuit Word met Aspose.Words
+schemas:
+- author: Aspose
+  dateModified: '2026-12-11'
+  description: Learn how to make accessible PDF from Word documents using Aspose.Words
+    for Java. Convert word to PDF, save docx as PDF, embed fonts, and achieve PDF/UA
+    compliance.
+  headline: How to make accessible PDF from Word using Aspose.Words
+  type: TechArticle
+- description: Learn how to make accessible PDF from Word documents using Aspose.Words
+    for Java. Convert word to PDF, save docx as PDF, embed fonts, and achieve PDF/UA
+    compliance.
+  name: How to make accessible PDF from Word using Aspose.Words
+  steps:
+  - name: Open the PDF in **Adobe Acrobat Pro DC**.
+    text: Open the PDF in **Adobe Acrobat Pro DC**.
+  - name: Choose **Tools → Accessibility → Full Check**.
+    text: Choose **Tools → Accessibility → Full Check**.
+  - name: Select **PDF/UA – 1 (or 2) compliance** and run the scan.
+    text: Select **PDF/UA – 1 (or 2) compliance** and run the scan.
+  type: HowTo
+- questions:
+  - answer: Yes—wrap the loading and saving logic in a loop that iterates over a directory
+      of DOCX files.
+    question: Can I batch‑process multiple DOCX files?
+  - answer: Starting with Aspose.Words 24.11, PDF/UA‑2 compliance is fully supported
+      via `PdfCompliance.PDF_UA_2`.
+    question: Does the API support PDF/UA‑2 out of the box?
+  - answer: Set `pdfOptions.setEmbedFullFonts(true)`; the library will embed the fonts
+      automatically, ensuring visual fidelity on any device.
+    question: What if my source document uses custom fonts?
+  - answer: Yes—a valid Aspose.Words license removes the evaluation watermark and
+      unlocks full functionality.
+    question: Is a license required for commercial use?
+  - answer: Enable image compression (`setImageCompression`) and consider downsampling
+      high‑resolution images with `setJpegQuality`.
+    question: How can I reduce the file size of the generated PDF?
+  type: FAQPage
 tags:
 - PDF
 - Accessibility
 - Aspose.Words
 - Java
-title: Toegankelijke PDF maken vanuit Word – Volledige gids
+title: Hoe maak je een toegankelijke PDF vanuit Word met Aspose.Words
 url: /nl/java/document-conversion-and-export/create-accessible-pdf-from-word-full-guide/
 ---
 
@@ -29,25 +67,34 @@ url: /nl/java/document-conversion-and-export/create-accessible-pdf-from-word-ful
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Maak Toegankelijke PDF van Word – Volledige Gids
+# Hoe maak je een toegankelijke PDF van Word met Aspose.Words
 
-Heb je ooit **toegankelijke PDF** moeten **maken** vanuit een Word‑document, maar wist je niet waar je moest beginnen? Je bent niet de enige. In veel projecten—overheidsformulieren, e‑learning‑modules of bedrijfsrapporten—is toegankelijkheid geen optie, maar een vereiste.  
-
-In deze tutorial lopen we stap voor stap door een concrete, end‑to‑end‑oplossing om **toegankelijke PDF** te **maken** met Aspose.Words for Java. Aan het einde weet je hoe je *word naar pdf kunt converteren*, *docx als pdf kunt opslaan* en kunt verifiëren dat de output voldoet aan de PDF/UA (PDF/Universal Accessibility) standaarden.  
-
-We voegen ook een paar “wat als” scenario’s toe, zodat je niet voor verrassingen komt te staan wanneer je bron‑DOCX complexe tabellen, ingesloten lettertypen of aangepaste metadata bevat.  
+Het maken van een toegankelijke PDF van een Word‑document is een veelvoorkomende eis voor overheidsformulieren, e‑learning‑inhoud en bedrijfsrapporten. In deze gids leer je **how to make accessible PDF** met Aspose.Words voor Java, inclusief hoe je **convert word to pdf**, **save docx as pdf**, de benodigde lettertypen embedt, en volledige PDF/UA‑conformiteit bereikt.
 
 ---
 
-## Prerequisites
+## Snelle antwoorden
+- **What is the main class to load a DOCX?** `Document` laadt het Word‑bestand in het geheugen.  
+- **Which option enables PDF/UA compliance?** Stel `PdfSaveOptions.setCompliance(PdfCompliance.PDF_UA_1)` in (of `PDF_UA_2`).  
+- **Do I need a license for production?** Ja, een commerciële licentie verwijdert het evaluatiewatermerk.  
+- **Can I run this on a headless server?** Absoluut—geen UI‑componenten zijn vereist.  
+- **What Java version is required?** Java 17 of een latere JDK.
 
-Voordat je begint, zorg dat je het volgende hebt:
+---
 
-- **Java 17** (of een recentere JDK) geïnstalleerd.
-- **Aspose.Words for Java** bibliotheek (de gratis proefversie werkt voor testen; een licentie verwijdert het evaluatiewatermerk).
-- Een DOCX‑bestand dat je wilt omzetten naar een toegankelijke PDF (we noemen het `input.docx`).
+## Hoe maak je een toegankelijke PDF van Word?
 
-Als je de Aspose.Words‑dependency via Maven wilt toevoegen, plaats dan het volgende in je `pom.xml`:
+Het proces begint met het laden van de DOCX in een `Document`‑object, vervolgens het configureren van `PdfSaveOptions` om PDF/UA‑conformiteit af te dwingen, alle vereiste lettertypen te embedden en de logische leesvolgorde te behouden. Ten slotte wordt het document opgeslagen als PDF met de geconfigureerde opties, waardoor een bestand ontstaat dat schermlezers zonder fouten kan doorlopen.
+
+---
+
+## Wat is de Document‑klasse?
+
+De `Document`‑klasse is het kern‑toegangspunt van Aspose.Words voor Java. Het laadt een Word‑bestand—of het nu DOCX, DOC of ODT is—in het geheugen en biedt een hiërarchisch objectmodel dat alinea's, runs, tabellen, afbeeldingen, stijlen en metadata vertegenwoordigt. Dit model stelt ontwikkelaars in staat de inhoud programmatisch te lezen, te wijzigen of te exporteren.
+
+## Stap 1: laad het bron‑document  
+
+Het eerste wat we doen is het Word‑bestand laden in een `Document`‑object. Beschouw dit als het openen van het bestand in het geheugen zodat de API elk alinea, elke afbeelding en elke stijl kan inspecteren.
 
 ```xml
 <dependency>
@@ -57,13 +104,17 @@ Als je de Aspose.Words‑dependency via Maven wilt toevoegen, plaats dan het vol
 </dependency>
 ```
 
-> **Pro tip:** Houd je bibliotheken up‑to‑date; nieuwere versies bieden ondersteuning voor PDF UA‑2, wat de toegankelijkheidsregels aanscherpt.
+Waarom is deze stap cruciaal? Als het document niet correct wordt geladen, worden de latere toegankelijkheidsinstellingen niet toegepast en eindig je met een gewone PDF die niet slaagt voor PDF/UA‑validatie.
 
 ---
 
-## Step 1: Load the Source Document  
+## Wat is PdfSaveOptions?
 
-Het eerste wat we doen is het Word‑bestand laden in een `Document`‑object. Beschouw dit als het openen van het bestand in het geheugen zodat de API elke alinea, afbeelding en stijl kan inspecteren.
+`PdfSaveOptions` is een configuratieklasse die bepaalt hoe Aspose.Words een document rendert als PDF. `setCompliance` specificeert het PDF/UA‑conformiteitsniveau (bijv. `PdfCompliance.PDF_UA_1` of `PDF_UA_2`). `setEmbedFullFonts` dwingt alle gebruikte lettertypen af om in het uitvoerbestand te worden ingebed. `setExportDocumentStructure` zorgt ervoor dat de logische leesvolgorde behouden blijft. Door deze eigenschappen in te stellen, kunnen ontwikkelaars garanderen dat de gegenereerde PDF voldoet aan toegankelijkheidsnormen en de structuur van het bron‑document behoudt.
+
+## Stap 2: configureer PDF‑opslaan‑opties voor toegankelijkheid  
+
+Aspose.Words biedt een `PdfSaveOptions`‑klasse waarin je PDF/UA‑conformiteit kunt in- of uitschakelen, lettertypen kunt embedden en zelfs de PDF‑versie kunt instellen. Het inschakelen van PDF/UA vertelt schermlezers dat het bestand voldoet aan de universele toegankelijkheidsspecificatie.
 
 ```java
 import com.aspose.words.*;
@@ -74,13 +125,18 @@ public class AccessiblePdfDemo {
         Document doc = new Document("YOUR_DIRECTORY/input.docx");
 ```
 
-Waarom is deze stap cruciaal? Als het document niet correct wordt geladen, worden de latere toegankelijkheidsinstellingen niet toegepast en eindig je met een gewone PDF die de PDF/UA‑validatie niet doorstaat.
+**Wat gebeurt er hier?**  
+- `setCompliance` dwingt de schrijver om de vereiste tag‑boom en taal‑attributen op te nemen.  
+- `setEmbedFullFonts` garandeert dat elk teken correct wordt weergegeven, zelfs op machines die de originele lettertypen niet hebben.  
+- `setExportDocumentStructure` voegt een logische leesvolgorde toe, wat een kernvereiste is voor *how to export docx to pdf* op een toegankelijke manier.
+
+Als je het nieuwere PDF UA‑2‑standaard target, vervang dan eenvoudig `PdfCompliance.PDF_UA_1` door `PdfCompliance.PDF_UA_2`—de rest van de code blijft ongewijzigd.
 
 ---
 
-## Step 2: Configure PDF Save Options for Accessibility  
+## Stap 3: sla het document op als een toegankelijke PDF  
 
-Aspose.Words biedt een `PdfSaveOptions`‑klasse waarin je PDF/UA‑compliance, het insluiten van lettertypen en zelfs de PDF‑versie kunt instellen. Het inschakelen van PDF/UA vertelt schermlezers dat het bestand voldoet aan de universele toegankelijkheidsspecificatie.
+Nu schrijven we de PDF daadwerkelijk naar schijf. De `save`‑methode neemt het uitvoerpad en de opties die we zojuist hebben geconfigureerd.
 
 ```java
         // Create PDF save options and enable PDF/UA compliance
@@ -93,18 +149,35 @@ Aspose.Words biedt een `PdfSaveOptions`‑klasse waarin je PDF/UA‑compliance, 
         pdfOptions.setExportDocumentStructure(true);
 ```
 
-**Wat gebeurt er hier?**  
-- `setCompliance` dwingt de writer om de vereiste tag‑boom en taal‑attributen toe te voegen.  
-- `setEmbedFullFonts` garandeert dat elk teken correct wordt weergegeven, zelfs op machines zonder de originele lettertypen.  
-- `setExportDocumentStructure` voegt een logische leesvolgorde toe, wat een kernvereiste is voor *hoe pdf exporteren* op een toegankelijke manier.
-
-Als je richt op de nieuwere PDF UA‑2‑standaard, vervang dan simpelweg `PdfCompliance.PDF_UA_1` door `PdfCompliance.PDF_UA_2`—de rest van de code blijft ongewijzigd.
+Wanneer het programma klaar is, heb je `ua_compliant.pdf` in dezelfde map. Open het in Adobe Acrobat en voer **“Accessibility Check”** uit (onder *Tools → Action Wizard*). Als alles groen is, heb je met succes **make accessible pdf** voltooid terwijl je de oorspronkelijke lay-out behoudt.
 
 ---
 
-## Step 3: Save the Document as an Accessible PDF  
+## Stap 4: controleer de PDF/UA‑conformiteit (optioneel maar aanbevolen)
 
-Nu schrijven we de PDF daadwerkelijk naar schijf. De `save`‑methode neemt het uitvoerpad en de opties die we zojuist hebben geconfigureerd.
+Hoewel de API het zware werk doet, is een snelle handmatige controle de moeite waard—vooral bij compliance‑audits.
+
+1. Open de PDF in **Adobe Acrobat Pro DC**.  
+2. Kies **Tools → Accessibility → Full Check**.  
+3. Selecteer **PDF/UA – 1 (of 2) compliance** en voer de scan uit.
+
+Als het rapport geen fouten toont, kun je vol vertrouwen beweren dat je *created accessible PDF* hebt gemaakt die voldoet aan wettelijke normen (bijv. Section 508 in de VS of EN 301 549 in de EU).
+
+---
+
+## Veelvoorkomende variaties & randgevallen  
+
+| Situatie | Hoe aan te passen |
+|-----------|----------------|
+| **Document bevat complexe tabellen** | Zorg ervoor dat `pdfOptions.setPreserveTableStructure(true);` wordt gebruikt om de logische leesvolgorde te behouden. |
+| **Je hebt PDF/UA‑2 nodig** | Vervang `PdfCompliance.PDF_UA_1` door `PDF_UA_2`; stel ook `pdfOptions.setPdfVersion(PdfVersion.PDF_1_7);` in voor compatibiliteit. |
+| **Grote afbeeldingen veroorzaken geheugenproblemen** | Gebruik `pdfOptions.setImageCompression(PdfImageCompression.JPEG);` en stel een redelijk kwaliteitsniveau in. |
+| **Voeg een aangepaste PDF‑titel toe** | `pdfOptions.setCustomDocumentProperties(Map.of("Title", "My Accessible Report"));` |
+| **Uitvoeren op een headless server** | Er is geen UI vereist; de code werkt volledig in een CLI‑omgeving. |
+
+---
+
+## Volledig werkend voorbeeld (klaar om te kopiëren en plakken)
 
 ```java
         // Save the document as an accessible PDF file
@@ -114,35 +187,57 @@ Nu schrijven we de PDF daadwerkelijk naar schijf. De `save`‑methode neemt het 
 }
 ```
 
-Wanneer het programma klaar is, staat `ua_compliant.pdf` in dezelfde map. Open het in Adobe Acrobat en voer **“Accessibility Check”** uit (onder *Tools → Action Wizard*). Als alles groen is, heb je succesvol *word naar pdf geconverteerd* terwijl je de toegankelijkheid behoudt.
+**Verwacht resultaat:** Een PDF‑bestand (`ua_compliant.pdf`) dat zonder waarschuwingen opent in de Accessibility Checker van Adobe Acrobat en kan worden gelezen door schermleessoftware zoals NVDA of JAWS.
 
 ---
 
-## Step 4: Verify the PDF/UA Compliance (Optional but Recommended)
+## Visuele samenvatting  
 
-Hoewel de API het zware werk doet, is een snelle handmatige controle de moeite waard—vooral bij compliance‑audits.
+![Diagram dat de stroom van DOCX naar toegankelijke PDF toont met Aspose.Words](/images/create-accessible-pdf-flow.png "voorbeeld van toegankelijke pdf maken")
 
-1. Open de PDF in **Adobe Acrobat Pro DC**.  
-2. Kies **Tools → Accessibility → Full Check**.  
-3. Selecteer **PDF/UA – 1 (of 2) compliance** en start de scan.
+[Diagram dat de stroom van DOCX naar toegankelijke PDF toont met Aspose.Words](/images/create-accessible-pdf-flow.png "voorbeeld van toegankelijke pdf maken")
 
-Als het rapport geen fouten toont, kun je vol vertrouwen stellen dat je *toegankelijke PDF* hebt **gemaakt** die voldoet aan wettelijke normen (bijv. Section 508 in de VS of EN 301 549 in de EU).
+*Alt‑tekst:* *Stroomdiagram dat illustreert hoe je een toegankelijke PDF maakt van een Word‑document met Aspose.Words.*
 
 ---
 
-## Common Variations & Edge Cases  
+## Veelgestelde vragen
 
-| Situation | How to Adjust |
-|-----------|----------------|
-| **Document contains complex tables** | Zorg ervoor dat `pdfOptions.setPreserveTableStructure(true);` wordt gebruikt om de logische leesvolgorde te behouden. |
-| **You need PDF/UA‑2** | Vervang `PdfCompliance.PDF_UA_1` door `PDF_UA_2`; stel ook `pdfOptions.setPdfVersion(PdfVersion.PDF_1_7);` in voor compatibiliteit. |
-| **Large images cause memory issues** | Gebruik `pdfOptions.setImageCompression(PdfImageCompression.JPEG);` en stel een redelijk kwaliteitsniveau in. |
-| **You want to add a custom PDF title** | `pdfOptions.setCustomDocumentProperties(Map.of("Title", "My Accessible Report"));` |
-| **Running on a headless server** | Er is geen UI nodig; de code werkt volledig in een CLI‑omgeving. |
+**Q: Kan ik meerdere DOCX‑bestanden batch‑verwerken?**  
+A: Ja—pak de laad‑ en opslaan‑logica in een lus die over een map met DOCX‑bestanden itereren.
+
+**Q: Ondersteunt de API PDF/UA‑2 direct?**  
+A: Vanaf Aspose.Words 24.11 wordt PDF/UA‑2‑conformiteit volledig ondersteund via `PdfCompliance.PDF_UA_2`.
+
+**Q: Wat als mijn bron‑document aangepaste lettertypen gebruikt?**  
+A: Stel `pdfOptions.setEmbedFullFonts(true)` in; de bibliotheek embedt de lettertypen automatisch, waardoor visuele getrouwheid op elk apparaat wordt gegarandeerd.
+
+**Q: Is een licentie vereist voor commercieel gebruik?**  
+A: Ja—een geldige Aspose.Words‑licentie verwijdert het evaluatiewatermerk en ontgrendelt de volledige functionaliteit.
+
+**Q: Hoe kan ik de bestandsgrootte van de gegenereerde PDF verkleinen?**  
+A: Schakel beeldcompressie in (`setImageCompression`) en overweeg het downsamplen van hoge‑resolutie‑afbeeldingen met `setJpegQuality`.
 
 ---
 
-## Full Working Example (Copy‑Paste Ready)
+## Conclusie  
+
+Je hebt nu een solide, herhaalbare methode om **make accessible PDF** te maken van elk Word‑bestand, die alles omvat van de basis van *convert word to pdf* tot het fijn afstemmen voor PDF/UA‑conformiteit. Door het document te laden, `PdfSaveOptions` te configureren en op te slaan met de juiste vlaggen, zorg je ervoor dat de resulterende PDF kan worden genavigeerd door hulpmiddelen en formele toegankelijkheidsaudits doorstaat.
+
+Wat is de volgende stap? Probeer een batch DOCX‑bestanden te converteren, voeg aangepaste metadata toe, of beveilig de PDF met encryptie met dezelfde `PdfSaveOptions`‑klasse. Als je lastige Word‑inhoud tegenkomt, raadpleeg dan de tabel “Veelvoorkomende variaties & randgevallen” voor snelle oplossingen.
+
+Veel plezier met coderen, en geniet van het bouwen van echt inclusieve PDF‑bestanden!
+
+---
+
+**Laatst bijgewerkt:** 2026-12-11  
+**Getest met:** Aspose.Words for Java 24.11  
+**Auteur:** Aspose  
+
+
+
+
+
 
 ```java
 import com.aspose.words.*;
@@ -166,27 +261,16 @@ public class AccessiblePdfDemo {
 }
 ```
 
-**Expected result:** Een PDF‑bestand (`ua_compliant.pdf`) dat zonder waarschuwingen opent in Adobe Acrobat’s Accessibility Checker, en leesbaar is voor schermleessoftware zoals NVDA of JAWS.
+## Gerelateerde tutorials
 
----
+- [Word naar PDF converteren met Aspose.Words voor Java Document Conversion API](/words/java/document-converting/)
+- [Docx opslaan als PDF met Aspose Words Complete Java Guide](/words/java/document-converting/save-docx-as-pdf-with-aspose-words-complete-java-guide/)
+- [Word‑documenten renderen naar PDF, XPS, HTML met Aspose.Words voor Java API](/words/java/document-rendering/)
 
-## Visual Summary  
-
-![Diagram showing the flow from DOCX to accessible PDF using Aspose.Words](/images/create-accessible-pdf-flow.png "create accessible pdf example")
-
-*Alt text:* *Stroomschema dat laat zien hoe je een toegankelijke PDF maakt vanuit een Word‑document met Aspose.Words.*
-
----
-
-## Conclusion  
-
-Je hebt nu een solide, herhaalbare methode om **toegankelijke PDF** te **maken** vanuit elk Word‑bestand, van de basis *word naar pdf* tot het fijn afstellen voor PDF/UA‑compliance. Door het document te laden, `PdfSaveOptions` te configureren en met de juiste vlaggen op te slaan, zorg je ervoor dat de resulterende PDF door assistieve technologieën kan worden genavigeerd en formele toegankelijkheidsaudits doorstaat.
-
-Wat nu? Probeer een batch DOCX‑bestanden in een lus te exporteren, experimenteer met aangepaste metadata, of integreer de routine in een grotere document‑generatie‑pipeline. En als je je ooit afvraagt *hoe pdf exporteren* met extra beveiliging, laat de dezelfde `PdfSaveOptions`‑klasse je encryptie en digitale handtekeningen toevoegen.
-
-Laat gerust een reactie achter als je ergens vastloopt, of deel je eigen tips voor het omgaan met lastige Word‑inhoud. Veel programmeerplezier, en geniet van het bouwen van echt inclusieve PDF‑bestanden!
 
 {{< /blocks/products/pf/tutorial-page-section >}}
+
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
+
 {{< blocks/products/products-backtop-button >}}

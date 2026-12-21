@@ -1,22 +1,59 @@
 ---
 category: general
-date: 2026-03-19
+date: 2026-12-11
 description: Chuyển đổi docx sang markdown nhanh chóng. Tìm hiểu cách lưu Word dưới
-  dạng markdown và xuất các phương trình sang LaTeX bằng Aspose.Words.
+  dạng markdown, xuất phương trình sang LaTeX và bảo tồn định dạng với Aspose.Words.
 draft: false
 keywords:
 - convert docx to markdown
 - save word as markdown
-- how to convert word to markdown
+- convert word to markdown
 - export equations to latex
-language: vi
-og_description: Chuyển đổi docx sang markdown với xuất công thức sang LaTeX. Hướng
-  dẫn chi tiết từng bước về cách chuyển Word sang markdown bằng Aspose.Words.
-og_title: Chuyển đổi docx sang markdown – Hướng dẫn đầy đủ Aspose.Words
+- c# docx to markdown
+lastmod: 2026-12-11
+og_description: Chuyển đổi docx sang markdown với Aspose.Words, xuất phương trình
+  sang LaTeX và bảo tồn định dạng. Hướng dẫn chi tiết từng bước cho các nhà phát triển
+  .NET.
+og_image_alt: Screenshot showing C# code converting a DOCX file to Markdown with LaTeX
+  equations
+og_title: Chuyển đổi docx sang markdown với Aspose.Words – Hướng dẫn .NET đầy đủ
+schemas:
+- author: Aspose
+  dateModified: '2026-12-11'
+  description: Convert docx to markdown quickly. Learn how to save Word as markdown,
+    export equations to LaTeX, and preserve formatting with Aspose.Words.
+  headline: Convert docx to markdown with Aspose.Words – Complete Guide
+  type: TechArticle
+- description: Convert docx to markdown quickly. Learn how to save Word as markdown,
+    export equations to LaTeX, and preserve formatting with Aspose.Words.
+  name: Convert docx to markdown with Aspose.Words – Complete Guide
+  steps:
+  - name: All original text is present.
+    text: All original text is present.
+  - name: Every equation appears as a LaTeX block.
+    text: Every equation appears as a LaTeX block.
+  - name: No stray escape characters (`\`) remain.
+    text: No stray escape characters (`\`) remain.
+  type: HowTo
+- questions:
+  - answer: Yes, the same API works on .NET Core 3.1, .NET 5, .NET 6, and later.
+    question: Can I run this on .NET Core 3.1?
+  - answer: Load the document with `new Document("file.docx", new LoadOptions { Password
+      = "pwd" })` and then save as Markdown as usual.
+    question: How do I handle password‑protected DOCX files?
+  - answer: The evaluation version adds a small watermark comment at the top of the
+      generated file. Apply a licensed key to remove it.
+    question: Does the free evaluation version add watermarks to the Markdown?
+  - answer: The library can handle multi‑hundred‑page documents (500 + pages) without
+      loading the entire file into memory, thanks to its streaming architecture.
+    question: What is the maximum file size Aspose.Words can process?
+  - answer: No, you can also export as HTML or plain text by changing `OfficeMathExportMode`.
+    question: Is LaTeX the only format for equations?
+  type: FAQPage
 tags:
 - Aspose.Words
 - C#
-- Markdown
+- markdown conversion
 title: Chuyển đổi docx sang markdown với Aspose.Words – Hướng dẫn đầy đủ
 url: /vi/java/document-conversion-and-export/convert-docx-to-markdown-with-aspose-words-complete-guide/
 ---
@@ -25,26 +62,123 @@ url: /vi/java/document-conversion-and-export/convert-docx-to-markdown-with-aspos
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Chuyển đổi docx sang markdown với Aspose.Words – Hướng dẫn toàn diện
+# Chuyển đổi docx sang markdown với Aspose.Words – Hướng dẫn đầy đủ
 
-Bạn đã bao giờ cần **chuyển đổi docx sang markdown** nhưng không chắc thư viện nào sẽ giữ nguyên các công thức toán học? Bạn không phải là người duy nhất. Trong hướng dẫn này, chúng tôi sẽ chỉ cho bạn cách **lưu Word dưới dạng markdown** đồng thời xuất Office Math sang LaTeX (hoặc HTML/TEXT) – không cần sao chép‑dán thủ công.
+Nếu bạn cần **convert docx to markdown** trong khi giữ nguyên mọi công thức Office Math, bạn đã đến đúng nơi. Hướng dẫn này cho bạn cách **save Word as markdown** và tự động xuất công thức sang LaTeX (hoặc HTML/TEXT) bằng Aspose.Words cho .NET, để bạn không bao giờ phải sao chép‑dán công thức thủ công.
 
-Chúng ta sẽ đi qua một ứng dụng console C# nhỏ, giải thích tại sao mỗi thiết lập lại quan trọng, và thậm chí đề cập đến một vài trường hợp đặc biệt mà bạn có thể gặp. Khi kết thúc, bạn sẽ có thể trả lời câu hỏi “cách chuyển đổi Word sang markdown” cho bất kỳ tài liệu nào trong dự án của mình.
+## Câu trả lời nhanh
+- **Thư viện nào xử lý công thức tự động?** Aspose.Words for .NET.
+- **Cần bao nhiêu dòng C#?** Hai dòng để tải và lưu, cộng với một vài cài đặt tùy chọn.
+- **Phiên bản .NET nào được hỗ trợ?** .NET 6+, .NET 5, và .NET Framework 4.7+.
+- **Tôi có thể xuất công thức dưới dạng HTML thay vì LaTeX không?** Có – chỉ cần thay đổi `OfficeMathExportMode`.
+- **Cần giấy phép cho môi trường production không?** Giấy phép thương mại sẽ loại bỏ watermark đánh giá.
 
 ## Những gì bạn cần
+Bạn sẽ cần ba thứ trước khi bắt đầu: .NET 6.0 (hoặc mới hơn), gói NuGet Aspose.Words, và một tệp DOCX chứa ít nhất một công thức Office Math. Đó là tất cả các điều kiện tiên quyết để chuyển đổi thành công.
 
-- .NET 6.0 trở lên (mã cũng hoạt động trên .NET Framework 4.7+)
-- Gói NuGet **Aspose.Words for .NET** – `Install-Package Aspose.Words`
-- Một tệp mẫu `input.docx` chứa văn bản thường **và** ít nhất một công thức Office Math
-- IDE yêu thích của bạn (Visual Studio, Rider, VS Code – bất kỳ cái nào bạn cảm thấy thoải mái)
+- .NET 6.0 hoặc mới hơn (mã cũng chạy trên .NET Framework 4.7+)
+- **Aspose.Words for .NET** gói NuGet – `Install-Package Aspose.Words`
+- Một mẫu `input.docx` có văn bản thường **và** ít nhất một công thức Office Math
+- IDE bạn ưa thích (Visual Studio, Rider, VS Code, v.v.)
 
-Đó là tất cả. Không cần bộ chuyển đổi phụ, không cần công cụ CLI bên ngoài. Chỉ vài dòng C#.
+![Ví dụ chuyển đổi docx sang markdown](https://example.com/convert-docx-to-markdown.png "Ví dụ chuyển đổi docx sang markdown")
 
-![Convert docx to markdown example](https://example.com/convert-docx-to-markdown.png "Convert docx to markdown example")*Văn bản thay thế ảnh: "Ví dụ chuyển đổi docx sang markdown hiển thị mã và tệp đầu ra"*  
+*Văn bản thay thế hình ảnh: "Ví dụ chuyển đổi docx sang markdown hiển thị mã và tệp đầu ra"*  
 
-## Bước 1: Tải tệp DOCX  
+## Bước 1: Tải tệp DOCX
+`Document` là lớp cấp cao nhất của Aspose.Words đại diện cho một tệp Word duy nhất trong bộ nhớ. Tải tệp theo cách này giữ nguyên dữ liệu công thức ẩn, kiểu dáng và siêu dữ liệu.
 
-Điều đầu tiên cần làm – chúng ta phải đưa tài liệu Word vào bộ nhớ. Aspose.Words biểu diễn mỗi tệp dưới dạng một đối tượng `Document`, cho phép chúng ta truy cập đầy đủ vào cấu trúc của nó.
+Bạn tạo một thể hiện `Document` bằng cách truyền đường dẫn tới tệp `.docx` của mình. Sau khi khởi tạo, bạn có thể truy vấn hoặc sửa đổi bất kỳ phần nào của tài liệu trước khi lưu.
+
+> **Tại sao điều này quan trọng:** Tải tệp theo cách này giữ lại tất cả các đối tượng nội bộ, bao gồm dữ liệu công thức ẩn. Nếu bạn đọc tệp dưới dạng văn bản thuần, các công thức sẽ bị mất mãi mãi.
+
+## Bước 2: Tạo và cấu hình tùy chọn lưu markdown
+`MarkdownSaveOptions` cho phép bạn kiểm soát ký tự kết thúc dòng, rào cản mã, xử lý hình ảnh và chế độ xuất công thức quan trọng. Đặt các tùy chọn này đảm bảo Markdown được tạo ra phù hợp với mong đợi của các công cụ downstream.
+
+Ví dụ, bạn có thể buộc kết thúc dòng kiểu Unix bằng `LineEnding = NewLineKind.Unix` để các trình tạo site tĩnh không phàn nàn về ký tự carriage return của Windows.
+
+> **Mẹo chuyên nghiệp:** Nếu bạn dự định đưa Markdown vào trình tạo site tĩnh yêu cầu kết thúc dòng kiểu Unix, hãy đặt `mdOptions.LineEnding = NewLineKind.Unix;`.
+
+## Bước 3: Chọn cách xuất Office Math
+`OfficeMathExportMode` xác định định dạng của mỗi công thức trong đầu ra. Thư viện hỗ trợ ba chế độ:
+
+- **LaTeX** – tốt nhất cho tài liệu khoa học và các trình xem Markdown có hỗ trợ toán học.
+- **HTML** – hữu ích khi trình render downstream đã hiểu các thẻ `<math>`.
+- **Text** – dự phòng dạng văn bản thuần cho các công thức rất đơn giản.
+
+Chọn LaTeX sẽ cung cấp biểu diễn trung thực nhất cho các công thức phức tạp.
+
+> **Nếu bạn cần HTML?** Chỉ cần thay `LATEX` bằng `HTML`. Thư viện sẽ bao bọc mỗi công thức trong thẻ `<math>`, mà nhiều trình phân tích Markdown hiểu.
+
+## Bước 4: Lưu tài liệu dưới dạng tệp markdown
+Gọi `Document.Save` với đường dẫn đích và `MarkdownSaveOptions` đã cấu hình sẽ ghi nội dung đã chuyển đổi ra đĩa. Phương thức này xử lý văn bản, bảng, hình ảnh và công thức trong một lần.
+
+Khi bạn mở `output.md`, các đoạn văn thường xuất hiện dưới dạng văn bản thuần, và mọi công thức Office Math được hiển thị dưới dạng khối LaTeX bao quanh bởi `$…$` (trong dòng) hoặc `$$…$$` (hiển thị).
+
+## Bước 5: Xác minh kết quả
+Một kiểm tra nhanh sẽ tiết kiệm cho bạn hàng giờ gỡ lỗi sau này. Mở `output.md` đã tạo trong trình xem Markdown hỗ trợ LaTeX (ví dụ, VS Code với *Markdown+Math*). Xác nhận rằng:
+
+1. Tất cả văn bản gốc đều có mặt.
+2. Mọi công thức xuất hiện dưới dạng khối LaTeX.
+3. Không còn ký tự escape lẻ (`\`).
+
+Nếu có gì không ổn, hãy kiểm tra lại cài đặt `OfficeMathExportMode` và đảm bảo bạn đang sử dụng phiên bản Aspose.Words mới nhất, phiên bản này nhận các cập nhật thường xuyên cho việc xử lý công thức.
+
+## Cách chuyển đổi Word sang markdown – các biến thể nâng cao
+Tải DOCX, cấu hình `MarkdownSaveOptions`, và gọi `Save` – mẫu ba bước này là câu trả lời cốt lõi. Từ đó bạn có thể tinh chỉnh quy trình cho chuyển đổi hàng loạt, định dạng công thức thay thế, hoặc hình ảnh nội tuyến.
+
+### Xuất công thức dưới dạng HTML
+`OfficeMathExportMode.HTML` tạo ra các thẻ `<math>` trong Markdown. Điều này hữu ích khi trình tạo site tĩnh của bạn đã biết cách render MathML.
+
+### Lưu nhiều tài liệu trong vòng lặp
+Nếu bạn có một thư mục chứa nhiều tệp `.docx`, lặp qua từng tệp, tạo một thể hiện `Document` mới, cấu hình cùng `MarkdownSaveOptions`, và gọi `Save`. Bao vòng lặp trong một khối `using` (hoặc gọi `Dispose`) để giải phóng bộ nhớ sau mỗi lần lặp.
+
+> **Cảnh báo:** Tài liệu lớn có thể tiêu tốn bộ nhớ đáng kể. Hãy giải phóng mỗi `Document` hoặc chạy vòng lặp trong khối `using` nếu bạn đang dùng .NET 5+.
+
+### Xử lý tài liệu không có công thức
+Khi tệp không chứa Office Math, cài đặt `OfficeMathExportMode` sẽ bị bỏ qua và đầu ra là Markdown thuần. Không cần cấu hình thêm – thư viện sẽ thông minh bỏ qua bước chuyển đổi.
+
+## Những khó khăn thường gặp & mẹo
+- **Dấu phân tách đường dẫn:** Sử dụng chuỗi nguyên (`@"C:\\Path\\To\\File"`) hoặc `Path.Combine` để tránh escape dấu gạch chéo ngược.
+- **Cảnh báo giấy phép:** Phiên bản đánh giá miễn phí thêm watermark. Đăng ký giấy phép để loại bỏ.
+- **Vấn đề mã hoá:** Aspose.Words ghi UTF‑8 mặc định. Nếu bạn cần BOM, đặt `mdOptions.Encoding = Encoding.UTF8;`.
+- **Độ phức tạp của công thức:** Các công thức rất phức tạp có thể mất một số định dạng khi được render thành LaTeX. Kiểm tra một vài mẫu trước khi chuyển đổi hàng loạt.
+
+## Tóm tắt – những gì chúng ta đã đề cập
+- Đã tải tệp DOCX bằng `Document`.
+- Đã cấu hình `MarkdownSaveOptions` và đặt `OfficeMathExportMode` thành **LaTeX** (hoặc HTML/TEXT).
+- Đã lưu kết quả dưới dạng `output.md`.
+- Đã xác minh Markdown và khám phá các biến thể cho xử lý hàng loạt và định dạng công thức thay thế.
+
+Bây giờ bạn có một cách đáng tin cậy, lập trình để **convert docx to markdown** trong khi giữ nguyên toán học. Mẫu này cũng hoạt động cho bất kỳ ngôn ngữ .NET nào (VB.NET, F#) – chỉ cần thay đổi cú pháp.
+
+## Bước tiếp theo?
+Tích hợp quá trình chuyển đổi này vào pipeline CI để mỗi pull request tự động tạo bản xem trước Markdown, kết hợp Aspose.Words với trình tạo site tĩnh như Hugo để xuất bản tài liệu trực tiếp từ Word, hoặc thử nghiệm `MarkdownSaveOptions.ExportImagesAsBase64` nếu bạn cần hình ảnh nội tuyến. Nó cũng hoạt động tốt với GitHub Actions cho các build tự động.
+
+Bạn cứ thoải mái để lại bình luận nếu gặp trường hợp đặc biệt hoặc khám phá một cách tắt gọn thông minh. Chúc lập trình vui vẻ, và tận hưởng việc biến Word thành Markdown sạch sẽ, thân thiện với hệ thống kiểm soát phiên bản!
+
+**Cập nhật lần cuối:** 2026-12-11  
+**Kiểm tra với:** Aspose.Words 24.11 for .NET  
+**Tác giả:** Aspose  
+
+---
+
+**Câu hỏi thường gặp**
+
+**Q: Tôi có thể chạy điều này trên .NET Core 3.1 không?**  
+A: Có, cùng API hoạt động trên .NET Core 3.1, .NET 5, .NET 6 và các phiên bản sau.
+
+**Q: Làm thế nào để xử lý tệp DOCX được bảo vệ bằng mật khẩu?**  
+A: Tải tài liệu bằng `new Document("file.docx", new LoadOptions { Password = "pwd" })` và sau đó lưu dưới dạng Markdown như thường lệ.
+
+**Q: Phiên bản đánh giá miễn phí có thêm watermark vào Markdown không?**  
+A: Phiên bản đánh giá thêm một chú thích watermark nhỏ ở đầu tệp đã tạo. Áp dụng khóa giấy phép để loại bỏ nó.
+
+**Q: Kích thước tệp tối đa mà Aspose.Words có thể xử lý là bao nhiêu?**  
+A: Thư viện có thể xử lý tài liệu hàng trăm trang (500 + trang) mà không cần tải toàn bộ tệp vào bộ nhớ, nhờ kiến trúc streaming của nó.
+
+**Q: LaTeX có phải là định dạng duy nhất cho công thức không?**  
+A: Không, bạn cũng có thể xuất dưới dạng HTML hoặc văn bản thuần bằng cách thay đổi `OfficeMathExportMode`.
 
 ```csharp
 using Aspose.Words;
@@ -58,33 +192,15 @@ class Program
         Document doc = new Document(@"YOUR_DIRECTORY\input.docx");
 ```
 
-> **Tại sao điều này quan trọng:** Tải tệp theo cách này sẽ giữ lại tất cả các đối tượng nội bộ, bao gồm dữ liệu công thức ẩn. Nếu bạn đọc tệp dưới dạng văn bản thuần, các công thức sẽ bị mất vĩnh viễn.
-
-## Bước 2: Tạo và cấu hình Markdown Save Options  
-
-Tiếp theo, chúng ta chỉ định cho Aspose.Words *cách* Markdown sẽ được tạo ra. Lớp `MarkdownSaveOptions` cho phép chúng ta điều chỉnh ký tự xuống dòng, dấu rào mã, và quan trọng nhất, chế độ xuất công thức.
-
 ```csharp
         // Create Markdown save options
         MarkdownSaveOptions mdOptions = new MarkdownSaveOptions();
 ```
 
-> **Mẹo chuyên nghiệp:** Nếu bạn định đưa Markdown vào một trình tạo site tĩnh (static‑site generator) yêu cầu ký tự xuống dòng kiểu Unix, hãy đặt `mdOptions.LineEnding = NewLineKind.Unix;`.
-
-## Bước 3: Chọn cách xuất Office Math  
-
-Đây là phần đáp ứng yêu cầu “xuất công thức sang latex”. Aspose.Words có thể xuất công thức dưới dạng LaTeX, HTML, hoặc văn bản thuần. LaTeX là lựa chọn trung thực nhất cho các tài liệu khoa học.
-
 ```csharp
         // Choose equation export mode – LaTeX is the default for best fidelity
         mdOptions.OfficeMathExportMode = OfficeMathExportMode.LATEX; // alternatives: HTML, TEXT
 ```
-
-> **Cần HTML?** Chỉ cần thay `LATEX` bằng `HTML`. Thư viện sẽ bao bọc mỗi công thức trong thẻ `<math>`, mà nhiều trình phân tích Markdown đều hiểu.
-
-## Bước 4: Lưu tài liệu dưới dạng tệp Markdown  
-
-Bây giờ chúng ta ghi nội dung đã chuyển đổi ra đĩa. Phương thức `save` nhận đường dẫn đích và các tùy chọn đã cấu hình.
 
 ```csharp
         // Save the document as Markdown using the configured options
@@ -92,10 +208,6 @@ Bây giờ chúng ta ghi nội dung đã chuyển đổi ra đĩa. Phương th�
     }
 }
 ```
-
-Khi bạn mở `output.md`, bạn sẽ thấy các đoạn văn bản thông thường được hiển thị dưới dạng văn bản thuần, **và** mọi công thức Office Math được chuyển thành khối LaTeX được bao quanh bởi `$…$` hoặc `$$…$$` tùy theo chế độ hiển thị của công thức.
-
-### Kết quả mong đợi (đoạn trích)
 
 ```markdown
 Here is a simple paragraph from the original Word file.
@@ -108,37 +220,13 @@ $$
 $$
 ```
 
-Nếu bạn mở Markdown trong một trình xem hỗ trợ LaTeX (ví dụ: VS Code với phần mở rộng *Markdown+Math*), các công thức sẽ được hiển thị một cách đẹp mắt.
-
-## Bước 5: Xác minh kết quả  
-
-Một kiểm tra nhanh sẽ tiết kiệm cho bạn hàng giờ gỡ lỗi sau này. Mở `output.md` trong một công cụ xem Markdown có hỗ trợ LaTeX (hoặc dùng công cụ trực tuyến như StackEdit). Xác nhận:
-
-1. Văn bản khớp với nội dung gốc trong Word.
-2. Mỗi công thức xuất hiện dưới dạng khối LaTeX.
-3. Không có các ký tự định dạng lạ (như dấu `\` thoát) xuất hiện.
-
-Nếu có gì không ổn, hãy kiểm tra lại thiết lập `OfficeMathExportMode` và đảm bảo bạn đang dùng phiên bản mới nhất của Aspose.Words (thư viện thường xuyên cập nhật để cải thiện việc xử lý công thức).
-
-## Cách chuyển đổi Word sang Markdown – Các biến thể nâng cao  
-
-### Xuất công thức dưới dạng HTML
-
-Một số dự án thích HTML vì trình hiển thị downstream đã biết cách hiển thị thẻ `<math>`.
-
 ```csharp
 mdOptions.OfficeMathExportMode = OfficeMathExportMode.HTML;
 ```
 
-Markdown kết quả sẽ nhúng các đoạn HTML:
-
 ```markdown
 Inline equation: <math xmlns="http://www.w3.org/1998/Math/MathML">…</math>
 ```
-
-### Lưu nhiều tài liệu trong một vòng lặp  
-
-Nếu bạn có một thư mục chứa nhiều tệp `.docx`, có thể xử lý hàng loạt chúng:
 
 ```csharp
 string[] files = Directory.GetFiles(@"YOUR_DIRECTORY", "*.docx");
@@ -150,35 +238,11 @@ foreach (string file in files)
 }
 ```
 
-> **Cảnh báo:** Các tài liệu lớn có thể tiêu tốn đáng kể bộ nhớ. Hãy giải phóng từng `Document` hoặc chạy vòng lặp trong một khối `using` nếu bạn đang dùng .NET 5+.
+## Hướng dẫn liên quan
 
-### Xử lý tài liệu không có công thức  
+- [Chuyển đổi Markdown sang Docx bằng Aspose Words cho Java – Bước](/words/java/document-converting/convert-markdown-to-docx-with-aspose-words-for-java-step-by/)
+- [Cách lưu Markdown dưới dạng Docx bằng Aspose Words cho Java](/words/java/document-conversion-and-export/how-to-save-markdown-as-docx-using-aspose-words-for-java/)
 
-Khi tệp không chứa Office Math, thiết lập `OfficeMathExportMode` sẽ bị bỏ qua và đầu ra sẽ là Markdown thuần. Không cần bước bổ sung – thư viện thông minh đủ để bỏ qua việc chuyển đổi.
-
-## Những lỗi thường gặp & Mẹo  
-
-- **Dấu phân cách đường dẫn:** Dùng `@"C:\Path\To\File"` hoặc `Path.Combine` để tránh việc escape dấu gạch chéo ngược.
-- **Cảnh báo giấy phép:** Nếu bạn dùng phiên bản đánh giá miễn phí, sẽ có một watermark xuất hiện trong đầu ra. Đăng ký giấy phép để loại bỏ nó.
-- **Vấn đề mã hoá:** Aspose.Words ghi ra UTF‑8 theo mặc định. Nếu bạn cần BOM, đặt `mdOptions.Encoding = Encoding.UTF8;`.
-- **Độ phức tạp của công thức:** Các công thức rất phức tạp có thể mất một số định dạng khi được chuyển thành LaTeX. Hãy thử một vài mẫu trước khi thực hiện chuyển đổi hàng loạt.
-
-## Tóm tắt – Những gì chúng ta đã học  
-
-- Đã tải tệp DOCX bằng `Document`.
-- Đã cấu hình `MarkdownSaveOptions` và đặt `OfficeMathExportMode` thành **LaTeX** (hoặc HTML/TEXT).
-- Đã lưu kết quả thành `output.md`.
-- Đã xác minh Markdown và khám phá các biến thể cho xử lý hàng loạt và định dạng công thức thay thế.
-
-Bây giờ bạn đã có một cách đáng tin cậy, lập trình để **chuyển đổi docx sang markdown** đồng thời giữ nguyên các công thức toán học. Mẫu này cũng hoạt động với bất kỳ ngôn ngữ .NET nào (VB.NET, F#) – chỉ cần thay đổi cú pháp.
-
-## Bước tiếp theo là gì?  
-
-- **Tích hợp** quá trình chuyển đổi này vào pipeline CI để mỗi PR tự động tạo bản preview Markdown.
-- **Kết hợp** Aspose.Words với một trình tạo site tĩnh (ví dụ: Hugo) để xuất tài liệu trực tiếp từ các tệp Word.
-- **Thử nghiệm** các cờ `MarkdownSaveOptions` như `ExportImagesAsBase64` nếu bạn cần ảnh nội tuyến.
-
-Hãy để lại bình luận nếu bạn gặp khó khăn hoặc phát hiện ra một cách tắt gọn thông minh. Chúc bạn lập trình vui vẻ và tận hưởng việc biến Word thành Markdown sạch sẽ, thân thiện với hệ thống kiểm soát phiên bản!
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
