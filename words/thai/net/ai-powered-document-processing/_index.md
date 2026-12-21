@@ -71,7 +71,7 @@
 - [วิธีแปลข้อความด้วย Google Translate API ใน C# – คู่มือขั้นตอนโดยขั้นตอน](./how-to-translate-text-with-google-translate-api-in-c-step-by/) | เรียนรู้วิธีใช้ Google Translate API ใน C# เพื่อแปลข้อความอย่างละเอียด -
 | [วิธีสรุปไฟล์ Word ด้วย Aspose.Words.AI ใน C#](./how-to-summarize-a-word-file-with-aspose-words-ai-in-c/) | เรียนรู้วิธีใช้ Aspose.Words.AI เพื่อสรุปไฟล์ Word ใน C# อย่างง่ายและรวดเร็ว - 
 - [วิธีโหลด docx และแปลเป็นภาษาฝรั่งเศสใน C#](./how-to-load-docx-and-translate-it-to-french-in-c/) | เรียนรู้วิธีโหลดไฟล์ docx และแปลเป็นภาษาฝรั่งเศสโดยใช้ Aspose.Words สำหรับ .NET ใน C# -
-{{< /blocks/products/pf/tutorial-page-section >}}
+
 
 | [วิธีแปลไฟล์ docx เป็นภาษาฝรั่งเศสด้วย Aspose.Words AI](./how-to-translate-docx-to-french-with-aspose-words-ai/) | เรียนรู้วิธีใช้ Aspose.Words AI เพื่อแปลไฟล์ docx เป็นภาษาฝรั่งเศสใน C# อย่างง่ายและรวดเร็ว -
 
