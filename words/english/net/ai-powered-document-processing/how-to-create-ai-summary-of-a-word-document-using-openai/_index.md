@@ -49,7 +49,7 @@ tags:
 - OpenAI
 - C#
 - document‑processing
-title: How to create an AI summary of a Word document using Aspose.Words and OpenAI
+title: How to create an AI summary of a Word document using Aspose.Words Summarizer and OpenAI
 url: /net/ai-powered-document-processing/how-to-create-ai-summary-of-a-word-document-using-openai/
 ---
 
@@ -290,14 +290,13 @@ Now that you can **create an AI summary of a Word document**, you might explore:
 
 Each of
 
-
 ## What should you learn next?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Generate a concise summary of a Word document with the OpenAI API using C#](/words/english/net/ai-powered-document-processing/summarize-word-document-with-openai-api-using-c/)
-- [How to AI summarize a Word document (docx) using Aspose.Words API in C#](/words/english/net/ai-powered-document-processing/how-to-ai-summarize-word-document-using-aspose-words/)
-- [Create Document Summary Python – Full Guide Using Aspose.Words AI](/words/english/python-net/ai-content-transformation/create-document-summary-python-full-guide-using-aspose-words/)
+- [Generate a concise summary of a Word document with the OpenAI API using C#]({{< relref "../summarize-word-document-with-openai-api-using-c/_index.md" >}})
+- [How to AI summarize a Word document (docx) using Aspose.Words API in C#]({{< relref "../how-to-ai-summarize-word-document-using-aspose-words/_index.md" >}})
+- [Create Document Summary Python – Full Guide Using Aspose.Words AI]({{< relref "../../python-net/ai-content-transformation/create-document-summary-python-full-guide-using-aspose-words/_index.md" >}})
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

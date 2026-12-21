@@ -55,7 +55,7 @@ tags:
 - translation
 - docx
 - .NET
-title: Translate Word document to French with Aspose Words AI – complete C# guide
+title: Translate Word document to French with Aspose.Words for .NET AI – complete C# guide
 url: /net/ai-powered-document-processing/translate-word-document-to-french-with-aspose-words-complete/
 ---
 
@@ -63,7 +63,7 @@ url: /net/ai-powered-document-processing/translate-word-document-to-french-with-
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Translate Word document to French with Aspose Words AI – complete C# guide
+# Translate Word document to French with Aspose.Words for .NET AI – complete C# guide
 
 If you need to **translate Word document to French**, this guide shows you exactly how to do it with Aspose Words for .NET. You’ll see a compact, production‑ready solution that loads a DOCX, translates each paragraph, and saves the result—all in a few lines of C#.
 
@@ -223,7 +223,7 @@ Feel free to experiment with the code, adjust language pairs, or combine this ap
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to translate DOCX to French using Aspose.Words AI]({{< relref "how-to-translate-docx-to-french-with-aspose-words-ai/_index.md" >}})
-- [How to translate DOCX to French and automate document translation]({{< relref "how-to-translate-docx-to-french-and-automate-document-transl/_index.md" >}})
+- [How to translate DOCX to French and automate document translation]({{< relref "how-to-translate-docx-to-french-and-automate-document-translation/_index.md" >}})
 - [Add Text Watermark in Word Document Using Aspose.Words for .NET]({{< relref "add-text-watermark/_index.md" >}})
 
 {{< /blocks/products/pf/tutorial-page-section >}}
