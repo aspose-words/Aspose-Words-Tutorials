@@ -236,8 +236,6 @@ A: Filtern Sie die `Hyperlink`‑Objekte mit `!hyperlink.isLocal()` wie im obige
 **Getestet mit:** Aspose.Words 25.3 for Java  
 **Autor:** Aspose  
 
-{{< blocks/products/pf/backtop-button >}}
-
 ```gradle
 implementation 'com.aspose:aspose-words:25.3'
 ```

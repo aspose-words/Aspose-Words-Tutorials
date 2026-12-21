@@ -236,8 +236,6 @@ A: Lọc các đối tượng `Hyperlink` bằng `!hyperlink.isLocal()` như tro
 **Kiểm tra với:** Aspose.Words 25.3 for Java  
 **Tác giả:** Aspose  
 
-{{< blocks/products/pf/backtop-button >}}
-
 ```gradle
 implementation 'com.aspose:aspose-words:25.3'
 ```

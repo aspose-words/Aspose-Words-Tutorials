@@ -234,8 +234,6 @@ A: 위 코드 예시와 같이 `!hyperlink.isLocal()`으로 `Hyperlink` 객체�
 **테스트 환경:** Aspose.Words 25.3 for Java  
 **작성자:** Aspose  
 
-{{< blocks/products/pf/backtop-button >}}
-
 ```gradle
 implementation 'com.aspose:aspose-words:25.3'
 ```

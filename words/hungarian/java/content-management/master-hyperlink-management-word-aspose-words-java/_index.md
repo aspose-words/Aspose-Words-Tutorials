@@ -234,8 +234,6 @@ A: Szűrd a `Hyperlink` objektumokat a `!hyperlink.isLocal()` feltétellel, ahog
 **Tesztelve ezzel:** Aspose.Words 25.3 for Java  
 **Szerző:** Aspose  
 
-{{< blocks/products/pf/backtop-button >}}
-
 ```gradle
 implementation 'com.aspose:aspose-words:25.3'
 ```

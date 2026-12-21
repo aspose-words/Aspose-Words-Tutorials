@@ -236,8 +236,6 @@ boolean isLocalLink = hyperlink.isLocal();
 **Δοκιμάστηκε με:** Aspose.Words 25.3 for Java  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/pf/backtop-button >}}
-
 ```gradle
 implementation 'com.aspose:aspose-words:25.3'
 ```

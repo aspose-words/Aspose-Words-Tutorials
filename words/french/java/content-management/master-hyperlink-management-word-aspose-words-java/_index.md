@@ -236,8 +236,6 @@ Lorsque vous devez mettre à jour chaque URL externe pour qu’elle pointe vers 
 **Testé avec :** Aspose.Words 25.3 for Java  
 **Auteur :** Aspose  
 
-{{< blocks/products/pf/backtop-button >}}
-
 ```gradle
 implementation 'com.aspose:aspose-words:25.3'
 ```

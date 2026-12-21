@@ -234,8 +234,6 @@ A: กรองอ็อบเจ็กต์ `Hyperlink` ด้วย `!hyperli
 **ทดสอบกับ:** Aspose.Words 25.3 for Java  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/pf/backtop-button >}}
-
 ```gradle
 implementation 'com.aspose:aspose-words:25.3'
 ```

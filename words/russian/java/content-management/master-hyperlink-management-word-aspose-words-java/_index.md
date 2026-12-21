@@ -236,8 +236,6 @@ A: Отфильтруйте объекты `Hyperlink` с помощью `!hyper
 **Тестировано с:** Aspose.Words 25.3 for Java  
 **Автор:** Aspose  
 
-{{< blocks/products/pf/backtop-button >}}
-
 ```gradle
 implementation 'com.aspose:aspose-words:25.3'
 ```

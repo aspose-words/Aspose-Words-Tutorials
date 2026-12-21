@@ -236,8 +236,6 @@ Her dış URL'yi yeni bir domaine yönlendirmek istediğinizde, `Hyperlink` kole
 **Test Edilen Versiyon:** Aspose.Words 25.3 for Java  
 **Yazar:** Aspose  
 
-{{< blocks/products/pf/backtop-button >}}
-
 ```gradle
 implementation 'com.aspose:aspose-words:25.3'
 ```
