@@ -53,7 +53,7 @@ tags:
 - C#
 - Aspose.Words
 - Document Automation
-title: How to execute mail merge in C# using a Word template
+title: How to execute mail merge in C# using a Word template with Aspose.Words
 url: /net/working-with-fields/how-to-execute-mail-merge-in-c-using-a-word-template/
 ---
 
@@ -279,15 +279,13 @@ Open `merged.docx` – you’ll see two letters, one for **John Doe** and anot
 
 You now know how to **execute mail merge** in C# by loading a Word template, filling it with data, and **automating word merge** for both single‑document and batch scenarios. From here you can experiment with custom callbacks for images, stream the output to cloud services, or integrate the logic into background workers for large‑scale document generation. Happy coding!
 
+## What should you learn next?
 
-## What Should You Learn Next?
+The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-
-The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
-
-- [How to Mail Merge and Convert DOCX to PDF in C# – Complete Aspose Guide](/words/english/net/basic-conversions/how-to-mail-merge-and-convert-docx-to-pdf-in-c-complete-aspo/)
-- [Move To Merge Field In Word Document](/words/english/net/add-content-using-documentbuilder/move-to-merge-field/)
-- [Insert Document At Mail Merge](/words/english/net/clone-and-combine-documents/insert-document-at-mail-merge/)
+- [How to Mail Merge and Convert DOCX to PDF in C# – Complete Aspose Guide]([How to Mail Merge and Convert DOCX to PDF in C# – Complete Aspose Guide]({{< relref "../../basic-conversions/how-to-mail-merge-and-convert-docx-to-pdf-in-c-complete-aspo/_index.md" >}}))
+- [Move To Merge Field In Word Document]([Move To Merge Field In Word Document]({{< relref "../../add-content-using-documentbuilder/move-to-merge-field/_index.md" >}}))
+- [Insert Document At Mail Merge]([Insert Document At Mail Merge]({{< relref "../../clone-and-combine-documents/insert-document-at-mail-merge/_index.md" >}}))
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
