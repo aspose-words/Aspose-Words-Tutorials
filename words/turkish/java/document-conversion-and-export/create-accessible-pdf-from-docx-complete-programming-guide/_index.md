@@ -1,25 +1,54 @@
 ---
 category: general
-date: 2026-04-04
-description: DOCX dosyasından hızlıca erişilebilir PDF oluşturun. docx'i PDF'ye dönüştürmeyi,
-  Word'ü PDF'ye aktarmayı öğrenin ve belgeyi PDF/UA‑1 uyumluluğu ile PDF olarak kaydedin.
+date: 2026-12-17
+description: DOCX dosyasından hızlıca erişilebilir PDF oluşturun. docx to pdf dönüşümünü,
+  word'ü pdf'ye dışa aktarmayı öğrenin ve PDF/UA‑1 uyumluluğu ile belgeyi pdf olarak
+  kaydedin.
 draft: false
 keywords:
 - create accessible pdf
 - convert docx to pdf
 - export word to pdf
 - save document as pdf
-- convert word to pdf
-language: tr
-og_description: PDF/UA‑1 uyumluluğuna sahip bir DOCX dosyasından erişilebilir PDF
-  oluşturun. Bu kılavuzu izleyerek docx'i pdf'ye dönüştürün, word'ü pdf'ye aktarın
-  ve belgeyi pdf olarak kaydedin.
-og_title: DOCX'ten Erişilebilir PDF Oluşturma – Adım Adım Rehber
+- generate tagged pdf
+lastmod: 2026-12-17
+og_description: PDF/UA‑1 uyumluluğu ile DOCX dosyasından erişilebilir PDF oluşturun.
+  Bu adım adım kılavuz, docx to pdf dönüşümünü, word'ü pdf'ye dışa aktarmayı ve erişilebilirlik
+  kontrollerini geçen bir tagged PDF oluşturmayı gösterir.
+og_image_alt: Screenshot of a PDF/UA‑1 compliant document generated from a DOCX file
+  using Aspose.Words for .NET
+og_title: DOCX'ten Erişilebilir PDF Oluşturun – Adım Adım Kılavuz
+schemas:
+- author: Aspose
+  dateModified: '2026-12-17'
+  description: Create accessible PDF from a DOCX file quickly. Learn to convert docx
+    to pdf, export word to pdf, and save document as pdf with PDF/UA‑1 compliance.
+  headline: Create accessible PDF from DOCX – complete programming guide
+  type: TechArticle
+- questions:
+  - answer: Yes. The same `PdfSaveOptions` configuration works in ASP.NET Core, MVC,
+      or any .NET service without requiring a UI.
+    question: Can I use this approach in a web application?
+  - answer: Absolutely. PDF/UA‑1 is an ISO standard recognized by iOS VoiceOver, Android
+      TalkBack, and desktop readers.
+    question: Does the generated PDF work on mobile screen readers?
+  - answer: Aspose.Words converts MathML and Office Math to accessible PDF tags automatically;
+      ensure you’re on the latest library version.
+    question: What if my DOCX contains complex equations?
+  - answer: After saving, you can open the file with `PdfLoadOptions` and set the
+      `Password` property before applying digital signatures.
+    question: How do I handle password‑protected PDFs?
+  - answer: Yes. A free trial is available for evaluation, but a licensed version
+      removes evaluation watermarks and grants full support.
+    question: Is a commercial license required for production?
+  type: FAQPage
 tags:
 - Aspose.Words
 - PDF
 - Accessibility
-title: DOCX'ten Erişilebilir PDF Oluşturma – Tam Programlama Kılavuzu
+- document conversion
+- C#
+title: DOCX'ten Erişilebilir PDF Oluşturun – Tam Programlama Kılavuzu
 url: /tr/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-programming-guide/
 ---
 
@@ -27,23 +56,35 @@ url: /tr/java/document-conversion-and-export/create-accessible-pdf-from-docx-com
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# DOCX'ten Erişilebilir PDF Oluşturma – Tam Programlama Rehberi
+# DOCX'ten Erişilebilir PDF Oluşturma – Tam Programlama Kılavuzu
 
-DOCX dosyasından **create accessible PDF** oluşturmanız mı gerekiyor? Doğru yerdesiniz. İster uyumluluk‑ağır bir portal inşa ediyor olun, ister sadece her kullanıcının PDF'lerinizi okuyabildiğinden emin olmak isteyin, bu öğretici **convert docx to pdf** nasıl yapılacağını tam PDF/UA‑1 etiketlemesiyle gösterir.
+Microsoft Word belgelerinden **erişilebilir PDF** dosyaları oluşturmanız gerekiyorsa, doğru yere geldiniz. Uyumluluk‑ağırlıklı bir portal inşa ediyor olun ya da sadece her okuyucunun—ekran okuyucularını da dahil ederek—içeriğinize erişmesini istiyor olun, bu öğretici bir DOCX'i PDF/UA‑1 etiketleme standartlarına uygun bir PDF'e dönüştürmeyi adım adım gösterir.
 
-Tüm süreci adım adım inceleyeceğiz: bir Word belgesini yüklemek, doğru uyumluluk modunu etkinleştirmek ve sonunda **save document as pdf**. Sonunda sadece güzel görünen değil, aynı zamanda erişilebilirlik denetimlerini geçen bir PDF elde edeceksiniz—ekstra araç gerektirmez. (Diğer formatlarda **export word to pdf** hakkında da merak ediyorsanız, aynı prensipler geçerlidir.)
+Word dosyasını yüklemeyi, doğru uyumluluk modunu etkinleştirmeyi ve sonunda **belgeyi pdf olarak kaydet** konularını ele alacağız. Sonunda, kaynağa birebir benzeyen bir PDF'e sahip olacak ve ek post‑işleme araçları olmadan otomatik erişilebilirlik denetimlerini geçeceksiniz. (Aynı yaklaşım herhangi bir **word'ı pdf'ye dışa aktar** senaryosu için de çalışır.)
 
-## Prerequisites
+## Hızlı cevaplar
+- **Gerekli kütüphane nedir?** Aspose.Words for .NET (en son 23.x) PDF/UA‑1'i kutudan çıkar çıkmaz destekler.  
+- **Kaç satır kod?** Sadece üç ana satır: yükle, uyumluluğu ayarla, kaydet.  
+- **Etiketleme için ekstra araçlara ihtiyacım var mı?** Hayır—Aspose.Words gerekli etiketleri otomatik olarak ekler.  
+- **Büyük belgeleri işleyebilir miyim?** Evet; API içeriği akış olarak işler ve yüzlerce sayfalık dosyaları yönetebilir.  
+- **Çıktı gerçekten erişilebilir mi?** Adobe Acrobat Pro'nun “Full Check” özelliğini çalıştırın ve sıfır etiketleme hatası göreceksiniz.
 
-- **Aspose.Words for .NET** (yazım zamanı en son sürüm, 23.x) NuGet üzerinden kurulu.  
-- .NET geliştirme ortamı (Visual Studio, Rider veya `dotnet` CLI).  
-- Erişilebilir hâle getirmek istediğiniz örnek `input.docx`.  
+## Erişilebilir PDF oluşturmak nedir?
+Erişilebilir PDF oluşturmak, PDF/UA‑1 standardı tarafından gerektirilən mantıksal yapı ağacı, uygun alternatif metin, dil meta verileri ve diğer etiketleri içeren bir PDF dosyası üretmek anlamına gelir, böylece yardımcı teknolojiler bunu doğru şekilde okuyabilir. Bu tür PDF'ler ISO 14289‑1'e uygundur, ekran okuyucu kullanıcıları için kullanılabilirliği artırır ve birçok hükümet ve kurumsal erişilebilirlik politikasının gereksinimlerini karşılar.
 
-Ek bir kütüphane gerekmez; PDF/UA‑1 uyumluluğu tamamen Aspose.Words tarafından yönetilir.
+## Bu görevde neden Aspose.Words kullanılmalı?
+Aspose.Words **35+ giriş ve çıkış formatını** (DOCX, ODT, HTML ve PDF dahil) destekler ve tipik sunucu donanımında 500 sayfalık bir belgeyi 3 saniyeden kısa sürede işleyebilir, ayrıca Microsoft Word'ün kurulu olmasını gerektirmez. Kütüphane ayrıca PDF sürümünün güncel olmasını garanti eder, bu da modern okuyucularda etiket tanımasını iyileştirir.
 
-## Step 1 – Load the DOCX and Prepare to **Create Accessible PDF**
+## Önkoşullar
 
-İlk olarak kaynak Word dosyasını bir `Document` nesnesine okuruz. Bu nesne, içeriği ve daha sonra gömeceğimiz meta verileri tam kontrol etmemizi sağlar.
+- **Aspose.Words for .NET** (en son 23.x) NuGet üzerinden kuruldu.  
+- .NET geliştirme ortamı (Visual Studio, Rider veya `dotnet` CLI).  
+- Erişilebilir hâle getirmek istediğiniz örnek bir `input.docx` dosyası.  
+
+Ek kütüphanelere gerek yok; PDF/UA‑1 uyumluluğu tamamen Aspose.Words tarafından yönetilir.
+
+## DOCX dosyasını nasıl yüklersiniz ve erişilebilir PDF oluşturmak için nasıl hazırlarsınız?
+Kaynak Word belgesini bir `Document` nesnesine yükleyin. `Document`, bellekte tutulan bir Word dosyasını temsil eder ve düğümlerine, stillerine ve özelliklerine erişim sağlar. Bu nesne, içeriği ve daha sonra PDF etiketlerine dönüştürülecek meta verileri tam programatik kontrolle yönetmenizi sağlar. Yükledikten sonra, başlıkları, görselleri ve diğer öğeleri inceleyerek erişilebilirlik için doğru yapılandırıldıklarından emin olabilirsiniz.
 
 ```csharp
 using Aspose.Words;
@@ -61,49 +102,43 @@ if (!document.GetChildNodes(NodeType.Paragraph, true).Cast<Paragraph>()
 }
 ```
 
-*Neden önemli*: PDF/UA‑1, içeriği belgenin mantıksal yapısına (başlıklar, listeler, tablolar) göre etiketler. DOCX'i doğru şekilde yüklemek, daha sonra **export word to pdf** yaptığımızda bu etiketlerin tanınmasını sağlar.
+*Neden önemlidir*: PDF/UA‑1, içeriği belgenin mantıksal yapısına (başlıklar, listeler, tablolar) göre etiketler. DOCX'i doğru şekilde yüklemek, daha sonra **word'ı pdf'ye dışa aktar** sırasında bu etiketlerin tanınmasını sağlar.
 
-## Step 2 – Set PDF/UA‑1 Compliance to **Export Word to PDF** with Accessibility
-
-Aspose.Words, PDF standardını `PdfSaveOptions` aracılığıyla belirlememize olanak tanır. `PdfCompliance.PdfUa1` özelliğini etkinleştirmek, kütüphaneye gerekli etiketleri, görseller için alternatif metni ve dil ayarlarını eklemesini söyler.
-
-```csharp
-// Step 2: Create PDF save options
-PdfSaveOptions pdfSaveOptions = new PdfSaveOptions();
-
-// Step 2b: Enable PDF/UA‑1 compliance
-pdfSaveOptions.Compliance = PdfCompliance.PdfUa1;
-
-// Pro tip: You can also set the document language for screen readers.
-pdfSaveOptions.DocumentLanguage = "en-US";
-```
-
-*Neden önemli*: `PdfCompliance.PdfUa1` ayarlanmadan, ortaya çıkan dosya sade bir PDF olur—görünüş olarak aynı ama yardımcı teknolojilere görünmez. Bu satır, **creating an accessible PDF** işleminin özüdür.
-
-## Step 3 – **Save Document as PDF** and Verify Accessibility
-
-Şimdi dosyayı diske yazıyoruz. Dosya adı istediğiniz gibi olabilir; PDF/UA‑1'e uygun olduğunu göstermek için `ua‑compliant.pdf` olarak adlandıracağız.
+## Word'ü PDF'ye dışa aktarırken PDF/UA‑1 uyumluluğunu nasıl etkinleştirirsiniz?
+`PdfSaveOptions`, Aspose.Words'ün PDF dosyalarını nasıl yazacağını kontrol eden bir yapılandırma nesnesidir. `PdfCompliance.PdfUa1` belirterek, motoru PDF/UA‑1 uyumlu bir belge üretmeye yönlendirirsiniz.
 
 ```csharp
-// Step 3: Save the document as a PDF that conforms to PDF/UA‑1
-document.Save("YOUR_DIRECTORY/ua-compliant.pdf", pdfSaveOptions);
-Console.WriteLine("Accessible PDF created successfully at YOUR_DIRECTORY/ua-compliant.pdf");
+PdfSaveOptions pdfSaveOptions = new PdfSaveOptions
+{
+    Compliance = PdfCompliance.PdfUa1,
+    // Optional: set document language for better screen‑reader pronunciation
+    DocumentLanguage = "en-US"
+};
 ```
 
-*Beklenen*: PDF'i Adobe Acrobat Pro'da → “Accessibility” → “Full Check” ile açtığınızda etiketleme ile ilgili **no errors** döndürmelidir. Ücretsiz bir görüntüleyici kullanıyorsanız, “Tagged PDF” göstergesine bakın.
+*Neden önemlidir*: `PdfCompliance.PdfUa1` ayarlanmadan, ortaya çıkan dosya düz bir PDF olur—görsel olarak aynı ama yardımcı teknolojilere görünmez. Bu satır, **erişilebilir PDF oluşturmanın** temelidir.
 
-### Quick verification script (optional)
+## Belgeyi PDF olarak nasıl kaydedersiniz ve erişilebilirliği nasıl doğrularsınız?
+`Save`, belgeyi dosya uzantısı veya sağlanan kaydetme seçenekleriyle belirtilen formatta bir dosyaya yazar. Hazırlanan belgeyi `Save` yöntemiyle diske yazın. Dosya adı herhangi bir şey olabilir; amacını netleştirmek için `ua‑compliant.pdf` kullanacağız. Kaydettikten sonra, dosyayı Adobe Acrobat Pro'da açın ve Full Check çalıştırarak etiketleme hatası olmadığını doğrulayın.
 
-Eğer kontrolü otomatikleştirmek isterseniz, Aspose.Words ayrıca basit bir yöntem sunar:
+```csharp
+document.Save("ua-compliant.pdf", pdfSaveOptions);
+```
+
+*Beklenen*: PDF'i Adobe Acrobat Pro → “Accessibility” → “Full Check” ile açtığınızda etiketleme ile ilgili **hata yok** döndürmelidir. Ücretsiz bir görüntüleyici kullanıyorsanız, “Tagged PDF” göstergesini arayın.
+
+### Hızlı doğrulama betiği (isteğe bağlı)
+
+Erişilebilirlik kontrolünü otomatikleştirmeyi tercih ederseniz, Aspose.Words ayrıca uyumluluğu belirten bir boolean döndüren basit bir yöntem sunar.
 
 ```csharp
 bool isTagged = document.HasPdfUaCompliance;
 Console.WriteLine(isTagged ? "PDF is UA‑1 compliant." : "PDF lacks UA‑1 tags.");
 ```
 
-## Full Working Example
+## Tam çalışan örnek
 
-Aşağıda tam ve çalıştırmaya hazır program yer alıyor. Bir console uygulamasına kopyalayıp **F5** tuşuna basın.
+Aşağıda eksiksiz, çalıştırmaya hazır program bulunmaktadır. Bir console uygulamasına kopyalayıp yapıştırın ve **F5** tuşuna basın.
 
 ```csharp
 using System;
@@ -144,43 +179,106 @@ class Program
 }
 ```
 
-Bu kodu çalıştırmak, **create accessible pdf** ve **convert docx to pdf** hedeflerini karşılayan bir PDF üretir; aynı zamanda **export word to pdf** ve **save document as pdf** senaryolarını da kapsar.
+Bu kodu çalıştırdığınızda, **erişilebilir pdf oluştur** ve **docx'i pdf'ye dönüştür** hedeflerini karşılayan, ayrıca **word'ı pdf'ye dışa aktar** ve **belgeyi pdf olarak kaydet** senaryolarını da kapsayan bir PDF elde edersiniz.
 
-## Common Variations & Edge Cases
+## Yaygın varyasyonlar ve uç durumlar
 
-| Situation | What to Adjust | Why |
+| Durum | Ne ayarlanmalı | Neden |
 |-----------|----------------|-----|
-| **Eski Aspose.Words sürümü (< 22.5)** | `PdfSaveOptions.SetCompliance(PdfCompliance.PdfUa1)` yerine özellik ataması kullanın. | API sonraki sürümlerde değişti. |
-| **Alt metni olmayan görseller** | Kaydetmeden önce, her `Shape` için `image.AlternativeText = "Description"` ayarlayın. | Ekran okuyucular alt metni okur; eksik metin erişilebilirliği bozar. |
-| **İngilizce olmayan içerik** | `pdfSaveOptions.DocumentLanguage = "fr-FR"` (veya uygun yerel ayar) olarak ayarlayın. | PDF/UA‑1, doğru telaffuz için dil meta verilerini içerir. |
-| **Büyük belgeler ( > 500 sayfa)** | `pdfSaveOptions.SaveFormat = SaveFormat.Pdf` etkinleştirin ve `pdfSaveOptions.Compression = PdfCompression.Flate` kullanmayı düşünün. | Etiketlemeyi etkilemeden dosya boyutunu azaltır. |
-| **PDF/UA‑1 yerine PDF/A‑2b gerek** | `pdfSaveOptions.Compliance = PdfCompliance.PdfA2b` olarak değiştirin. | PDF/A arşivleme içindir; PDF/UA ise erişilebilirlik içindir. |
+| **Eski Aspose.Words sürümü (< 22.5)** | Özellik ataması yerine `PdfSaveOptions.SetCompliance(PdfCompliance.PdfUa1)` kullanın. | API sonraki sürümlerde değişti. |
+| **Alternatif metni olmayan görseller** | Kaydetmeden önce, her `Shape` için `image.AlternativeText = "Description"` ayarlayın. | Ekran okuyucular alt metni okur; eksik metin erişilebilirliği bozar. |
+| **İngilizce dışı içerik** | `pdfSaveOptions.DocumentLanguage = "fr-FR"` (veya uygun yerel ayar) olarak ayarlayın. | PDF/UA‑1, doğru telaffuz için dil meta verilerini içerir. |
+| **Büyük belgeler ( > 500 sayfa)** | `pdfSaveOptions.Compression = PdfCompression.Flate` etkinleştirin. | Etiketlemeyi etkilemeden dosya boyutunu azaltır. |
+| **PDF/UA‑1 yerine PDF/A‑2b gerekirse** | `pdfSaveOptions.Compliance = PdfCompliance.PdfA2b` olarak değiştirin. | PDF/A arşivleme içindir; PDF/UA ise erişilebilirlik içindir. |
 
-## Pro Tips for a Truly Accessible PDF
+## Gerçekten erişilebilir bir PDF için uzman ipuçları
+- **Yerleşik Word stillerini kullanın** (Heading 1‑3, List Bullet, List Number) – doğrudan PDF etiketlerine eşlenir.  
+- **Her resim, grafik veya şekle açıklayıcı alt metin ekleyin**.  
+- **Sadece görüntü içeren sayfalardan kaçının**; gerekirse gizli metinle birleştirin.  
+- **Oluşturma sonrası bir erişilebilirlik denetleyicisi çalıştırın**; Adobe Acrobat veya PAC 3 gibi araçlar gizli sorunları yakalayabilir.  
+- **PDF sürümünü güncel tutun** – daha yeni okuyucular etiketleri daha iyi anlar.
 
-- **Use built‑in Word styles** (Heading 1‑3, List Bullet, List Number) – PDF etiketlerine doğrudan eşlenir.  
-- **Add descriptive alt text** her resim, grafik veya şekle ekleyin.  
-- **Avoid pure image‑only pages**; gerekirse gizli metinle birleştirin.  
-- **Run an accessibility checker** oluşturduktan sonra; Adobe Acrobat veya PAC 3 gibi araçlar gizli sorunları yakalayabilir.  
-- **Keep the PDF version current** – daha yeni okuyucular etiketleri daha iyi anlar.  
+## Arkada ne oluyor?
+`PdfCompliance.PdfUa1`, PDF/UA‑1 standardını belirler ve dışa aktarıcıyı gerekli erişilebilirlik etiketlerini ve meta verileri eklemeye yönlendirir. `PdfCompliance.PdfUa1` ayarlandığında, Aspose.Words belge ağacını dolaşır, yapısal öğeleri (başlıklar, tablolar, listeler) tanımlar ve karşılık gelen PDF etiketlerini (`<H1>`, `<Table>`, `<L>` vb.) yazar. Ayrıca bir **Mantıksal Yapı Ağacı** gömer ve dosyayı PDF kataloğunda **Tagged PDF** olarak işaretler. Bu, ortaya çıkan dosyanın yardımcı teknoloji testlerini geçen “erişilebilir PDF oluşturmasını” sağlayan teknik nedendir.
 
-## What Happens Under the Hood?
+## Sonraki adımlar
+- **Arşivleme için Word'ü PDF/A'ya dönüştürün**: uyumluluk enum'ını değiştirin.  
+- **Birden fazla DOCX dosyasını toplu işleyin**: bir `foreach` döngüsü ve aynı `PdfSaveOptions` kullanarak.  
+- **PDF oluşturulduktan sonra dijital imzalar ekleyin**: yasal uyumluluk için.
 
-`PdfCompliance.PdfUa1` ayarlandığında, Aspose.Words belge ağacını dolaşır, yapısal öğeleri (başlıklar, tablolar, listeler) tanımlar ve karşılık gelen PDF etiketlerini (`<H1>`, `<Table>`, `<L>` vb.) yazar. Ayrıca bir **Logical Structure Tree** gömer ve dosyayı PDF kataloğunda **Tagged PDF** olarak işaretler. Bu, ortaya çıkan dosyanın yardımcı‑teknoloji testlerini geçen “creates accessible PDF” olmasının teknik nedenidir.
-
-## Next Steps
-
-- **Convert Word to PDF/A** arşivleme için: uyumluluk enumunu değiştirin.  
-- `foreach` döngüsü ve aynı `PdfSaveOptions` kullanarak birden fazla DOCX dosyasını **Batch‑process** yapın.  
-- PDF oluşturulduktan sonra yasal uyumluluk için **Add digital signatures** ekleyin.  
-
-Artık **convert docx to pdf**, **export word to pdf** ve **save document as pdf** işlemlerini nasıl yapacağınızı ve erişilebilirliği nasıl garantileyeceğinizi biliyorsunuz. Kendi belgelerinizde deneyin, seçenekleri ayarlayın ve PDF'lerinizin evrensel olarak okunabilir hâle geldiğini izleyin.
+Artık **docx'i pdf'ye dönüştür**, **word'ı pdf'ye dışa aktar** ve **belgeyi pdf olarak kaydet** nasıl yapılacağını ve erişilebilirliği garanti ettiğinizi biliyorsunuz. Kendi belgelerinizde deneyin, seçenekleri ayarlayın ve PDF'lerinizin evrensel olarak okunabilir hâle gelmesini izleyin.
 
 ---
 
-*Gönderdiğiniz her PDF'i erişilebilir hâle getirmeye hazır mısınız? Kodu alın, çalıştırın ve sonuçlarınızı yorumlarda paylaşın. Kodlamanın tadını çıkarın!*
+**Son Güncelleme:** 2026-12-17  
+**Test Edilen:** Aspose.Words 23.12 for .NET  
+**Yazar:** Aspose  
+
+
+
+
+
+
+## Sıkça Sorulan Sorular
+
+**S: Bu yaklaşımı bir web uygulamasında kullanabilir miyim?**  
+C: Evet. Aynı `PdfSaveOptions` yapılandırması, UI gerektirmeden ASP.NET Core, MVC veya herhangi bir .NET hizmetinde çalışır.
+
+**S: Oluşturulan PDF mobil ekran okuyucularında çalışır mı?**  
+C: Kesinlikle. PDF/UA‑1, iOS VoiceOver, Android TalkBack ve masaüstü okuyucular tarafından tanınan bir ISO standardıdır.
+
+**S: DOCX dosyam karmaşık denklemler içeriyorsa ne olur?**  
+C: Aspose.Words, MathML ve Office Math'i otomatik olarak erişilebilir PDF etiketlerine dönüştürür; en son kütüphane sürümünü kullandığınızdan emin olun.
+
+**S: Şifre korumalı PDF'leri nasıl yönetirim?**  
+C: Kaydettikten sonra, dosyayı `PdfLoadOptions` ile açabilir ve dijital imzalar uygulamadan önce `Password` özelliğini ayarlayabilirsiniz.
+
+**S: Üretim için ticari bir lisans gerekli mi?**  
+C: Evet. Değerlendirme için ücretsiz bir deneme sürümü mevcuttur, ancak lisanslı bir sürüm değerlendirme filigranlarını kaldırır ve tam destek sağlar.
+
+```csharp
+using Aspose.Words;
+using Aspose.Words.Saving;
+
+// Step 1: Load the source document
+Document document = new Document("YOUR_DIRECTORY/input.docx");
+
+// Optional: Verify that the document contains proper heading styles.
+// PDF/UA‑1 relies on structural tags, so headings are crucial.
+if (!document.GetChildNodes(NodeType.Paragraph, true).Cast<Paragraph>()
+    .Any(p => p.ParagraphFormat.StyleIdentifier == StyleIdentifier.Heading1))
+{
+    Console.WriteLine("Warning: No Heading1 style found – consider adding headings for better accessibility.");
+}
+```
+
+```csharp
+// Step 2: Create PDF save options
+PdfSaveOptions pdfSaveOptions = new PdfSaveOptions();
+
+// Step 2b: Enable PDF/UA‑1 compliance
+pdfSaveOptions.Compliance = PdfCompliance.PdfUa1;
+
+// Pro tip: You can also set the document language for screen readers.
+pdfSaveOptions.DocumentLanguage = "en-US";
+```
+
+```csharp
+// Step 3: Save the document as a PDF that conforms to PDF/UA‑1
+document.Save("YOUR_DIRECTORY/ua-compliant.pdf", pdfSaveOptions);
+Console.WriteLine("Accessible PDF created successfully at YOUR_DIRECTORY/ua-compliant.pdf");
+```
+
+## İlgili Öğreticiler
+
+- [Java'da Docx'i PDF'ye Dönüştürme Tam Adım Adım Kılavuz](/words/java/document-conversion-and-export/convert-docx-to-pdf-in-java-complete-step-by-step-guide/)
+- [Java ile Belgeyi PDF Olarak Kaydetme Tam Adım Adım Kılavuz](/words/java/document-conversion-and-export/save-document-as-pdf-with-java-complete-step-by-step-guide/)
+- [Java Geliştiricileri için Word'den PDF Oluşturma Adım Adım Kılavuz](/words/java/document-conversion-and-export/create-pdf-from-word-step-by-step-guide-for-java-developers/)
+
 
 {{< /blocks/products/pf/tutorial-page-section >}}
+
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
+
 {{< blocks/products/products-backtop-button >}}

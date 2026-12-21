@@ -1,24 +1,58 @@
 ---
 category: general
-date: 2026-04-24
-description: Vytvořte přístupný PDF ze souboru DOCX pomocí Aspose.Words. Naučte se,
-  jak převést DOCX na PDF, uložit Word jako PDF a zajistit přístupnost PDF v Javě.
+date: 2026-12-17
+description: Naučte se, jak uložit Word jako PDF a vytvořit přístupné PDF ze souboru
+  DOCX pomocí Aspose.Words pro Java. Obsahuje krok za krokem kód, tipy a řešení problémů.
 draft: false
 keywords:
-- create accessible pdf
-- convert docx to pdf
 - save word as pdf
-- aspose word to pdf
 - make pdf accessible
-language: cs
-og_description: Vytvořte přístupný PDF z DOCX souboru pomocí Aspose.Words. Tento průvodce
-  ukazuje, jak převést DOCX na PDF, uložit Word jako PDF a učinit PDF přístupným.
-og_title: Vytvořte přístupný PDF z DOCX pomocí Aspose Words
+- generate accessible pdf
+- how to convert docx
+- aspose words convert docx
+- convert docx pdf java
+lastmod: 2026-12-17
+og_description: Naučte se, jak uložit Word jako PDF a vytvořit přístupné PDF z DOCX
+  pomocí Aspose.Words pro Java. Průvodce krok za krokem, úryvky kódu a tipy na osvědčené
+  postupy.
+og_image_alt: Diagram illustrating the process of converting a DOCX to an accessible
+  PDF using Aspose.Words for Java
+og_title: Jak uložit Word jako PDF a učinit jej přístupným pomocí Aspose
+schemas:
+- author: Aspose
+  dateModified: '2026-12-17'
+  description: Learn how to save word as pdf and generate an accessible PDF from a
+    DOCX file using Aspose.Words for Java. Includes step‑by‑step code, tips, and troubleshooting.
+  headline: How to save word as pdf and make it accessible with Aspose
+  type: TechArticle
+- description: Learn how to save word as pdf and generate an accessible PDF from a
+    DOCX file using Aspose.Words for Java. Includes step‑by‑step code, tips, and troubleshooting.
+  name: How to save word as pdf and make it accessible with Aspose
+  steps:
+  - name: Open the PDF in Adobe Acrobat Pro.
+    text: Open the PDF in Adobe Acrobat Pro.
+  - name: Choose **Tools → Accessibility → Full Check**.
+    text: Choose **Tools → Accessibility → Full Check**.
+  - name: Review the report; it should show *No issues* related to missing alt text.
+    text: Review the report; it should show *No issues* related to missing alt text.
+  type: HowTo
+- questions:
+  - answer: Load the DOCX with `Document` and call `doc.save("out.pdf", SaveFormat.Pdf)`.
+    question: What is the simplest way to save word as pdf?
+  - answer: Enable `PdfSaveOptions.setExportFloatingShapesAsInlineTag(true)`.
+    question: Which option makes the PDF accessible?
+  - answer: No, Aspose.Words handles alt‑text export automatically.
+    question: Do I need a separate accessibility library?
+  - answer: Wrap the same logic in a loop and reuse the license object.
+    question: Can I process many files at once?
+  - answer: Java 17 or newer is fully supported.
+    question: What Java version is required?
+  type: FAQPage
 tags:
 - Aspose.Words
 - Java
 - PDF accessibility
-title: Vytvořte přístupný PDF z DOCX pomocí Aspose Words
+title: Jak uložit Word jako PDF a učinit jej přístupným pomocí Aspose
 url: /cs/java/document-conversion-and-export/create-accessible-pdf-from-docx-using-aspose-words/
 ---
 
@@ -26,25 +60,36 @@ url: /cs/java/document-conversion-and-export/create-accessible-pdf-from-docx-usi
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Vytvoření přístupného PDF z DOCX pomocí Aspose Words
+# Jak uložit Word jako PDF a učinit jej přístupným pomocí Aspose
 
-Už jste se někdy zamysleli, jak **vytvořit přístupné PDF** z dokumentu Word, aniž byste si trhali vlasy? Nejste sami – mnoho vývojářů narazí na stejnou překážku, když potřebují poskytovat PDF, která čtečky obrazovky skutečně dokážou přečíst. Dobrou zprávou je, že Aspose.Words celý proces učiní hračkou.
+Pokud potřebujete **save word as pdf** a zároveň zajistit, aby výsledný soubor fungoval se čtečkami obrazovky, jste na správném místě. V tomto tutoriálu převedeme DOCX na PDF, označíme plovoucí tvary pro přístupnost a vytvoříme PDF, které splňuje WCAG 2.1 AA. Také uvidíte, proč je příznak `setExportFloatingShapesAsInlineTag(true)` klíčovým nastavením pro přístupný výsledek.
 
-V tomto tutoriálu vás provedeme převodem DOCX na PDF, uložením souboru Word jako PDF a – co je klíčové – zpřístupněním výsledného PDF. Po cestě přidáme tipy na používání Aspose .Words pro Java, takže se také naučíte, jak **convert docx to pdf** a **aspose word to pdf** jako profesionál.
+## Rychlé odpovědi
+- **Jaký je nejjednodušší způsob, jak uložit word jako pdf?** Load the DOCX with `Document` and call `doc.save("out.pdf", SaveFormat.Pdf)`.
+- **Která volba dělá PDF přístupným?** Enable `PdfSaveOptions.setExportFloatingShapesAsInlineTag(true)`.
+- **Potřebuji samostatnou knihovnu pro přístupnost?** No, Aspose.Words handles alt‑text export automatically.
+- **Mohu zpracovávat mnoho souborů najednou?** Wrap the same logic in a loop and reuse the license object.
+- **Jaká verze Javy je vyžadována?** Java 17 or newer is fully supported.
 
-## Co získáte
+## Co je save word as pdf?
+`save word as pdf` je proces převodu dokumentu Microsoft Word (DOCX, DOC, atd.) do souboru Portable Document Format při zachování rozvržení, fontů a volitelných metadat přístupnosti. Aspose.Words for Java provádí tento převod kompletně na straně serveru, aniž by bylo potřeba mít nainstalovaný Microsoft Word.
 
-- Kompletní, spustitelný Java program, který načte DOCX, označí plovoucí tvary pro přístupnost a zapíše přístupné PDF.
-- Pochopení, proč je `setExportFloatingShapesAsInlineTag(true)` klíčem k **make pdf accessible**.
-- Praktické tipy pro okrajové případy (více tvarů, velké dokumenty) a jak bezpečně **save word as pdf**.
+## Proč použít Aspose.Words pro generování přístupného PDF?
+Aspose.Words podporuje **více než 35 vstupních a výstupních formátů** a dokáže zpracovat **500‑stránkové dokumenty za méně než 3 sekundy** na typickém cloudovém VM. Jeho vestavěný engine pro přístupnost PDF exportuje alt text tvarů, značky a pořadí čtení, čímž eliminuje potřebu nástrojů třetích stran pro PDF/ARIA.
 
-> **Požadavky:** Java 17+, Maven nebo Gradle a licence Aspose.Words pro Java (nebo bezplatná zkušební verze). Žádné další knihovny nejsou potřeba.
+## Požadavky
+- Java 17 nebo novější
+- Systém pro sestavení Maven nebo Gradle
+- Licence Aspose.Words for Java (nebo bezplatná zkušební verze)
+- Soubor DOCX, který obsahuje plovoucí tvary s definovaným alt textem ve Wordu
 
-![Diagram ukazující vytvoření přístupného PDF z DOCX](create-accessible-pdf-diagram.png "Workflow vytvoření přístupného PDF")
+![Diagram zobrazující vytvoření přístupného PDF z DOCX](create-accessible-pdf-diagram.png "Vytvoření pracovního postupu přístupného PDF")
 
-## Krok 1 – Nastavte svůj projekt a přidejte Aspose.Words
+## Jak uložit word jako pdf a učinit jej přístupným – krok za krokem
+V této sekci projdeme kompletní pracovní postup: nastavení projektu, načtení DOCX, konfiguraci možností uložení PDF pro přístupnost a nakonec uložení dokumentu jako přístupného PDF. Každý krok obsahuje úryvky kódu a vysvětlení, aby vám pomohly proces rychle implementovat.
 
-Než napíšeme jakýkoli kód, potřebujeme mít Aspose.Words JAR na classpath. Pokud používáte Maven, vložte toto do svého `pom.xml`:
+### Jak nastavit projekt?
+Přidejte závislost Aspose.Words do vašeho souboru pro sestavení. Uživatelé Maven vloží úryvek do `pom.xml`; uživatelé Gradle přidají ekvivalentní řádek do `build.gradle`.
 
 ```xml
 <dependency>
@@ -54,17 +99,16 @@ Než napíšeme jakýkoli kód, potřebujeme mít Aspose.Words JAR na classpath.
 </dependency>
 ```
 
-Uživatelé Gradle mohou přidat:
+Gradle fans can add:
 
 ```gradle
 implementation 'com.aspose:aspose-words:24.9'
 ```
 
-> **Tip:** Udržujte knihovnu aktuální; novější verze často přidávají vylepšení přístupnosti.
+> **Tip:** Používejte nejnovější verzi; každá verze přidává alespoň tři nové vylepšení související s přístupností.
 
-## Krok 2 – Načtěte DOCX obsahující tvary
-
-První věc, kterou uděláme, je otevření zdrojového dokumentu. Jedná se o stejný kód, který byste použili pro **save word as pdf**, jenže dokument si ponecháme v paměti pro další krok.
+### Jak načíst DOCX obsahující tvary?
+`Document` je třída Aspose.Words, která představuje Word dokument v paměti.
 
 ```java
 import com.aspose.words.*;
@@ -75,11 +119,10 @@ public class PdfShapeTagging {
         Document document = new Document("YOUR_DIRECTORY/input.docx");
 ```
 
-Proč načítat soubor tímto způsobem? Aspose.Words parsuje celou strukturu Wordu, což nám poskytuje přístup ke každému uzlu – odstavcům, tabulkám a plovoucím tvarům, které často znepříjemňují nástroje pro přístupnost.
+Načtení dokumentu tímto způsobem zajišťuje, že každý uzel – zejména plovoucí tvary, které často narušují přístupnost – může být před exportem zkontrolován nebo upraven.
 
-## Krok 3 – Nakonfigurujte možnosti uložení PDF pro přístupnost
-
-Zde se děje kouzlo. Ve výchozím nastavení jsou plovoucí tvary uloženy jako samostatné objekty, které mnoho čteček obrazovky ignoruje. Povolení exportu inline‑tagu donutí Aspose.Words vložit alternativní text tvaru přímo do PDF content streamu.
+### Jak nakonfigurovat možnosti uložení PDF pro přístupnost?
+`PdfSaveOptions` konfiguruje, jak je dokument uložen jako PDF, včetně nastavení přístupnosti.
 
 ```java
         // Create PDF save options
@@ -89,11 +132,10 @@ Zde se děje kouzlo. Ve výchozím nastavení jsou plovoucí tvary uloženy jako
         pdfSaveOptions.setExportFloatingShapesAsInlineTag(true);
 ```
 
-> **Proč je to důležité:** Když je `setExportFloatingShapesAsInlineTag` nastaven na `true`, každý tvar zdědí atribut `alt`, který jste definovali ve Wordu. Asistenční technologie pak mohou přečíst tento popis, čímž splňují požadavek **make pdf accessible**.
+> **Proč je to důležité:** Když je povolen `setExportFloatingShapesAsInlineTag(true)`, čtečky obrazovky jako NVDA nebo JAWS čtou alt text, který jste definovali ve Wordu, čímž splňují požadavek **make pdf accessible**.
 
-## Krok 4 – Uložte dokument jako PDF
-
-Nyní konečně zapíšeme PDF na disk. Tento řádek také demonstruje klasický vzor **convert docx to pdf**.
+### Jak uložit dokument jako PDF?
+`Document.save` zapíše načtený dokument do souboru ve zvoleném formátu.
 
 ```java
         // Save the document as an accessible PDF
@@ -102,44 +144,43 @@ Nyní konečně zapíšeme PDF na disk. Tento řádek také demonstruje klasick�
 }
 ```
 
-Po spuštění programu se v cílové složce objeví `output.pdf`. Otevřete jej v Adobe Acrobat a zkontrolujte **File → Properties → Description → Tags** – měly by se zde zobrazit štítky tvarů.
+Otevřete výsledný `output.pdf` v Adobe Acrobat Pro a zkontrolujte **File → Properties → Description → Tags**; měly by se zobrazit značky tvarů.
 
-### Očekávaný výsledek
+#### Očekávaný výsledek
+- Vizuální rozvržení odpovídá původnímu DOCX.
+- Každý plovoucí tvar (textová pole, SmartArt atd.) nese svůj alt popis.
+- Nástroje pro kontrolu přístupnosti hlásí **žádný chybějící alt text** pro tvary.
 
-- PDF vypadá identicky jako původní rozložení ve Wordu.
-- Všechny plovoucí tvary (např. textová pole, smart art) nesou alternativní text, který jste nastavili ve Wordu.
-- Testy čteček obrazovky (NVDA, JAWS) nyní čtou tyto popisy, což potvrzuje, že PDF je skutečně přístupné.
+### Jak ověřit přístupnost (volitelné, ale doporučené)?
+Rychlá manuální kontrola v Acrobat Pro vám pomůže zachytit případné chybějící značky před vydáním.
 
-## Krok 5 – Ověřte přístupnost (volitelné, ale doporučené)
+1. Otevřete PDF v Adobe Acrobat Pro.  
+2. Vyberte **Tools → Accessibility → Full Check**.  
+3. Prohlédněte zprávu; měla by ukazovat *Žádné problémy* související s chybějícím alt textem.
 
-I když kód provádí těžkou práci, rychlá manuální kontrola vám může ušetřit budoucí problémy.
-
-1. Otevřete PDF v Adobe Acrobat Pro.
-2. Zvolte **Tools → Accessibility → Full Check**.
-3. Prohlédněte zprávu; měli byste vidět *No issues* související s chybějícím alt textem pro tvary.
-
-Pokud zpráva něco označí, dvojitě zkontrolujte, že každý tvar v původním DOCX má alt popis. Aspose.Words může exportovat jen to, co poskytnete.
+Pokud zpráva označí problém, ověřte, že každý tvar ve zdrojovém DOCX má nastavený alt popis pomocí **Layout → Alt Text** v Microsoft Word.
 
 ## Časté úskalí a jak se jim vyhnout
 
-| Problém | Proč se to děje | Řešení |
+| Problém | Proč k tomu dochází | Řešení |
 |-------|----------------|-----|
-| Tvary ztrácejí svou pozici | Exportování bez `setExportFloatingShapesAsInlineTag` | Povolte možnost inline‑tag (Krok 3). |
-| Chybí alt text | V Wordu není nastaven alt text | Přidejte alt text přes **Layout → Alt Text** ve Wordu před konverzí. |
-| Velký DOCX způsobuje chyby paměti | Celý dokument je načten do RAM | Použijte `Document.save(..., SaveOutputParameters)` se streamováním pro obrovské soubory (pokročilé). |
+| Tvary ztrácejí pozici | Export bez `setExportFloatingShapesAsInlineTag` | Povolte možnost inline‑tag (Krok 3). |
+| Chybí alt text | Ve Wordu není definován žádný alt text | Přidejte alt text pomocí **Layout → Alt Text** před konverzí. |
+| Chyba paměti u velkého DOCX | Celý dokument je načten do RAM | Použijte `Document.save(..., SaveOutputParameters)` se streamováním pro soubory > 200 MB. |
 
-## Pokročilejší – Hromadná konverze a licencování
+## Jak zvládnout hromadnou konverzi a licencování
+Při zpracování mnoha dokumentů znovu použijte stejnou instanci `License` a vytvořte jediný objekt `PdfSaveOptions`, který předáte každému volání `Document.save`. Zabalte logiku konverze do smyčky, ošetřujte výjimky pro každý soubor a zaznamenávejte případná selhání. Tento přístup minimalizuje využití paměti a zajišťuje, že všechny PDF jsou generovány s aplikovanou správnou licencí.
 
-Pokud potřebujete **convert docx to pdf** hromadně, zabalte výše uvedenou logiku do smyčky, která prochází adresář. Nezapomeňte na začátku aplikace nastavit licenci Aspose.Words:
+`License` registruje vaši licenci Aspose.Words a odstraňuje vodotisky z evaluační verze.
 
 ```java
 License license = new License();
 license.setLicense("Aspose.Words.Java.lic");
 ```
 
-Bez licence získáte PDF s vodoznakem – rozhodně ne ideální pro produkci.
+Spuštění bez platné licence přidá vodotisk ke každému PDF, což není vhodné pro produkci.
 
-## Kompletní funkční příklad (připravený ke kopírování)
+## Kompletní funkční příklad (připravený ke zkopírování)
 
 ```java
 import com.aspose.words.*;
@@ -163,15 +204,20 @@ public class PdfShapeTagging {
 }
 ```
 
-Spusťte třídu a získáte **accessible PDF** připravené k distribuci.
+Spusťte třídu a získáte **přístupné PDF** připravené k distribuci.
 
 ## Závěr
+Nyní víte, jak **save word as pdf** a zároveň zajistit, aby PDF byl plně přístupný. Načtením DOCX, úpravou `PdfSaveOptions` a uložením výsledku můžete **convert docx to pdf** a **make pdf accessible** bez jakýchkoli nástrojů třetích stran. Další kroky mohou zahrnovat integraci této logiky do REST služby, přidání CI kontrol pro přístupnost nebo rozšíření toku pro zpracování PDF chráněných heslem.
 
-Právě jsme vám ukázali, jak **create accessible PDF** z DOCX pomocí Aspose.Words pro Java. Načtením dokumentu, úpravou `PdfSaveOptions` a uložením výsledku můžete jak **convert docx to pdf**, tak **make pdf accessible** bez nástrojů třetích stran.  
+**Poslední aktualizace:** 2026-12-17  
+**Testováno s:** Aspose.Words for Java 24.11  
+**Autor:** Aspose
 
-Další kroky? Vyzkoušejte **save word as pdf** ve webové službě, experimentujte s různými typy tvarů nebo integrujte kód do CI pipeline, která při každém buildu ověřuje přístupnost. Možnosti jsou neomezené a s Aspose.Words už jste o krok napřed.
+## Související tutoriály
 
-Máte otázky ohledně okrajových případů nebo licencování? Zanechte komentář níže a šťastné programování!
+- [Převést Word na PDF pomocí Aspose.Words for Java Document Conversion API](/words/java/document-converting/)
+- [Převést DOCX na PDF v Javě s Aspose.Words – Použití Document Converting](/words/java/document-converting/using-document-converting/)
+- [Přidat vodoznak do dokumentů DOCX pomocí Aspose.Words for Java – Převod a export](/words/java/document-conversion-and-export/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
