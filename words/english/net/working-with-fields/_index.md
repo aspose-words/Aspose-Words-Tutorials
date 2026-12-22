@@ -1,6 +1,6 @@
 ---
-title: Words Processing with Fields
-linktitle: Words Processing with Fields
+title: Manipulate Fields with Aspose.Words for .NET
+linktitle: Manipulate Fields with Aspose.Words for .NET
 second_title: Aspose.Words Document Processing API
 description: A comprehensive resource for Words Processing with fields in Word documents using Aspose.Words for .NET. Tutorials, examples and detailed explanations.
 weight: 140
@@ -16,9 +16,21 @@ url: /net/working-with-fields/
 
 # Words Processing with Fields
 
-This is a comprehensive resource for learning how to work with fields in Word documents using the Aspose.Words for .NET library. The tutorials provide step-by-step explanations, detailed source code, and practical examples for effectively manipulating and managing fields such as field codes, updates, result displays, IF conditions, mail merges, and even more. This resource is essential for developers wishing to automate the generation and manipulation of Word documents using Aspose.Words for .NET.
+This is a comprehensive resource for learning how to work with fields in Word documents using the Aspose.Words for .NET library. The tutorials provide step‑by‑step explanations, detailed source code, and practical examples for effectively manipulating and managing fields such as field codes, updates, result displays, IF conditions, mail merges, and even more. This resource is essential for developers wishing to automate the generation and manipulation of Word documents using Aspose.Words for .NET.
 
- ## Tutorials
+```csharp
+// Load a document and iterate through its fields
+using Aspose.Words;
+
+Document doc = new Document("Sample.docx");
+foreach (Field field in doc.Range.Fields)
+{
+    Console.WriteLine($"Field Type: {field.Type}, Code: {field.GetFieldCode()}");
+}
+```
+
+## Tutorials
+
 | Title | Description |
 | --- | --- |
 | [Field Code](./field-code/) | Learn how to work with field codes in Word documents using Aspose.Words for .NET. This guide covers loading documents, accessing fields, and processing field codes. |

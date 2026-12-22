@@ -53,7 +53,7 @@ tags:
 - C#
 - Aspose.Words
 - Document Automation
-title: Execute mail merge in C# with Aspose.Words using a Word template
+title: Execute mail merge in C# with Aspose.Words Document API using a Word template
 url: /net/working-with-fields/how-to-execute-mail-merge-in-c-using-a-word-template/
 ---
 
@@ -62,6 +62,8 @@ url: /net/working-with-fields/how-to-execute-mail-merge-in-c-using-a-word-templa
 {{< blocks/products/pf/tutorial-page-section >}}
 
 # How to execute mail merge in C# using a Word template
+
+## Overview
 
 If you need to **execute mail merge** in a .NET application, this guide shows you how to **load a Word template**, fill it with a `DataTable`, and **automate word merge** with just a few lines of code. Whether you are generating personalized letters, invoices, or certificates, the pattern demonstrated here works for any **mail merge word document**.
 

@@ -49,7 +49,7 @@ tags:
 - OpenAI
 - C#
 - document‑processing
-title: How to create an AI summary of a Word document using Aspose.Words Summarizer and OpenAI
+title: How to create an AI summary of a Word document using Aspose.Words Summarizer, OpenAI, and C#
 url: /net/ai-powered-document-processing/how-to-create-ai-summary-of-a-word-document-using-openai/
 ---
 
