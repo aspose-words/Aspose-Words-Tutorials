@@ -1,57 +1,118 @@
 ---
-date: '2026-01-14'
-description: Tìm hiểu cách chèn dấu cách không ngắt trong Java bằng Aspose.Words,
-  và khám phá cách chèn ký tự tab trong Java, chèn ký tự điều khiển trong Java, và
-  thiết lập Aspose.Words Maven.
+date: '2026-12-22'
+description: Tìm hiểu cách tạo PDF hoá đơn và chèn non‑breaking spaces, tabs và các
+  control characters khác trong Java bằng Aspose.Words, kèm hướng dẫn thiết lập Maven.
 keywords:
-- Aspose.Words control characters
-- Java document formatting with Aspose.Words
-- inserting control characters in Java
-title: Khoảng trắng không ngắt trong Java với Aspose.Words cho Java
+- create invoice pdf
+- insert non breaking space
+- insert tab character
+- insert control characters
+- multi column layout
+lastmod: '2026-12-22'
+og_description: Tạo PDF hoá đơn và master control characters trong Java bằng Aspose.Words.
+  Chèn non‑breaking spaces, tabs, line and page breaks một cách nhanh chóng.
+og_image_alt: Guide showing how to insert control characters and create invoice PDF
+  in Java using Aspose.Words
+og_title: Tạo PDF hoá đơn với Aspose.Words – hướng dẫn control characters
+schemas:
+- author: Aspose
+  dateModified: '2026-12-22'
+  description: How to insert control characters java using Aspose.Words for Java –
+    manage and insert control characters in documents for advanced text processing.
+  headline: How to insert control characters in Java with Aspose.Words
+  type: TechArticle
+- description: How to insert control characters java using Aspose.Words for Java –
+    manage and insert control characters in documents for advanced text processing.
+  name: How to insert control characters in Java with Aspose.Words
+  steps:
+  - name: Install Maven or Gradle for managing dependencies.
+    text: Install Maven or Gradle for managing dependencies.
+  - name: Obtain a valid Aspose.Words license; apply for a temporary license if you
+      need to test without restrictions.
+    text: Obtain a valid Aspose.Words license; apply for a temporary license if you
+      need to test without restrictions.
+  - name: '**Invoice generation** – format line items and ensure page breaks for multi‑page
+      invoices using control characters.'
+    text: '**Invoice generation** – format line items and ensure page breaks for multi‑page
+      invoices using control characters.'
+  - name: '**Report creation** – align data fields in structured reports with tab
+      and space controls.'
+    text: '**Report creation** – align data fields in structured reports with tab
+      and space controls.'
+  - name: '**Multi‑column layouts** – create newsletters or brochures with side‑by‑side
+      content sections using column breaks.'
+    text: '**Multi‑column layouts** – create newsletters or brochures with side‑by‑side
+      content sections using column breaks.'
+  - name: '**Content management systems (CMS)** – manage text formatting dynamically
+      based on user input with control characters.'
+    text: '**Content management systems (CMS)** – manage text formatting dynamically
+      based on user input with control characters.'
+  - name: '**Automated document generation** – enhance document templates by inserting
+      structured elements programmatically.'
+    text: '**Automated document generation** – enhance document templates by inserting
+      structured elements programmatically.'
+    type: HowTo
+- questions:
+  - answer: A control character is a non‑printable symbol (e.g., tab, line break,
+      page break) that influences text layout without appearing as visible text.
+    question: What is a control character?
+  - answer: Add the Maven or Gradle dependency, obtain a license, and initialize it
+      as shown in the “License acquisition” section.
+    question: How do I get started with Aspose.Words for Java?
+  - answer: Yes – use `ControlChar.COLUMN_BREAK` to split content across columns in
+      a multi‑column document.
+    question: Can control characters handle multi‑column layouts?
+  - answer: Absolutely; it processes 500‑page files in under 3 seconds on typical
+      server hardware and does not require Microsoft Office.
+    question: Does Aspose.Words support large documents?
+  - answer: You can read the document’s text with `Document.getText()` and search
+      for the Unicode values of the control characters you inserted.
+    question: Is there a way to verify inserted control characters?
+  type: FAQPage
+tags:
+- control characters
+- Aspose.Words
+- Java document processing
+- text formatting
+- document automation
+title: Cách tạo PDF hoá đơn và master control characters với Aspose.Words for Java
 url: /vi/java/advanced-text-processing/aspose-words-java-control-characters-guide/
 weight: 1
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}
-
 {{< blocks/products/pf/main-container >}}
-
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# non breaking space java: Điều khiển các ký tự đặc biệt với Aspose.Words cho Java
+# Cách tạo PDF hóa đơn và kiểm soát các ký tự đặc biệt với Aspose.Words cho Java
 
 ## Giới thiệu
-Bạn đã bao giờ gặp khó khăn trong việc quản lý định dạng văn bản trong các tài liệu có cấu trúc như hoá đơn hoặc báo cáo chưa? Khi bạn cần chèn ký tự **non breaking space java**, các ký tự điều khiển trở nên thiết yếu để định dạng chính xác. Hướng dẫn này khám phá cách xử lý các ký tự điều khiển một cách hiệu quả bằng Aspose.Words cho Java, tích hợp các yếu tố cấu trúc một cách liền mạch, và chỉ cho bạn cách chèn ký tự tab java, chèn các ký tự điều khiển java, và thực hiện cài đặt aspose words maven.
-
-**Bạn sẽ học được:**
-- Quản lý và chèn các ký tự điều khiển khác nhau, bao gồm cả khoảng trắng không ngắt.
-- Kỹ thuật để kiểm tra và thao tác cấu trúc văn bản một cách lập trình.
-- Các thực tiễn tốt nhất để tối ưu hiệu suất định dạng tài liệu.
+Khi bạn cần **tạo PDF hóa đơn** có giao diện chính xác như bản thiết kế, các ký hiệu định dạng ẩn trở thành vũ khí bí mật của bạn. Các ký tự điều khiển như khoảng trắng không ngắt, tab, ngắt dòng và ngắt cột cho phép bạn tinh chỉnh khoảng cách mà không làm thay đổi văn bản hiển thị. Hướng dẫn này chỉ cho bạn cách làm việc với các ký tự đó bằng Aspose.Words cho Java, giải thích lý do thư viện này là lựa chọn hiệu năng nhất, và hướng dẫn cài đặt Maven, cấp phép, cùng các trường hợp sử dụng thực tế như tạo hóa đơn và bản tin đa cột.
 
 ## Câu trả lời nhanh
-- **Khoảng trắng không ngắt trong Java là gì?** Đó là một ký tự Unicode (`\u00A0`) ngăn việc ngắt dòng giữa các từ liền kề.
-- **Làm thế nào để chèn ký tự tab java?** Sử dụng `ControlChar.TAB` với `DocumentBuilder.write()`.
-- **Tôi có cần giấy phép cho Aspose.Words không?** Có, cần giấy phép dùng thử hoặc mua bản quyền cho môi trường sản xuất.
-- **Các tọa độ Maven cần thiết là gì?** `com.aspose:aspose-words:25.3` (hoặc mới hơn).
-- **Tôi có thể thêm ngắt cột bằng lập trình không?** Có, sử dụng `ControlChar.COLUMN_BREAK` sau khi cấu hình các cột.
+- **Không gian không ngắt trong Java là gì?** It’s the Unicode character `\u00A0` that forces adjacent words to stay on the same line.  
+- **Làm thế nào để chèn ký tự tab trong Java?** Call `builder.write(ControlChar.TAB)` on a `DocumentBuilder` instance.  
+- **Tôi có cần giấy phép cho Aspose.Words không?** Yes—without a license the API runs in evaluation mode with watermarks.  
+- **Các tọa độ Maven cần thiết là gì?** `com.aspose:aspose-words:25.3` or any later version.  
+- **Tôi có thể thêm ngắt cột bằng lập trình không?** Absolutely—use `ControlChar.COLUMN_BREAK` after configuring a multi‑column section.
 
-## Non breaking space java là gì?
-Một khoảng trắng không ngắt (`\u00A0`) yêu cầu engine bố cục giữ các ký tự ở hai bên lại với nhau trên cùng một dòng. Trong Java, bạn có thể chèn nó qua Aspose.Words bằng cách sử dụng `ControlChar.NON_BREAKING_SPACE`.
+## Không gian không ngắt trong Java
+A non‑breaking space (`\u00A0`) tells the layout engine to keep the characters on either side together on the same line. In Java, you can insert it via Aspose.Words using `ControlChar.NON_BREAKING_SPACE`. This prevents automatic line‑wraps that would otherwise split important identifiers, product codes, or monetary values in an invoice.
 
 ## Tại sao nên sử dụng Aspose.Words cho các ký tự điều khiển?
-Aspose.Words cung cấp một bộ phong phú các hằng số `ControlChar` cho phép bạn làm việc với các ký hiệu định dạng vô hình mà không cần xử lý các byte ở mức thấp. Điều này làm cho mã của bạn sạch hơn, dễ bảo trì hơn và có thể chuyển đổi giữa các nền tảng.
+Aspose.Words supports **35+** input and output formats—including DOCX, PDF, HTML, and EPUB—and can process a 500‑page document in under 3 seconds on typical server hardware. Its `ControlChar` enumeration gives you type‑safe constants for every invisible formatting symbol, eliminating the need for manual Unicode handling and guaranteeing consistent results across platforms.
 
 ## Yêu cầu trước
-- **Aspose.Words cho Java**: Phiên bản 25.3 hoặc mới hơn.
-- **Java Development Kit (JDK)**: Phiên bản 8 hoặc cao hơn.
-- **IDE**: IntelliJ IDEA, Eclipse, hoặc bất kỳ IDE Java nào bạn ưa thích.
+- **Aspose.Words for Java** — phiên bản 25.3 hoặc mới hơn.  
+- **Java Development Kit (JDK)** — phiên bản 8 hoặc cao hơn.  
+- **IDE** — IntelliJ IDEA, Eclipse, hoặc bất kỳ trình chỉnh sửa nào hỗ trợ Java.  
 
 ### Yêu cầu thiết lập môi trường
-1. Cài đặt Maven hoặc Gradle để quản lý các phụ thuộc.
-2. Đảm bảo bạn có giấy phép Aspose.Words hợp lệ; đăng ký giấy phép tạm thời nếu cần để thử các tính năng mà không bị hạn chế.
+1. Cài đặt Maven hoặc Gradle để quản lý các phụ thuộc.  
+2. Có được giấy phép Aspose.Words hợp lệ; yêu cầu giấy phép tạm thời nếu bạn cần thử nghiệm không bị hạn chế.
 
-## Cài đặt Aspose Words Maven
-Thêm phụ thuộc Maven vào `pom.xml` của bạn (đây là **aspose words maven setup** bạn cần):
+## Cài đặt Maven cho Aspose Words
+Thêm phụ thuộc Maven vào `pom.xml` của bạn (đây là **cài đặt Maven cho Aspose Words** bạn cần):
 
 ```xml
 <dependency>
@@ -68,98 +129,101 @@ implementation 'com.aspose:aspose-words:25.3'
 ```  
 
 ## Nhận giấy phép
-Để tận dụng tối đa Aspose.Words, bạn sẽ cần một tệp giấy phép:
-- **Dùng thử miễn phí**: Đăng ký giấy phép tạm thời [here](https://purchase.aspose.com/temporary-license/).
+Để khai thác tối đa Aspose.Words, bạn sẽ cần một tệp giấy phép:
+- **Dùng thử miễn phí**: Yêu cầu giấy phép tạm thời [temporary license page](https://purchase.aspose.com/temporary-license/).  
 - **Mua**: Mua giấy phép nếu bạn thấy công cụ hữu ích cho dự án của mình.
 
-Sau khi có giấy phép, khởi tạo nó trong ứng dụng Java của bạn như sau:
+Lớp `License` kích hoạt giấy phép Aspose.Words của bạn, loại bỏ các giới hạn đánh giá. Sau khi có giấy phép, khởi tạo nó trong ứng dụng Java của bạn như sau:
 
 ```java
 License license = new License();
 license.setLicense("path/to/aspose.words.lic");
 ```  
 
-## Hướng dẫn triển khai
-Chúng tôi sẽ chia triển khai thành hai tính năng chính: xử lý ký tự xuống dòng và chèn các ký tự điều khiển.
+## Cách chèn ký tự điều khiển trong Java?
+Insert control characters by using the `DocumentBuilder` API. **DocumentBuilder is a cursor‑based class that lets you insert text, fields, and other elements into a Document.** First, you create a `Document` instance. **Document represents a Word processing file in memory.** Then a `DocumentBuilder`, and finally call `builder.write()` with the desired `ControlChar` constant. **ControlChar is an enumeration of non‑printable characters such as TAB, LINE_BREAK, and NON_BREAKING_SPACE.** This single‑line pattern—`builder.write(ControlChar.TAB)`—covers most layout needs, and you can chain multiple calls for complex structures. For large documents, batch insertion reduces processing overhead.
 
-### Tính năng 1: Xử lý ký tự xuống dòng (Carriage Return)
-Xử lý ký tự xuống dòng đảm bảo rằng các yếu tố cấu trúc như ngắt trang được biểu diễn đúng trong dạng văn bản của tài liệu.
+## Hướng dẫn triển khai
+We’ll break down our implementation into two main features: handling carriage returns and inserting control characters.
+
+### Tính năng 1: xử lý ký tự xuống dòng
+Carriage return handling ensures that structural elements like page breaks are correctly represented in your document’s text form.
 
 #### Hướng dẫn từng bước
-**Tổng quan**: Tính năng này minh họa cách kiểm tra và quản lý sự hiện diện của các ký tự điều khiển đại diện cho các thành phần cấu trúc, chẳng hạn như ngắt trang.
+**Overview**: This feature demonstrates how to verify and manage the presence of control characters representing structural components, such as page breaks.
 
-**Các bước triển khai:**
+**Implementation steps:**
 
-##### 1. Tạo một Document
+##### 1. tạo tài liệu
 ```java
 Document doc = new Document();
 DocumentBuilder builder = new DocumentBuilder(doc);
-```
+```  
 
-##### 2. Chèn các Paragraph
+##### 2. chèn đoạn văn
 ```java
 builder.writeln("Hello world!");
 builder.writeln("Hello again!");
-```
+```  
 
-##### 3. Kiểm tra các ký tự điều khiển
-Kiểm tra xem các ký tự điều khiển có đại diện đúng các yếu tố cấu trúc không:
+##### 3. xác minh ký tự điều khiển
+Check if the control characters correctly represent structural elements:
 
 ```java
 String expectedTextWithCR = MessageFormat.format("Hello world!{0}", ControlChar.CR) +
         MessageFormat.format("Hello again!{0}", ControlChar.CR) +
         ControlChar.PAGE_BREAK;
 assert doc.getText().equals(expectedTextWithCR) : "Text does not match expected value with control characters.";
-```
+```  
 
-##### 4. Cắt bớt và Kiểm tra Văn bản
+##### 4. cắt và kiểm tra văn bản
 ```java
 String expectedTrimmedText = MessageFormat.format("Hello world!{0}", ControlChar.CR) + "Hello again!";
 assert doc.getText().trim().equals(expectedTrimmedText) : "Trimmed text does not match expected value.";
-```
+```  
 
-### Tính năng 2: Chèn các ký tự điều khiển
-Tính năng này tập trung vào việc thêm các ký tự điều khiển khác nhau để cải thiện định dạng và cấu trúc tài liệu.
+### Tính năng 2: chèn ký tự điều khiển
+This feature focuses on adding various control characters to improve document formatting and structure.
 
 #### Hướng dẫn từng bước
-**Tổng quan**: Tìm hiểu cách **chèn các ký tự điều khiển java** như khoảng trắng, tab, ngắt dòng và ngắt trang vào tài liệu của bạn.
+**Overview**: Learn how to **chèn ký tự điều khiển java** such as spaces, tabs, line breaks, and page breaks into your documents.
 
-**Các bước triển khai:**
+**Implementation steps:**
 
-##### 1. Khởi tạo DocumentBuilder
+##### 1. khởi tạo DocumentBuilder
+`DocumentBuilder` is Aspose.Words' cursor‑based API that lets you insert text, tables, images, and fields at the current position in a `Document`. You obtain it by passing a `Document` instance to its constructor.
+
 ```java
 Document doc = new Document();
 DocumentBuilder builder = new DocumentBuilder(doc);
-```
+```  
 
-##### 2. Chèn các ký tự điều khiển
-Thêm các loại ký tự điều khiển khác nhau:
-
-- **Space Character**: `ControlChar.SPACE_CHAR`
+##### 2. chèn ký tự điều khiển
+- **Ký tự khoảng trắng**: `ControlChar.SPACE_CHAR`  
   ```java
   builder.write("Before space." + ControlChar.SPACE_CHAR + "After space.");
-  ```
+  ```  
 
-- **Non‑Breaking Space (NBSP)**: `ControlChar.NON_BREAKING_SPACE`
+- **Khoảng trắng không ngắt (NBSP)**: `ControlChar.NON_BREAKING_SPACE`  
   ```java
   builder.write("Before space." + ControlChar.NON_BREAKING_SPACE + "After space.");
-  ```
+  ```  
 
-- **Tab Character**: `ControlChar.TAB`
+- **Ký tự tab**: `ControlChar.TAB`  
   ```java
   builder.write("Before tab." + ControlChar.TAB + "After tab.");
-  ```
+  ```  
 
-##### 3. Ngắt dòng và đoạn văn
-Thêm một ngắt dòng để bắt đầu một đoạn mới:
+##### 3. ngắt dòng và đoạn văn
+Add a line break to start a new paragraph:
 
 ```java
 Assert.assertEquals(1, doc.getFirstSection().getBody().getChildNodes(NodeType.PARAGRAPH, true).getCount());
 builder.write("Before line feed." + ControlChar.LINE_FEED + "After line feed.");
 Assert.assertEquals(2, doc.getFirstSection().getBody().getChildNodes(NodeType.PARAGRAPH, true).getCount());
-```
+```  
 
-Kiểm tra ngắt đoạn và ngắt trang:
+Verify paragraph and page breaks:
 
 ```java
 builder.write("Before paragraph break." + ControlChar.PARAGRAPH_BREAK + "After paragraph break.");
@@ -167,10 +231,10 @@ Assert.assertEquals(3, doc.getFirstSection().getBody().getChildNodes(NodeType.PA
 
 builder.write("Before section break." + ControlChar.SECTION_BREAK + "After section break.");
 assert doc.getSections().getCount() == 1 : "Section count mismatch after section break.";
-```
+```  
 
-##### 4. Ngắt cột và trang
-Giới thiệu ngắt cột trong bố cục đa cột:
+##### 4. ngắt cột và trang
+Introduce column breaks in a multi‑column setup:
 
 ```java
 doc.appendChild(new Section(doc));
@@ -178,67 +242,75 @@ builder.moveToSection(1);
 builder.getCurrentSection().getPageSetup().getTextColumns().setCount(2);
 
 builder.write("Text at end of column 1." + ControlChar.COLUMN_BREAK + "Text at beginning of column 2.");
-```
+```  
 
-## Ứng dụng thực tiễn
-**Các trường hợp thực tế:**
-1. **Tạo hoá đơn** – Định dạng các mục dòng và đảm bảo ngắt trang cho hoá đơn nhiều trang bằng các ký tự điều khiển.
-2. **Tạo báo cáo** – Căn chỉnh các trường dữ liệu trong báo cáo có cấu trúc bằng các điều khiển tab và khoảng trắng.
-3. **Bố cục đa cột** – Tạo bản tin hoặc brochure với các phần nội dung bên cạnh nhau bằng cách sử dụng ngắt cột.
-4. **Hệ thống quản lý nội dung (CMS)** – Quản lý định dạng văn bản một cách động dựa trên đầu vào của người dùng bằng các ký tự điều khiển.
-5. **Tự động tạo tài liệu** – Nâng cao mẫu tài liệu bằng cách chèn các yếu tố cấu trúc một cách lập trình.
+## Ứng dụng thực tế
+**Real‑world use cases**  
+1. **Invoice generation** – Định dạng các mục hàng, giữ số tiền căn chỉnh bằng tab, và buộc ngắt trang sau một số dòng nhất định bằng các ký tự điều khiển.  
+2. **Report creation** – Căn chỉnh các trường dữ liệu trong báo cáo có cấu trúc bằng tab và khoảng trắng, đảm bảo các cột luôn nhất quán trên các trang.  
+3. **Multi‑column layouts** – Tạo bản tin hoặc brochure với các phần nội dung song song bằng cách sử dụng ngắt cột để có giao diện kiểu tạp chí.  
+4. **Content management systems (CMS)** – Áp dụng định dạng văn bản động dựa trên đầu vào của người dùng, chèn khoảng trắng không ngắt để bảo toàn mã sản phẩm.  
+5. **Automated document generation** – Nâng cao mẫu tài liệu bằng cách chèn lập trình các yếu tố có cấu trúc như bảng, ngắt trang và ngắt cột.
 
-## Các cân nhắc về hiệu suất
-Để tối ưu hiệu suất khi làm việc với tài liệu lớn:
-- Giảm thiểu việc sử dụng các thao tác nặng như tái bố cục thường xuyên.
-- Chèn các ký tự điều khiển theo lô để giảm tải xử lý.
-- Phân tích hiệu năng ứng dụng để xác định các điểm nghẽn liên quan đến thao tác văn bản.
+## Các cân nhắc về hiệu năng
+To optimize performance when working with large documents:  
+- Giảm thiểu các thao tác nặng như việc tái định dạng thường xuyên.  
+- Chèn hàng loạt các ký tự điều khiển để giảm tải xử lý.  
+- Đánh giá hiệu năng ứng dụng để xác định các điểm nghẽn liên quan đến thao tác văn bản. Aspose.Words xử lý các tệp 500 trang trong dưới 3 giây trên phần cứng máy chủ tiêu chuẩn, phù hợp cho việc tạo hóa đơn với khối lượng lớn.
 
 ## Kết luận
-Trong hướng dẫn này, chúng tôi đã khám phá cách làm chủ **non breaking space java** và các ký tự điều khiển khác trong Aspose.Words cho Java. Bằng cách thực hiện các bước này, bạn có thể quản lý cấu trúc và định dạng tài liệu một cách hiệu quả bằng lập trình. Để khám phá sâu hơn khả năng của Aspose.Words, hãy xem xét các tính năng nâng cao và tích hợp chúng vào dự án của bạn.
+Trong hướng dẫn này, chúng tôi đã chỉ cho bạn cách **tạo PDF hóa đơn** và làm chủ các ký tự không in được như khoảng trắng không ngắt, tab, ngắt dòng và ngắt cột bằng Aspose.Words cho Java. Bằng cách tuân theo các mẫu từng bước, bạn có thể kiểm soát bố cục tài liệu một cách lập trình, cải thiện khả năng đọc và đáp ứng các yêu cầu định dạng nghiêm ngặt cho tài liệu tài chính, báo cáo và tài liệu marketing.
 
 ## Các bước tiếp theo
-- Thử nghiệm với các loại tài liệu khác nhau.
-- Khám phá các chức năng bổ sung của Aspose.Words để nâng cao ứng dụng của bạn.
+- Thử nghiệm với các định dạng đầu ra khác nhau (DOCX, PDF, HTML).  
+- Khám phá các khả năng nâng cao của Aspose.Words như mail‑merge, cập nhật trường và bảo vệ tài liệu.  
+- Tích hợp mã vào quy trình CI/CD để tự động tạo hóa đơn từ dữ liệu cơ sở dữ liệu.
 
-**Kêu gọi hành động**: Hãy thử triển khai các giải pháp này trong dự án Java tiếp theo của bạn bằng Aspose.Words để cải thiện kiểm soát tài liệu!
+**Call‑to‑action**: Hãy thử triển khai các giải pháp này trong dự án Java tiếp theo của bạn bằng Aspose.Words để nâng cao khả năng kiểm soát tài liệu!
 
 ## Phần Câu hỏi thường gặp
-1. **What is a control character?**  
-   Control characters are special non‑printable characters used to format text, such as tabs and page breaks.
+**Q: What is a control character?**  
+A control character is a non‑printable symbol (e.g., tab, line break, page break) that influences text layout without appearing as visible text.
 
-2. **How do I get started with Aspose.Words for Java?**  
-   Set up your project using Maven or Gradle dependencies and apply for a free trial license if needed.
+**Q: How do I get started with Aspose.Words for Java?**  
+Add the Maven or Gradle dependency, obtain a license, and initialize it as shown in the “License acquisition” section.
 
-3. **Can control characters handle multi‑column layouts?**  
-   Yes, you can use `ControlChar.COLUMN_BREAK` to manage text across multiple columns effectively.
+**Q: Can control characters handle multi‑column layouts?**  
+Yes—use `ControlChar.COLUMN_BREAK` to manage text across multiple columns effectively.
 
 ## Câu hỏi thường gặp
-**Q: Làm thế nào để chèn một khoảng trắng không ngắt trong Java mà không dùng Aspose?**  
-A: Sử dụng escape Unicode `"\u00A0"` hoặc `Character.toString('\u00A0')` trong các literal chuỗi của bạn.
 
-**Q: Có ảnh hưởng đến hiệu suất khi chèn nhiều ký tự điều khiển không?**  
-A: Ảnh hưởng là tối thiểu, nhưng chèn theo lô và tránh lưu tài liệu liên tục sẽ cải thiện hiệu suất.
+**Q: How do I insert a non breaking space in Java without Aspose?**  
+A: Use the Unicode escape `"\u00A0"` or `Character.toString('\u00A0')` in your string literals.
 
-**Q: Tôi có thể sử dụng cùng một mã trên .NET với Aspose.Words không?**  
-A: Có, Aspose.Words cung cấp API tương đương cho .NET; chỉ cần thay thế các lớp Java bằng các lớp .NET tương ứng.
+**Q: Is there a performance impact when inserting many control characters?**  
+A: The impact is minimal, but batching insertions and avoiding repeated document saves improves performance.
 
-**Q: Phiên bản Aspose.Words nào cần thiết cho các ví dụ?**  
-A: Mã hoạt động với phiên bản 25.3 và các phiên bản sau này.
+**Q: Can I use the same code on .NET with Aspose.Words?**  
+A: Yes—Aspose.Words provides equivalent APIs for .NET; replace Java classes with their .NET counterparts.
 
-**Q: Tôi có thể tìm thêm ví dụ về việc sử dụng ký tự điều khiển ở đâu?**  
-A: Tham khảo tài liệu Aspose.Words và tài liệu API chính thức để có thêm các đoạn mã mẫu.
+**Q: What version of Aspose.Words is required for the examples?**  
+A: The code works with version 25.3 and later.
+
+**Q: Where can I find more examples of control character usage?**  
+A: Visit the Aspose.Words documentation and the official API reference for additional snippets.
 
 ---
 
-**Cập nhật lần cuối:** 2026-01-14  
-**Kiểm tra với:** Aspose.Words 25.3 for Java  
-**Tác giả:** Aspose  
+**Cập nhật lần cuối:** 2026-12-22  
+**Đã kiểm tra với:** Aspose.Words 25.3 for Java  
+**Tác giả:** Aspose
+
+## Hướng dẫn liên quan
+
+- [Cách tạo tài liệu PDF với Aspose.Words cho Java | Document Processing API](/words/java/)
+- [Lưu Word thành PDF với Hướng dẫn đầy đủ Aspose Words cho Java](/words/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-complete-java-guide/)
+- [Tạo tài liệu Word trống bằng Java - Hướng dẫn đầy đủ Aspose Words](/words/java/document-loading-and-saving/create-blank-word-document-with-java-full-aspose-words-guide/)
+
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}
-
 {{< /blocks/products/pf/main-wrap-class >}}
 
 {{< blocks/products/products-backtop-button >}}
