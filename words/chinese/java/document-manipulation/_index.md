@@ -74,6 +74,9 @@ Aspose.Words for Java 是一款功能强大且用途广泛的 API，允许开发
 ### [在 Aspose.Words for Java 中创建空白 Word 文档](./create-blank-word-document-in-java-with-aspose-words/)
 学习如何使用 Aspose.Words for Java 在 Java 中快速创建空白的 Word 文档。
 
+### [在 Java 中创建空白 Word 文档并添加 ActiveX 按钮](./create-blank-word-document-and-add-activex-button-in-java/)
+学习如何在 Java 使用 Aspose.Words 创建空白 Word 文档并嵌入 ActiveX 按钮。
+
 ### [在 Aspose.Words for Java 中使用清理选项](./using-cleanup-options/)
 使用 Aspose.Words for Java 清理选项增强文档清晰度。了解如何删除空段落、未使用的区域等。
 ### [在 Aspose.Words for Java 中使用字段](./using-fields/)

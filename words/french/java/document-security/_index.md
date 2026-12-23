@@ -43,6 +43,8 @@ Apprenez à implémenter des signatures numériques sécurisées dans vos docume
 Apprenez à signer des fichiers docx à l'aide d'un certificat PFX grâce à un guide détaillé pas à pas avec Aspose.Words pour Java.
 ### [Comment signer numériquement un document Word avec Java](./how-to-digitally-sign-word-document-using-java/)
 Apprenez à signer numériquement des documents Word en Java avec Aspose.Words. Guide étape par étape avec code source.
+### [Comment signer un document Word avec un certificat en Java](./how-to-sign-a-word-document-with-a-certificate-in-java/)
+Apprenez à signer un document Word en Java à l'aide d'un certificat, avec un guide étape par étape et du code source.
 ### [Comment ajouter une signature numérique à un document Word](./how-to-add-a-digital-signature-to-a-word-document/)
 Apprenez à insérer une signature numérique dans un document Word avec Aspose.Words pour Java, incluant le code source et les meilleures pratiques.
 ### [Rédaction de documents et protection des données](./document-redaction-data-protection/)

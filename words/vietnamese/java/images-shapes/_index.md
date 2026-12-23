@@ -44,6 +44,9 @@ Trong lĩnh vực xử lý tài liệu, việc tích hợp hình ảnh và hình
 ### [Thêm hình chữ nhật và nhóm các hình dạng trong Java](./add-rectangle-shape-and-group-shapes-in-java/)
 Hướng dẫn chi tiết cách thêm hình chữ nhật và nhóm các hình dạng trong tài liệu Word bằng Java.
 
+### [Tạo hình chữ nhật và nhóm các hình dạng trong Word bằng Java](./create-rectangle-shape-and-group-shapes-in-word-with-java/)
+Hướng dẫn chi tiết cách tạo hình chữ nhật và nhóm các hình dạng trong tài liệu Word bằng Java.
+
 ### [Lưu trang và hình ảnh tùy chỉnh trong Java với Aspose.Words Callbacks](./aspose-words-java-callback-custom-savings/)
 Hướng dẫn mã cho Aspose.Words Java
 
@@ -132,101 +135,342 @@ Hướng dẫn chi tiết cách tạo tài liệu Word mới và chèn hình ả
 
 ### [Cách tạo tài liệu trống và thêm hình dạng với Aspose.Words trong C#](./how-to-create-blank-document-and-add-shapes-with-aspose-word/)
 
-### [Cách chèn hình ảnh vào docx và ẩn hình ảnh trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-image-in-word-with-ja/)
-Hướng dẫn chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần, sử dụng Aspose.Words cho Java.
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./insert-image-into-docx-and-hide-shape-in-word-with-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
 
-### [Cách sử dụng Aspose để chèn hình ảnh và ẩn nó trong tài liệu Word](./how-to-use-aspose-to-insert-image-and-hide-it-in-a-word-docu/)
-Hướng dẫn chi tiết cách chèn và ẩn hình ảnh trong tài liệu Word bằng Aspose.Words cho Java.
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-word-with-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
 
-### [Cách nhóm các hình dạng trong Word bằng Java – hướng dẫn đầy đủ](./how-to-group-shapes-in-word-with-java-complete-guide/)
-Hướng dẫn chi tiết cách nhóm các hình dạng trong tài liệu Word bằng Aspose.Words cho Java.
-### [Thêm bóng cho hình dạng trong Java – Hướng dẫn lập trình đầy đủ](./add-shadow-to-shape-in-java-complete-programming-guide/)
-Hướng dẫn chi tiết cách thêm hiệu ứng bóng cho hình dạng trong tài liệu Word bằng Aspose.Words cho Java.
-### [Tạo tài liệu Word trống với hình dạng nhóm – Hướng dẫn Java](./create-blank-word-document-with-grouped-shape-java-guide/)
-Hướng dẫn tạo tài liệu Word trống và chèn hình dạng nhóm bằng Aspose.Words cho Java.
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-word-with-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
 
-### [Tạo tài liệu Word bằng Java – Chèn và ẩn hình ảnh với Aspose.Words](./create-word-document-java-insert-and-hide-images-with-aspose/)
-Hướng dẫn cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-word-with-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
 
-### [Chèn biểu đồ tròn trong Java – Tách, Xoay & Làm nổi bật các lát cắt](./insert-pie-chart-in-java-explode-rotate-highlight-slices/)
-Hướng dẫn cách chèn biểu đồ tròn, tách, xoay và làm nổi bật các lát cắt trong tài liệu Word bằng Aspose.Words cho Java.
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-word-with-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
 
-### [Tạo tài liệu Word trống với các hình dạng nhóm trong Java](./create-blank-word-document-with-grouped-shapes-in-java/)
-Hướng dẫn tạo tài liệu Word trống và chèn các hình dạng được nhóm lại bằng Aspose.Words cho Java.
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-word-with-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
 
-### [Hướng dẫn Aspose.Words ActiveX – chèn một CommandButton bằng Java](./aspose-words-activex-tutorial-insert-a-commandbutton-with-ja/)
-Hướng dẫn cách chèn CommandButton vào tài liệu Word thông qua ActiveX trong Java.
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-word-with-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
 
-### [Tạo tài liệu Word bằng Java – ẩn hình dạng và đặt màu nền](./create-word-document-java-hide-shape-and-set-fill-color/)
-Hướng dẫn cách ẩn một hình dạng và thiết lập màu nền cho nó trong tài liệu Word bằng Aspose.Words cho Java.
-### [Cách tạo tài liệu Word trống với các hình dạng được nhóm](./how-to-create-blank-word-document-with-grouped-shapes/)
-Hướng dẫn tạo tài liệu Word mới và chèn các hình dạng được nhóm lại bằng Aspose.Words cho Java.
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-word-with-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
 
-### [Cách chèn ellipse và hình chữ nhật vào trong một nhóm hình dạng với Aspose.Words](./how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-word-with-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
 
-### [Cách tạo tài liệu Word trống và nhóm nhiều hình dạng](./how-to-create-blank-word-document-and-group-multiple-shapes/)
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-word-with-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
 
-### [Tạo tài liệu Word bằng lập trình và thêm hình dạng trong Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
-Hướng dẫn tạo tài liệu Word và chèn hình dạng bằng Aspose.Words cho Java.
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-word-with-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
 
-### [Cách tạo biểu đồ donut trong tài liệu Word bằng Java](./how-to-create-doughnut-chart-in-a-word-document-with-java/)
-Hướng dẫn tạo biểu đồ donut trong tài liệu Word bằng Aspose.Words cho Java.
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-word-with-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
 
-### [Cách tạo biểu đồ donut và chèn biểu đồ tròn](./how-to-create-a-doughnut-chart-and-insert-a-pie-chart/)
-Hướng dẫn tạo biểu đồ donut và chèn biểu đồ tròn trong tài liệu Word bằng Aspose.Words cho Java.
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-word-with-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
 
-### [Cách tạo tài liệu Word trống có hình ellipse ẩn](./create-a-blank-word-document-with-a-hidden-ellipse-shape/)
-### [Cách nhóm các hình dạng trong Word và đặt kích thước của chúng bằng lập trình](./how-to-group-shapes-in-word-and-set-their-dimensions-program/)
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
+
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
+
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
+
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
+
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
+
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
+
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
+
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
+
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
+
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
+
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
+
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
+
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
+
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
+
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
+
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
+
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
+
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
+
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
+
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
+
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
+
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
+
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
+
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
+
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
+
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
+
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
+
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
+
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
+
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
+
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
+
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
+
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
+
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
+
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
+
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
+
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
+
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
+
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
+
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
+
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
+
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
+
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
+
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
+
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
+
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
+
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
+
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
+
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
+
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
+
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
+
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
+
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
+
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
+
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
+
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
+
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
+
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
+
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
+
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
+
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
+
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
+
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
+
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
+
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
+
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
+
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
+
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
+
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
+
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
+
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
+
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
+
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
+
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
+
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
+
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
+
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
+
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
+
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
+
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
+
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
+
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
+
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
+
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
+
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
+
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
+
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
+
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
+
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
+
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
+
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
+
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
+
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
+
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
+
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
+
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspode.Words cho Java.
+
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-java/)
+Hướng dẫn chi tiết cách chèn hình ảnh vào tài liệu Word và ẩn chúng khi cần thiết bằng Aspose.Words cho Java.
+
+### [Cách chèn hình ảnh vào docx và ẩn hình dạng trong Word bằng Java](./how-to-insert-image-into-docx-and-hide-shape-in-java/)
+Hướng dẫn chi tiết
 
 ## Tài nguyên bổ sung
 
-Hướng dẫn tạo tài liệu Word trống và chèn hình ellipse ẩn.
-
-### [Cách tạo tài liệu Word với biểu đồ tròn trong Java](./how-to-create-a-word-document-with-a-pie-chart-in-java/)
-Hướng dẫn tạo tài liệu Word có biểu đồ tròn bằng Aspose.Words cho Java.
-
-### [Cách tạo tài liệu trống và thêm hình dạng vào Word](./how-to-create-blank-document-and-add-shapes-to-word/)
-Hướng dẫn tạo tài liệu Word trống và chèn các hình dạng như ellipse, hình chữ nhật, v.v.
-
-### [Tạo tài liệu Word bằng cách lập trình, nhóm các hình dạng trong Java](./create-word-document-programmatically-group-shapes-in-java/)
-Hướng dẫn chi tiết về cách tạo tài liệu Word và nhóm các hình dạng bằng Aspose.Words cho Java.
-
-### [Cách tạo tài liệu Word trống và thêm hình ellipse ẩn trong C#](./how-to-create-blank-word-document-and-add-a-hidden-ellipse-s/)
-Hướng dẫn tạo tài liệu Word trống và chèn hình ellipse ẩn bằng C# với Aspose.Words.
-
-### [Cách tạo biểu đồ donut trong tài liệu Word bằng Java](./how-to-create-doughnut-chart-in-a-word-document-with-java/)
-Hướng dẫn tạo biểu đồ donut trong tài liệu Word bằng Aspose.Words cho Java.
-### [Cách tạo tài liệu Word trống và nhóm các hình dạng trong Java](./how-to-create-a-blank-word-document-and-group-shapes-in-java/)
-Hướng dẫn tạo tài liệu Word trống và nhóm các hình dạng trong Java bằng Aspose.Words.
-
-### [Tạo tài liệu Word với hình ảnh ẩn trong Java bằng Aspose.Words](./create-word-document-with-a-hidden-image-in-java-using-aspos/)
-Hướng dẫn tạo tài liệu Word và chèn hình ảnh ẩn bằng Aspose.Words cho Java.
-
-### [Cách thêm hình dạng vào tài liệu Word bằng Aspose.Words cho Java](./how-to-add-shape-to-word-documents-with-aspose-words-for-jav/)
-
-## Tài nguyên bổ sung
-
-### [Tạo tài liệu Word trống có hình ellipse ẩn](./create-a-blank-word-document-with-a-hidden-ellipse-shape/)
-Hướng dẫn tạo tài liệu Word trống và chèn hình ellipse ẩn.
-
-### [Cách tạo tài liệu Word với biểu đồ tròn trong Java](./how-to-create-a-word-document-with-a-pie-chart-in-java/)
-Hướng dẫn tạo tài liệu Word có biểu đồ tròn bằng Aspose.Words cho Java.
-
-### [Cách tạo tài liệu trống và thêm hình dạng vào Word](./how-to-create-blank-document-and-add-shapes-to-word/)
-Hướng dẫn tạo tài liệu Word trống và chèn các hình dạng như ellipse, hình chữ nhật, v.v.
-
-### [Tạo tài liệu Word bằng cách lập trình, nhóm các hình dạng trong Java](./create-word-document-programmatically-group-shapes-in-java/)
-Hướng dẫn chi tiết về cách tạo tài liệu Word và nhóm các hình dạng bằng Aspose.Words cho Java.
-
-### [Cách tạo tài liệu Word trống và thêm hình ellipse ẩn trong C#](./how-to-create-blank-word-document-and-add-a-hidden-ellipse-s/)
-Hướng dẫn tạo tài liệu Word trống và chèn hình ellipse ẩn bằng C# với Aspose.Words.
-
-### [Cách tạo biểu đồ donut trong tài liệu Word bằng Java](./how-to-create-doughnut-chart-in-a-word-document-with-java/)
-Hướng dẫn tạo biểu đồ donut trong tài liệu Word bằng Aspose.Words cho Java.
-### [Cách tạo tài liệu Word trống và nhóm các hình dạng trong Java](./how-to-create-a-blank-word-document-and-group-shapes-in-java/)
-Hướng dẫn tạo tài liệu Word trống và nhóm các hình dạng trong Java bằng Aspose.Words.
-
-### [Tài liệu Aspose.Words cho Java](https://reference.aspose.com/words/java/)
+### [Tạo tài liệu Aspose.Words cho Java](https://reference.aspose.com/words/java/)
 - [Tài liệu tham khảo API Aspose.Words cho Java](https://reference.aspose.com/words/java/)
 - [Tải xuống Aspose.Words cho Java](https://releases.aspose.com/words/java/)
 - [Diễn đàn Aspose.Words](https://forum.aspose.com/c/words/8)
@@ -248,6 +492,5 @@ Học cách sử dụng custom shapes trong Word bằng C# để chèn hình ch�
 {{< /blocks/products/pf/main-container >}}
 
 {{< /blocks/products/pf/main-wrap-class >}}
-
 
 {{< blocks/products/products-backtop-button >}}

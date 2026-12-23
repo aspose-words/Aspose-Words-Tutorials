@@ -136,6 +136,9 @@ Aspose.Words for Java kullanarak Markdown dosyalarını DOCX formatına dönüş
 ### [Aspose.Words for Java ile docx'i markdown'a dönüştürme](./how-to-convert-docx-to-markdown-using-aspose-words-for-java/)
 Aspose.Words for Java kullanarak docx dosyalarını markdown formatına nasıl dönüştüreceğinizi öğrenin.
 
+### [How to load markdown and convert it to Word in Java](./how-to-load-markdown-and-convert-it-to-word-in-java/)
+Aspose.Words for Java kullanarak markdown dosyasını yükleyip Word belgesine dönüştürmeyi öğrenin.
+
 ## Sıkça Sorulan Sorular
 
 **S:** *Şifre korumalı Word dosyalarını PDF'ye dönüştürebilir miyim?*  

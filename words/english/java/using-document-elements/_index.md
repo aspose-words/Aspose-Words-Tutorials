@@ -48,7 +48,8 @@ Remember, practice makes perfect, and with Aspose.Words for Java, you'll be crea
 Learn how to create a blank Word document and add a command button using Aspose.Words for Java in this step‑by‑step guide.
 ### [Create pie chart in Word with Java – step-by-step guide](./create-pie-chart-in-word-with-java-step-by-step-guide/)
 Learn how to generate a pie chart in a Word document using Aspose.Words for Java with this step‑by‑step tutorial.
-
+### [How to create pie chart in Word using Java](./how-to-create-pie-chart-in-word-using-java/)
+Learn how to create a pie chart in a Word document using Aspose.Words for Java in this step‑by‑step tutorial.
 ### [How to create word document with placeholders and lists](./how-to-create-word-document-with-placeholders-and-lists/)
 Learn how to create Word documents with placeholders and lists using Aspose.Words for Java.
 ### [Create blank Word document and insert a plain‑text control](./create-blank-word-document-and-insert-a-plain-text-control/)
@@ -144,6 +145,8 @@ Learn how to insert a pie chart into a Word document using Aspose.Words for Java
 Learn how to position buttons in Word documents using Aspose.Words for Java with step-by-step code examples.
 ### [How to create structured document tag in Java using Aspose.Words](./how-to-create-structured-document-tag-in-java-using-aspose-w/)
 Learn how to create Structured Document Tags (SDT) in Word documents using Aspose.Words for Java.
+### [How to insert structured document tag in Java](./how-to-insert-structured-document-tag-in-java/)
+Learn how to insert a structured document tag (SDT) into a Word document using Aspose.Words for Java.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

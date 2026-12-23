@@ -142,6 +142,9 @@ Dowiedz się, jak konwertować pliki Markdown do DOCX przy użyciu Aspose.Words 
 ### [Jak przekonwertować docx na markdown przy użyciu Aspose.Words dla Javy](./how-to-convert-docx-to-markdown-using-aspose-words-for-java/)
 Dowiedz się, jak konwertować pliki DOCX na format Markdown przy pomocy Aspose.Words w Javie, krok po kroku.
 
+### [Jak załadować markdown i przekonwertować go na Word w Javie](./how-to-load-markdown-and-convert-it-to-word-in-java/)
+Dowiedz się, jak wczytać plik markdown i przekształcić go w dokument Word przy użyciu Aspose.Words for Java.
+
 ## Najczęściej zadawane pytania
 
 **Q:** *Czy mogę konwertować chronione hasłem pliki Word do PDF?*  

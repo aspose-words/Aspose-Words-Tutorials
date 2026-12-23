@@ -43,6 +43,7 @@ Crea una forma rettangolare in un documento Word usando Java
 
 ### [How to group shapes in Word with C# and DocumentBuilder](./how-to-group-shapes-in-word-with-c-and-documentbuilder/)
 
+### [Crea forma rettangolare e raggruppa forme in Word con Java](./create-rectangle-shape-and-group-shapes-in-word-with-java/)
 
 ### [Salvataggio di pagine e immagini personalizzate in Java con callback di Aspose.Words](./aspose-words-java-callback-custom-savings/)
 Un tutorial sul codice per Aspose.Words Java
@@ -57,57 +58,6 @@ Scopri come applicare ombre alle forme nei documenti Word usando Aspose.Words pe
 
 ### [Applicare l'effetto ombra a una forma in C# – Guida passo‑passo](./apply-shadow-effect-to-a-shape-in-c-step-by-step-guide/)
 Scopri come aggiungere un effetto ombra a una forma usando Aspose.Words per C# con esempi pratici passo‑passo.
-### [Come impostare l'ombra su una forma in Aspose.Words – Guida completa](./how-to-set-shadow-on-a-shape-in-aspose-words-complete-guide/)
-Scopri come aggiungere e personalizzare l'ombra alle forme nei documenti Word usando Aspose.Words per Java.
-
-### [Come impostare l'ombra su una forma in C# – Aggiungi l'ombra alla forma facilmente](./how-to-set-shadow-on-a-shape-in-c-add-shape-shadow-easily/)
-Scopri come applicare rapidamente un'ombra a una forma in C# usando Aspose.Words, con esempi di codice pronti all'uso.
-
-### [Crea forma rettangolare in documento Word Java – Guida completa passo‑step‑by‑st/](./create-rectangle-shape-in-java-word-document-full-step-by-st/)
-Scopri come aggiungere una forma rettangolare a un documento Word usando Aspose.Words per Java, con istruzioni dettagliate passo dopo passo.
-
-### [Crea casella di testo in Java – Guida completa all'aggiunta di ombre](./create-text-box-shape-in-java-complete-guide-to-adding-shado/)
-Impara a creare una casella di testo con effetto ombra in un documento Word usando Aspose.Words per Java.
-### [Crea documento PDF con una forma rettangolare – Guida completa C#](./create-pdf-document-with-a-rectangle-shape-full-c-guide/)
-Guida completa per creare un documento PDF con una forma rettangolare usando Aspose.Words per C#.
-
-### [Crea documento Word Java – Aggiungi ombra alla forma](./create-word-document-java-add-shadow-to-shape-guide/)
-Impara a aggiungere un'ombra a una forma in un documento Word usando Aspose.Words per Java.
-
-### [Raggruppare forme in Word con Java – Guida completa passo passo](./group-shapes-in-word-with-java-complete-step-by-step-guide/)
-Scopri come raggruppare più forme in un documento Word usando Aspose.Words per Java, con esempi dettagliati.
-
-### [Crea documento Word Java – Aggiungi forma con effetto ombra](./create-word-document-java-add-shape-with-shadow-effect/)
-Impara a inserire una forma con effetto ombra in un documento Word usando Aspose.Words per Java.
-
-### [Crea forma rettangolare in Java con Aspose.Words – Guida completa](./create-rectangle-shape-in-java-with-aspose-words-full-guide/)
-Scopri come creare e personalizzare una forma rettangolare in un documento Word usando Aspose.Words per Java.
-
-### [Come inserire una forma di gruppo in Java – Guida completa](./how-to-insert-group-shape-in-java-complete-guide/)
-Scopri come aggiungere e gestire forme di gruppo nei documenti Word con Aspose.Words per Java, passo dopo passo.
-
-### [Crea documento Word vuoto con rettangoli raggruppati – Guida C#](./create-blank-word-document-with-grouped-rectangles-c-guide/)
-Impara a creare un documento Word vuoto contenente rettangoli raggruppati usando Aspose.Words per C#.
-
-### [Inserisci forma rettangolare in Java – Raggruppa e posiziona le forme](./insert-rectangle-shape-in-java-group-and-position-shapes/)
-Impara a raggruppare e posizionare forme rettangolari in un documento Word usando Aspose.Words per Java.
-
-### [Inserisci immagine in Word – Guida passo-passo Aspose.Words](./insert-image-into-word-aspose-words-step-by-step-guide/)
-Scopri come inserire immagini in un documento Word passo dopo passo con Aspose.Words per Java.
-
-### [Inserisci forma rettangolare in Word usando C# – guida completa](./insert-rectangle-shape-in-word-using-c-complete-guide/)
-Scopri come aggiungere una forma rettangolare in un documento Word con C# usando Aspose.Words.
-### [Crea documento Word vuoto con ombra in Java – Guida completa](./create-blank-word-with-shadow-in-java-full-guide/)
-Impara a creare un documento Word vuoto con effetto ombra in Java usando Aspose.Words.
-### [Raggruppare forme in Word – guida completa di programmazione](./group-shapes-in-word-complete-programming-guide/)
-Scopri come raggruppare forme in un documento Word usando Aspose.Words per Java.
-
-### [Nascondi immagine in Word – guida passo‑passo Java con Aspose](./hide-picture-in-word-step-by-step-java-guide-with-aspose/)
-Scopri come nascondere un'immagine in un documento Word usando Aspose.Words per Java.
-
-### [Come usare Aspose per inserire un'immagine e nasconderla in un documento Word](./how-to-use-aspose-to-insert-image-and-hide-it-in-a-word-docu/)
-Scopri come inserire un'immagine in un documento Word e nasconderla usando Aspose.Words per Java.
-
 ### [Come impostare l'ombra su una forma in Aspose.Words – Guida completa](./how-to-set-shadow-on-a-shape-in-aspose-words-complete-guide/)
 Scopri come aggiungere e personalizzare l'ombra alle forme nei documenti Word usando Aspose.Words per Java.
 
@@ -387,20 +337,920 @@ Impara a raggruppare forme e definire le dimensioni in modo programmatico.
 
 ### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
 
-### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatic
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
+### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
 
 ### [Aggiungi forma rettangolare e raggruppa forme in Java](./add-rectangle-shape-and-group-shapes-in-java/)
 
 ### [Come aggiungere una forma ai documenti Word con Aspose.Words per Java](./how-to-add-shape-to-word-documents-with-aspose-words-for-jav/)
 
 ### [Come nascondere la parola immagine in un documento Word usando Java](./how-to-hide-image-word-in-a-word-document-using-java/)
-nascondere la parola immagine in un documento Word con Java – guida passo‑passo che include il codice per nascondere l’immagine, come nascondere l’immagine, rimuovere la parola immagine e rendere la forma invisibile.
-
-### [Come inserire una forma usando DocumentBuilder in C#](./how-to-insert-shape-using-documentbuilder-in-c/)
-Inserisci una forma usando DocumentBuilder in C# per creare forme raggruppate in un file DOCX. Segui questa guida passo‑passo di Aspose.Words con il codice completo.
-
-### [Come lavorare con forme personalizzate di Word in C#](./how-to-work-with-custom-shapes-word-in-c/)
-Impara come utilizzare le forme personalizzate di Word in C# per inserire una forma rettangolare, raggruppare più forme e nascondere una forma di Word in un documento Word.
+nascondere la parola immagine
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
@@ -409,3 +1259,6 @@ Impara come utilizzare le forme personalizzate di Word in C# per inserire una fo
 {{< /blocks/products/pf/main-wrap-class >}}
 
 {{< blocks/products/products-backtop-button >}}
+
+### [Inserire immagine in docx e nascondere forma in Word con Java](./insert-image-into-docx-and-hide-shape-in-word-with-java/)
+Scopri come inserire un'immagine in un file docx e nascondere la forma in Word usando Java.

@@ -49,7 +49,7 @@ Aspose.Words for Java का उपयोग करके Word दस्ता�
 ### [C# में DOCX फ़ाइलों पर हस्ताक्षर कैसे करें – पूर्ण चरण‑दर‑चरण गाइड](./how-to-sign-docx-files-in-c-complete-step-by-step-guide/)
 C# के साथ Aspose.Words का उपयोग करके DOCX फ़ाइलों पर डिजिटल हस्ताक्षर लागू करने का विस्तृत मार्गदर्शन।
 ### [PFX प्रमाणपत्र के साथ docx फ़ाइलों पर हस्ताक्षर कैसे करें – चरण-दर-चरण मार्गदर्शिका](./how-to-sign-docx-files-with-a-pfx-certificate-step-by-step-g/)
-Aspose.Words for Java का उपयोग करके PFX प्रमाणपत्र से docx फ़ाइलों को सुरक्षित रूप से साइन करने की चरण-दर-चरण प्रक्रिया।
+Aspose.Words for Java का उपयोग करके PFX प्रमाणपत्र से docx फ़ाइल को सुरक्षित रूप से साइन करने की चरण-दर-चरण प्रक्रिया।
 ### [C# में X509 प्रमाणपत्र का उपयोग करके वर्ड दस्तावेज़ पर हस्ताक्षर कैसे करें](./how-to-sign-word-document-in-c-using-an-x509-certificate/)
 C# में X509 प्रमाणपत्र का उपयोग करके Aspose.Words के साथ वर्ड दस्तावेज़ पर डिजिटल हस्ताक्षर जोड़ें।
 ### [Aspose.Words के साथ Word दस्तावेज़ में डिजिटल हस्ताक्षर कैसे जोड़ें](./how-to-add-a-digital-signature-to-a-word-document-with-aspos/)
@@ -63,6 +63,9 @@ Java के लिए Aspose.Words के साथ docx फ़ाइलों �
 
 ### [Word दस्तावेज़ में डिजिटल हस्ताक्षर कैसे जोड़ें](./how-to-add-a-digital-signature-to-a-word-document/)
 Aspose.Words for Java का उपयोग करके Word दस्तावेज़ में डिजिटल हस्ताक्षर जोड़ें। चरण-दर-चरण मार्गदर्शन और कोड उदाहरण।
+
+### [प्रमाणपत्र के साथ Java में Word दस्तावेज़ पर हस्ताक्षर कैसे करें](./how-to-sign-a-word-document-with-a-certificate-in-java/)
+Java में प्रमाणपत्र का उपयोग करके Word दस्तावेज़ पर डिजिटल हस्ताक्षर करने की चरण-दर-चरण प्रक्रिया।
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

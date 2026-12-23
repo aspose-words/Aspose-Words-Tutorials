@@ -59,6 +59,8 @@ Aspose.Words for Java를 활용해 Word 문서에 디지털 서명을 적용하�
 Aspose.Words for Java를 사용해 PFX 파일로 디지털 서명을 적용하고 검증하는 방법을 단계별로 안내합니다.
 ### [Word 문서에 디지털 서명 추가하는 방법](./how-to-add-a-digital-signature-to-a-word-document/)
 Aspose.Words for Java를 사용해 Word 문서에 디지털 서명을 적용하는 단계별 가이드입니다.
+### [Java에서 인증서로 Word 문서에 서명하는 방법](./how-to-sign-a-word-document-with-a-certificate-in-java/)
+Aspose.Words for Java를 사용해 인증서로 Word 문서를 서명하고 검증하는 방법을 단계별로 안내합니다.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

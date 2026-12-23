@@ -59,6 +59,8 @@ Aspose.Words for Javaを使用して、PFXファイルを用いたデジタル�
 Aspose.Words for Javaを使用して、docxファイルに安全にデジタル署名を追加する手順を解説します。
 ### [Word文書にデジタル署名を追加する方法](./how-to-add-a-digital-signature-to-a-word-document/)
 Aspose.Words for Javaを使用して、Word文書に安全なデジタル署名を付与する手順を学びます。
+### [Javaで証明書を使用してWord文書に署名する方法](./how-to-sign-a-word-document-with-a-certificate-in-java/)
+Aspose.Words for Java を使用して、証明書で Word 文書にデジタル署名を追加する手順を解説します。
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

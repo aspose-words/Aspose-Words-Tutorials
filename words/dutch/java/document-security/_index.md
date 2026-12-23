@@ -45,6 +45,8 @@ Leer hoe u veilige digitale handtekeningen in documenten implementeert met Aspos
 Leer hoe u DOCX-bestanden kunt ondertekenen met Aspose.Words voor C#. Volledige stap‑voor‑stap gids met voorbeeldcode.
 ### [Hoe een Word-document ondertekenen in C# met een X509-certificaat](./how-to-sign-word-document-in-c-using-an-x509-certificate/)
 Leer hoe u een Word-document ondertekent in C# met een X509-certificaat met Aspose.Words.
+### [Hoe u een Word-document ondertekent met een certificaat in Java](./how-to-sign-a-word-document-with-a-certificate-in-java/)
+Leer hoe u een Word-document ondertekent met een certificaat in Java met Aspose.Words.
 ### [Documentredactie en gegevensbescherming](./document-redaction-data-protection/)
 Leer hoe u uw documenten kunt beveiligen en gevoelige gegevens kunt redigeren met Aspose.Words voor Java. Stapsgewijze handleiding met broncode.
 ### [Word-document ondertekenen in Java met Aspose.Words – Complete gids](./sign-word-document-in-java-with-aspose-words-complete-guide/)

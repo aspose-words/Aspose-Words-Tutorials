@@ -151,33 +151,10 @@ Naučte se, jak pomocí Aspose.Words pro Javu vytvořit prázdný dokument Word.
 Naučte se, jak pomocí Aspose.Words pro Javu označovat PDF pro přístupnost a generovat přístupné PDF dokumenty.
 ### [Vytvoření ActiveX tlačítka v DOCX v Javě – kompletní programovací průvodce](./create-docx-activex-button-in-java-complete-programming-guid/)
 Kompletní průvodce vytvořením ActiveX tlačítka v souboru DOCX pomocí Aspose.Words pro Javu.
+### [Vytvořit prázdný dokument Word a přidat ActiveX tlačítko v Javě](./create-blank-word-document-and-add-activex-button-in-java/)
+Naučte se, jak vytvořit prázdný dokument Word a přidat do něj ActiveX tlačítko pomocí Aspose.Words pro Javu.
 ### [Vytvoření prázdného dokumentu s interaktivním tlačítkem v aplikaci Word pomocí Javy](./create-blank-document-with-an-interactive-command-button-in/)
 Naučte se, jak v Javě vytvořit prázdný dokument Word a přidat do něj interaktivní tlačítko příkazu.
-### [Jak vytvořit prázdný dokument Word s textovým ovládacím prvkem](./how-to-create-blank-word-document-with-aspose-words-for-java/)
-Naučte se, jak pomocí Aspose.Words pro Javu vytvořit prázdný dokument Word.
-
-### [Vytvoření dokumentu Word s prostým textovým ovládacím prvkem](./create-word-document-with-a-plain-text-content-control/)
-Naučte se vytvořit dokument Word s jednoduchým textovým ovládacím prvkem pomocí Aspose.Words pro Javu.
-
-### [Jak uložit docx pomocí DocumentBuilder a přidat text po ovládacím prvku](./how-to-save-docx-with-documentbuilder-and-add-text-after-a-c/)
-Naučte se uložit soubor DOCX pomocí DocumentBuilder a vložit text za konkrétní kontrolní prvek.
-### [Vytvoření nového dokumentu Word – krok za krokem průvodce přidáním strukturovaného tagu](./create-new-word-document-step-by-step-guide-to-adding-a-stru/)
-Naučte se, jak vytvořit nový dokument Word a přidat do něj strukturovaný tag pomocí Aspose.Words pro Javu.
-
-### [Jak vytvořit prázdný dokument Word pomocí Aspose.Words pro Javu](./how-to-create-blank-word-document-with-aspose-words-for-java/)
-Naučte se, jak pomocí Aspose.Words pro Javu vytvořit prázdný dokument Word.
-
-### [Upravit dokument Word programově a přidat příkazové tlačítko](./edit-word-document-programmatically-and-add-a-command-button/)
-Naučte se, jak pomocí Aspose.Words pro Javu programově upravit dokument Word a vložit do něj příkazové tlačítko.
-
-### [Jak vytvořit koláčový graf, vložit jej a přizpůsobit orientaci v Javě](./how-to-create-a-pie-chart-insert-it-and-customize-orientatio/)
-Naučte se, jak v Javě vytvořit koláčový graf, vložit jej do dokumentu a upravit jeho orientaci pomocí Aspose.Words.
-
-### [Jak přidat ActiveX ovládací prvky do dokumentu Word pomocí C#](./how-to-add-activex-controls-to-a-word-document-with-c/)
-Naučte se, jak přidávat ActiveX ovládací prvky v C# — vložit ActiveX ovládací prvek, přidat tlačítko příkazu a uložit dokument jako DOCX. Podrobný návod krok za krokem pro interaktivní soubory Word.
-
-### [Vložení příkazového tlačítka do dokumentu pomocí ovládacích prvků ActiveX](./insert-command-button-into-a-document-using-activex-controls/)
-Vložte příkazové tlačítko do dokumentu pomocí ActiveX. Naučte se, jak přidat interaktivní tlačítko, nastavit text tlačítka a přidat ActiveX ovládací prvek během několika kroků.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

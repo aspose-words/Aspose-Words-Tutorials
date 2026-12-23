@@ -32,6 +32,8 @@
 
 ### [Πώς να κρύψετε σχήμα σε Word χρησιμοποιώντας το Aspose.Words](./how-to-hide-shape-in-word-using-aspose-words/)
 
+### [Εισαγωγή εικόνας σε docx και απόκρυψη σχήματος σε Word με Java](./insert-image-into-docx-and-hide-shape-in-word-with-java/)
+
 ### [How to group shapes in Word with C# and DocumentBuilder](./how-to-group-shapes-in-word-with-c-and-documentbuilder/)
 
 ### [Πώς να δημιουργήσετε σχήμα ορθογωνίου και να ομαδοποιήσετε σχήματα σε Word χρησιμοποιώντας C#](./how-to-create-rectangle-shape-and-group-shapes-in-word-using/)
@@ -60,7 +62,7 @@
 ### [Δημιουργία σχήματος ορθογωνίου σε έγγραφο Word Java – Πλήρης οδηγός βήμα‑βήμα](./create-rectangle-shape-in-java-word-document-full-step-st/)
 Μάθετε πώς να δημιουργήσετε σχήμα ορθογωνίου σε έγγραφο Word χρησιμοποιώντας το Aspose.Words για Java, ακολουθώντας πλήρη βήμα‑βήμα οδηγίες.
 
-### [Δημιουργία σχήματος πλαισίου κειμένου σε Java – Πλήρης οδηγός προσθήκης σκιών](./create-text-box-shape-in-java-complete-guide-to-adding-shado/)
+### [Δημιουργία σχήματος πλαισίου κειμένου σε Java – Πλήρης οδηγός προσθήκη σκιών](./create-text-box-shape-in-java-complete-guide-to-adding-shado/)
 Μάθετε πώς να δημιουργήσετε σχήμα πλαισίου κειμένου με εφέ σκιάς σε έγγραφο Word χρησιμοποιώντας το Aspose.Words για Java.
 ### [Δημιουργία εγγράφου PDF με σχήμα ορθογωνίου – Πλήρης οδηγός C#](./create-pdf-document-with-a-rectangle-shape-full-c-guide/)
 Μάθετε πώς να δημιουργήσετε έγγραφο PDF με σχήμα ορθογωνίου χρησιμοποιώντας το Aspose.Words για C#.
@@ -72,19 +74,21 @@
 Μάθετε πώς να ομαδοποιήσετε σχήματα σε έγγραφα Word χρησιμοποιώντας το Aspose.Words για Java, με πλήρη βήματα και παραδείγματα.
 
 ### [Προσθήκη σχήματος ορθογωνίου και ομαδοποίηση σχημάτων σε Java](./add-rectangle-shape-and-group-shapes-in-java/)
+### [Δημιουργία σχήματος ορθογωνίου και ομαδοποίηση σχημάτων σε Word με Java](./create-rectangle-shape-and-group-shapes-in-word-with-java/)
+
 ### [Πώς να ομαδοποιήσετε σχήματα στο Word και να ορίσετε τις διαστάσεις τους προγραμματιστικά](./how-to-group-shapes-in-word-and-set-their-dimensions-program/)
 
 ### [Δημιουργία εγγράφου Word Java – Προσθήκη σχήματος με εφέ σκιάς](./create-word-document-java-add-shape-with-shadow-effect/)
 Μάθετε πώς να προσθέσετε σχήμα με εφέ σκιάς σε έγγραφο Word χρησιμοποιώντας το Aspose.Words για Java.
 
 ### [Δημιουργία σχήματος ορθογωνίου σε Java με Aspose.Words – Πλήρης Οδηγός](./create-rectangle-shape-in-java-with-aspose-words-full-guide/)
-Μάθετε πώς να δημιουργήσετε σχήμα ορθογωνίου σε έγγραφο Word χρησιμοποιώντας το Aspose.Words για Java, βήμα-βήμα.
+Μάθετε πώς να δημιουργήσετε σχήμα ορθογώνίου σε έγγραφο Word χρησιμοποιώντας το Aspose.Words για Java, βήμα-βήμα.
 
 ### [Δημιουργία σχήματος ορθογωνίου σε Word με Java – Πλήρης Οδηγός](./create-rectangle-shape-in-word-with-java-full-guide/)
 
 ### [Δημιουργία σχήματος ορθογωνίου σε έγγραφο Word χρησιμοποιώντας Java](./create-rectangle-shape-in-a-word-document-using-java/)
 
-### [Δημιουργία σχήματος πλαισίου κειμένου σε Java – Πλήρης οδηγός προσθήκης σκιών](./create-text-box-shape-in-java-complete-guide-to-adding-shado/)
+### [Δημιουργία σχήματος πλαισίου κειμένου σε Java – Πλήρης οδηγός προσθήκη σκιών](./create-text-box-shape-in-java-complete-guide-to-adding-shado/)
 
 ### [Δημιουργία εγγράφου PDF με σχήμα ορθογωνίου – Πλήρης οδηγός C#](./create-pdf-document-with-a-rectangle-shape-full-c-guide/)
 Μάθετε πώς να δημιουργήσετε έγγραφο PDF με σχήμα ορθογωνίου χρησιμοποιώντας το Aspose.Words για C#.
@@ -105,7 +109,7 @@
 
 ### [Δημιουργία σχήματος ορθογωνίου σε έγγραφο Word χρησιμοποιώντας Java](./create-rectangle-shape-in-a-word-document-using-java/)
 
-### [Δημιουργία σχήματος πλαισίου κειμένου σε Java – Πλήρης οδηγός προσθήκης σκιών](./create-text-box-shape-in-java-complete-guide-to-adding-shado/)
+### [Δημιουργία σχήματος πλαισίου κειμένου σε Java – Πλήρης οδηγός προσθήκη σκιών](./create-text-box-shape-in-java-complete-guide-to-adding-shado/)
 
 ### [Πώς να χρησιμοποιήσετε το Aspose για να εισάγετε εικόνα και να την κρύψετε σε έγγραφο Word](./how-to-use-aspose-to-insert-image-and-hide-it-in-a-word-docu/)
 

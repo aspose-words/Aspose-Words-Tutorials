@@ -138,6 +138,9 @@ Pelajari cara mengonversi file Markdown menjadi DOCX menggunakan Aspose.Words un
 ### [Cara mengonversi docx ke markdown menggunakan Aspose.Words untuk Java](./how-to-convert-docx-to-markdown-using-aspose-words-for-java/)
 Panduan langkah‑per‑langkah untuk mengubah file DOCX menjadi format Markdown dengan Aspose.Words untuk Java.
 
+### [Cara memuat markdown dan mengonversinya ke Word di Java](./how-to-load-markdown-and-convert-it-to-word-in-java/)
+Panduan langkah‑per‑langkah memuat file markdown dan mengubahnya menjadi dokumen Word menggunakan Aspose.Words untuk Java.
+
 ## Pertanyaan yang Sering Diajukan
 
 **Q:** *Bisakah saya mengonversi file Word yang dilindungi kata sandi ke PDF?*  

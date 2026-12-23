@@ -207,6 +207,12 @@ Learn how to embed a hidden image in a Word document using Aspose.Words for Java
 
 
 
+### [Insert image into docx and hide shape in Word with Java](./insert-image-into-docx-and-hide-shape-in-word-with-java/)
+
+
+### [Create rectangle shape and group shapes in Word with Java](./create-rectangle-shape-and-group-shapes-in-word-with-java/)
+
+
 ### [How to add shape to Word documents with Aspose.Words for Java](./how-to-add-shape-to-word-documents-with-aspose-words-for-jav/)
 
 

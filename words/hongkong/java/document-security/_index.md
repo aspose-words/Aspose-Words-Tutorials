@@ -59,6 +59,8 @@
 了解如何在 Java 中使用 Aspose.Words 產生與驗證 PFX 數位簽章檔案，提供完整步驟與範例程式碼。
 ### [如何在 Java 中簽署 docx 文件 – 步驟說明指南](./how-to-sign-docx-in-java-step-by-step-guide/)
 了解如何在 Java 中使用 Aspose.Words 為 docx 文件簽名的逐步指南。
+### [如何使用憑證在 Java 中簽署 Word 文件](./how-to-sign-a-word-document-with-a-certificate-in-java/)
+了解如何使用 Aspose.Words for Java 透過憑證簽署 Word 文件，確保文件完整性與安全性。
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

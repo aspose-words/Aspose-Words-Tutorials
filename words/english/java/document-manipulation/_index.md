@@ -134,6 +134,7 @@ Optimize document management with Aspose.Words for Java. Learn to work with docu
 ### [Using Web Extensions in Aspose.Words for Java]
 ### [Create docx ActiveX button in Java – complete programming guide]({{< relref "create-docx-activex-button-in-java-complete-programming-guid" >}})
 Learn how to add an ActiveX button to a DOCX file using Aspose.Words for Java with step-by-step code examples.
+### [Create blank Word document and add ActiveX button in Java](./create-blank-word-document-and-add-activex-button-in-java/)
 ### [Edit Word document programmatically and add a command button](./edit-word-document-programmatically-and-add-a-command-button/)
 Learn how to edit a Word document programmatically and insert a command button using Aspose.Words for Java.
 ### [Create a blank Word document and add an ActiveX button in C#]({{< relref "create-a-blank-word-document-and-add-an-activex-button-in-c" >}})

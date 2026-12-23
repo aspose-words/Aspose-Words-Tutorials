@@ -133,11 +133,17 @@ Java ve Aspose.Words kullanarak Word belgesine pasta grafik eklemeyi adım adım
 
 ### [Java kullanarak bir Word belgesine pasta grafiği ekleme](./how-to-add-a-pie-chart-to-a-word-document-using-java/)
 
+### [Java kullanarak Word belgesine pasta grafiği ekleme](./how-to-create-pie-chart-in-word-using-java/)
+Java kullanarak Word belgesine pasta grafiği eklemeyi adım adım öğrenin.
+
 ### [C# ile bir Word içerik denetiminde yer tutucu metni ayarlama](./set-placeholder-text-in-a-word-content-control-with-c/)
 
 ### [Aspose.Words for Java ile bir Word belgesine makro düğmesi oluşturma](./how-to-create-macro-button-in-a-word-document-with-aspose-wo/)
+
 ### [Java ile Aspose.Words kullanarak yapılandırılmış belge etiketi oluşturma](./how-to-create-structured-document-tag-in-java-using-aspose-w/)
 
+### [Java için Aspose.Words'de yapılandırılmış belge etiketi ekleme](./how-to-insert-structured-document-tag-in-java/)
+Java'da Aspose.Words kullanarak yapılandırılmış belge etiketi eklemeyi öğrenin.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

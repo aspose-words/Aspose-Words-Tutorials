@@ -92,6 +92,8 @@ Aspose.Words for Java هي واجهة برمجة تطبيقات قوية ومت�
 
 ### [إنشاء مستند Word فارغ وإضافة زر ActiveX في C#](./create-a-blank-word-document-and-add-an-activex-button-in-c/)
 
+### [إنشاء مستند Word فارغ وإضافة زر ActiveX في Java](./create-blank-word-document-and-add-activex-button-in-java/)
+
 ### [إنشاء مستند Word فارغ باستخدام Aspose.Words لـ Java](./how-to-create-blank-word-document-with-aspose-words-for-java/)
 تعلم كيفية إنشاء مستند Word فارغ من الصفر باستخدام Aspose.Words لجافا وإعداد الخصائص الأساسية.
 ### [حماية المستندات في Aspose.Words لـ Java](./protecting-documents/)
