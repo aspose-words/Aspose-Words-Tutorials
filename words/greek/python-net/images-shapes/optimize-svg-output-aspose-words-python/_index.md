@@ -86,12 +86,12 @@ doc = aw.Document('Ο ΚΑΤΑΛΟΓΟΣ_ΕΓΓΡΑΦΩΝ_ΣΑΣ/Έγγραφο.
 
 #### Βήματα Υλοποίησης
 1. **Φόρτωση εγγράφου**
-   ```python
+```python
 doc = aw.Document('Ο ΚΑΤΑΛΟΓΟΣ_ΕΓΓΡΑΦΩΝ_ΣΑΣ/Office math.docx')
 ``` 
 2. **Retrieve and Render Math Objects**
    Access the Office Math node, configure `SvgSaveOptions`, and render to a stream for flexibility.
-   ```python
+```python
 import io
 
 math = doc.get_child(aw.NodeType.OFFICE_MATH, 0, True).as_office_math()
@@ -112,18 +112,18 @@ with io.BytesIO() as stream:
 
 #### Βήματα Υλοποίησης
 1. **Φόρτωση εγγράφου**
-   ```python
+```python
 doc = aw.Document('Ο ΚΑΤΑΛΟΓΟΣ_ΕΓΓΡΑΦΩΝ_ΣΑΣ/Απόδοση.docx')
 ``` 
 2. **Configure Save Options**
    Set a maximum resolution for any included images.
-   ```python
+```python
 save_options = aw.saving.SvgSaveOptions()
 save_options.max_image_resolution = 72  # Adjust as needed
 ``` 
 3. **Αποθήκευση του εγγράφου**
    Εφαρμόστε αυτές τις ρυθμίσεις κατά την αποθήκευση του εγγράφου σας.
-   ```python
+```python
 doc.save('Ο_ΚΑΤΑΛΟΓΟΣ_ΕΞΟΔΟΥ_ΣΑΣ/SvgSaveOptions.MaxImageResolution.svg', save_options=save_options)
 ``` 
 #### Troubleshooting Tips
@@ -137,18 +137,18 @@ Prepend a prefix to all element IDs within the SVG output for better namespace m
 
 #### Implementation Steps
 1. **Load Document**
-   ```python
+```python
 doc = aw.Document('YOUR_DOCUMENT_DIRECTORY/Id prefix.docx')
 ``` 
 2. **Ρύθμιση παραμέτρων προθέματος αναγνωριστικού**
    Ορίστε το επιθυμητό πρόθεμα χρησιμοποιώντας `SvgSaveOptions`.
-   ```python
+```python
 save_options = aw.saving.SvgSaveOptions()
 save_options.id_prefix = 'pfx1_'
 ``` 
 3. **Save the Document**
    Generate an SVG with prefixed IDs.
-   ```python
+```python
 doc.save('YOUR_OUTPUT_DIRECTORY/SvgSaveOptions.IdPrefixSvg.html', save_options=save_options)
 ``` 
 #### Συμβουλές αντιμετώπισης προβλημάτων
@@ -162,18 +162,18 @@ doc.save('YOUR_OUTPUT_DIRECTORY/SvgSaveOptions.IdPrefixSvg.html', save_options=s
 
 #### Βήματα Υλοποίησης
 1. **Φόρτωση εγγράφου**
-   ```python
+```python
 doc = aw.Document('Ο ΚΑΤΑΛΟΓΟΣ_ΕΓΓΡΑΦΩΝ_ΣΑΣ/JavaScript στο HREF.docx')
 ``` 
 2. **Configure Save Options**
    Disable JavaScript within links for safer SVG output.
-   ```python
+```python
 save_options = aw.saving.SvgSaveOptions()
 save_options.remove_java_script_from_links = True
 ``` 
 3. **Αποθήκευση του εγγράφου**
    Εφαρμόστε αυτές τις ρυθμίσεις για να ασφαλίσετε το αρχείο SVG σας.
-   ```python
+```python
 doc.save('Ο_ΚΑΤΑΛΟΓΟΣ_ΕΞΟΔΟΥ_ΣΑΣ/SvgSaveOptions.RemoveJavaScriptFromLinksSvg.html', save_options=save_options)
 ``` 
 #### Troubleshooting Tips

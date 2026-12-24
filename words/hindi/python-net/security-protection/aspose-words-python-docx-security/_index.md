@@ -66,7 +66,7 @@ Aspose.Words पासवर्ड एम्बेड करने, सामग
    
    पासवर्ड सेट करके अपने दस्तावेज़ को सुरक्षित रखें:
 
-   ```python
+```python
 doc = aw.Document("input.docx")
 ooxml_options = aw.saving.OoxmlSaveOptions(aw.SaveFormat.DOCX)
 ooxml_options.पासवर्ड = "आपका_पासवर्ड"
@@ -77,7 +77,7 @@ doc.save("password_protected.docx", ooxml_options)
    
    Use AES encryption to secure document content:
 
-   ```python
+```python
 options = aw.saving.OoxmlSaveOptions(aw.SaveFormat.DOCX)
 options.encryption_details.password = "encryption_password"
 doc.save("encrypted.docx", options)
@@ -87,7 +87,7 @@ doc.save("encrypted.docx", options)
    
    संपादन या मुद्रण जैसी क्रियाएं प्रतिबंधित करें:
 
-   ```python
+```python
 अनुमति_विकल्प = aw.saving.OoxmlPermissionDetails()
 permission_options.allow_comments = गलत
 permission_options.allow_form_fields = सत्य

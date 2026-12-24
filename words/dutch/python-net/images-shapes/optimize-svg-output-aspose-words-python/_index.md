@@ -86,12 +86,12 @@ Geef Office Math-objecten weer op een manier die beter aansluit bij afbeeldingsa
 
 #### Implementatiestappen
 1. **Laaddocument**
-   ```python
+```python
 doc = aw.Document('UW_DOCUMENTENMAP/Office math.docx')
 ``` 
 2. **Retrieve and Render Math Objects**
    Access the Office Math node, configure `SvgSaveOptions`, and render to a stream for flexibility.
-   ```python
+```python
 import io
 
 math = doc.get_child(aw.NodeType.OFFICE_MATH, 0, True).as_office_math()
@@ -112,18 +112,18 @@ Beperk de DPI (dots per inch) van ingesloten afbeeldingen in SVG's om te voldoen
 
 #### Implementatiestappen
 1. **Laaddocument**
-   ```python
+```python
 doc = aw.Document('UW_DOCUMENTMAP/Rendering.docx')
 ``` 
 2. **Configure Save Options**
    Set a maximum resolution for any included images.
-   ```python
+```python
 save_options = aw.saving.SvgSaveOptions()
 save_options.max_image_resolution = 72  # Adjust as needed
 ``` 
 3. **Sla het document op**
    Pas deze instellingen toe wanneer u uw document opslaat.
-   ```python
+```python
 doc.save('UW_UITVOERMAP/SvgSaveOptions.MaxImageResolution.svg', save_options=save_options)
 ``` 
 #### Troubleshooting Tips
@@ -137,18 +137,18 @@ Prepend a prefix to all element IDs within the SVG output for better namespace m
 
 #### Implementation Steps
 1. **Load Document**
-   ```python
+```python
 doc = aw.Document('YOUR_DOCUMENT_DIRECTORY/Id prefix.docx')
 ``` 
 2. **ID-voorvoegsel configureren**
    Stel uw gewenste voorvoegsel in met behulp van `SvgSaveOptions`.
-   ```python
+```python
 save_options = aw.saving.SvgSaveOptions()
 save_options.id_prefix = 'pfx1_'
 ``` 
 3. **Save the Document**
    Generate an SVG with prefixed IDs.
-   ```python
+```python
 doc.save('YOUR_OUTPUT_DIRECTORY/SvgSaveOptions.IdPrefixSvg.html', save_options=save_options)
 ``` 
 #### Tips voor probleemoplossing
@@ -162,18 +162,18 @@ Verbeter de veiligheid van uw SVG-uitvoer door mogelijk schadelijke scripts uit 
 
 #### Implementatiestappen
 1. **Laaddocument**
-   ```python
+```python
 doc = aw.Document('UW_DOCUMENTMAP/JavaScript in HREF.docx')
 ``` 
 2. **Configure Save Options**
    Disable JavaScript within links for safer SVG output.
-   ```python
+```python
 save_options = aw.saving.SvgSaveOptions()
 save_options.remove_java_script_from_links = True
 ``` 
 3. **Sla het document op**
    Pas deze instellingen toe om uw SVG-bestand te beveiligen.
-   ```python
+```python
 doc.save('UW_UITVOERMAP/SvgSaveOptions.RemoveJavaScriptFromLinksSvg.html', save_options=save_options)
 ``` 
 #### Troubleshooting Tips

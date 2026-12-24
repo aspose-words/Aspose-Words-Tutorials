@@ -66,7 +66,7 @@ Aspose.Words umožňuje vkládání hesel, šifrování obsahu a nastavení opr�
    
    Chraňte svůj dokument nastavením hesla:
 
-   ```python
+```python
 doc = aw.Dokument("vstup.docx")
 ooxml_options = aw.saving.OoxmlSaveMožnosti(aw.SaveFormat.DOCX)
 ooxml_options.password = "vaše_heslo"
@@ -77,7 +77,7 @@ doc.save("chráněno_heslem.docx", ooxml_options)
    
    Use AES encryption to secure document content:
 
-   ```python
+```python
 options = aw.saving.OoxmlSaveOptions(aw.SaveFormat.DOCX)
 options.encryption_details.password = "encryption_password"
 doc.save("encrypted.docx", options)
@@ -87,7 +87,7 @@ doc.save("encrypted.docx", options)
    
    Omezení akcí, jako je úprava nebo tisk:
 
-   ```python
+```python
 permission_options = aw.saving.OoxmlPermissionDetails()
 permission_options.allow_comments = False
 permission_options.allow_form_fields = True

@@ -68,7 +68,7 @@ import aspose.words as aw
 1. **문서 구성 요소 초기화**
    
    생성하다 `Document` 객체와 함께 `DocumentBuilder`.
-   ```python
+```python
 doc = aw.문서()
 빌더 = aw.DocumentBuilder(doc=doc)
 페이지 설정 = 빌더.페이지 설정
@@ -77,7 +77,7 @@ doc = aw.문서()
 2. **Set Margins in Inches**
 
    Use the `ConvertUtil.inch_to_point()` method to convert inches to points for margin settings.
-   ```python
+```python
 page_setup.top_margin = aw.ConvertUtil.inch_to_point(1)
 page_setup.bottom_margin = aw.ConvertUtil.inch_to_point(2)
 ```
@@ -85,7 +85,7 @@ page_setup.bottom_margin = aw.ConvertUtil.inch_to_point(2)
 3. **변환을 시연하세요**
 
    어설션을 사용하여 변환을 검증하고 결과를 문서에 표시합니다.
-   ```python
+```python
 72 == aw.ConvertUtil.inch_to_point(1)을 주장합니다.
 builder.writeln(f'이 텍스트는 왼쪽에서 {page_setup.left_margin}포인트/{aw.ConvertUtil.point_to_inch(page_setup.left_margin)}인치 떨어져 있습니다...')
 ```
@@ -93,7 +93,7 @@ builder.writeln(f'이 텍스트는 왼쪽에서 {page_setup.left_margin}포인�
 4. **Save Document**
 
    Save your document to see conversions in action.
-   ```python
+```python
 doc.save(file_name='UtilityClasses.PointsAndInches.docx')
 ```
 
@@ -111,21 +111,21 @@ doc.save(file_name='UtilityClasses.PointsAndInches.docx')
 1. **여백을 밀리미터 단위로 설정**
 
    사용 `ConvertUtil.millimeter_to_point()` 여백을 밀리미터 단위로 설정합니다.
-   ```python
+```python
 페이지 설정.상단 여백 = aw.ConvertUtil.밀리미터_대_포인트(30)
 ```
 
 2. **Verify Conversion**
 
    Conduct precision checks using assertions.
-   ```python
+```python
 assert 28.34 == round(aw.ConvertUtil.millimeter_to_point(10), 2)
 ```
 
 3. **문서 쓰기 및 저장**
 
    문서에 변환 세부 정보를 표시하고 저장합니다.
-   ```python
+```python
 builder.writeln(f'이 텍스트는 왼쪽으로부터 {page_setup.left_margin}포인트 떨어져 있습니다...')
 doc.save(파일 이름='유틸리티클래스.포인트앤밀리미터.docx')
 ```
@@ -140,14 +140,14 @@ This section covers point-to-pixel conversions, crucial for digital document lay
 1. **Set Margins in Pixels**
 
    Use `ConvertUtil.pixel_to_point()` for pixel-based margin settings.
-   ```python
+```python
 page_setup.top_margin = aw.ConvertUtil.pixel_to_point(pixels=100)
 ```
 
 2. **변환을 시연하세요**
 
    어설션을 사용하여 변환을 검증하고 표시합니다.
-   ```python
+```python
 0.75 == aw.ConvertUtil.pixel_to_point(픽셀=1)을 주장합니다.
 builder.writeln(f'이 텍스트는 왼쪽으로부터 {page_setup.left_margin}포인트/{aw.ConvertUtil.point_to_pixel(points=page_setup.left_margin)}픽셀 떨어져 있습니다...')
 ```
@@ -155,7 +155,7 @@ builder.writeln(f'이 텍스트는 왼쪽으로부터 {page_setup.left_margin}�
 3. **Save Document**
 
    Save and review your document.
-   ```python
+```python
 doc.save(file_name='UtilityClasses.PointsAndPixels.docx')
 ```
 
@@ -169,7 +169,7 @@ doc.save(file_name='UtilityClasses.PointsAndPixels.docx')
 1. **사용자 정의 DPI로 상단 여백 설정**
 
    DPI를 정의하고 그에 따라 픽셀을 포인트로 변환합니다.
-   ```python
+```python
 내 dpi = 192
 page_setup.top_margin = aw.ConvertUtil.pixel_to_point(픽셀=100, 해상도=my_dpi)
 ```
@@ -177,7 +177,7 @@ page_setup.top_margin = aw.ConvertUtil.pixel_to_point(픽셀=100, 해상도=my_d
 2. **Adjust for New DPI**
 
    Use `ConvertUtil.pixel_to_new_dpi()` to adapt margins for a different DPI setting.
-   ```python
+```python
 new_dpi = 300
 page_setup.top_margin = aw.ConvertUtil.pixel_to_new_dpi(page_setup.top_margin, my_dpi, new_dpi)
 ```
@@ -185,7 +185,7 @@ page_setup.top_margin = aw.ConvertUtil.pixel_to_new_dpi(page_setup.top_margin, m
 3. **문서 쓰기 및 저장**
 
    조정된 변환 세부 정보를 문서에 표시하고 저장합니다.
-   ```python
+```python
 builder.writeln(f'DPI가 {new_dpi}일 때 텍스트는 이제 위에서부터 {page_setup.top_margin}포인트 떨어져 있습니다...')
 doc.save(파일 이름='유틸리티클래스.포인트앤픽셀Dpi.docx')
 ```

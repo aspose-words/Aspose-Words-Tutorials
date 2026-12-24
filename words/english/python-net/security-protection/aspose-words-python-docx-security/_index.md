@@ -71,7 +71,7 @@ Aspose.Words allows embedding passwords, encrypting content, and setting documen
    
    Protect your document by setting a password:
 
-   ```python
+```python
 doc = aw.Document("input.docx")
 ooxml_options = aw.saving.OoxmlSaveOptions(aw.SaveFormat.DOCX)
 ooxml_options.password = "your_password"
@@ -82,7 +82,7 @@ doc.save("password_protected.docx", ooxml_options)
    
    Use AES encryption to secure document content:
 
-   ```python
+```python
 options = aw.saving.OoxmlSaveOptions(aw.SaveFormat.DOCX)
 options.encryption_details.password = "encryption_password"
 doc.save("encrypted.docx", options)
@@ -92,7 +92,7 @@ doc.save("encrypted.docx", options)
    
    Restrict actions like editing or printing:
 
-   ```python
+```python
 permission_options = aw.saving.OoxmlPermissionDetails()
 permission_options.allow_comments = False
 permission_options.allow_form_fields = True

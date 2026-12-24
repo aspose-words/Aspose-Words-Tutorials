@@ -86,12 +86,12 @@ Office Math ऑब्जेक्ट्स को इस तरह से प्
 
 #### कार्यान्वयन चरण
 1. **दस्तावेज़ लोड करें**
-   ```python
+```python
 doc = aw.Document('YOUR_DOCUMENT_DIRECTORY/Office math.docx')
 ``` 
 2. **Retrieve and Render Math Objects**
    Access the Office Math node, configure `SvgSaveOptions`, and render to a stream for flexibility.
-   ```python
+```python
 import io
 
 math = doc.get_child(aw.NodeType.OFFICE_MATH, 0, True).as_office_math()
@@ -112,18 +112,18 @@ SVG फ़ाइलों में छवि रिज़ॉल्यूशन 
 
 #### कार्यान्वयन चरण
 1. **दस्तावेज़ लोड करें**
-   ```python
+```python
 doc = aw.Document('YOUR_DOCUMENT_DIRECTORY/Rendering.docx')
 ``` 
 2. **Configure Save Options**
    Set a maximum resolution for any included images.
-   ```python
+```python
 save_options = aw.saving.SvgSaveOptions()
 save_options.max_image_resolution = 72  # Adjust as needed
 ``` 
 3. **दस्तावेज़ सहेजें**
    अपना दस्तावेज़ सहेजते समय ये सेटिंग्स लागू करें.
-   ```python
+```python
 doc.save('YOUR_OUTPUT_DIRECTORY/SvgSaveOptions.MaxImageResolution.svg', save_options=save_options)
 ``` 
 #### Troubleshooting Tips
@@ -137,18 +137,18 @@ Prepend a prefix to all element IDs within the SVG output for better namespace m
 
 #### Implementation Steps
 1. **Load Document**
-   ```python
+```python
 doc = aw.Document('YOUR_DOCUMENT_DIRECTORY/Id prefix.docx')
 ``` 
 2. **आईडी उपसर्ग कॉन्फ़िगर करें**
    अपना इच्छित उपसर्ग सेट करें `SvgSaveOptions`.
-   ```python
+```python
 save_options = aw.saving.SvgSaveOptions()
 save_options.id_prefix = 'pfx1_'
 ``` 
 3. **Save the Document**
    Generate an SVG with prefixed IDs.
-   ```python
+```python
 doc.save('YOUR_OUTPUT_DIRECTORY/SvgSaveOptions.IdPrefixSvg.html', save_options=save_options)
 ``` 
 #### समस्या निवारण युक्तियों
@@ -162,18 +162,18 @@ doc.save('YOUR_OUTPUT_DIRECTORY/SvgSaveOptions.IdPrefixSvg.html', save_options=s
 
 #### कार्यान्वयन चरण
 1. **दस्तावेज़ लोड करें**
-   ```python
+```python
 doc = aw.Document('YOUR_DOCUMENT_DIRECTORY/JavaScript in HREF.docx')
 ``` 
 2. **Configure Save Options**
    Disable JavaScript within links for safer SVG output.
-   ```python
+```python
 save_options = aw.saving.SvgSaveOptions()
 save_options.remove_java_script_from_links = True
 ``` 
 3. **दस्तावेज़ सहेजें**
    अपनी SVG फ़ाइल को सुरक्षित करने के लिए ये सेटिंग्स लागू करें.
-   ```python
+```python
 doc.save('YOUR_OUTPUT_DIRECTORY/SvgSaveOptions.RemoveJavaScriptFromLinksSvg.html', save_options=save_options)
 ``` 
 #### Troubleshooting Tips

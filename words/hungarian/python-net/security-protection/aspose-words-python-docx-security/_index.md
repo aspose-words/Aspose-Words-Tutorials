@@ -66,7 +66,7 @@ Az Aspose.Words lehetővé teszi jelszavak beágyazását, tartalom titkosítás
    
    Védje dokumentumát jelszó beállításával:
 
-   ```python
+```python
 doc = aw.Document("bemenet.docx")
 ooxml_options = aw.saving.OoxmlSaveOptions(aw.SaveFormat.DOCX)
 ooxml_options.password = "jelszavad"
@@ -77,7 +77,7 @@ doc.save("jelszóval_védett.docx", ooxml_opciók)
    
    Use AES encryption to secure document content:
 
-   ```python
+```python
 options = aw.saving.OoxmlSaveOptions(aw.SaveFormat.DOCX)
 options.encryption_details.password = "encryption_password"
 doc.save("encrypted.docx", options)
@@ -87,7 +87,7 @@ doc.save("encrypted.docx", options)
    
    Korlátozza a műveleteket, például a szerkesztést vagy a nyomtatást:
 
-   ```python
+```python
 permission_options = aw.saving.OoxmlPermissionDetails()
 permission_options.allow_comments = Hamis
 permission_options.allow_form_fields = Igaz

@@ -66,7 +66,7 @@ license.set_license("path/to/your/license.lic")
    
    Προστατέψτε το έγγραφό σας ορίζοντας έναν κωδικό πρόσβασης:
 
-   ```python
+```python
 doc = aw.Document("είσοδος.docx")
 ooxml_options = aw.saving.OoxmlSaveOptions(aw.SaveFormat.DOCX)
 ooxml_options.password = "ο_κωδικός_σας"
@@ -77,7 +77,7 @@ doc.save("προστατευμένο με κωδικό πρόσβασης.docx",
    
    Use AES encryption to secure document content:
 
-   ```python
+```python
 options = aw.saving.OoxmlSaveOptions(aw.SaveFormat.DOCX)
 options.encryption_details.password = "encryption_password"
 doc.save("encrypted.docx", options)
@@ -87,7 +87,7 @@ doc.save("encrypted.docx", options)
    
    Περιορισμός ενεργειών όπως επεξεργασία ή εκτύπωση:
 
-   ```python
+```python
 permission_options = aw.saving.OoxmlPermissionDetails()
 permission_options.allow_comments = Ψευδές
 permission_options.allow_form_fields = Αληθές

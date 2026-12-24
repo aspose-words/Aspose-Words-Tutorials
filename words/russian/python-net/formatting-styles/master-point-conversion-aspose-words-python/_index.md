@@ -68,7 +68,7 @@ import aspose.words as aw
 1. **Инициализировать компоненты документа**
    
    Создать `Document` объект вместе с `DocumentBuilder`.
-   ```python
+```python
 doc = aw.Документ()
 строитель = aw.DocumentBuilder(doc=doc)
 page_setup = builder.page_setup
@@ -77,7 +77,7 @@ page_setup = builder.page_setup
 2. **Set Margins in Inches**
 
    Use the `ConvertUtil.inch_to_point()` method to convert inches to points for margin settings.
-   ```python
+```python
 page_setup.top_margin = aw.ConvertUtil.inch_to_point(1)
 page_setup.bottom_margin = aw.ConvertUtil.inch_to_point(2)
 ```
@@ -85,7 +85,7 @@ page_setup.bottom_margin = aw.ConvertUtil.inch_to_point(2)
 3. **Демонстрация преобразования**
 
    Проверьте преобразования с помощью утверждений и отобразите результаты в документе.
-   ```python
+```python
 утверждение 72 == aw.ConvertUtil.inch_to_point(1)
 builder.writeln(f'Этот текст отстоит от левого края на {page_setup.left_margin} пунктов/{aw.ConvertUtil.point_to_inch(page_setup.left_margin)} дюймов...')
 ```
@@ -93,7 +93,7 @@ builder.writeln(f'Этот текст отстоит от левого края 
 4. **Save Document**
 
    Save your document to see conversions in action.
-   ```python
+```python
 doc.save(file_name='UtilityClasses.PointsAndInches.docx')
 ```
 
@@ -111,21 +111,21 @@ doc.save(file_name='UtilityClasses.PointsAndInches.docx')
 1. **Установить поля в миллиметрах**
 
    Использовать `ConvertUtil.millimeter_to_point()` для настройки полей в миллиметрах.
-   ```python
+```python
 page_setup.top_margin = aw.ConvertUtil.millimeter_to_point(30)
 ```
 
 2. **Verify Conversion**
 
    Conduct precision checks using assertions.
-   ```python
+```python
 assert 28.34 == round(aw.ConvertUtil.millimeter_to_point(10), 2)
 ```
 
 3. **Написать и сохранить документ**
 
    Отобразите сведения о преобразовании в документе и сохраните его.
-   ```python
+```python
 builder.writeln(f'Этот текст на {page_setup.left_margin} пунктов слева...')
 doc.save(имя_файла='UtilityClasses.PointsAndMillimeters.docx')
 ```
@@ -140,14 +140,14 @@ This section covers point-to-pixel conversions, crucial for digital document lay
 1. **Set Margins in Pixels**
 
    Use `ConvertUtil.pixel_to_point()` for pixel-based margin settings.
-   ```python
+```python
 page_setup.top_margin = aw.ConvertUtil.pixel_to_point(pixels=100)
 ```
 
 2. **Демонстрация преобразования**
 
    Проверяйте преобразования с помощью утверждений и отображайте их.
-   ```python
+```python
 утверждать 0.75 == aw.ConvertUtil.pixel_to_point(pixels=1)
 builder.writeln(f'Этот текст отстоит от левого края на {page_setup.left_margin} точек/{aw.ConvertUtil.point_to_pixel(points=page_setup.left_margin)} пикселей...')
 ```
@@ -155,7 +155,7 @@ builder.writeln(f'Этот текст отстоит от левого края 
 3. **Save Document**
 
    Save and review your document.
-   ```python
+```python
 doc.save(file_name='UtilityClasses.PointsAndPixels.docx')
 ```
 
@@ -169,7 +169,7 @@ doc.save(file_name='UtilityClasses.PointsAndPixels.docx')
 1. **Установите верхнее поле с помощью пользовательского разрешения DPI**
 
    Определите DPI и соответствующим образом преобразуйте пиксели в точки.
-   ```python
+```python
 мое_dpi = 192
 page_setup.top_margin = aw.ConvertUtil.pixel_to_point(пиксели=100, разрешение=my_dpi)
 ```
@@ -177,7 +177,7 @@ page_setup.top_margin = aw.ConvertUtil.pixel_to_point(пиксели=100, раз
 2. **Adjust for New DPI**
 
    Use `ConvertUtil.pixel_to_new_dpi()` to adapt margins for a different DPI setting.
-   ```python
+```python
 new_dpi = 300
 page_setup.top_margin = aw.ConvertUtil.pixel_to_new_dpi(page_setup.top_margin, my_dpi, new_dpi)
 ```
@@ -185,7 +185,7 @@ page_setup.top_margin = aw.ConvertUtil.pixel_to_new_dpi(page_setup.top_margin, m
 3. **Написать и сохранить документ**
 
    Отобразите скорректированные данные преобразования в документе и сохраните его.
-   ```python
+```python
 builder.writeln(f'При DPI {new_dpi} текст теперь находится на {page_setup.top_margin} пунктов сверху...')
 doc.save(имя_файла='UtilityClasses.PointsAndPixelsDpi.docx')
 ```

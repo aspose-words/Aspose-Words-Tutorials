@@ -66,7 +66,7 @@ Aspose.Words 允許嵌入密碼、加密內容和設定文件權限。以下是�
    
    透過設定密碼保護您的文件：
 
-   ```python
+```python
 doc = aw.Document(“輸入.docx”)
 ooxml_options = aw.saving.OoxmlSaveOptions（aw.SaveFormat.DOCX）
 ooxml_options.password =“你的密碼”
@@ -77,7 +77,7 @@ doc.save（“password_protected.docx”，ooxml_options）
    
    Use AES encryption to secure document content:
 
-   ```python
+```python
 options = aw.saving.OoxmlSaveOptions(aw.SaveFormat.DOCX)
 options.encryption_details.password = "encryption_password"
 doc.save("encrypted.docx", options)
@@ -87,7 +87,7 @@ doc.save("encrypted.docx", options)
    
    限制編輯或列印等操作：
 
-   ```python
+```python
 權限選項 = aw.saving.OoxmlPermissionDetails()
 permission_options.allow_comments = False
 permission_options.allow_form_fields = True

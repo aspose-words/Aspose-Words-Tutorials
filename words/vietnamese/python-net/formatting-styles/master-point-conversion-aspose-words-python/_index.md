@@ -68,7 +68,7 @@ Phần này trình bày cách chuyển đổi điểm sang inch bằng Aspose.Wo
 1. **Khởi tạo các thành phần tài liệu**
    
    Tạo một `Document` đối tượng cùng với một `DocumentBuilder`.
-   ```python
+```python
 doc = aw. Tài liệu()
 người xây dựng = aw.DocumentBuilder(doc=doc)
 page_setup = builder.page_setup
@@ -77,7 +77,7 @@ page_setup = builder.page_setup
 2. **Set Margins in Inches**
 
    Use the `ConvertUtil.inch_to_point()` method to convert inches to points for margin settings.
-   ```python
+```python
 page_setup.top_margin = aw.ConvertUtil.inch_to_point(1)
 page_setup.bottom_margin = aw.ConvertUtil.inch_to_point(2)
 ```
@@ -85,7 +85,7 @@ page_setup.bottom_margin = aw.ConvertUtil.inch_to_point(2)
 3. **Biểu diễn sự chuyển đổi**
 
    Xác minh chuyển đổi bằng cách sử dụng khẳng định và hiển thị kết quả trong tài liệu.
-   ```python
+```python
 khẳng định 72 == aw.ConvertUtil.inch_to_point(1)
 builder.writeln(f'Văn bản này cách {page_setup.left_margin} điểm/{aw.ConvertUtil.point_to_inch(page_setup.left_margin)} inch từ bên trái...')
 ```
@@ -93,7 +93,7 @@ builder.writeln(f'Văn bản này cách {page_setup.left_margin} điểm/{aw.Con
 4. **Save Document**
 
    Save your document to see conversions in action.
-   ```python
+```python
 doc.save(file_name='UtilityClasses.PointsAndInches.docx')
 ```
 
@@ -111,21 +111,21 @@ Tập trung vào việc chuyển đổi điểm sang milimét, hữu ích cho c�
 1. **Đặt lề theo milimét**
 
    Sử dụng `ConvertUtil.millimeter_to_point()` để thiết lập lề theo milimét.
-   ```python
+```python
 page_setup.top_margin = aw.ConvertUtil.millimeter_to_point(30)
 ```
 
 2. **Verify Conversion**
 
    Conduct precision checks using assertions.
-   ```python
+```python
 assert 28.34 == round(aw.ConvertUtil.millimeter_to_point(10), 2)
 ```
 
 3. **Viết và Lưu Tài liệu**
 
    Hiển thị thông tin chi tiết về chuyển đổi trong tài liệu và lưu lại.
-   ```python
+```python
 builder.writeln(f'Văn bản này cách {page_setup.left_margin} điểm từ bên trái...')
 doc.save(tên_tệp='UtilityClasses.PointsAndMillimeters.docx')
 ```
@@ -140,14 +140,14 @@ This section covers point-to-pixel conversions, crucial for digital document lay
 1. **Set Margins in Pixels**
 
    Use `ConvertUtil.pixel_to_point()` for pixel-based margin settings.
-   ```python
+```python
 page_setup.top_margin = aw.ConvertUtil.pixel_to_point(pixels=100)
 ```
 
 2. **Biểu diễn sự chuyển đổi**
 
    Xác thực chuyển đổi bằng cách sử dụng khẳng định và hiển thị chúng.
-   ```python
+```python
 khẳng định 0,75 == aw.ConvertUtil.pixel_to_point(pixels=1)
 builder.writeln(f'Văn bản này cách {page_setup.left_margin} điểm/{aw.ConvertUtil.point_to_pixel(points=page_setup.left_margin)} pixel từ bên trái...')
 ```
@@ -155,7 +155,7 @@ builder.writeln(f'Văn bản này cách {page_setup.left_margin} điểm/{aw.Con
 3. **Save Document**
 
    Save and review your document.
-   ```python
+```python
 doc.save(file_name='UtilityClasses.PointsAndPixels.docx')
 ```
 
@@ -169,7 +169,7 @@ doc.save(file_name='UtilityClasses.PointsAndPixels.docx')
 1. **Đặt lề trên cùng với DPI tùy chỉnh**
 
    Xác định DPI và chuyển đổi pixel thành điểm theo đó.
-   ```python
+```python
 my_dpi = 192
 page_setup.top_margin = aw.ConvertUtil.pixel_to_point(pixel=100, độ phân giải=dpi của tôi)
 ```
@@ -177,7 +177,7 @@ page_setup.top_margin = aw.ConvertUtil.pixel_to_point(pixel=100, độ phân gi�
 2. **Adjust for New DPI**
 
    Use `ConvertUtil.pixel_to_new_dpi()` to adapt margins for a different DPI setting.
-   ```python
+```python
 new_dpi = 300
 page_setup.top_margin = aw.ConvertUtil.pixel_to_new_dpi(page_setup.top_margin, my_dpi, new_dpi)
 ```
@@ -185,7 +185,7 @@ page_setup.top_margin = aw.ConvertUtil.pixel_to_new_dpi(page_setup.top_margin, m
 3. **Viết và Lưu Tài liệu**
 
    Hiển thị thông tin chi tiết về chuyển đổi đã điều chỉnh trong tài liệu của bạn và lưu lại.
-   ```python
+```python
 builder.writeln(f'Ở DPI là {new_dpi}, văn bản hiện cách {page_setup.top_margin} điểm tính từ trên cùng...')
 doc.save(tên_tệp='UtilityClasses.PointsAndPixelsDpi.docx')
 ```

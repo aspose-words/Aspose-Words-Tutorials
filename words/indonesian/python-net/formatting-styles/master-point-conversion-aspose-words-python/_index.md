@@ -68,7 +68,7 @@ Bagian ini menunjukkan konversi titik ke inci menggunakan Aspose.Words, penting 
 1. **Inisialisasi Komponen Dokumen**
    
    Membuat sebuah `Document` objek bersama dengan `DocumentBuilder`.
-   ```python
+```python
 doc = aw.Dokumen()
 pembangun = aw.DocumentBuilder(doc=doc)
 pengaturan_halaman = pembangun.pengaturan_halaman
@@ -77,7 +77,7 @@ pengaturan_halaman = pembangun.pengaturan_halaman
 2. **Set Margins in Inches**
 
    Use the `ConvertUtil.inch_to_point()` method to convert inches to points for margin settings.
-   ```python
+```python
 page_setup.top_margin = aw.ConvertUtil.inch_to_point(1)
 page_setup.bottom_margin = aw.ConvertUtil.inch_to_point(2)
 ```
@@ -85,7 +85,7 @@ page_setup.bottom_margin = aw.ConvertUtil.inch_to_point(2)
 3. **Tunjukkan Konversi**
 
    Verifikasi konversi menggunakan pernyataan dan tampilkan hasil dalam dokumen.
-   ```python
+```python
 menegaskan 72 == aw.ConvertUtil.inch_to_point(1)
 builder.writeln(f'Teks ini berjarak {page_setup.left_margin} poin/{aw.ConvertUtil.point_to_inch(page_setup.left_margin)} inci dari kiri...')
 ```
@@ -93,7 +93,7 @@ builder.writeln(f'Teks ini berjarak {page_setup.left_margin} poin/{aw.ConvertUti
 4. **Save Document**
 
    Save your document to see conversions in action.
-   ```python
+```python
 doc.save(file_name='UtilityClasses.PointsAndInches.docx')
 ```
 
@@ -111,21 +111,21 @@ Berfokus pada konversi poin ke milimeter, berguna untuk persyaratan satuan metri
 1. **Mengatur Margin dalam Milimeter**
 
    Menggunakan `ConvertUtil.millimeter_to_point()` untuk pengaturan margin dalam milimeter.
-   ```python
+```python
 pengaturan_halaman.margin_atas = aw.ConvertUtil.milimeter_ke_titik(30)
 ```
 
 2. **Verify Conversion**
 
    Conduct precision checks using assertions.
-   ```python
+```python
 assert 28.34 == round(aw.ConvertUtil.millimeter_to_point(10), 2)
 ```
 
 3. **Tulis dan Simpan Dokumen**
 
    Menampilkan rincian konversi dalam dokumen dan menyimpannya.
-   ```python
+```python
 builder.writeln(f'Teks ini berjarak {page_setup.left_margin} poin dari kiri...')
 doc.simpan(nama_file='KelasUtilitas.TitikDanMilimeter.docx')
 ```
@@ -140,14 +140,14 @@ This section covers point-to-pixel conversions, crucial for digital document lay
 1. **Set Margins in Pixels**
 
    Use `ConvertUtil.pixel_to_point()` for pixel-based margin settings.
-   ```python
+```python
 page_setup.top_margin = aw.ConvertUtil.pixel_to_point(pixels=100)
 ```
 
 2. **Tunjukkan Konversi**
 
    Validasi konversi menggunakan pernyataan dan tampilkan.
-   ```python
+```python
 menegaskan 0,75 == aw.ConvertUtil.pixel_to_point(piksel=1)
 builder.writeln(f'Teks ini berjarak {page_setup.left_margin} poin/{aw.ConvertUtil.point_to_pixel(points=page_setup.left_margin)} piksel dari kiri...')
 ```
@@ -155,7 +155,7 @@ builder.writeln(f'Teks ini berjarak {page_setup.left_margin} poin/{aw.ConvertUti
 3. **Save Document**
 
    Save and review your document.
-   ```python
+```python
 doc.save(file_name='UtilityClasses.PointsAndPixels.docx')
 ```
 
@@ -169,7 +169,7 @@ Sesuaikan konversi titik ke piksel menggunakan pengaturan DPI khusus untuk kontr
 1. **Atur Margin Atas dengan DPI Kustom**
 
    Tentukan DPI dan ubah piksel menjadi titik sebagaimana mestinya.
-   ```python
+```python
 dpi_saya = 192
 page_setup.top_margin = aw.ConvertUtil.pixel_to_point(piksel=100, resolusi=dpi_saya)
 ```
@@ -177,7 +177,7 @@ page_setup.top_margin = aw.ConvertUtil.pixel_to_point(piksel=100, resolusi=dpi_s
 2. **Adjust for New DPI**
 
    Use `ConvertUtil.pixel_to_new_dpi()` to adapt margins for a different DPI setting.
-   ```python
+```python
 new_dpi = 300
 page_setup.top_margin = aw.ConvertUtil.pixel_to_new_dpi(page_setup.top_margin, my_dpi, new_dpi)
 ```
@@ -185,7 +185,7 @@ page_setup.top_margin = aw.ConvertUtil.pixel_to_new_dpi(page_setup.top_margin, m
 3. **Tulis dan Simpan Dokumen**
 
    Tampilkan rincian konversi yang disesuaikan dalam dokumen Anda dan simpan.
-   ```python
+```python
 builder.writeln(f'Pada DPI {new_dpi}, teks sekarang berjarak {page_setup.top_margin} poin dari atas...')
 doc.simpan(nama_file='KelasUtilitas.TitikDanDpiPiksel.docx')
 ```

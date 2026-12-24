@@ -86,12 +86,12 @@ Kết xuất các đối tượng Office Math theo cách phù hợp hơn với c
 
 #### Các bước thực hiện
 1. **Tải Tài Liệu**
-   ```python
+```python
 doc = aw.Document('THƯ MỤC TÀI LIỆU CỦA BẠN/Office math.docx')
 ``` 
 2. **Retrieve and Render Math Objects**
    Access the Office Math node, configure `SvgSaveOptions`, and render to a stream for flexibility.
-   ```python
+```python
 import io
 
 math = doc.get_child(aw.NodeType.OFFICE_MATH, 0, True).as_office_math()
@@ -112,18 +112,18 @@ Giới hạn DPI (số chấm trên một inch) của hình ảnh nhúng trong S
 
 #### Các bước thực hiện
 1. **Tải Tài Liệu**
-   ```python
+```python
 doc = aw.Document('THƯ MỤC TÀI LIỆU CỦA BẠN/Kết xuất.docx')
 ``` 
 2. **Configure Save Options**
    Set a maximum resolution for any included images.
-   ```python
+```python
 save_options = aw.saving.SvgSaveOptions()
 save_options.max_image_resolution = 72  # Adjust as needed
 ``` 
 3. **Lưu tài liệu**
    Áp dụng những cài đặt này khi lưu tài liệu của bạn.
-   ```python
+```python
 doc.save('THƯ MỤC ĐẦU RA CỦA BẠN/SvgSaveOptions.MaxImageResolution.svg', save_options=save_options)
 ``` 
 #### Troubleshooting Tips
@@ -137,18 +137,18 @@ Prepend a prefix to all element IDs within the SVG output for better namespace m
 
 #### Implementation Steps
 1. **Load Document**
-   ```python
+```python
 doc = aw.Document('YOUR_DOCUMENT_DIRECTORY/Id prefix.docx')
 ``` 
 2. **Cấu hình tiền tố ID**
    Đặt tiền tố mong muốn của bạn bằng cách sử dụng `SvgSaveOptions`.
-   ```python
+```python
 save_options = aw.saving.SvgSaveOptions()
 save_options.id_prefix = 'pfx1_'
 ``` 
 3. **Save the Document**
    Generate an SVG with prefixed IDs.
-   ```python
+```python
 doc.save('YOUR_OUTPUT_DIRECTORY/SvgSaveOptions.IdPrefixSvg.html', save_options=save_options)
 ``` 
 #### Mẹo khắc phục sự cố
@@ -162,18 +162,18 @@ Tăng cường tính bảo mật cho đầu ra SVG của bạn bằng cách lo�
 
 #### Các bước thực hiện
 1. **Tải Tài Liệu**
-   ```python
+```python
 doc = aw.Document('THƯ MỤC TÀI LIỆU CỦA BẠN/JavaScript trong HREF.docx')
 ``` 
 2. **Configure Save Options**
    Disable JavaScript within links for safer SVG output.
-   ```python
+```python
 save_options = aw.saving.SvgSaveOptions()
 save_options.remove_java_script_from_links = True
 ``` 
 3. **Lưu tài liệu**
    Áp dụng các thiết lập này để bảo mật tệp SVG của bạn.
-   ```python
+```python
 doc.save('THƯ MỤC ĐẦU RA CỦA BẠN/SvgSaveOptions.RemoveJavaScriptFromLinksSvg.html', save_options=save_options)
 ``` 
 #### Troubleshooting Tips

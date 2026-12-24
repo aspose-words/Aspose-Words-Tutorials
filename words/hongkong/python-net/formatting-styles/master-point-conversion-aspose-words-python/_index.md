@@ -68,7 +68,7 @@ import aspose.words as aw
 1. **初始化文檔組件**
    
    創建一個 `Document` 對像以及 `DocumentBuilder`。
-   ```python
+```python
 doc = aw.Document()
 建構器 = aw.DocumentBuilder（doc=doc）
 頁面設定 = 建構器.頁面設置
@@ -77,7 +77,7 @@ doc = aw.Document()
 2. **Set Margins in Inches**
 
    Use the `ConvertUtil.inch_to_point()` method to convert inches to points for margin settings.
-   ```python
+```python
 page_setup.top_margin = aw.ConvertUtil.inch_to_point(1)
 page_setup.bottom_margin = aw.ConvertUtil.inch_to_point(2)
 ```
@@ -85,7 +85,7 @@ page_setup.bottom_margin = aw.ConvertUtil.inch_to_point(2)
 3. **展示轉化**
 
    使用斷言驗證轉換並在文件中顯示結果。
-   ```python
+```python
 斷言 72 == aw.ConvertUtil.inch_to_point(1)
 builder.writeln(f'此文字距左側 {page_setup.left_margin} 點/{aw.ConvertUtil.point_to_inch(page_setup.left_margin)} 吋...')
 ```
@@ -93,7 +93,7 @@ builder.writeln(f'此文字距左側 {page_setup.left_margin} 點/{aw.ConvertUti
 4. **Save Document**
 
    Save your document to see conversions in action.
-   ```python
+```python
 doc.save(file_name='UtilityClasses.PointsAndInches.docx')
 ```
 
@@ -111,21 +111,21 @@ doc.save(file_name='UtilityClasses.PointsAndInches.docx')
 1. **以毫米為單位設定邊距**
 
    使用 `ConvertUtil.millimeter_to_point()` 以毫米為單位的邊距設定。
-   ```python
+```python
 page_setup.top_margin = aw.ConvertUtil.millimeter_to_point(30)
 ```
 
 2. **Verify Conversion**
 
    Conduct precision checks using assertions.
-   ```python
+```python
 assert 28.34 == round(aw.ConvertUtil.millimeter_to_point(10), 2)
 ```
 
 3. **編寫和保存文檔**
 
    在文件中顯示轉換詳細資訊並儲存。
-   ```python
+```python
 builder.writeln(f'此文字距左側 {page_setup.left_margin} 點...')
 doc.save（file_name='UtilityClasses.PointsAndMillimeters.docx'）
 ```
@@ -140,14 +140,14 @@ This section covers point-to-pixel conversions, crucial for digital document lay
 1. **Set Margins in Pixels**
 
    Use `ConvertUtil.pixel_to_point()` for pixel-based margin settings.
-   ```python
+```python
 page_setup.top_margin = aw.ConvertUtil.pixel_to_point(pixels=100)
 ```
 
 2. **展示轉化**
 
    使用斷言驗證轉換並顯示它們。
-   ```python
+```python
 斷言 0.75 == aw.ConvertUtil.pixel_to_point(pixels=1)
 builder.writeln(f'此文字距左側 {page_setup.left_margin} 點/{aw.ConvertUtil.point_to_pixel(points=page_setup.left_margin)} 像素...')
 ```
@@ -155,7 +155,7 @@ builder.writeln(f'此文字距左側 {page_setup.left_margin} 點/{aw.ConvertUti
 3. **Save Document**
 
    Save and review your document.
-   ```python
+```python
 doc.save(file_name='UtilityClasses.PointsAndPixels.docx')
 ```
 
@@ -169,7 +169,7 @@ doc.save(file_name='UtilityClasses.PointsAndPixels.docx')
 1. **使用自訂 DPI 設定頂部邊距**
 
    定義 DPI 並相應地將像素轉換為點。
-   ```python
+```python
 我的dpi = 192
 page_setup.top_margin = aw.ConvertUtil.pixel_to_point（像素=100，解析度=my_dpi）
 ```
@@ -177,7 +177,7 @@ page_setup.top_margin = aw.ConvertUtil.pixel_to_point（像素=100，解析度=m
 2. **Adjust for New DPI**
 
    Use `ConvertUtil.pixel_to_new_dpi()` to adapt margins for a different DPI setting.
-   ```python
+```python
 new_dpi = 300
 page_setup.top_margin = aw.ConvertUtil.pixel_to_new_dpi(page_setup.top_margin, my_dpi, new_dpi)
 ```
@@ -185,7 +185,7 @@ page_setup.top_margin = aw.ConvertUtil.pixel_to_new_dpi(page_setup.top_margin, m
 3. **編寫和保存文檔**
 
    在您的文件中顯示調整後的轉換詳細資訊並儲存。
-   ```python
+```python
 builder.writeln(f'在 DPI 為 {new_dpi} 時，文字現在距離頂部 {page_setup.top_margin} 點...')
 doc.save（file_name='UtilityClasses.PointsAndPixelsDpi.docx'）
 ```

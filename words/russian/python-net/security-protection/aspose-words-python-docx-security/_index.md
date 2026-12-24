@@ -66,7 +66,7 @@ Aspose.Words позволяет встраивать пароли, шифров�
    
    Защитите свой документ, установив пароль:
 
-   ```python
+```python
 doc = aw.Document("input.docx")
 ooxml_options = aw.saving.OoxmlSaveOptions(aw.SaveFormat.DOCX)
 ooxml_options.password = "ваш_пароль"
@@ -77,7 +77,7 @@ doc.save("защищенный_паролем.docx", ooxml_options)
    
    Use AES encryption to secure document content:
 
-   ```python
+```python
 options = aw.saving.OoxmlSaveOptions(aw.SaveFormat.DOCX)
 options.encryption_details.password = "encryption_password"
 doc.save("encrypted.docx", options)
@@ -87,7 +87,7 @@ doc.save("encrypted.docx", options)
    
    Ограничьте такие действия, как редактирование или печать:
 
-   ```python
+```python
 permission_options = aw.saving.OoxmlPermissionDetails()
 permission_options.allow_comments = Ложь
 permission_options.allow_form_fields = Истина

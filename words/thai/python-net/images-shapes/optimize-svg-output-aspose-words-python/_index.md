@@ -86,12 +86,12 @@ doc = aw.Document('ไดเรกทอรีเอกสารของคุ�
 
 #### ขั้นตอนการดำเนินการ
 1. **โหลดเอกสาร**
-   ```python
+```python
 doc = aw.Document('ไดเรกทอรีเอกสารของคุณ/Office math.docx')
 ``` 
 2. **Retrieve and Render Math Objects**
    Access the Office Math node, configure `SvgSaveOptions`, and render to a stream for flexibility.
-   ```python
+```python
 import io
 
 math = doc.get_child(aw.NodeType.OFFICE_MATH, 0, True).as_office_math()
@@ -112,18 +112,18 @@ with io.BytesIO() as stream:
 
 #### ขั้นตอนการดำเนินการ
 1. **โหลดเอกสาร**
-   ```python
+```python
 doc = aw.Document('ไดเรกทอรีเอกสารของคุณ/การเรนเดอร์.docx')
 ``` 
 2. **Configure Save Options**
    Set a maximum resolution for any included images.
-   ```python
+```python
 save_options = aw.saving.SvgSaveOptions()
 save_options.max_image_resolution = 72  # Adjust as needed
 ``` 
 3. **บันทึกเอกสาร**
    ใช้การตั้งค่าเหล่านี้เมื่อบันทึกเอกสารของคุณ
-   ```python
+```python
 บันทึกตัวเลือก doc('ข้อมูลออกของคุณ_เอาท์พุต_ไดเร็กทอรี/SvgSaveOptions.MaxImageResolution.svg', บันทึกตัวเลือก=บันทึกตัวเลือก)
 ``` 
 #### Troubleshooting Tips
@@ -137,18 +137,18 @@ Prepend a prefix to all element IDs within the SVG output for better namespace m
 
 #### Implementation Steps
 1. **Load Document**
-   ```python
+```python
 doc = aw.Document('YOUR_DOCUMENT_DIRECTORY/Id prefix.docx')
 ``` 
 2. **กำหนดค่าคำนำหน้า ID**
    ตั้งค่าคำนำหน้าที่คุณต้องการโดยใช้ `SvgSaveOptions`-
-   ```python
+```python
 ตัวเลือกการบันทึก = aw.saving.SvgSaveOptions()
 บันทึกตัวเลือก.id_prefix = 'pfx1_'
 ``` 
 3. **Save the Document**
    Generate an SVG with prefixed IDs.
-   ```python
+```python
 doc.save('YOUR_OUTPUT_DIRECTORY/SvgSaveOptions.IdPrefixSvg.html', save_options=save_options)
 ``` 
 #### เคล็ดลับการแก้ไขปัญหา
@@ -162,18 +162,18 @@ doc.save('YOUR_OUTPUT_DIRECTORY/SvgSaveOptions.IdPrefixSvg.html', save_options=s
 
 #### ขั้นตอนการดำเนินการ
 1. **โหลดเอกสาร**
-   ```python
+```python
 doc = aw.Document('ไดเรกทอรีเอกสารของคุณ/JavaScript ใน HREF.docx')
 ``` 
 2. **Configure Save Options**
    Disable JavaScript within links for safer SVG output.
-   ```python
+```python
 save_options = aw.saving.SvgSaveOptions()
 save_options.remove_java_script_from_links = True
 ``` 
 3. **บันทึกเอกสาร**
    ใช้การตั้งค่าเหล่านี้เพื่อรักษาความปลอดภัยไฟล์ SVG ของคุณ
-   ```python
+```python
 บันทึก doc('ข้อมูลออกของคุณ_/SvgSaveOptions.RemoveJavaScriptFromLinksSvg.html', บันทึกตัวเลือก=บันทึกตัวเลือก)
 ``` 
 #### Troubleshooting Tips

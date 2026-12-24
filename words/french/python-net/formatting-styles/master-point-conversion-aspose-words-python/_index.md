@@ -68,7 +68,7 @@ Cette section illustre les conversions de points en pouces à l'aide d'Aspose.Wo
 1. **Initialiser les composants du document**
    
    Créer un `Document` objet avec un `DocumentBuilder`.
-   ```python
+```python
 doc = aw.Document()
 constructeur = aw.DocumentBuilder(doc=doc)
 page_setup = builder.page_setup
@@ -77,7 +77,7 @@ page_setup = builder.page_setup
 2. **Set Margins in Inches**
 
    Use the `ConvertUtil.inch_to_point()` method to convert inches to points for margin settings.
-   ```python
+```python
 page_setup.top_margin = aw.ConvertUtil.inch_to_point(1)
 page_setup.bottom_margin = aw.ConvertUtil.inch_to_point(2)
 ```
@@ -85,7 +85,7 @@ page_setup.bottom_margin = aw.ConvertUtil.inch_to_point(2)
 3. **Démontrer la conversion**
 
    Vérifiez les conversions à l’aide d’assertions et affichez les résultats dans le document.
-   ```python
+```python
 affirmer 72 == aw.ConvertUtil.inch_to_point(1)
 builder.writeln(f'Ce texte est à {page_setup.left_margin} points/{aw.ConvertUtil.point_to_inch(page_setup.left_margin)} pouces de la gauche...')
 ```
@@ -93,7 +93,7 @@ builder.writeln(f'Ce texte est à {page_setup.left_margin} points/{aw.ConvertUti
 4. **Save Document**
 
    Save your document to see conversions in action.
-   ```python
+```python
 doc.save(file_name='UtilityClasses.PointsAndInches.docx')
 ```
 
@@ -111,21 +111,21 @@ Concentrez-vous sur la conversion de points en millimètres, utile pour les exig
 1. **Définir les marges en millimètres**
 
    Utiliser `ConvertUtil.millimeter_to_point()` pour les réglages de marge en millimètres.
-   ```python
+```python
 page_setup.top_margin = aw.ConvertUtil.millimeter_to_point(30)
 ```
 
 2. **Verify Conversion**
 
    Conduct precision checks using assertions.
-   ```python
+```python
 assert 28.34 == round(aw.ConvertUtil.millimeter_to_point(10), 2)
 ```
 
 3. **Écrire et enregistrer un document**
 
    Affichez les détails de conversion dans le document et enregistrez-le.
-   ```python
+```python
 builder.writeln(f'Ce texte est à {page_setup.left_margin} points de la gauche...')
 doc.save(file_name='UtilityClasses.PointsAndMillimeters.docx')
 ```
@@ -140,14 +140,14 @@ This section covers point-to-pixel conversions, crucial for digital document lay
 1. **Set Margins in Pixels**
 
    Use `ConvertUtil.pixel_to_point()` for pixel-based margin settings.
-   ```python
+```python
 page_setup.top_margin = aw.ConvertUtil.pixel_to_point(pixels=100)
 ```
 
 2. **Démontrer la conversion**
 
    Validez les conversions à l’aide d’assertions et affichez-les.
-   ```python
+```python
 affirmer 0,75 == aw.ConvertUtil.pixel_to_point(pixels=1)
 builder.writeln(f'Ce texte est à {page_setup.left_margin} points/{aw.ConvertUtil.point_to_pixel(points=page_setup.left_margin)} pixels de la gauche...')
 ```
@@ -155,7 +155,7 @@ builder.writeln(f'Ce texte est à {page_setup.left_margin} points/{aw.ConvertUti
 3. **Save Document**
 
    Save and review your document.
-   ```python
+```python
 doc.save(file_name='UtilityClasses.PointsAndPixels.docx')
 ```
 
@@ -169,7 +169,7 @@ Ajustez les conversions point-pixel à l'aide d'un paramètre DPI personnalisé 
 1. **Définir la marge supérieure avec DPI personnalisé**
 
    Définissez le DPI et convertissez les pixels en points en conséquence.
-   ```python
+```python
 mon_dpi = 192
 page_setup.top_margin = aw.ConvertUtil.pixel_to_point(pixels=100, resolution=my_dpi)
 ```
@@ -177,7 +177,7 @@ page_setup.top_margin = aw.ConvertUtil.pixel_to_point(pixels=100, resolution=my_
 2. **Adjust for New DPI**
 
    Use `ConvertUtil.pixel_to_new_dpi()` to adapt margins for a different DPI setting.
-   ```python
+```python
 new_dpi = 300
 page_setup.top_margin = aw.ConvertUtil.pixel_to_new_dpi(page_setup.top_margin, my_dpi, new_dpi)
 ```
@@ -185,7 +185,7 @@ page_setup.top_margin = aw.ConvertUtil.pixel_to_new_dpi(page_setup.top_margin, m
 3. **Écrire et enregistrer un document**
 
    Affichez les détails de conversion ajustés dans votre document et enregistrez-le.
-   ```python
+```python
 builder.writeln(f'À un DPI de {new_dpi}, le texte est maintenant à {page_setup.top_margin} points du haut...')
 doc.save(file_name='UtilityClasses.PointsAndPixelsDpi.docx')
 ```

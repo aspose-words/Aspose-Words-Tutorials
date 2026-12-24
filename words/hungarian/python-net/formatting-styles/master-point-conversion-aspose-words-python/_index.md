@@ -68,7 +68,7 @@ Ez a szakasz bemutatja a pont-hüvelyk konverziókat az Aspose.Words használat�
 1. **Dokumentumösszetevők inicializálása**
    
    Hozz létre egy `Document` tárgy egy `DocumentBuilder`.
-   ```python
+```python
 doc = aw.Dokumentum()
 builder = aw.DocumentBuilder(doc=doc)
 page_setup = builder.page_setup
@@ -77,7 +77,7 @@ page_setup = builder.page_setup
 2. **Set Margins in Inches**
 
    Use the `ConvertUtil.inch_to_point()` method to convert inches to points for margin settings.
-   ```python
+```python
 page_setup.top_margin = aw.ConvertUtil.inch_to_point(1)
 page_setup.bottom_margin = aw.ConvertUtil.inch_to_point(2)
 ```
@@ -85,7 +85,7 @@ page_setup.bottom_margin = aw.ConvertUtil.inch_to_point(2)
 3. **Konverzió bemutatása**
 
    Ellenőrizze a konverziókat állítások segítségével, és jelenítse meg az eredményeket a dokumentumban.
-   ```python
+```python
 assert 72 == aw.ConvertUtil.inch_to_point(1)
 builder.writeln(f'Ez a szöveg {page_setup.left_margin} ponttal/{aw.ConvertUtil.point_to_inch(page_setup.left_margin)} hüvelykkel balra van...')
 ```
@@ -93,7 +93,7 @@ builder.writeln(f'Ez a szöveg {page_setup.left_margin} ponttal/{aw.ConvertUtil.
 4. **Save Document**
 
    Save your document to see conversions in action.
-   ```python
+```python
 doc.save(file_name='UtilityClasses.PointsAndInches.docx')
 ```
 
@@ -111,21 +111,21 @@ doc.save(file_name='UtilityClasses.PointsAndInches.docx')
 1. **Margók beállítása milliméterben**
 
    Használat `ConvertUtil.millimeter_to_point()` a margóbeállításokhoz milliméterben.
-   ```python
+```python
 page_setup.top_margin = aw.ConvertUtil.millimeter_to_point(30)
 ```
 
 2. **Verify Conversion**
 
    Conduct precision checks using assertions.
-   ```python
+```python
 assert 28.34 == round(aw.ConvertUtil.millimeter_to_point(10), 2)
 ```
 
 3. **Dokumentum írása és mentése**
 
    Jelenítse meg a konverzió részleteit a dokumentumban, majd mentse el.
-   ```python
+```python
 builder.writeln(f'Ez a szöveg {page_setup.left_margin} ponttal balról...')
 doc.save(file_name='SegédprogramOsztályok.PontjaiÉsMilliméterek.docx')
 ```
@@ -140,14 +140,14 @@ This section covers point-to-pixel conversions, crucial for digital document lay
 1. **Set Margins in Pixels**
 
    Use `ConvertUtil.pixel_to_point()` for pixel-based margin settings.
-   ```python
+```python
 page_setup.top_margin = aw.ConvertUtil.pixel_to_point(pixels=100)
 ```
 
 2. **Konverzió bemutatása**
 
    Konverziók validálása állítások segítségével, és azok megjelenítése.
-   ```python
+```python
 assert 0.75 == aw.ConvertUtil.pixel_to_point(pixelek=1)
 builder.writeln(f'Ez a szöveg {page_setup.left_margin} ponttal/{aw.ConvertUtil.point_to_pixel(points=page_setup.left_margin)} képponttal balról...')
 ```
@@ -155,7 +155,7 @@ builder.writeln(f'Ez a szöveg {page_setup.left_margin} ponttal/{aw.ConvertUtil.
 3. **Save Document**
 
    Save and review your document.
-   ```python
+```python
 doc.save(file_name='UtilityClasses.PointsAndPixels.docx')
 ```
 
@@ -169,7 +169,7 @@ Egyéni DPI-beállítással módosíthatja a pont-pixel konverziót a dokumentum
 1. **Felső margó beállítása egyéni DPI-vel**
 
    Határozza meg a DPI-t, és ennek megfelelően konvertálja a pixeleket pontokká.
-   ```python
+```python
 my_dpi = 192
 page_setup.top_margin = aw.ConvertUtil.pixel_to_point(pixelek=100, felbontás=my_dpi)
 ```
@@ -177,7 +177,7 @@ page_setup.top_margin = aw.ConvertUtil.pixel_to_point(pixelek=100, felbontás=my
 2. **Adjust for New DPI**
 
    Use `ConvertUtil.pixel_to_new_dpi()` to adapt margins for a different DPI setting.
-   ```python
+```python
 new_dpi = 300
 page_setup.top_margin = aw.ConvertUtil.pixel_to_new_dpi(page_setup.top_margin, my_dpi, new_dpi)
 ```
@@ -185,7 +185,7 @@ page_setup.top_margin = aw.ConvertUtil.pixel_to_new_dpi(page_setup.top_margin, m
 3. **Dokumentum írása és mentése**
 
    Jelenítse meg a módosított konverziós adatokat a dokumentumban, és mentse el.
-   ```python
+```python
 builder.writeln(f'{new_dpi} DPI esetén a szöveg most {page_setup.top_margin} ponttal van felülről...')
 doc.save(file_name='SegédprogramOsztályok.PointsAndPixelsDpi.docx')
 ```

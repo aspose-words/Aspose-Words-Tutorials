@@ -66,7 +66,7 @@ Aspose.Words, parolaları yerleştirmeye, içeriği şifrelemeye ve belge izinle
    
    Belgenizi bir parola belirleyerek koruyun:
 
-   ```python
+```python
 doc = aw.Document("giriş.docx")
 ooxml_seçenekleri = aw.saving.OoxmlSaveOptions(aw.Biçimlendir.DOCX)
 ooxml_options.password = "şifreniz"
@@ -77,7 +77,7 @@ doc.save("şifre_korumalı.docx", ooxml_seçenekleri)
    
    Use AES encryption to secure document content:
 
-   ```python
+```python
 options = aw.saving.OoxmlSaveOptions(aw.SaveFormat.DOCX)
 options.encryption_details.password = "encryption_password"
 doc.save("encrypted.docx", options)
@@ -87,7 +87,7 @@ doc.save("encrypted.docx", options)
    
    Düzenleme veya yazdırma gibi eylemleri kısıtlayın:
 
-   ```python
+```python
 izin_seçenekleri = aw.saving.OoxmlPermissionDetails()
 permission_options.allow_comments = Yanlış
 izin_seçenekleri.allow_form_alanları = Doğru

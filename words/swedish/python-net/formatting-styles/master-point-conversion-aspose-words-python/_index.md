@@ -68,7 +68,7 @@ Det här avsnittet demonstrerar punkt-till-tum-konverteringar med Aspose.Words, 
 1. **Initiera dokumentkomponenter**
    
    Skapa en `Document` föremål tillsammans med ett `DocumentBuilder`.
-   ```python
+```python
 doc = aw.Dokument()
 byggare = aw.Dokumentbyggare(doc=doc)
 siduppsättning = builder.siduppsättning
@@ -77,7 +77,7 @@ siduppsättning = builder.siduppsättning
 2. **Set Margins in Inches**
 
    Use the `ConvertUtil.inch_to_point()` method to convert inches to points for margin settings.
-   ```python
+```python
 page_setup.top_margin = aw.ConvertUtil.inch_to_point(1)
 page_setup.bottom_margin = aw.ConvertUtil.inch_to_point(2)
 ```
@@ -85,7 +85,7 @@ page_setup.bottom_margin = aw.ConvertUtil.inch_to_point(2)
 3. **Demonstrera konvertering**
 
    Verifiera konverteringar med hjälp av påståenden och visa resultaten i dokumentet.
-   ```python
+```python
 assert 72 == aw.ConvertUtil.tum_till_punkt(1)
 builder.writeln(f'Denna text är {page_setup.left_margin} punkter/{aw.ConvertUtil.point_to_inch(page_setup.left_margin)} tum från vänster...')
 ```
@@ -93,7 +93,7 @@ builder.writeln(f'Denna text är {page_setup.left_margin} punkter/{aw.ConvertUti
 4. **Save Document**
 
    Save your document to see conversions in action.
-   ```python
+```python
 doc.save(file_name='UtilityClasses.PointsAndInches.docx')
 ```
 
@@ -111,21 +111,21 @@ Fokusera på att konvertera punkter till millimeter, användbart för metriska e
 1. **Ställ in marginaler i millimeter**
 
    Använda `ConvertUtil.millimeter_to_point()` för marginalinställningar i millimeter.
-   ```python
+```python
 page_setup.top_margin = aw.ConvertUtil.millimeter_to_point(30)
 ```
 
 2. **Verify Conversion**
 
    Conduct precision checks using assertions.
-   ```python
+```python
 assert 28.34 == round(aw.ConvertUtil.millimeter_to_point(10), 2)
 ```
 
 3. **Skriv och spara dokument**
 
    Visa konverteringsinformation i dokumentet och spara det.
-   ```python
+```python
 builder.writeln(f'Denna text är {page_setup.left_margin} punkter från vänster...')
 doc.save(filnamn='Verktygsklasser.PointsAndMillimeters.docx')
 ```
@@ -140,14 +140,14 @@ This section covers point-to-pixel conversions, crucial for digital document lay
 1. **Set Margins in Pixels**
 
    Use `ConvertUtil.pixel_to_point()` for pixel-based margin settings.
-   ```python
+```python
 page_setup.top_margin = aw.ConvertUtil.pixel_to_point(pixels=100)
 ```
 
 2. **Demonstrera konvertering**
 
    Validera konverteringar med hjälp av påståenden och visa dem.
-   ```python
+```python
 assert 0.75 == aw.ConvertUtil.pixel_to_point(pixlar=1)
 builder.writeln(f'Denna text är {page_setup.left_margin} punkter/{aw.ConvertUtil.point_to_pixel(points=page_setup.left_margin)} pixlar från vänster...')
 ```
@@ -155,7 +155,7 @@ builder.writeln(f'Denna text är {page_setup.left_margin} punkter/{aw.ConvertUti
 3. **Save Document**
 
    Save and review your document.
-   ```python
+```python
 doc.save(file_name='UtilityClasses.PointsAndPixels.docx')
 ```
 
@@ -169,7 +169,7 @@ Justera punkt-till-pixel-konverteringar med en anpassad DPI-inställning för ex
 1. **Ange övre marginal med anpassad DPI**
 
    Definiera DPI och konvertera pixlar till punkter därefter.
-   ```python
+```python
 my_dpi = 192
 page_setup.top_margin = aw.ConvertUtil.pixel_to_point(pixlar=100, upplösning=my_dpi)
 ```
@@ -177,7 +177,7 @@ page_setup.top_margin = aw.ConvertUtil.pixel_to_point(pixlar=100, upplösning=my
 2. **Adjust for New DPI**
 
    Use `ConvertUtil.pixel_to_new_dpi()` to adapt margins for a different DPI setting.
-   ```python
+```python
 new_dpi = 300
 page_setup.top_margin = aw.ConvertUtil.pixel_to_new_dpi(page_setup.top_margin, my_dpi, new_dpi)
 ```
@@ -185,7 +185,7 @@ page_setup.top_margin = aw.ConvertUtil.pixel_to_new_dpi(page_setup.top_margin, m
 3. **Skriv och spara dokument**
 
    Visa de justerade konverteringsdetaljerna i ditt dokument och spara det.
-   ```python
+```python
 builder.writeln(f'Vid en DPI på {new_dpi} är texten nu {page_setup.top_margin} punkter från toppen...')
 doc.save(filnamn='Verktygsklasser.PointsAndPixelsDpi.docx')
 ```

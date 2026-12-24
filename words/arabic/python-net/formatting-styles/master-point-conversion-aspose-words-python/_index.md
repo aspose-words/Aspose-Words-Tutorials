@@ -68,7 +68,7 @@ import aspose.words as aw
 1. **تهيئة مكونات المستند**
    
    إنشاء `Document` كائن مع `DocumentBuilder`.
-   ```python
+```python
 doc = aw.Document()
 المنشئ = aw.DocumentBuilder(doc=doc)
 page_setup = builder.page_setup
@@ -77,7 +77,7 @@ page_setup = builder.page_setup
 2. **Set Margins in Inches**
 
    Use the `ConvertUtil.inch_to_point()` method to convert inches to points for margin settings.
-   ```python
+```python
 page_setup.top_margin = aw.ConvertUtil.inch_to_point(1)
 page_setup.bottom_margin = aw.ConvertUtil.inch_to_point(2)
 ```
@@ -85,7 +85,7 @@ page_setup.bottom_margin = aw.ConvertUtil.inch_to_point(2)
 3. **إظهار التحويل**
 
    التحقق من التحويلات باستخدام التأكيدات وعرض النتائج في المستند.
-   ```python
+```python
 تأكيد 72 == aw.ConvertUtil.inch_to_point(1)
 builder.writeln(f'هذا النص على بعد {page_setup.left_margin} نقطة/{aw.ConvertUtil.point_to_inch(page_setup.left_margin)} بوصة من اليسار...')
 ```
@@ -93,7 +93,7 @@ builder.writeln(f'هذا النص على بعد {page_setup.left_margin} نقط�
 4. **Save Document**
 
    Save your document to see conversions in action.
-   ```python
+```python
 doc.save(file_name='UtilityClasses.PointsAndInches.docx')
 ```
 
@@ -111,21 +111,21 @@ doc.save(file_name='UtilityClasses.PointsAndInches.docx')
 1. **تعيين الهوامش بالمليمترات**
 
    يستخدم `ConvertUtil.millimeter_to_point()` لإعدادات الهامش بالمليمترات.
-   ```python
+```python
 page_setup.top_margin = aw.ConvertUtil.millimeter_to_point(30)
 ```
 
 2. **Verify Conversion**
 
    Conduct precision checks using assertions.
-   ```python
+```python
 assert 28.34 == round(aw.ConvertUtil.millimeter_to_point(10), 2)
 ```
 
 3. **كتابة وحفظ المستند**
 
    عرض تفاصيل التحويل في المستند وحفظه.
-   ```python
+```python
 builder.writeln(f'هذا النص على بعد {page_setup.left_margin} نقطة من اليسار...')
 حفظ المستند (اسم الملف = 'فئات الأدوات. النقاط والمليمترات. docx')
 ```
@@ -140,14 +140,14 @@ This section covers point-to-pixel conversions, crucial for digital document lay
 1. **Set Margins in Pixels**
 
    Use `ConvertUtil.pixel_to_point()` for pixel-based margin settings.
-   ```python
+```python
 page_setup.top_margin = aw.ConvertUtil.pixel_to_point(pixels=100)
 ```
 
 2. **إظهار التحويل**
 
    التحقق من صحة التحويلات باستخدام التأكيدات وعرضها.
-   ```python
+```python
 تأكيد 0.75 == aw.ConvertUtil.pixel_to_point(pixels=1)
 builder.writeln(f'هذا النص على بعد {page_setup.left_margin} نقطة/{aw.ConvertUtil.point_to_pixel(points=page_setup.left_margin)} بكسل من اليسار...')
 ```
@@ -155,7 +155,7 @@ builder.writeln(f'هذا النص على بعد {page_setup.left_margin} نقط�
 3. **Save Document**
 
    Save and review your document.
-   ```python
+```python
 doc.save(file_name='UtilityClasses.PointsAndPixels.docx')
 ```
 
@@ -169,7 +169,7 @@ doc.save(file_name='UtilityClasses.PointsAndPixels.docx')
 1. **تعيين الهامش العلوي باستخدام DPI مخصص**
 
    قم بتحديد DPI وتحويل البكسل إلى نقاط وفقًا لذلك.
-   ```python
+```python
 نقطة في البوصة = 192
 page_setup.top_margin = aw.ConvertUtil.pixel_to_point(بكسل = 100، الدقة = my_dpi)
 ```
@@ -177,7 +177,7 @@ page_setup.top_margin = aw.ConvertUtil.pixel_to_point(بكسل = 100، الدق�
 2. **Adjust for New DPI**
 
    Use `ConvertUtil.pixel_to_new_dpi()` to adapt margins for a different DPI setting.
-   ```python
+```python
 new_dpi = 300
 page_setup.top_margin = aw.ConvertUtil.pixel_to_new_dpi(page_setup.top_margin, my_dpi, new_dpi)
 ```
@@ -185,7 +185,7 @@ page_setup.top_margin = aw.ConvertUtil.pixel_to_new_dpi(page_setup.top_margin, m
 3. **كتابة وحفظ المستند**
 
    اعرض تفاصيل التحويل المعدلة في مستندك واحفظه.
-   ```python
+```python
 builder.writeln(f'عند DPI بقيمة {new_dpi}، أصبح النص الآن على بعد {page_setup.top_margin} نقطة من الأعلى...')
 حفظ المستند (اسم الملف = 'فئات الأدوات. النقاط والبكسلات Dpi.docx')
 ```

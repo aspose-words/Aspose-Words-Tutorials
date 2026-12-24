@@ -66,7 +66,7 @@ Aspose.Words cho phép nhúng mật khẩu, mã hóa nội dung và thiết lậ
    
    Bảo vệ tài liệu của bạn bằng cách đặt mật khẩu:
 
-   ```python
+```python
 doc = aw.Document("đầu vào.docx")
 ooxml_options = aw.saving.OoxmlSaveOptions(aw.SaveFormat.DOCX)
 ooxml_options.password = "mật_khẩu_của_bạn"
@@ -77,7 +77,7 @@ doc.save("password_protected.docx", ooxml_options)
    
    Use AES encryption to secure document content:
 
-   ```python
+```python
 options = aw.saving.OoxmlSaveOptions(aw.SaveFormat.DOCX)
 options.encryption_details.password = "encryption_password"
 doc.save("encrypted.docx", options)
@@ -87,7 +87,7 @@ doc.save("encrypted.docx", options)
    
    Hạn chế các hành động như chỉnh sửa hoặc in ấn:
 
-   ```python
+```python
 permission_options = aw.saving.OoxmlPermissionDetails()
 permission_options.allow_comments = Sai
 permission_options.allow_form_fields = Đúng

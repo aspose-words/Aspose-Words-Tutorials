@@ -68,7 +68,7 @@ W tej sekcji zaprezentowano konwersję punktów na cale przy użyciu Aspose.Word
 1. **Zainicjuj komponenty dokumentu**
    
    Utwórz `Document` obiekt wraz z `DocumentBuilder`.
-   ```python
+```python
 doc = aw.Document()
 konstruktor = aw.DocumentBuilder(doc=doc)
 page_setup = builder.page_setup
@@ -77,7 +77,7 @@ page_setup = builder.page_setup
 2. **Set Margins in Inches**
 
    Use the `ConvertUtil.inch_to_point()` method to convert inches to points for margin settings.
-   ```python
+```python
 page_setup.top_margin = aw.ConvertUtil.inch_to_point(1)
 page_setup.bottom_margin = aw.ConvertUtil.inch_to_point(2)
 ```
@@ -85,7 +85,7 @@ page_setup.bottom_margin = aw.ConvertUtil.inch_to_point(2)
 3. **Zademonstruj konwersję**
 
    Sprawdź konwersje za pomocą asercji i wyświetl wyniki w dokumencie.
-   ```python
+```python
 potwierdź 72 == aw.ConvertUtil.inch_to_point(1)
 builder.writeln(f'Ten tekst jest oddalony o {page_setup.left_margin} punktów/{aw.ConvertUtil.point_to_inch(page_setup.left_margin)} cali od lewej...')
 ```
@@ -93,7 +93,7 @@ builder.writeln(f'Ten tekst jest oddalony o {page_setup.left_margin} punktów/{a
 4. **Save Document**
 
    Save your document to see conversions in action.
-   ```python
+```python
 doc.save(file_name='UtilityClasses.PointsAndInches.docx')
 ```
 
@@ -111,21 +111,21 @@ Skup się na konwersji punktów na milimetry, co jest przydatne w przypadku wyma
 1. **Ustaw marginesy w milimetrach**
 
    Używać `ConvertUtil.millimeter_to_point()` dla ustawień marginesów w milimetrach.
-   ```python
+```python
 page_setup.top_margin = aw.ConvertUtil.millimeter_to_point(30)
 ```
 
 2. **Verify Conversion**
 
    Conduct precision checks using assertions.
-   ```python
+```python
 assert 28.34 == round(aw.ConvertUtil.millimeter_to_point(10), 2)
 ```
 
 3. **Napisz i zapisz dokument**
 
    Wyświetl szczegóły konwersji w dokumencie i zapisz go.
-   ```python
+```python
 builder.writeln(f'Ten tekst jest oddalony o {page_setup.left_margin} punktów od lewej...')
 doc.save(file_name='KlasyNarzędzi.PunktyIMilimetry.docx')
 ```
@@ -140,14 +140,14 @@ This section covers point-to-pixel conversions, crucial for digital document lay
 1. **Set Margins in Pixels**
 
    Use `ConvertUtil.pixel_to_point()` for pixel-based margin settings.
-   ```python
+```python
 page_setup.top_margin = aw.ConvertUtil.pixel_to_point(pixels=100)
 ```
 
 2. **Zademonstruj konwersję**
 
    Sprawdź poprawność konwersji za pomocą asercji i wyświetl je.
-   ```python
+```python
 potwierdź 0,75 == aw.ConvertUtil.pixel_to_point(piksele=1)
 builder.writeln(f'Ten tekst jest oddalony o {page_setup.left_margin} punktów/{aw.ConvertUtil.point_to_pixel(points=page_setup.left_margin)} pikseli od lewej...')
 ```
@@ -155,7 +155,7 @@ builder.writeln(f'Ten tekst jest oddalony o {page_setup.left_margin} punktów/{a
 3. **Save Document**
 
    Save and review your document.
-   ```python
+```python
 doc.save(file_name='UtilityClasses.PointsAndPixels.docx')
 ```
 
@@ -169,7 +169,7 @@ Dostosuj konwersję punkt-piksel, korzystając z niestandardowego ustawienia DPI
 1. **Ustaw górny margines z niestandardowym DPI**
 
    Zdefiniuj DPI i odpowiednio przekonwertuj piksele na punkty.
-   ```python
+```python
 moje_dpi = 192
 page_setup.top_margin = aw.ConvertUtil.pixel_to_point(piksele=100, rozdzielczość=my_dpi)
 ```
@@ -177,7 +177,7 @@ page_setup.top_margin = aw.ConvertUtil.pixel_to_point(piksele=100, rozdzielczoś
 2. **Adjust for New DPI**
 
    Use `ConvertUtil.pixel_to_new_dpi()` to adapt margins for a different DPI setting.
-   ```python
+```python
 new_dpi = 300
 page_setup.top_margin = aw.ConvertUtil.pixel_to_new_dpi(page_setup.top_margin, my_dpi, new_dpi)
 ```
@@ -185,7 +185,7 @@ page_setup.top_margin = aw.ConvertUtil.pixel_to_new_dpi(page_setup.top_margin, m
 3. **Napisz i zapisz dokument**
 
    Wyświetl szczegóły dostosowanej konwersji w dokumencie i zapisz go.
-   ```python
+```python
 builder.writeln(f'Przy rozdzielczości DPI {new_dpi} tekst jest teraz oddalony o {page_setup.top_margin} punktów od góry...')
 doc.save(file_name='UtilityClasses.PointsAndPixelsDpi.docx')
 ```

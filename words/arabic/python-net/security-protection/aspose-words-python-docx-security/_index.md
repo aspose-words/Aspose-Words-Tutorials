@@ -66,7 +66,7 @@ license.set_license("path/to/your/license.lic")
    
    حماية مستندك عن طريق تعيين كلمة مرور:
 
-   ```python
+```python
 doc = aw.Document("input.docx")
 خيارات حفظ ooxml = aw.saving.OoxmlSaveOptions(aw.SaveFormat.DOCX)
 ooxml_options.password = "كلمة المرور الخاصة بك"
@@ -77,7 +77,7 @@ ooxml_options.password = "كلمة المرور الخاصة بك"
    
    Use AES encryption to secure document content:
 
-   ```python
+```python
 options = aw.saving.OoxmlSaveOptions(aw.SaveFormat.DOCX)
 options.encryption_details.password = "encryption_password"
 doc.save("encrypted.docx", options)
@@ -87,7 +87,7 @@ doc.save("encrypted.docx", options)
    
    تقييد الإجراءات مثل التحرير أو الطباعة:
 
-   ```python
+```python
 خيارات الإذن = aw.saving.OoxmlPermissionDetails()
 permission_options.allow_comments = خطأ
 permission_options.allow_form_fields = صحيح

@@ -66,7 +66,7 @@ Aspose.Words memungkinkan penyematan kata sandi, enkripsi konten, dan pengaturan
    
    Lindungi dokumen Anda dengan menetapkan kata sandi:
 
-   ```python
+```python
 dokumen = aw.Dokumen("input.docx")
 ooxml_options = aw.menyimpan.OoxmlSaveOptions(aw.SaveFormat.DOCX)
 ooxml_options.password = "kata_sandi_anda"
@@ -77,7 +77,7 @@ doc.simpan("kata_sandi_dilindungi.docx", ooxml_options)
    
    Use AES encryption to secure document content:
 
-   ```python
+```python
 options = aw.saving.OoxmlSaveOptions(aw.SaveFormat.DOCX)
 options.encryption_details.password = "encryption_password"
 doc.save("encrypted.docx", options)
@@ -87,7 +87,7 @@ doc.save("encrypted.docx", options)
    
    Batasi tindakan seperti mengedit atau mencetak:
 
-   ```python
+```python
 opsi_izin = aw.menyimpan.OoxmlPermissionDetails()
 permission_options.allow_comments = Salah
 permission_options.allow_form_fields = Benar

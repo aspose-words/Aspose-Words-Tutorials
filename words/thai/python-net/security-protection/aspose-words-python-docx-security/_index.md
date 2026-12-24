@@ -66,7 +66,7 @@ Aspose.Words อนุญาตให้ฝังรหัสผ่าน เข
    
    ปกป้องเอกสารของคุณด้วยการตั้งรหัสผ่าน:
 
-   ```python
+```python
 doc = aw.Document("อินพุต.docx")
 ตัวเลือก ooxml = aw.saving.OoxmlSaveOptions(aw.SaveFormat.DOCX)
 ooxml_options.password = "รหัสผ่านของคุณ"
@@ -77,7 +77,7 @@ doc.save("รหัสผ่าน_ป้องกัน.docx", ooxml_options)
    
    Use AES encryption to secure document content:
 
-   ```python
+```python
 options = aw.saving.OoxmlSaveOptions(aw.SaveFormat.DOCX)
 options.encryption_details.password = "encryption_password"
 doc.save("encrypted.docx", options)
@@ -87,7 +87,7 @@ doc.save("encrypted.docx", options)
    
    จำกัดการกระทำเช่นการแก้ไขหรือการพิมพ์:
 
-   ```python
+```python
 ตัวเลือกการอนุญาต = aw.saving.OoxmlPermissionDetails()
 permission_options.allow_comments = เท็จ
 permission_options.allow_form_fields = จริง

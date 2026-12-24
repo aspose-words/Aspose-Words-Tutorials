@@ -68,7 +68,7 @@ import aspose.words as aw
 1. **दस्तावेज़ घटकों को आरंभ करें**
    
    एक बनाने के `Document` वस्तु के साथ एक `DocumentBuilder`.
-   ```python
+```python
 दस्तावेज़ = aw.Document()
 बिल्डर = aw.DocumentBuilder(doc=doc)
 पेज_सेटअप = बिल्डर.पेज_सेटअप
@@ -77,7 +77,7 @@ import aspose.words as aw
 2. **Set Margins in Inches**
 
    Use the `ConvertUtil.inch_to_point()` method to convert inches to points for margin settings.
-   ```python
+```python
 page_setup.top_margin = aw.ConvertUtil.inch_to_point(1)
 page_setup.bottom_margin = aw.ConvertUtil.inch_to_point(2)
 ```
@@ -85,7 +85,7 @@ page_setup.bottom_margin = aw.ConvertUtil.inch_to_point(2)
 3. **रूपांतरण प्रदर्शित करें**
 
    अभिकथन का उपयोग करके रूपांतरणों को सत्यापित करें और दस्तावेज़ में परिणाम प्रदर्शित करें.
-   ```python
+```python
 दावा 72 == aw.ConvertUtil.inch_to_point(1)
 builder.writeln(f'यह पाठ बाईं ओर से {page_setup.left_margin} पॉइंट/{aw.ConvertUtil.point_to_inch(page_setup.left_margin)} इंच दूर है...')
 ```
@@ -93,7 +93,7 @@ builder.writeln(f'यह पाठ बाईं ओर से {page_setup.left_m
 4. **Save Document**
 
    Save your document to see conversions in action.
-   ```python
+```python
 doc.save(file_name='UtilityClasses.PointsAndInches.docx')
 ```
 
@@ -111,21 +111,21 @@ doc.save(file_name='UtilityClasses.PointsAndInches.docx')
 1. **मिलीमीटर में मार्जिन सेट करें**
 
    उपयोग `ConvertUtil.millimeter_to_point()` मिलीमीटर में मार्जिन सेटिंग के लिए.
-   ```python
+```python
 page_setup.top_margin = aw.ConvertUtil.millimeter_to_point(30)
 ```
 
 2. **Verify Conversion**
 
    Conduct precision checks using assertions.
-   ```python
+```python
 assert 28.34 == round(aw.ConvertUtil.millimeter_to_point(10), 2)
 ```
 
 3. **दस्तावेज़ लिखें और सहेजें**
 
    दस्तावेज़ में रूपांतरण विवरण प्रदर्शित करें और उसे सहेजें.
-   ```python
+```python
 builder.writeln(f'यह पाठ बाईं ओर से {page_setup.left_margin} अंक दूर है...')
 doc.save(फ़ाइल_नाम='UtilityClasses.PointsAndMillimeters.docx')
 ```
@@ -140,14 +140,14 @@ This section covers point-to-pixel conversions, crucial for digital document lay
 1. **Set Margins in Pixels**
 
    Use `ConvertUtil.pixel_to_point()` for pixel-based margin settings.
-   ```python
+```python
 page_setup.top_margin = aw.ConvertUtil.pixel_to_point(pixels=100)
 ```
 
 2. **रूपांतरण प्रदर्शित करें**
 
    अभिकथनों का उपयोग करके रूपांतरणों को मान्य करें और उन्हें प्रदर्शित करें.
-   ```python
+```python
 दावा 0.75 == aw.ConvertUtil.pixel_to_point(पिक्सल=1)
 builder.writeln(f'यह पाठ बाईं ओर से {page_setup.left_margin} पॉइंट/{aw.ConvertUtil.point_to_pixel(points=page_setup.left_margin)} पिक्सेल दूर है...')
 ```
@@ -155,7 +155,7 @@ builder.writeln(f'यह पाठ बाईं ओर से {page_setup.left_m
 3. **Save Document**
 
    Save and review your document.
-   ```python
+```python
 doc.save(file_name='UtilityClasses.PointsAndPixels.docx')
 ```
 
@@ -169,7 +169,7 @@ doc.save(file_name='UtilityClasses.PointsAndPixels.docx')
 1. **कस्टम DPI के साथ टॉप मार्जिन सेट करें**
 
    DPI को परिभाषित करें और तदनुसार पिक्सेल को बिंदुओं में परिवर्तित करें।
-   ```python
+```python
 my_dpi = 192
 page_setup.top_margin = aw.ConvertUtil.pixel_to_point(पिक्सल=100, रिज़ॉल्यूशन=my_dpi)
 ```
@@ -177,7 +177,7 @@ page_setup.top_margin = aw.ConvertUtil.pixel_to_point(पिक्सल=100, �
 2. **Adjust for New DPI**
 
    Use `ConvertUtil.pixel_to_new_dpi()` to adapt margins for a different DPI setting.
-   ```python
+```python
 new_dpi = 300
 page_setup.top_margin = aw.ConvertUtil.pixel_to_new_dpi(page_setup.top_margin, my_dpi, new_dpi)
 ```
@@ -185,7 +185,7 @@ page_setup.top_margin = aw.ConvertUtil.pixel_to_new_dpi(page_setup.top_margin, m
 3. **दस्तावेज़ लिखें और सहेजें**
 
    अपने दस्तावेज़ में समायोजित रूपांतरण विवरण प्रदर्शित करें और उसे सहेजें।
-   ```python
+```python
 builder.writeln(f'{new_dpi} की DPI पर, पाठ अब शीर्ष से {page_setup.top_margin} अंक दूर है...')
 doc.save(फ़ाइल_नाम='UtilityClasses.PointsAndPixelsDpi.docx')
 ```

@@ -68,7 +68,7 @@ Bu bölümde, hassas belge kenar boşluklarını ayarlamak için gerekli olan As
 1. **Belge Bileşenlerini Başlat**
    
    Bir tane oluştur `Document` nesne ile birlikte bir `DocumentBuilder`.
-   ```python
+```python
 belge = aw.Belge()
 oluşturucu = aw.DocumentBuilder(doc=doc)
 sayfa_kurulumu = oluşturucu.sayfa_kurulumu
@@ -77,7 +77,7 @@ sayfa_kurulumu = oluşturucu.sayfa_kurulumu
 2. **Set Margins in Inches**
 
    Use the `ConvertUtil.inch_to_point()` method to convert inches to points for margin settings.
-   ```python
+```python
 page_setup.top_margin = aw.ConvertUtil.inch_to_point(1)
 page_setup.bottom_margin = aw.ConvertUtil.inch_to_point(2)
 ```
@@ -85,7 +85,7 @@ page_setup.bottom_margin = aw.ConvertUtil.inch_to_point(2)
 3. **Dönüşümü Göster**
 
    Dönüştürmeleri doğrulamak için doğrulamaları kullanın ve sonuçları belgede görüntüleyin.
-   ```python
+```python
 72'yi onayla == aw.ConvertUtil.inch_to_point(1)
 builder.writeln(f'Bu metin soldan {page_setup.left_margin} nokta/{aw.ConvertUtil.point_to_inch(page_setup.left_margin)} inç uzaklıktadır...')
 ```
@@ -93,7 +93,7 @@ builder.writeln(f'Bu metin soldan {page_setup.left_margin} nokta/{aw.ConvertUtil
 4. **Save Document**
 
    Save your document to see conversions in action.
-   ```python
+```python
 doc.save(file_name='UtilityClasses.PointsAndInches.docx')
 ```
 
@@ -111,21 +111,21 @@ Belgelerdeki metrik birim gereksinimleri için yararlı olan noktaları milimetr
 1. **Kenar Boşluklarını Milimetre Cinsinden Ayarla**
 
    Kullanmak `ConvertUtil.millimeter_to_point()` milimetre cinsinden kenar boşluğu ayarları için.
-   ```python
+```python
 sayfa_kurulumu.üst_marj = aw.ConvertUtil.milimetreden_noktaya(30)
 ```
 
 2. **Verify Conversion**
 
    Conduct precision checks using assertions.
-   ```python
+```python
 assert 28.34 == round(aw.ConvertUtil.millimeter_to_point(10), 2)
 ```
 
 3. **Belgeyi Yaz ve Kaydet**
 
    Belgede dönüştürme ayrıntılarını görüntüleyin ve kaydedin.
-   ```python
+```python
 builder.writeln(f'Bu metin soldan {page_setup.left_margin} puan uzaklıktadır...')
 doc.save(dosya_adı='Yardımcı Program Sınıfları.NoktalarVeMillimetreler.docx')
 ```
@@ -140,14 +140,14 @@ This section covers point-to-pixel conversions, crucial for digital document lay
 1. **Set Margins in Pixels**
 
    Use `ConvertUtil.pixel_to_point()` for pixel-based margin settings.
-   ```python
+```python
 page_setup.top_margin = aw.ConvertUtil.pixel_to_point(pixels=100)
 ```
 
 2. **Dönüşümü Göster**
 
    Dönüşümleri doğrulamaları kullanarak doğrulayın ve görüntüleyin.
-   ```python
+```python
 0.75'i onayla == aw.ConvertUtil.pixel_to_point(piksel=1)
 builder.writeln(f'Bu metin soldan {page_setup.left_margin} nokta/{aw.ConvertUtil.point_to_pixel(points=page_setup.left_margin)} piksel uzaklıktadır...')
 ```
@@ -155,7 +155,7 @@ builder.writeln(f'Bu metin soldan {page_setup.left_margin} nokta/{aw.ConvertUtil
 3. **Save Document**
 
    Save and review your document.
-   ```python
+```python
 doc.save(file_name='UtilityClasses.PointsAndPixels.docx')
 ```
 
@@ -169,7 +169,7 @@ Belgenin farklı ekranlarda görüntülenmesi üzerinde hassas kontrol sağlamak
 1. **Özel DPI ile Üst Kenar Boşluğunu Ayarla**
 
    DPI'ı tanımlayın ve pikselleri buna göre noktalara dönüştürün.
-   ```python
+```python
 benim_dpi'm = 192
 sayfa_kurulumu.üst_marj = aw.ConvertUtil.pixel_to_point(piksel=100, çözünürlük=benim_dpi'm)
 ```
@@ -177,7 +177,7 @@ sayfa_kurulumu.üst_marj = aw.ConvertUtil.pixel_to_point(piksel=100, çözünür
 2. **Adjust for New DPI**
 
    Use `ConvertUtil.pixel_to_new_dpi()` to adapt margins for a different DPI setting.
-   ```python
+```python
 new_dpi = 300
 page_setup.top_margin = aw.ConvertUtil.pixel_to_new_dpi(page_setup.top_margin, my_dpi, new_dpi)
 ```
@@ -185,7 +185,7 @@ page_setup.top_margin = aw.ConvertUtil.pixel_to_new_dpi(page_setup.top_margin, m
 3. **Belgeyi Yaz ve Kaydet**
 
    Düzenlenen dönüştürme ayrıntılarını belgenizde görüntüleyin ve kaydedin.
-   ```python
+```python
 builder.writeln(f'{new_dpi} DPI'da, metin artık üstten {page_setup.top_margin} puan uzakta...')
 doc.save(dosya_adı='Yardımcı ProgramSınıfları.NoktalarVePiksellerDpi.docx')
 ```

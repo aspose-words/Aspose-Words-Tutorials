@@ -86,12 +86,12 @@ Representa objetos de Office Math de una manera que se alinee más estrechamente
 
 #### Pasos de implementación
 1. **Cargar documento**
-   ```python
+```python
 doc = aw.Document('SU_DIRECTORIO_DE_DOCUMENTOS/Office math.docx')
 ``` 
 2. **Retrieve and Render Math Objects**
    Access the Office Math node, configure `SvgSaveOptions`, and render to a stream for flexibility.
-   ```python
+```python
 import io
 
 math = doc.get_child(aw.NodeType.OFFICE_MATH, 0, True).as_office_math()
@@ -112,18 +112,18 @@ Limite los DPI (puntos por pulgada) de las imágenes integradas en los SVG para 
 
 #### Pasos de implementación
 1. **Cargar documento**
-   ```python
+```python
 doc = aw.Document('SU_DIRECTORIO_DE_DOCUMENTOS/Rendering.docx')
 ``` 
 2. **Configure Save Options**
    Set a maximum resolution for any included images.
-   ```python
+```python
 save_options = aw.saving.SvgSaveOptions()
 save_options.max_image_resolution = 72  # Adjust as needed
 ``` 
 3. **Guardar el documento**
    Aplique esta configuración al guardar su documento.
-   ```python
+```python
 doc.save('SU_DIRECTORIO_DE_SALIDA/SvgSaveOptions.MaxImageResolution.svg', opciones_de_guardado=opciones_de_guardado)
 ``` 
 #### Troubleshooting Tips
@@ -137,18 +137,18 @@ Prepend a prefix to all element IDs within the SVG output for better namespace m
 
 #### Implementation Steps
 1. **Load Document**
-   ```python
+```python
 doc = aw.Document('YOUR_DOCUMENT_DIRECTORY/Id prefix.docx')
 ``` 
 2. **Configurar prefijo de identificación**
    Establezca el prefijo deseado utilizando `SvgSaveOptions`.
-   ```python
+```python
 opciones_de_guardado = aw.ahorro.SvgSaveOptions()
 opciones_guardar.id_prefijo = 'pfx1_'
 ``` 
 3. **Save the Document**
    Generate an SVG with prefixed IDs.
-   ```python
+```python
 doc.save('YOUR_OUTPUT_DIRECTORY/SvgSaveOptions.IdPrefixSvg.html', save_options=save_options)
 ``` 
 #### Consejos para la solución de problemas
@@ -162,18 +162,18 @@ Mejore la seguridad de sus salidas SVG eliminando scripts potencialmente dañino
 
 #### Pasos de implementación
 1. **Cargar documento**
-   ```python
+```python
 doc = aw.Document('SU_DIRECTORIO_DE_DOCUMENTOS/JavaScript en HREF.docx')
 ``` 
 2. **Configure Save Options**
    Disable JavaScript within links for safer SVG output.
-   ```python
+```python
 save_options = aw.saving.SvgSaveOptions()
 save_options.remove_java_script_from_links = True
 ``` 
 3. **Guardar el documento**
    Aplique estas configuraciones para proteger su archivo SVG.
-   ```python
+```python
 doc.save('SU_DIRECTORIO_DE_SALIDA/SvgSaveOptions.RemoveJavaScriptFromLinksSvg.html', opciones_de_guardado=opciones_de_guardado)
 ``` 
 #### Troubleshooting Tips

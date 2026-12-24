@@ -86,12 +86,12 @@ Render objek Office Math dengan cara yang lebih selaras dengan properti seperti 
 
 #### Langkah-langkah Implementasi
 1. **Muat Dokumen**
-   ```python
+```python
 doc = aw.Document('DIREKTORI_DOKUMEN_ANDA/Office math.docx')
 ``` 
 2. **Retrieve and Render Math Objects**
    Access the Office Math node, configure `SvgSaveOptions`, and render to a stream for flexibility.
-   ```python
+```python
 import io
 
 math = doc.get_child(aw.NodeType.OFFICE_MATH, 0, True).as_office_math()
@@ -112,18 +112,18 @@ Batasi DPI (titik per inci) gambar yang tertanam dalam SVG agar sesuai dengan de
 
 #### Langkah-langkah Implementasi
 1. **Muat Dokumen**
-   ```python
+```python
 doc = aw.Document('DIREKTORI_DOKUMEN_ANDA/Rendering.docx')
 ``` 
 2. **Configure Save Options**
    Set a maximum resolution for any included images.
-   ```python
+```python
 save_options = aw.saving.SvgSaveOptions()
 save_options.max_image_resolution = 72  # Adjust as needed
 ``` 
 3. **Simpan Dokumen**
    Terapkan pengaturan ini saat menyimpan dokumen Anda.
-   ```python
+```python
 doc.save('DIREKTORI_KELUARAN_ANDA/SvgSaveOptions.MaxImageResolution.svg', save_options=save_options)
 ``` 
 #### Troubleshooting Tips
@@ -137,18 +137,18 @@ Prepend a prefix to all element IDs within the SVG output for better namespace m
 
 #### Implementation Steps
 1. **Load Document**
-   ```python
+```python
 doc = aw.Document('YOUR_DOCUMENT_DIRECTORY/Id prefix.docx')
 ``` 
 2. **Konfigurasikan Awalan ID**
    Atur awalan yang Anda inginkan menggunakan `SvgSaveOptions`.
-   ```python
+```python
 simpan_opsi = aw.simpan.SvgSaveOptions()
 simpan_opsi.id_awalan = 'pfx1_'
 ``` 
 3. **Save the Document**
    Generate an SVG with prefixed IDs.
-   ```python
+```python
 doc.save('YOUR_OUTPUT_DIRECTORY/SvgSaveOptions.IdPrefixSvg.html', save_options=save_options)
 ``` 
 #### Tips Pemecahan Masalah
@@ -162,18 +162,18 @@ Tingkatkan keamanan keluaran SVG Anda dengan menghapus skrip yang berpotensi ber
 
 #### Langkah-langkah Implementasi
 1. **Muat Dokumen**
-   ```python
+```python
 doc = aw.Document('DIREKTORI_DOKUMEN_ANDA/JavaScript dalam HREF.docx')
 ``` 
 2. **Configure Save Options**
    Disable JavaScript within links for safer SVG output.
-   ```python
+```python
 save_options = aw.saving.SvgSaveOptions()
 save_options.remove_java_script_from_links = True
 ``` 
 3. **Simpan Dokumen**
    Terapkan pengaturan ini untuk mengamankan berkas SVG Anda.
-   ```python
+```python
 doc.save('DIREKTORI_KELUARAN_ANDA/SvgSaveOptions.RemoveJavaScriptFromLinksSvg.html', save_options=save_options)
 ``` 
 #### Troubleshooting Tips

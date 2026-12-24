@@ -73,7 +73,7 @@ This section demonstrates point-to-inch conversions using Aspose.Words, essentia
 1. **Initialize Document Components**
    
    Create a `Document` object along with a `DocumentBuilder`.
-   ```python
+```python
 doc = aw.Document()
 builder = aw.DocumentBuilder(doc=doc)
 page_setup = builder.page_setup
@@ -82,7 +82,7 @@ page_setup = builder.page_setup
 2. **Set Margins in Inches**
 
    Use the `ConvertUtil.inch_to_point()` method to convert inches to points for margin settings.
-   ```python
+```python
 page_setup.top_margin = aw.ConvertUtil.inch_to_point(1)
 page_setup.bottom_margin = aw.ConvertUtil.inch_to_point(2)
 ```
@@ -90,7 +90,7 @@ page_setup.bottom_margin = aw.ConvertUtil.inch_to_point(2)
 3. **Demonstrate Conversion**
 
    Verify conversions using assertions and display results in the document.
-   ```python
+```python
 assert 72 == aw.ConvertUtil.inch_to_point(1)
 builder.writeln(f'This text is {page_setup.left_margin} points/{aw.ConvertUtil.point_to_inch(page_setup.left_margin)} inches from the left...')
 ```
@@ -98,7 +98,7 @@ builder.writeln(f'This text is {page_setup.left_margin} points/{aw.ConvertUtil.p
 4. **Save Document**
 
    Save your document to see conversions in action.
-   ```python
+```python
 doc.save(file_name='UtilityClasses.PointsAndInches.docx')
 ```
 
@@ -116,21 +116,21 @@ Focus on converting points to millimeters, useful for metric unit requirements i
 1. **Set Margins in Millimeters**
 
    Use `ConvertUtil.millimeter_to_point()` for margin settings in millimeters.
-   ```python
+```python
 page_setup.top_margin = aw.ConvertUtil.millimeter_to_point(30)
 ```
 
 2. **Verify Conversion**
 
    Conduct precision checks using assertions.
-   ```python
+```python
 assert 28.34 == round(aw.ConvertUtil.millimeter_to_point(10), 2)
 ```
 
 3. **Write and Save Document**
 
    Display conversion details in the document and save it.
-   ```python
+```python
 builder.writeln(f'This text is {page_setup.left_margin} points from the left...')
 doc.save(file_name='UtilityClasses.PointsAndMillimeters.docx')
 ```
@@ -145,14 +145,14 @@ This section covers point-to-pixel conversions, crucial for digital document lay
 1. **Set Margins in Pixels**
 
    Use `ConvertUtil.pixel_to_point()` for pixel-based margin settings.
-   ```python
+```python
 page_setup.top_margin = aw.ConvertUtil.pixel_to_point(pixels=100)
 ```
 
 2. **Demonstrate Conversion**
 
    Validate conversions using assertions and display them.
-   ```python
+```python
 assert 0.75 == aw.ConvertUtil.pixel_to_point(pixels=1)
 builder.writeln(f'This text is {page_setup.left_margin} points/{aw.ConvertUtil.point_to_pixel(points=page_setup.left_margin)} pixels from the left...')
 ```
@@ -160,7 +160,7 @@ builder.writeln(f'This text is {page_setup.left_margin} points/{aw.ConvertUtil.p
 3. **Save Document**
 
    Save and review your document.
-   ```python
+```python
 doc.save(file_name='UtilityClasses.PointsAndPixels.docx')
 ```
 
@@ -174,7 +174,7 @@ Adjust point-to-pixel conversions using a custom DPI setting for precise control
 1. **Set Top Margin with Custom DPI**
 
    Define the DPI and convert pixels to points accordingly.
-   ```python
+```python
 my_dpi = 192
 page_setup.top_margin = aw.ConvertUtil.pixel_to_point(pixels=100, resolution=my_dpi)
 ```
@@ -182,7 +182,7 @@ page_setup.top_margin = aw.ConvertUtil.pixel_to_point(pixels=100, resolution=my_
 2. **Adjust for New DPI**
 
    Use `ConvertUtil.pixel_to_new_dpi()` to adapt margins for a different DPI setting.
-   ```python
+```python
 new_dpi = 300
 page_setup.top_margin = aw.ConvertUtil.pixel_to_new_dpi(page_setup.top_margin, my_dpi, new_dpi)
 ```
@@ -190,7 +190,7 @@ page_setup.top_margin = aw.ConvertUtil.pixel_to_new_dpi(page_setup.top_margin, m
 3. **Write and Save Document**
 
    Display the adjusted conversion details in your document and save it.
-   ```python
+```python
 builder.writeln(f'At a DPI of {new_dpi}, the text is now {page_setup.top_margin} points from the top...')
 doc.save(file_name='UtilityClasses.PointsAndPixelsDpi.docx')
 ```

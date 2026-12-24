@@ -86,12 +86,12 @@ doc = aw.Document('您的文件目錄/Document.docx')
 
 #### 實施步驟
 1. **載入文檔**
-   ```python
+```python
 doc = aw.Document('您的文件目錄/Office math.docx')
 ``` 
 2. **Retrieve and Render Math Objects**
    Access the Office Math node, configure `SvgSaveOptions`, and render to a stream for flexibility.
-   ```python
+```python
 import io
 
 math = doc.get_child(aw.NodeType.OFFICE_MATH, 0, True).as_office_math()
@@ -112,18 +112,18 @@ with io.BytesIO() as stream:
 
 #### 實施步驟
 1. **載入文檔**
-   ```python
+```python
 doc = aw.Document('您的文件目錄/Rendering.docx')
 ``` 
 2. **Configure Save Options**
    Set a maximum resolution for any included images.
-   ```python
+```python
 save_options = aw.saving.SvgSaveOptions()
 save_options.max_image_resolution = 72  # Adjust as needed
 ``` 
 3. **儲存文件**
    儲存文件時套用這些設定。
-   ```python
+```python
 doc.save（'您的輸出目錄/SvgSaveOptions.MaxImageResolution.svg'，save_options=save_options）
 ``` 
 #### Troubleshooting Tips
@@ -137,18 +137,18 @@ Prepend a prefix to all element IDs within the SVG output for better namespace m
 
 #### Implementation Steps
 1. **Load Document**
-   ```python
+```python
 doc = aw.Document('YOUR_DOCUMENT_DIRECTORY/Id prefix.docx')
 ``` 
 2. **配置ID前綴**
    使用設定所需的前綴 `SvgSaveOptions`。
-   ```python
+```python
 儲存選項 = aw.saving.SvgSaveOptions()
 儲存選項.id_prefix = 'pfx1_'
 ``` 
 3. **Save the Document**
    Generate an SVG with prefixed IDs.
-   ```python
+```python
 doc.save('YOUR_OUTPUT_DIRECTORY/SvgSaveOptions.IdPrefixSvg.html', save_options=save_options)
 ``` 
 #### 故障排除提示
@@ -162,18 +162,18 @@ doc.save('YOUR_OUTPUT_DIRECTORY/SvgSaveOptions.IdPrefixSvg.html', save_options=s
 
 #### 實施步驟
 1. **載入文檔**
-   ```python
+```python
 doc = aw.Document('YOUR_DOCUMENT_DIRECTORY/HREF 中的 JavaScript.docx')
 ``` 
 2. **Configure Save Options**
    Disable JavaScript within links for safer SVG output.
-   ```python
+```python
 save_options = aw.saving.SvgSaveOptions()
 save_options.remove_java_script_from_links = True
 ``` 
 3. **儲存文件**
    應用這些設定來保護您的 SVG 檔案。
-   ```python
+```python
 doc.save（'您的輸出目錄/SvgSaveOptions.RemoveJavaScriptFromLinksSvg.html'，save_options=save_options）
 ``` 
 #### Troubleshooting Tips

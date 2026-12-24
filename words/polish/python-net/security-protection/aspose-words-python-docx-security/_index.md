@@ -66,7 +66,7 @@ Aspose.Words umożliwia osadzanie haseł, szyfrowanie treści i ustawianie upraw
    
    Zabezpiecz swój dokument, ustawiając hasło:
 
-   ```python
+```python
 doc = aw.Document("wejście.docx")
 ooxml_options = aw.saving.OoxmlSaveOptions(aw.SaveFormat.DOCX)
 ooxml_options.password = "twoje_hasło"
@@ -77,7 +77,7 @@ doc.save("password_protected.docx", ooxml_options)
    
    Use AES encryption to secure document content:
 
-   ```python
+```python
 options = aw.saving.OoxmlSaveOptions(aw.SaveFormat.DOCX)
 options.encryption_details.password = "encryption_password"
 doc.save("encrypted.docx", options)
@@ -87,7 +87,7 @@ doc.save("encrypted.docx", options)
    
    Ogranicz czynności takie jak edycja i drukowanie:
 
-   ```python
+```python
 permission_options = aw.saving.OoxmlPermissionDetails()
 permission_options.allow_comments = Fałsz
 permission_options.allow_form_fields = Prawda

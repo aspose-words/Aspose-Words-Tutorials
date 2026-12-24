@@ -68,7 +68,7 @@ Tato část demonstruje převody z bodu na palec pomocí Aspose.Words, což je n
 1. **Inicializace komponent dokumentu**
    
    Vytvořte `Document` objekt spolu s `DocumentBuilder`.
-   ```python
+```python
 doc = aw.Dokument()
 builder = aw.TvůrceDokumentů(doc=doc)
 nastavení_stránky = builder.nastavení_stránky
@@ -77,7 +77,7 @@ nastavení_stránky = builder.nastavení_stránky
 2. **Set Margins in Inches**
 
    Use the `ConvertUtil.inch_to_point()` method to convert inches to points for margin settings.
-   ```python
+```python
 page_setup.top_margin = aw.ConvertUtil.inch_to_point(1)
 page_setup.bottom_margin = aw.ConvertUtil.inch_to_point(2)
 ```
@@ -85,7 +85,7 @@ page_setup.bottom_margin = aw.ConvertUtil.inch_to_point(2)
 3. **Prokázat konverzi**
 
    Ověřte konverze pomocí asercí a zobrazte výsledky v dokumentu.
-   ```python
+```python
 assert 72 == aw.ConvertUtil.inch_to_point(1)
 builder.writeln(f'Tento text je od levého okraje vzdálen {page_setup.left_margin} bodů/{aw.ConvertUtil.point_to_inch(page_setup.left_margin)} palců...')
 ```
@@ -93,7 +93,7 @@ builder.writeln(f'Tento text je od levého okraje vzdálen {page_setup.left_marg
 4. **Save Document**
 
    Save your document to see conversions in action.
-   ```python
+```python
 doc.save(file_name='UtilityClasses.PointsAndInches.docx')
 ```
 
@@ -111,21 +111,21 @@ Zaměřte se na převod bodů na milimetry, což je užitečné pro požadavky n
 1. **Nastavení okrajů v milimetrech**
 
    Použití `ConvertUtil.millimeter_to_point()` pro nastavení okrajů v milimetrech.
-   ```python
+```python
 page_setup.top_margin = aw.ConvertUtil.millimeter_to_point(30)
 ```
 
 2. **Verify Conversion**
 
    Conduct precision checks using assertions.
-   ```python
+```python
 assert 28.34 == round(aw.ConvertUtil.millimeter_to_point(10), 2)
 ```
 
 3. **Napsat a uložit dokument**
 
    Zobrazit podrobnosti o převodu v dokumentu a uložit jej.
-   ```python
+```python
 builder.writeln(f'Tento text je {page_setup.left_margin} bodů od levé strany...')
 doc.save(název_souboru='UtilityClasses.BodyAmilimetry.docx')
 ```
@@ -140,14 +140,14 @@ This section covers point-to-pixel conversions, crucial for digital document lay
 1. **Set Margins in Pixels**
 
    Use `ConvertUtil.pixel_to_point()` for pixel-based margin settings.
-   ```python
+```python
 page_setup.top_margin = aw.ConvertUtil.pixel_to_point(pixels=100)
 ```
 
 2. **Prokázat konverzi**
 
    Ověřte konverze pomocí asercí a zobrazte je.
-   ```python
+```python
 assert 0.75 == aw.ConvertUtil.pixel_to_point(pixels=1)
 builder.writeln(f'Tento text je vzdálen {page_setup.left_margin} bodů/{aw.ConvertUtil.point_to_pixel(points=page_setup.left_margin)} pixelů od levé strany...')
 ```
@@ -155,7 +155,7 @@ builder.writeln(f'Tento text je vzdálen {page_setup.left_margin} bodů/{aw.Conv
 3. **Save Document**
 
    Save and review your document.
-   ```python
+```python
 doc.save(file_name='UtilityClasses.PointsAndPixels.docx')
 ```
 
@@ -169,7 +169,7 @@ Upravte převody bodů na pixely pomocí vlastního nastavení DPI pro přesnou 
 1. **Nastavení horního okraje s vlastním DPI**
 
    Definujte DPI a podle toho převeďte pixely na body.
-   ```python
+```python
 my_dpi = 192
 page_setup.top_margin = aw.ConvertUtil.pixel_to_point(pixels=100, resolution=my_dpi)
 ```
@@ -177,7 +177,7 @@ page_setup.top_margin = aw.ConvertUtil.pixel_to_point(pixels=100, resolution=my_
 2. **Adjust for New DPI**
 
    Use `ConvertUtil.pixel_to_new_dpi()` to adapt margins for a different DPI setting.
-   ```python
+```python
 new_dpi = 300
 page_setup.top_margin = aw.ConvertUtil.pixel_to_new_dpi(page_setup.top_margin, my_dpi, new_dpi)
 ```
@@ -185,7 +185,7 @@ page_setup.top_margin = aw.ConvertUtil.pixel_to_new_dpi(page_setup.top_margin, m
 3. **Napsat a uložit dokument**
 
    Zobrazte upravené podrobnosti převodu v dokumentu a uložte jej.
-   ```python
+```python
 builder.writeln(f'Při DPI {new_dpi} je text nyní {page_setup.top_margin} bodů od horního okraje...')
 doc.save(název_souboru='UtilityClasses.PointsAndPixelsDpi.docx')
 ```

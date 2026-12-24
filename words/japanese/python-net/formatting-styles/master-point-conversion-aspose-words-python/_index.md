@@ -68,7 +68,7 @@ import aspose.words as aw
 1. **ドキュメントコンポーネントの初期化**
    
    作成する `Document` オブジェクトと `DocumentBuilder`。
-   ```python
+```python
 doc = aw.Document()
 ビルダー = aw.DocumentBuilder(doc=doc)
 page_setup = ビルダー.page_setup
@@ -77,7 +77,7 @@ page_setup = ビルダー.page_setup
 2. **Set Margins in Inches**
 
    Use the `ConvertUtil.inch_to_point()` method to convert inches to points for margin settings.
-   ```python
+```python
 page_setup.top_margin = aw.ConvertUtil.inch_to_point(1)
 page_setup.bottom_margin = aw.ConvertUtil.inch_to_point(2)
 ```
@@ -85,7 +85,7 @@ page_setup.bottom_margin = aw.ConvertUtil.inch_to_point(2)
 3. **変換を実証する**
 
    アサーションを使用して変換を検証し、結果をドキュメントに表示します。
-   ```python
+```python
 アサート 72 == aw.ConvertUtil.inch_to_point(1)
 builder.writeln(f'このテキストは左から {page_setup.left_margin} ポイント/{aw.ConvertUtil.point_to_inch(page_setup.left_margin)} インチ離れています...')
 ```
@@ -93,7 +93,7 @@ builder.writeln(f'このテキストは左から {page_setup.left_margin} ポイ
 4. **Save Document**
 
    Save your document to see conversions in action.
-   ```python
+```python
 doc.save(file_name='UtilityClasses.PointsAndInches.docx')
 ```
 
@@ -111,21 +111,21 @@ doc.save(file_name='UtilityClasses.PointsAndInches.docx')
 1. **余白をミリメートル単位で設定する**
 
    使用 `ConvertUtil.millimeter_to_point()` 余白の設定はミリメートル単位で行います。
-   ```python
+```python
 page_setup.top_margin = aw.ConvertUtil.millimeter_to_point(30)
 ```
 
 2. **Verify Conversion**
 
    Conduct precision checks using assertions.
-   ```python
+```python
 assert 28.34 == round(aw.ConvertUtil.millimeter_to_point(10), 2)
 ```
 
 3. **ドキュメントを作成して保存する**
 
    ドキュメントに変換の詳細を表示して保存します。
-   ```python
+```python
 builder.writeln(f'このテキストは左から {page_setup.left_margin} ポイントです...')
 doc.save(ファイル名='UtilityClasses.PointsAndMillimeters.docx')
 ```
@@ -140,14 +140,14 @@ This section covers point-to-pixel conversions, crucial for digital document lay
 1. **Set Margins in Pixels**
 
    Use `ConvertUtil.pixel_to_point()` for pixel-based margin settings.
-   ```python
+```python
 page_setup.top_margin = aw.ConvertUtil.pixel_to_point(pixels=100)
 ```
 
 2. **変換を実証する**
 
    アサーションを使用して変換を検証し、表示します。
-   ```python
+```python
 0.75 == aw.ConvertUtil.pixel_to_point(ピクセル=1) をアサートする
 builder.writeln(f'このテキストは左から {page_setup.left_margin} ポイント/{aw.ConvertUtil.point_to_pixel(points=page_setup.left_margin)} ピクセルです...')
 ```
@@ -155,7 +155,7 @@ builder.writeln(f'このテキストは左から {page_setup.left_margin} ポイ
 3. **Save Document**
 
    Save and review your document.
-   ```python
+```python
 doc.save(file_name='UtilityClasses.PointsAndPixels.docx')
 ```
 
@@ -169,7 +169,7 @@ doc.save(file_name='UtilityClasses.PointsAndPixels.docx')
 1. **カスタムDPIで上余白を設定する**
 
    DPI を定義し、それに応じてピクセルをポイントに変換します。
-   ```python
+```python
 私のdpi = 192
 page_setup.top_margin = aw.ConvertUtil.pixel_to_point(ピクセル=100、解像度=my_dpi)
 ```
@@ -177,7 +177,7 @@ page_setup.top_margin = aw.ConvertUtil.pixel_to_point(ピクセル=100、解像�
 2. **Adjust for New DPI**
 
    Use `ConvertUtil.pixel_to_new_dpi()` to adapt margins for a different DPI setting.
-   ```python
+```python
 new_dpi = 300
 page_setup.top_margin = aw.ConvertUtil.pixel_to_new_dpi(page_setup.top_margin, my_dpi, new_dpi)
 ```
@@ -185,7 +185,7 @@ page_setup.top_margin = aw.ConvertUtil.pixel_to_new_dpi(page_setup.top_margin, m
 3. **ドキュメントを作成して保存する**
 
    調整された変換の詳細をドキュメントに表示して保存します。
-   ```python
+```python
 builder.writeln(f'DPI が {new_dpi} の場合、テキストは上から {page_setup.top_margin} ポイント離れています...')
 doc.save(ファイル名='UtilityClasses.PointsAndPixelsDpi.docx')
 ```

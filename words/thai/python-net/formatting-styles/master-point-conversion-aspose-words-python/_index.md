@@ -68,7 +68,7 @@ import aspose.words as aw
 1. **เริ่มต้นส่วนประกอบเอกสาร**
    
    สร้าง `Document` วัตถุพร้อมด้วย `DocumentBuilder`-
-   ```python
+```python
 เอกสาร = aw.Document()
 ตัวสร้าง = aw.DocumentBuilder(doc=doc)
 page_setup = ตัวสร้าง.page_setup
@@ -77,7 +77,7 @@ page_setup = ตัวสร้าง.page_setup
 2. **Set Margins in Inches**
 
    Use the `ConvertUtil.inch_to_point()` method to convert inches to points for margin settings.
-   ```python
+```python
 page_setup.top_margin = aw.ConvertUtil.inch_to_point(1)
 page_setup.bottom_margin = aw.ConvertUtil.inch_to_point(2)
 ```
@@ -85,7 +85,7 @@ page_setup.bottom_margin = aw.ConvertUtil.inch_to_point(2)
 3. **สาธิตการแปลง**
 
    ตรวจสอบการแปลงโดยใช้การยืนยันและแสดงผลลัพธ์ในเอกสาร
-   ```python
+```python
 ยืนยัน 72 == aw.ConvertUtil.inch_to_point(1)
 builder.writeln(f'ข้อความนี้อยู่ห่างจากด้านซ้าย {page_setup.left_margin} จุด/{aw.ConvertUtil.point_to_inch(page_setup.left_margin)} นิ้ว...')
 ```
@@ -93,7 +93,7 @@ builder.writeln(f'ข้อความนี้อยู่ห่างจา�
 4. **Save Document**
 
    Save your document to see conversions in action.
-   ```python
+```python
 doc.save(file_name='UtilityClasses.PointsAndInches.docx')
 ```
 
@@ -111,21 +111,21 @@ doc.save(file_name='UtilityClasses.PointsAndInches.docx')
 1. **ตั้งค่าระยะขอบเป็นมิลลิเมตร**
 
    ใช้ `ConvertUtil.millimeter_to_point()` สำหรับการตั้งค่าระยะขอบเป็นมิลลิเมตร
-   ```python
+```python
 การตั้งค่าหน้า.ขอบบน = แปลงค่ามิลลิเมตรเป็นจุด (30)
 ```
 
 2. **Verify Conversion**
 
    Conduct precision checks using assertions.
-   ```python
+```python
 assert 28.34 == round(aw.ConvertUtil.millimeter_to_point(10), 2)
 ```
 
 3. **เขียนและบันทึกเอกสาร**
 
    แสดงรายละเอียดการแปลงในเอกสารและบันทึกไว้
-   ```python
+```python
 builder.writeln(f'ข้อความนี้อยู่ห่างจากด้านซ้าย {page_setup.left_margin} จุด...')
 บันทึกไฟล์(ชื่อไฟล์='UtilityClasses.PointsAndMillimeters.docx')
 ```
@@ -140,14 +140,14 @@ This section covers point-to-pixel conversions, crucial for digital document lay
 1. **Set Margins in Pixels**
 
    Use `ConvertUtil.pixel_to_point()` for pixel-based margin settings.
-   ```python
+```python
 page_setup.top_margin = aw.ConvertUtil.pixel_to_point(pixels=100)
 ```
 
 2. **สาธิตการแปลง**
 
    ตรวจสอบการแปลงโดยใช้คำยืนยันและแสดงคำยืนยันเหล่านั้น
-   ```python
+```python
 ยืนยัน 0.75 == aw.ConvertUtil.pixel_to_point(พิกเซล=1)
 builder.writeln(f'ข้อความนี้อยู่ห่างจากด้านซ้าย {page_setup.left_margin} จุด/{aw.ConvertUtil.point_to_pixel(points=page_setup.left_margin)} พิกเซล...')
 ```
@@ -155,7 +155,7 @@ builder.writeln(f'ข้อความนี้อยู่ห่างจา�
 3. **Save Document**
 
    Save and review your document.
-   ```python
+```python
 doc.save(file_name='UtilityClasses.PointsAndPixels.docx')
 ```
 
@@ -169,7 +169,7 @@ doc.save(file_name='UtilityClasses.PointsAndPixels.docx')
 1. **ตั้งค่าระยะขอบด้านบนด้วย DPI ที่กำหนดเอง**
 
    กำหนด DPI และแปลงพิกเซลเป็นจุดตามลำดับ
-   ```python
+```python
 dpi ของฉัน = 192
 page_setup.top_margin = aw.ConvertUtil.pixel_to_point(พิกเซล=100, ความละเอียด=my_dpi)
 ```
@@ -177,7 +177,7 @@ page_setup.top_margin = aw.ConvertUtil.pixel_to_point(พิกเซล=100, �
 2. **Adjust for New DPI**
 
    Use `ConvertUtil.pixel_to_new_dpi()` to adapt margins for a different DPI setting.
-   ```python
+```python
 new_dpi = 300
 page_setup.top_margin = aw.ConvertUtil.pixel_to_new_dpi(page_setup.top_margin, my_dpi, new_dpi)
 ```
@@ -185,7 +185,7 @@ page_setup.top_margin = aw.ConvertUtil.pixel_to_new_dpi(page_setup.top_margin, m
 3. **เขียนและบันทึกเอกสาร**
 
    แสดงรายละเอียดการแปลงที่ปรับปรุงแล้วในเอกสารของคุณและบันทึกไว้
-   ```python
+```python
 builder.writeln(f'ที่ DPI ของ {new_dpi} ข้อความตอนนี้จะอยู่ห่างจากด้านบน {page_setup.top_margin} จุด...')
 บันทึกไฟล์(ชื่อไฟล์='UtilityClasses.PointsAndPixelsDpi.docx')
 ```

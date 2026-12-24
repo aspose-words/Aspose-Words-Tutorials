@@ -68,7 +68,7 @@ In diesem Abschnitt werden Punkt-in-Zoll-Konvertierungen mit Aspose.Words demons
 1. **Dokumentkomponenten initialisieren**
    
    Erstellen Sie ein `Document` Objekt zusammen mit einem `DocumentBuilder`.
-   ```python
+```python
 doc = aw.Dokument()
 Builder = aw.DocumentBuilder(doc=doc)
 Seiteneinrichtung = Builder.Seiteneinrichtung
@@ -77,7 +77,7 @@ Seiteneinrichtung = Builder.Seiteneinrichtung
 2. **Set Margins in Inches**
 
    Use the `ConvertUtil.inch_to_point()` method to convert inches to points for margin settings.
-   ```python
+```python
 page_setup.top_margin = aw.ConvertUtil.inch_to_point(1)
 page_setup.bottom_margin = aw.ConvertUtil.inch_to_point(2)
 ```
@@ -85,7 +85,7 @@ page_setup.bottom_margin = aw.ConvertUtil.inch_to_point(2)
 3. **Konvertierung demonstrieren**
 
    Überprüfen Sie Konvertierungen mithilfe von Behauptungen und zeigen Sie die Ergebnisse im Dokument an.
-   ```python
+```python
 Assert 72 == aw.ConvertUtil.inch_to_point(1)
 builder.writeln(f'Dieser Text ist {page_setup.left_margin} Punkte/{aw.ConvertUtil.point_to_inch(page_setup.left_margin)} Zoll vom linken Rand entfernt...')
 ```
@@ -93,7 +93,7 @@ builder.writeln(f'Dieser Text ist {page_setup.left_margin} Punkte/{aw.ConvertUti
 4. **Save Document**
 
    Save your document to see conversions in action.
-   ```python
+```python
 doc.save(file_name='UtilityClasses.PointsAndInches.docx')
 ```
 
@@ -111,21 +111,21 @@ Konzentrieren Sie sich auf die Umrechnung von Punkten in Millimeter, nützlich f
 1. **Ränder in Millimetern festlegen**
 
    Verwenden `ConvertUtil.millimeter_to_point()` für Randeinstellungen in Millimetern.
-   ```python
+```python
 page_setup.top_margin = aw.ConvertUtil.millimeter_to_point(30)
 ```
 
 2. **Verify Conversion**
 
    Conduct precision checks using assertions.
-   ```python
+```python
 assert 28.34 == round(aw.ConvertUtil.millimeter_to_point(10), 2)
 ```
 
 3. **Dokument schreiben und speichern**
 
    Konvertierungsdetails im Dokument anzeigen und speichern.
-   ```python
+```python
 builder.writeln(f'Dieser Text ist {page_setup.left_margin} Punkte vom linken Rand entfernt...')
 doc.save(Dateiname='UtilityClasses.PointsAndMillimeters.docx')
 ```
@@ -140,14 +140,14 @@ This section covers point-to-pixel conversions, crucial for digital document lay
 1. **Set Margins in Pixels**
 
    Use `ConvertUtil.pixel_to_point()` for pixel-based margin settings.
-   ```python
+```python
 page_setup.top_margin = aw.ConvertUtil.pixel_to_point(pixels=100)
 ```
 
 2. **Konvertierung demonstrieren**
 
    Validieren Sie Konvertierungen mithilfe von Assertions und zeigen Sie diese an.
-   ```python
+```python
 Assert 0,75 == aw.ConvertUtil.pixel_to_point(Pixel=1)
 builder.writeln(f'Dieser Text ist {page_setup.left_margin} Punkte/{aw.ConvertUtil.point_to_pixel(points=page_setup.left_margin)} Pixel vom linken Rand entfernt...')
 ```
@@ -155,7 +155,7 @@ builder.writeln(f'Dieser Text ist {page_setup.left_margin} Punkte/{aw.ConvertUti
 3. **Save Document**
 
    Save and review your document.
-   ```python
+```python
 doc.save(file_name='UtilityClasses.PointsAndPixels.docx')
 ```
 
@@ -169,7 +169,7 @@ Passen Sie Punkt-zu-Pixel-Konvertierungen mithilfe einer benutzerdefinierten DPI
 1. **Oberen Rand mit benutzerdefiniertem DPI festlegen**
 
    Definieren Sie die DPI und konvertieren Sie Pixel entsprechend in Punkte.
-   ```python
+```python
 meine_dpi = 192
 page_setup.top_margin = aw.ConvertUtil.pixel_to_point(Pixel=100, Auflösung=meine_dpi)
 ```
@@ -177,7 +177,7 @@ page_setup.top_margin = aw.ConvertUtil.pixel_to_point(Pixel=100, Auflösung=mein
 2. **Adjust for New DPI**
 
    Use `ConvertUtil.pixel_to_new_dpi()` to adapt margins for a different DPI setting.
-   ```python
+```python
 new_dpi = 300
 page_setup.top_margin = aw.ConvertUtil.pixel_to_new_dpi(page_setup.top_margin, my_dpi, new_dpi)
 ```
@@ -185,7 +185,7 @@ page_setup.top_margin = aw.ConvertUtil.pixel_to_new_dpi(page_setup.top_margin, m
 3. **Dokument schreiben und speichern**
 
    Zeigen Sie die angepassten Konvertierungsdetails in Ihrem Dokument an und speichern Sie es.
-   ```python
+```python
 builder.writeln(f'Bei einem DPI von {new_dpi} ist der Text jetzt {page_setup.top_margin} Punkte vom oberen Rand entfernt...')
 doc.save(Dateiname='UtilityClasses.PointsAndPixelsDpi.docx')
 ```

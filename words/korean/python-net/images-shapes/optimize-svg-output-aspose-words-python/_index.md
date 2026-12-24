@@ -86,12 +86,12 @@ doc = aw.Document('당신의 문서 디렉토리/Document.docx')
 
 #### 구현 단계
 1. **문서 로드**
-   ```python
+```python
 doc = aw.Document('당신의 문서 디렉토리/사무실 수학.docx')
 ``` 
 2. **Retrieve and Render Math Objects**
    Access the Office Math node, configure `SvgSaveOptions`, and render to a stream for flexibility.
-   ```python
+```python
 import io
 
 math = doc.get_child(aw.NodeType.OFFICE_MATH, 0, True).as_office_math()
@@ -112,18 +112,18 @@ SVG에 내장된 이미지의 DPI(인치당 도트 수)를 제한하여 특정 �
 
 #### 구현 단계
 1. **문서 로드**
-   ```python
+```python
 doc = aw.Document('당신의_문서_디렉토리/렌더링.docx')
 ``` 
 2. **Configure Save Options**
    Set a maximum resolution for any included images.
-   ```python
+```python
 save_options = aw.saving.SvgSaveOptions()
 save_options.max_image_resolution = 72  # Adjust as needed
 ``` 
 3. **문서 저장**
    문서를 저장할 때 이 설정을 적용하세요.
-   ```python
+```python
 doc.save('당신의 출력 디렉토리/SvgSaveOptions.MaxImageResolution.svg', save_options=save_options)
 ``` 
 #### Troubleshooting Tips
@@ -137,18 +137,18 @@ Prepend a prefix to all element IDs within the SVG output for better namespace m
 
 #### Implementation Steps
 1. **Load Document**
-   ```python
+```python
 doc = aw.Document('YOUR_DOCUMENT_DIRECTORY/Id prefix.docx')
 ``` 
 2. **ID 접두사 구성**
    원하는 접두사를 설정하세요 `SvgSaveOptions`.
-   ```python
+```python
 저장_옵션 = aw.저장.SvgSaveOptions()
 저장_옵션.id_접두사 = 'pfx1_'
 ``` 
 3. **Save the Document**
    Generate an SVG with prefixed IDs.
-   ```python
+```python
 doc.save('YOUR_OUTPUT_DIRECTORY/SvgSaveOptions.IdPrefixSvg.html', save_options=save_options)
 ``` 
 #### 문제 해결 팁
@@ -162,18 +162,18 @@ doc.save('YOUR_OUTPUT_DIRECTORY/SvgSaveOptions.IdPrefixSvg.html', save_options=s
 
 #### 구현 단계
 1. **문서 로드**
-   ```python
+```python
 doc = aw.Document('YOUR_DOCUMENT_DIRECTORY/HREF.docx의 JavaScript')
 ``` 
 2. **Configure Save Options**
    Disable JavaScript within links for safer SVG output.
-   ```python
+```python
 save_options = aw.saving.SvgSaveOptions()
 save_options.remove_java_script_from_links = True
 ``` 
 3. **문서 저장**
    SVG 파일을 보호하려면 이러한 설정을 적용하세요.
-   ```python
+```python
 doc.save('YOUR_OUTPUT_DIRECTORY/SvgSaveOptions.RemoveJavaScriptFromLinksSvg.html', save_options=save_options)
 ``` 
 #### Troubleshooting Tips
