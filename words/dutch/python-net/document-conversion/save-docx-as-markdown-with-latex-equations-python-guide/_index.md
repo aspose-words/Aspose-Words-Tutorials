@@ -46,10 +46,6 @@ title: Docx opslaan als markdown met LaTeX‑vergelijkingen – Python‑gids
 url: /nl/python/document-conversion/save-docx-as-markdown-with-latex-equations-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opslaan docx als markdown met LaTeX‑vergelijkingen – Complete Python‑tutorial
 
 Heb je je ooit afgevraagd hoe je **docx als markdown** kunt opslaan zonder die vervelende vergelijkingen te verliezen? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer de wiskunde‑objecten van Word zich niet netjes laten vertalen naar platte‑tekstformaten.  
@@ -238,14 +234,8 @@ Heb je feedback, randgeval‑verhalen, of een andere workflow? Laat een reactie 
 
 ![Schermafbeelding van een markdown‑bestand met LaTeX‑vergelijkingen na het opslaan van docx als markdown](image-placeholder.png "save docx as markdown voorbeeld")
 
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [Hoe markdown opslaan vanuit Word – Complete Python‑gids](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

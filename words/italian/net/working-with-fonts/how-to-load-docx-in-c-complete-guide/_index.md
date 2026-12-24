@@ -22,10 +22,6 @@ title: Come caricare DOCX in C# – Guida completa
 url: /it/net/working-with-fonts/how-to-load-docx-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come caricare DOCX in C# – Guida completa
 
 Ti sei mai chiesto **come caricare docx** in un'applicazione .NET senza arrancare per via dei font mancanti? Non sei l'unico. In molti progetti reali, un documento Word arriva con una serie di font personalizzati che non sono installati sul server, e tutto si rompe o appare orribile.  
@@ -235,8 +231,3 @@ Ora puoi **caricare documenti Word** in modo sicuro in qualsiasi servizio .NET, 
 Sentiti libero di sperimentare, condividere i tuoi risultati o fare domande nei commenti. Buona programmazione!
 
 ![Diagramma che mostra come caricare docx con impostazioni di font personalizzate](/images/how-to-load-docx.png "esempio di come caricare docx")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

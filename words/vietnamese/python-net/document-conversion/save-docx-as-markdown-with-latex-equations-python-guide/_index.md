@@ -46,10 +46,6 @@ title: Lưu file docx thành markdown với các phương trình LaTeX – Hư�
 url: /vi/python/document-conversion/save-docx-as-markdown-with-latex-equations-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu docx thành markdown với các phương trình LaTeX – Hướng dẫn Python đầy đủ
 
 Bạn có bao giờ tự hỏi làm thế nào để **lưu docx thành markdown** mà không mất các phương trình phiền phức không? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi các đối tượng toán học của Word không thể chuyển đổi sạch sẽ sang định dạng văn bản thuần.
@@ -236,14 +232,8 @@ Có phản hồi, câu chuyện về trường hợp đặc biệt, hoặc quy t
 
 ![Screenshot of a markdown file showing LaTeX equations after saving docx as markdown](image-placeholder.png "save docx as markdown example")
 
-
 ## Bạn nên học gì tiếp theo?
 
 Các hướng dẫn sau đây bao phủ các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh cùng giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [How to Save Markdown from Word – Complete Python Guide](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

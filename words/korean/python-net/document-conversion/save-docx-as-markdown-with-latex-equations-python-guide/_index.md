@@ -44,10 +44,6 @@ title: docx를 마크다운과 LaTeX 수식으로 저장하기 – Python 가이
 url: /ko/python/document-conversion/save-docx-as-markdown-with-latex-equations-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx를 markdown으로 저장하고 LaTeX 방정식 포함 – 완전한 Python 튜토리얼
 
 혹시 **save docx as markdown** 를 할 때 성가신 방정식들을 잃지 않을 수 있을지 궁금하셨나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 Word의 수학 객체가 일반 텍스트 형식으로 깔끔하게 변환되지 않아 난관에 부딪히곤 합니다.  
@@ -236,14 +232,8 @@ Got feedback, edge‑case stories, or a different workflow? Drop a comment below
 
 ![docx를 markdown으로 저장한 후 LaTeX 방정식을 보여주는 markdown 파일 스크린샷](image-placeholder.png "docx를 markdown으로 저장한 예시")
 
-
 ## What Should You Learn Next?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Word에서 Markdown 저장하기 – 완전한 Python 가이드](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

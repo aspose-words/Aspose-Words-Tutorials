@@ -46,10 +46,6 @@ title: docx'i LaTeX denklemleriyle markdown olarak kaydet – Python rehberi
 url: /tr/python/document-conversion/save-docx-as-markdown-with-latex-equations-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx'i markdown olarak kaydetme ve LaTeX denklemleri – Tam Python Öğreticisi
 
 Hiç **docx'i markdown olarak kaydetme** işlemini, o sinir bozucu denklemleri kaybetmeden nasıl yapabileceğinizi merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici, Word'ün matematik nesnelerinin düz metin formatlarına sorunsuz bir şekilde dönüştürülmesini engellediğinde bir çıkmaza giriyor.  
@@ -238,14 +234,8 @@ Geri bildiriminiz, kenar durumlarıyla ilgili hikayeleriniz veya farklı bir iş
 
 ![docx'i markdown olarak kaydettikten sonra LaTeX denklemlerini gösteren bir markdown dosyasının ekran görüntüsü](image-placeholder.png "save docx as markdown örneği")
 
-
 ## Sonra Ne Öğrenmelisiniz?
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
 - [Word'den Markdown Kaydetme – Tam Python Rehberi](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

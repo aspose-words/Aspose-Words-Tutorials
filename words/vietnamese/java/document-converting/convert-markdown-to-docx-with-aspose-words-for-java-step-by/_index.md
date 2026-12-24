@@ -47,10 +47,6 @@ title: Chuyển đổi markdown sang docx với Aspose.Words cho Java – hướ
 url: /vi/java/document-converting/convert-markdown-to-docx-with-aspose-words-for-java-step-by/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # chuyển đổi markdown sang docx với Aspose.Words cho Java – hướng dẫn từng bước
 
 Nếu bạn cần **chuyển đổi markdown sang docx**, hướng dẫn này sẽ đưa bạn qua toàn bộ quá trình sử dụng Aspose.Words cho Java. Bạn cũng sẽ học cách **nhập markdown vào tài liệu Word** trong khi giữ nguyên định dạng chung như tiêu đề, danh sách và kiểu gạch chân.
@@ -256,8 +252,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 
 - [Chuyển đổi docx sang markdown – Xuất công thức toán học sang LaTeX với Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Chuyển đổi tệp Docx sang Markdown](/words/english/net/basic-conversions/docx-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

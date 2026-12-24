@@ -46,10 +46,6 @@ title: Sauvegarder un docx en markdown avec des équations LaTeX – Guide Pytho
 url: /fr/python/document-conversion/save-docx-as-markdown-with-latex-equations-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer un docx en markdown avec des équations LaTeX – Tutoriel Python complet
 
 Vous êtes‑vous déjà demandé comment **save docx as markdown** sans perdre ces fichues équations ? Vous n'êtes pas le seul. De nombreux développeurs se heurtent à un mur lorsque les objets mathématiques de Word refusent de se traduire proprement en formats texte brut.  
@@ -236,14 +232,8 @@ Des retours, des histoires de cas limites ou un flux de travail différent ? L
 
 ![Capture d’écran d’un fichier markdown affichant des équations LaTeX après l’enregistrement du docx en markdown](image-placeholder.png "exemple d’enregistrement du docx en markdown")
 
-
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [Comment enregistrer du Markdown depuis Word – Guide Python complet](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

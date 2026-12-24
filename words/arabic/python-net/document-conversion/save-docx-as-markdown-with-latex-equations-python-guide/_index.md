@@ -45,10 +45,6 @@ title: حفظ ملف docx كملف markdown مع معادلات LaTeX�
 url: /ar/python/document-conversion/save-docx-as-markdown-with-latex-equations-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ docx كـ markdown مع معادلات LaTeX – دليل بايثون كامل
 
 هل تساءلت يومًا كيف **تحفظ docx كـ markdown** دون فقدان تلك المعادلات المزعجة؟ لست وحدك. يواجه العديد من المطورين عقبة عندما ترفض كائنات الرياضيات في Word الترجمة بشكل نظيف إلى صيغ النص العادي.  
@@ -237,14 +233,8 @@ python convert.py MathDocument.docx MathExport.md
 
 ![لقطة شاشة لملف markdown يظهر معادلات LaTeX بعد حفظ docx كـ markdown](image-placeholder.png "مثال حفظ docx كـ markdown")
 
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شاملة من الكود مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
 - [كيفية حفظ Markdown من Word – دليل بايثون كامل](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
