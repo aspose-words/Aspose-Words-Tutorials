@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Узнайте, как освоить преобразование документов и безопасность с помощью Aspose.Words для Java. Преобразуйте в ODT, обеспечьте соответствие схеме и шифруйте документы с легкостью."
-"title": "Aspose.Words Java&#58; Преобразование документов и безопасность файлов ODT"
+"title": "Aspose.Words Java: Преобразование документов и безопасность файлов ODT"
 "url": "/ru/java/document-operations/aspose-words-java-document-conversion-security/"
 "weight": 1
 ---

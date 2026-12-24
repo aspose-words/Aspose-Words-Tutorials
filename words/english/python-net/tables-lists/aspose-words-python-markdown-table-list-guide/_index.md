@@ -1,5 +1,5 @@
 ---
-title: "Mastering Aspose.Words for Python&#58; Formatting Markdown Tables and Lists"
+title: "Mastering Aspose.Words for Python: Formatting Markdown Tables and Lists"
 description: "Learn how to format tables and lists in Markdown using Aspose.Words for Python. Enhance your document workflows with alignment, list export modes, and more."
 date: "2025-03-29"
 weight: 1

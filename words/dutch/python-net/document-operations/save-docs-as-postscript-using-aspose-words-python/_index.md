@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Leer hoe u Word-documenten naar PostScript-formaat converteert met Aspose.Words voor Python. Deze handleiding behandelt de installatie, conversie en opties voor het vouwen van boeken."
-"title": "Word-documenten opslaan als PostScript in Python met Aspose.Words&#58; een uitgebreide handleiding"
+"title": "Word-documenten opslaan als PostScript in Python met Aspose.Words: een uitgebreide handleiding"
 "url": "/nl/python-net/document-operations/save-docs-as-postscript-using-aspose-words-python/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "了解如何使用 Aspose.Words for Python 限制標題層級並在 XPS 文件中套用數位簽名，從而增強文件安全性和導航。"
-"title": "使用 Python 中的 Aspose.Words 掌握文檔管理&#58;限制標題並簽署 XPS 文檔"
+"title": "使用 Python 中的 Aspose.Words 掌握文檔管理:限制標題並簽署 XPS 文檔"
 "url": "/zh-hant/python-net/document-operations/aspose-words-python-document-management/"
 "weight": 1
 ---

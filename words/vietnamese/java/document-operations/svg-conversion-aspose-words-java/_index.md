@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Tìm hiểu cách chuyển đổi tài liệu Word thành tệp SVG chất lượng cao bằng Aspose.Words for Java. Khám phá các tùy chọn nâng cao như quản lý tài nguyên, kiểm soát độ phân giải hình ảnh và nhiều hơn nữa."
-"title": "Hướng dẫn toàn diện về chuyển đổi SVG với Aspose.Words cho Java&#58; Quản lý tài nguyên và các tùy chọn nâng cao"
+"title": "Hướng dẫn toàn diện về chuyển đổi SVG với Aspose.Words cho Java: Quản lý tài nguyên và các tùy chọn nâng cao"
 "url": "/vi/java/document-operations/svg-conversion-aspose-words-java/"
 "weight": 1
 ---

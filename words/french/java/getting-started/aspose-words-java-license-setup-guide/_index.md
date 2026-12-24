@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Découvrez comment configurer la licence Java Aspose.Words à l'aide des méthodes de fichier et de flux. Explorez les étapes détaillées pour une intégration fluide dans vos projets."
-"title": "Configuration de la licence Java Aspose.Words &#58; méthodes de fichiers et de flux"
+"title": "Configuration de la licence Java Aspose.Words : méthodes de fichiers et de flux"
 "url": "/fr/java/getting-started/aspose-words-java-license-setup-guide/"
 "weight": 1
 ---

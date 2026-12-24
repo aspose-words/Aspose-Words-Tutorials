@@ -1,6 +1,6 @@
 ---
 "description": "Mejore la seguridad de sus documentos con nuestros tutoriales de Java para Aspose.Words. Aprenda a proteger, cifrar y gestionar el acceso a documentos de Word de forma eficiente."
-"title": "Aspose.Words Java&#58; Tutoriales de seguridad y protección"
+"title": "Aspose.Words Java: Tutoriales de seguridad y protección"
 "url": "/es/java/security-protection/"
 "weight": 10
 ---

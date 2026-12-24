@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Aprende a manipular archivos PDF con Aspose.Words para Python. Convierte, edita y gestiona documentos cifrados fácilmente."
-"title": "Manipulación avanzada de PDF con Aspose.Words para Python&#58; una guía completa"
+"title": "Manipulación avanzada de PDF con Aspose.Words para Python: una guía completa"
 "url": "/es/python-net/document-operations/aspose-words-python-pdf-manipulation/"
 "weight": 1
 ---

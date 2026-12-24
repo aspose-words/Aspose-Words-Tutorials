@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Aspose.Words for Java kullanarak Word belgelerini iyi yapılandırılmış Markdown'a nasıl dönüştüreceğinizi öğrenin; tablolara ve resimlere odaklanın."
-"title": "Aspose.Words&#58; Tablolar ve Görüntüler Kılavuzu ile Markdown Dönüşümünde Ustalaşın"
+"title": "Aspose.Words: Tablolar ve Görüntüler Kılavuzu ile Markdown Dönüşümünde Ustalaşın"
 "url": "/tr/java/tables-lists/mastering-markdown-conversion-aspose-words-tables-images/"
 "weight": 1
 ---

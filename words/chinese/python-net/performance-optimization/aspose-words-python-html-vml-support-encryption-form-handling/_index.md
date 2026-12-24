@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "学习使用 Aspose.Words for Python 优化 HTML 文档。管理 VML 图形、安全加密文档并轻松处理表单元素。"
-"title": "Aspose.Words for Python&#58; 使用 VML、加密和表单处理掌握 HTML 优化"
+"title": "Aspose.Words for Python: 使用 VML、加密和表单处理掌握 HTML 优化"
 "url": "/zh/python-net/performance-optimization/aspose-words-python-html-vml-support-encryption-form-handling/"
 "weight": 1
 ---

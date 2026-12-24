@@ -1,6 +1,6 @@
 ---
 "description": "Sajátítsd el az Aspose.Words Python-nethez való használatát körlevelezésről és jelentéskészítésről szóló oktatóanyagaink segítségével. Fejleszd a dokumentumautomatizálási készségeidet és egyszerűsítsd az adatjelentési folyamataidat."
-"title": "Aspose.Words Python-net&#58; Körlevélkészítés és jelentéskészítés oktatóanyagok"
+"title": "Aspose.Words Python-net: Körlevélkészítés és jelentéskészítés oktatóanyagok"
 "url": "/hu/python-net/mail-merge-reporting/"
 "weight": 7
 ---

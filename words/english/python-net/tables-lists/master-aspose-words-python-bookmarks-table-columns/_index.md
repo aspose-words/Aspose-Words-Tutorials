@@ -1,5 +1,5 @@
 ---
-title: "Mastering Aspose.Words in Python&#58; Efficiently Insert, Remove, and Manage Bookmarks & Table Columns"
+title: "Mastering Aspose.Words in Python: Efficiently Insert, Remove, and Manage Bookmarks & Table Columns"
 description: "Learn to efficiently insert, remove, and manage bookmarks and table columns using Aspose.Words for Python. Enhance your document processing with practical examples and performance tips."
 date: "2025-03-29"
 weight: 1

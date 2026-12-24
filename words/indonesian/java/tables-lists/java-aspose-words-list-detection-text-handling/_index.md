@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Pelajari cara menguasai deteksi daftar, penanganan teks, dan banyak lagi menggunakan Aspose.Words untuk Java. Panduan ini mencakup pendeteksian daftar yang dipisahkan oleh spasi, pemangkasan spasi, penentuan arah dokumen, penonaktifan deteksi penomoran otomatis, dan pengelolaan hyperlink."
-"title": "Deteksi Daftar Induk & Penanganan Teks di Java dengan Aspose.Words&#58; Panduan Lengkap"
+"title": "Deteksi Daftar Induk & Penanganan Teks di Java dengan Aspose.Words: Panduan Lengkap"
 "url": "/id/java/tables-lists/java-aspose-words-list-detection-text-handling/"
 "weight": 1
 ---

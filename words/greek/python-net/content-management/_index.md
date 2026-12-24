@@ -1,6 +1,6 @@
 ---
 "description": "Εξερευνήστε τα ολοκληρωμένα εκπαιδευτικά μας βοηθήματα για το Aspose.Words σε Python-net για διαχείριση περιεχομένου. Ιδανικό για προγραμματιστές που επιθυμούν να βελτιώσουν τις δεξιότητές τους στη διαχείριση εγγράφων και στον αυτοματισμό."
-"title": "Aspose.Words Python-net Tutorials&#58; Οδηγός Διαχείρισης Περιεχομένου"
+"title": "Aspose.Words Python-net Tutorials: Οδηγός Διαχείρισης Περιεχομένου"
 "url": "/el/python-net/content-management/"
 "weight": 3
 ---

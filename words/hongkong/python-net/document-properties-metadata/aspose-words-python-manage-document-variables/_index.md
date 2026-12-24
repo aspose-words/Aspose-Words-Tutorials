@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "了解如何使用 Aspose.Words for Python 有效管理文件變數。本指南涵蓋在文件中新增、更新和顯示變數值。"
-"title": "如何在 Python 中使用 Aspose.Words 管理文件變數&#58;完整指南"
+"title": "如何在 Python 中使用 Aspose.Words 管理文件變數:完整指南"
 "url": "/zh-hant/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/"
 "weight": 1
 ---

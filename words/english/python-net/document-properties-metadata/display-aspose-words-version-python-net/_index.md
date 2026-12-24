@@ -1,5 +1,5 @@
 ---
-title: "How to Display Aspose.Words Version in Python and .NET&#58; A Step-by-Step Guide"
+title: "How to Display Aspose.Words Version in Python and .NET: A Step-by-Step Guide"
 description: "Learn how to verify the installed version of Aspose.Words for Python via .NET. This guide covers installation, retrieving version info, and practical applications."
 date: "2025-03-29"
 weight: 1

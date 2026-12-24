@@ -1,6 +1,6 @@
 ---
 "description": "Aspose.Words의 메일 병합 및 보고 관련 Java 튜토리얼을 살펴보세요. 문서 생성 자동화, 보고 기능 향상, 비즈니스 프로세스 간소화 방법을 알아보세요."
-"title": "Aspose.Words Java&#58; 개발자를 위한 메일 병합 및 보고 튜토리얼"
+"title": "Aspose.Words Java: 개발자를 위한 메일 병합 및 보고 튜토리얼"
 "url": "/ko/java/mail-merge-reporting/"
 "weight": 7
 ---

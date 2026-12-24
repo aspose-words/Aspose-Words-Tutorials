@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Pelajari cara memuat dan memproses PDF secara efisien di Java dengan melewatkan gambar dengan Aspose.Words, mengurangi penggunaan memori dan meningkatkan kinerja aplikasi."
-"title": "Optimalkan Pemuatan PDF di Java Menggunakan Aspose.Words&#58; Lewati Gambar untuk Performa Lebih Baik"
+"title": "Optimalkan Pemuatan PDF di Java Menggunakan Aspose.Words: Lewati Gambar untuk Performa Lebih Baik"
 "url": "/id/java/performance-optimization/optimize-pdf-loading-java-aspose-skip-images/"
 "weight": 1
 ---

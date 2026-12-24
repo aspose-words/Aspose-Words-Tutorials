@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Tìm hiểu cách chuyển đổi lề trang liền mạch giữa các điểm, inch, milimét và pixel bằng Aspose.Words for Java. Hướng dẫn này bao gồm thiết lập, kỹ thuật chuyển đổi và ứng dụng thực tế."
-"title": "Chuyển đổi lề chính trong Aspose.Words cho Java&#58; Hướng dẫn đầy đủ về thiết lập trang"
+"title": "Chuyển đổi lề chính trong Aspose.Words cho Java: Hướng dẫn đầy đủ về thiết lập trang"
 "url": "/vi/java/headers-footers-page-setup/master-margin-conversions-aspose-words-java/"
 "weight": 1
 ---

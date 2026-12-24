@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Leer hoe u documenten optimaal kunt opslaan met Aspose.Words voor Python met behulp van XAML-stroomopmaak en voortgangscallbacks. Verbeter de efficiëntie van documentbeheer."
-"title": "Optimaliseren van het opslaan van documenten in Python&#58; Aspose.Words XAML-stroom en voortgangscallbacks"
+"title": "Optimaliseren van het opslaan van documenten in Python: Aspose.Words XAML-stroom en voortgangscallbacks"
 "url": "/nl/python-net/performance-optimization/python-aspose-words-xaml-flow-progress-callbacks/"
 "weight": 1
 ---

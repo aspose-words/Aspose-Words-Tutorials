@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Aspose.Words for Python'ı kullanarak XPS belgelerinde başlık düzeylerini nasıl sınırlayacağınızı ve dijital imzaları nasıl uygulayacağınızı öğrenin; belge güvenliğini ve gezinmeyi geliştirin."
-"title": "Aspose.Words ile Python'da Belge Yönetiminde Ustalaşın&#58; Başlıkları Sınırlayın ve XPS Belgelerini İmzalayın"
+"title": "Aspose.Words ile Python'da Belge Yönetiminde Ustalaşın: Başlıkları Sınırlayın ve XPS Belgelerini İmzalayın"
 "url": "/tr/python-net/document-operations/aspose-words-python-document-management/"
 "weight": 1
 ---

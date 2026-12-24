@@ -1,6 +1,6 @@
 ---
 "description": "Prozkoumejte naše tutoriály Aspose.Words na téma záhlaví, zápatí a nastavení stránky s Python-net. Naučte se bez námahy vylepšit formátování dokumentů."
-"title": "Aspose.Words Python-net&#58; Návody na záhlaví, zápatí a nastavení stránky"
+"title": "Aspose.Words Python-net: Návody na záhlaví, zápatí a nastavení stránky"
 "url": "/cs/python-net/headers-footers-page-setup/"
 "weight": 8
 ---

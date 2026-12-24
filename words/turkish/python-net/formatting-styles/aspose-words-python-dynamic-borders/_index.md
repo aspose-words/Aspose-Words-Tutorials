@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Python için Aspose.Words kullanarak dinamik belge kenarlıkları oluşturmayı öğrenin. Metin ve tablo kenarlık stili için tekniklerde ustalaşın."
-"title": "Aspose.Words for Python ile Dinamik Belge Kenarlıkları&#58; Kapsamlı Bir Kılavuz"
+"title": "Aspose.Words for Python ile Dinamik Belge Kenarlıkları: Kapsamlı Bir Kılavuz"
 "url": "/tr/python-net/formatting-styles/aspose-words-python-dynamic-borders/"
 "weight": 1
 ---

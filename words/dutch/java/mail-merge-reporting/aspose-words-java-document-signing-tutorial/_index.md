@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Leer hoe u documentondertekening kunt automatiseren met Aspose.Words voor Java. Deze tutorial behandelt het instellen van uw omgeving, het maken van testgegevens, het toevoegen van handtekeningregels en het digitaal ondertekenen van documenten."
-"title": "Automatiseer het ondertekenen van documenten in Java met Aspose.Words&#58; een uitgebreide handleiding"
+"title": "Automatiseer het ondertekenen van documenten in Java met Aspose.Words: een uitgebreide handleiding"
 "url": "/nl/java/mail-merge-reporting/aspose-words-java-document-signing-tutorial/"
 "weight": 1
 ---

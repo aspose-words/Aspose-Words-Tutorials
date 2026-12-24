@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Lär dig hur du formaterar tabeller och listor i Markdown med Aspose.Words för Python. Förbättra dina dokumentarbetsflöden med justering, exportlägen för listor och mer."
-"title": "Bemästra Aspose.Words för Python &#58; Formatering av markdown-tabeller och listor"
+"title": "Bemästra Aspose.Words för Python : Formatering av markdown-tabeller och listor"
 "url": "/sv/python-net/tables-lists/aspose-words-python-markdown-table-list-guide/"
 "weight": 1
 ---

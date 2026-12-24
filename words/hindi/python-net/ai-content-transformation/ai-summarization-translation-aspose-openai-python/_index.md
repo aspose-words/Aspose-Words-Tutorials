@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Python और OpenAI के लिए Aspose.Words का उपयोग करके AI सारांश और अनुवाद को स्वचालित करने का तरीका जानें। यह मार्गदर्शिका सेटअप, कार्यान्वयन और व्यावहारिक अनुप्रयोगों को कवर करती है।"
-"title": "पायथन में एआई संक्षेपण और अनुवाद&#58; Aspose.Words और OpenAI गाइड"
+"title": "पायथन में एआई संक्षेपण और अनुवाद: Aspose.Words और OpenAI गाइड"
 "url": "/hi/python-net/ai-content-transformation/ai-summarization-translation-aspose-openai-python/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Aprenda a convertir fácilmente los márgenes de página entre puntos, pulgadas, milímetros y píxeles con Aspose.Words para Java. Esta guía abarca la configuración, las técnicas de conversión y las aplicaciones prácticas."
-"title": "Domine las conversiones de márgenes en Aspose.Words para Java&#58; una guía completa para la configuración de páginas"
+"title": "Domine las conversiones de márgenes en Aspose.Words para Java: una guía completa para la configuración de páginas"
 "url": "/es/java/headers-footers-page-setup/master-margin-conversions-aspose-words-java/"
 "weight": 1
 ---

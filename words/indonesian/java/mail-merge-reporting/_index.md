@@ -1,6 +1,6 @@
 ---
 "description": "Jelajahi tutorial Java Aspose.Words tentang Mail Merge dan Pelaporan. Pelajari cara mengotomatiskan pembuatan dokumen, menyempurnakan fitur pelaporan, dan menyederhanakan proses bisnis."
-"title": "Aspose.Words Java&#58; Tutorial Mail Merge & Pelaporan untuk Pengembang"
+"title": "Aspose.Words Java: Tutorial Mail Merge & Pelaporan untuk Pengembang"
 "url": "/id/java/mail-merge-reporting/"
 "weight": 7
 ---

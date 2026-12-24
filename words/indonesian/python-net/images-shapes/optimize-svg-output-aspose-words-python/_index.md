@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Pelajari cara mengoptimalkan output SVG menggunakan Aspose.Words untuk Python. Panduan ini mencakup fitur-fitur khusus seperti properti mirip gambar, rendering teks, dan peningkatan keamanan."
-"title": "Mengoptimalkan Output SVG dengan Aspose.Words di Python&#58; Panduan Lengkap"
+"title": "Mengoptimalkan Output SVG dengan Aspose.Words di Python: Panduan Lengkap"
 "url": "/id/python-net/images-shapes/optimize-svg-output-aspose-words-python/"
 "weight": 1
 ---

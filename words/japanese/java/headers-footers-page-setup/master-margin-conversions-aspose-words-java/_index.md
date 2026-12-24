@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Aspose.Words for Java を使用して、ページ余白をポイント、インチ、ミリメートル、ピクセル間でシームレスに変換する方法を学びます。このガイドでは、セットアップ、変換テクニック、そして実際のアプリケーションについて説明します。"
-"title": "Aspose.Words for Java のマスターマージン変換&#58; ページ設定の完全ガイド"
+"title": "Aspose.Words for Java のマスターマージン変換: ページ設定の完全ガイド"
 "url": "/ja/java/headers-footers-page-setup/master-margin-conversions-aspose-words-java/"
 "weight": 1
 ---

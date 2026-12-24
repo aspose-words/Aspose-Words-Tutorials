@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Apprenez à créer, gérer et supprimer des balises intelligentes avec Aspose.Words pour Java. Optimisez l'automatisation de vos documents avec des éléments dynamiques comme les dates et les cours de la bourse."
-"title": "Maîtriser la création de balises intelligentes dans Aspose.Words Java &#58; un guide complet"
+"title": "Maîtriser la création de balises intelligentes dans Aspose.Words Java : un guide complet"
 "url": "/fr/java/formatting-styles/aspose-words-java-smart-tag-management/"
 "weight": 1
 ---

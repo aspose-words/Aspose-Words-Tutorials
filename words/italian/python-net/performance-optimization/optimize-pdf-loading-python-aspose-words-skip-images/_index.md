@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Scopri come ignorare in modo efficiente le immagini durante il caricamento di PDF in Python utilizzando Aspose.Words. Migliora le prestazioni dell'applicazione e ottimizza l'utilizzo delle risorse."
-"title": "Ottimizza il caricamento dei PDF in Python&#58; salta le immagini con Aspose.Words per un'elaborazione più rapida"
+"title": "Ottimizza il caricamento dei PDF in Python: salta le immagini con Aspose.Words per un'elaborazione più rapida"
 "url": "/it/python-net/performance-optimization/optimize-pdf-loading-python-aspose-words-skip-images/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Aprenda a manipular tablas eficientemente en documentos de Word con Aspose.Words para Java. Esta guía explica cómo insertar, eliminar y convertir columnas con ejemplos de código."
-"title": "Manejo de tablas en documentos de Word con Aspose.Words para Java&#58; una guía completa"
+"title": "Manejo de tablas en documentos de Word con Aspose.Words para Java: una guía completa"
 "url": "/es/java/tables-lists/aspose-words-java-table-manipulation/"
 "weight": 1
 ---

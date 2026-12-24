@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Узнайте, как эффективно удалять и настраивать границы абзацев с помощью Aspose.Words для Python. Оптимизируйте процесс форматирования документов."
-"title": "Освоение границ абзацев в Python с помощью Aspose.Words&#58; Полное руководство"
+"title": "Освоение границ абзацев в Python с помощью Aspose.Words: Полное руководство"
 "url": "/ru/python-net/formatting-styles/aspose-words-python-remove-customize-borders/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "了解如何使用 Aspose.Words for Python 優化 RTF 文件中的映像處理。將影像儲存為 WMF 格式並確保與舊版閱讀器相容。"
-"title": "使用 Aspose.Words API 優化 Python 中的 RTF 映像處理&#58;儲存為 WMF 並確保相容性"
+"title": "使用 Aspose.Words API 優化 Python 中的 RTF 映像處理:儲存為 WMF 並確保相容性"
 "url": "/zh-hant/python-net/images-shapes/optimize-rtf-image-handling-aspose-words-python/"
 "weight": 1
 ---

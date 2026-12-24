@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Tìm hiểu cách bảo mật tài liệu Word của bạn và tối ưu hóa hiệu suất của chúng bằng Aspose.Words for Java. Bảo vệ dữ liệu nhạy cảm, tăng hiệu quả lưu trữ và nhiều hơn nữa."
-"title": "Master Aspose.Words Java&#58; Nâng cao hiệu suất và bảo mật tài liệu"
+"title": "Master Aspose.Words Java: Nâng cao hiệu suất và bảo mật tài liệu"
 "url": "/vi/java/security-protection/mastering-aspose-words-java-document-security/"
 "weight": 1
 ---

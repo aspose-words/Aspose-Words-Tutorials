@@ -1,6 +1,6 @@
 ---
 "description": "أتقن استخدام Aspose.Words لـ Python-net مع دروسنا التعليمية حول دمج المراسلات وإعداد التقارير. حسّن مهاراتك في أتمتة المستندات، وسهّل عمليات إعداد تقارير البيانات."
-"title": "Aspose.Words Python-net&#58; دروس دمج المراسلات وإعداد التقارير"
+"title": "Aspose.Words Python-net: دروس دمج المراسلات وإعداد التقارير"
 "url": "/ar/python-net/mail-merge-reporting/"
 "weight": 7
 ---

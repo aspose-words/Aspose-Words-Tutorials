@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Узнайте, как анализировать типы носителей, шифровать файлы и проверять цифровые подписи с помощью Aspose.Words для Python. Расширьте свои возможности обработки документов сегодня."
-"title": "Освоение анализа типов носителей в Aspose.Words для Python&#58; Полное руководство"
+"title": "Освоение анализа типов носителей в Aspose.Words для Python: Полное руководство"
 "url": "/ru/python-net/images-shapes/mastering-aspose-words-python-media-type-parsing/"
 "weight": 1
 ---

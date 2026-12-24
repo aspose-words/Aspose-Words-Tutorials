@@ -1,6 +1,6 @@
 ---
 "description": "استكشف أفضل 7 دروس تعليمية لدينا لتحسين Aspose.Words لجافا. تعلم كيفية تحسين الأداء والكفاءة في تطبيقات معالجة المستندات."
-"title": "Aspose.Words Java&#58; دروس الأداء والتحسين"
+"title": "Aspose.Words Java: دروس الأداء والتحسين"
 "url": "/ar/java/performance-optimization/"
 "weight": 14
 ---

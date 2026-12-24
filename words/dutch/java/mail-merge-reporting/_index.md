@@ -1,6 +1,6 @@
 ---
 "description": "Ontdek de Aspose.Words Java-tutorials over samenvoegen en rapportage. Leer hoe u documentgeneratie automatiseert, rapportagefuncties verbetert en bedrijfsprocessen stroomlijnt."
-"title": "Aspose.Words Java&#58; Zelfstudies voor ontwikkelaars over samenvoegen en rapporteren"
+"title": "Aspose.Words Java: Zelfstudies voor ontwikkelaars over samenvoegen en rapporteren"
 "url": "/nl/java/mail-merge-reporting/"
 "weight": 7
 ---

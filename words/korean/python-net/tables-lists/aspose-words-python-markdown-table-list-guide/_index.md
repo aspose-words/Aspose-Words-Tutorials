@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Python용 Aspose.Words를 사용하여 마크다운으로 표와 목록을 서식 지정하는 방법을 알아보세요. 정렬, 목록 내보내기 모드 등을 통해 문서 워크플로우를 개선하세요."
-"title": "Python용 Aspose.Words 마스터하기&#58; 마크다운 표와 목록 서식 지정"
+"title": "Python용 Aspose.Words 마스터하기: 마크다운 표와 목록 서식 지정"
 "url": "/ko/python-net/tables-lists/aspose-words-python-markdown-table-list-guide/"
 "weight": 1
 ---

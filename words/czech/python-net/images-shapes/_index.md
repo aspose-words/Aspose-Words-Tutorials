@@ -1,6 +1,6 @@
 ---
 "description": "Prozkoumejte nejlepší tutoriály Aspose.Words o integraci obrázků a tvarů pomocí Python-netu. Vylepšete si dovednosti v automatizaci dokumentů s praktickými průvodci."
-"title": "Aspose.Words Python-net&#58; Zvládnutí obrázků a tvarů - tutoriály"
+"title": "Aspose.Words Python-net: Zvládnutí obrázků a tvarů - tutoriály"
 "url": "/cs/python-net/images-shapes/"
 "weight": 6
 ---

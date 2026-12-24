@@ -1,8 +1,8 @@
 ---
 "description": "Erfahren Sie, wie Sie mit Aspose.Words für .NET seitenübergreifende Zeilenumbrüche in Word-Dokumenten deaktivieren, um die Lesbarkeit und Formatierung der Tabelle beizubehalten."
-"linktitle": "Zeilenformat&#58; Seitenumbruch deaktivieren"
+"linktitle": "Zeilenformat: Seitenumbruch deaktivieren"
 "second_title": "Aspose.Words Dokumentverarbeitungs-API"
-"title": "Zeilenformat&#58; Seitenumbruch deaktivieren"
+"title": "Zeilenformat: Seitenumbruch deaktivieren"
 "url": "/de/net/programming-with-tables/row-format-disable-break-across-pages/"
 "weight": 10
 ---

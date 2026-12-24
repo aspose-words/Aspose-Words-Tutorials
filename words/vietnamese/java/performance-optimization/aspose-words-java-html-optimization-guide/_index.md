@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Tìm hiểu cách tối ưu hóa việc xử lý tài liệu HTML bằng Aspose.Words cho Java. Tối ưu hóa việc tải tài nguyên, cải thiện hiệu suất và quản lý dữ liệu OLE hiệu quả."
-"title": "Tối ưu hóa việc xử lý tài liệu HTML với Aspose.Words Java&#58; Hướng dẫn đầy đủ"
+"title": "Tối ưu hóa việc xử lý tài liệu HTML với Aspose.Words Java: Hướng dẫn đầy đủ"
 "url": "/vi/java/performance-optimization/aspose-words-java-html-optimization-guide/"
 "weight": 1
 ---

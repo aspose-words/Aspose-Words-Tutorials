@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Poznaj sposoby wykonywania korespondencji seryjnej przy użyciu niestandardowych źródeł danych w języku Java za pomocą Aspose.Words, poznaj najlepsze praktyki i praktyczne zastosowania."
-"title": "Korespondencja seryjna w Javie z niestandardowymi danymi przy użyciu Aspose.Words&#58; Kompleksowy przewodnik"
+"title": "Korespondencja seryjna w Javie z niestandardowymi danymi przy użyciu Aspose.Words: Kompleksowy przewodnik"
 "url": "/pl/java/mail-merge-reporting/aspose-words-java-custom-mail-merge/"
 "weight": 1
 ---

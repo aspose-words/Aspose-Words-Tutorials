@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Aprenda a dominar la fusión de documentos con Aspose.Words en Python, centrándose en \"Mantener numeración de origen\" e \"Insertar en marcador\". ¡Mejore sus habilidades de procesamiento de documentos hoy mismo!"
-"title": "Domine Aspose.Words para la fusión de documentos en Python&#58; mantenga la numeración de origen e inserte en marcadores"
+"title": "Domine Aspose.Words para la fusión de documentos en Python: mantenga la numeración de origen e inserte en marcadores"
 "url": "/es/python-net/mail-merge-reporting/mastering-aspose-words-document-merging-python/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Scopri come migliorare i tuoi documenti utilizzando le funzionalità avanzate di Aspose.Words per Java. Questa guida tratta di bordi dei caratteri, formattazione dei paragrafi e altro ancora."
-"title": "Bordi avanzati dei documenti con Aspose.Words per Java&#58; una guida completa"
+"title": "Bordi avanzati dei documenti con Aspose.Words per Java: una guida completa"
 "url": "/it/java/headers-footers-page-setup/advanced-document-borders-aspose-words-java/"
 "weight": 1
 ---

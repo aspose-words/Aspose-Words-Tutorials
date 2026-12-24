@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Aprenda a remover e personalizar bordas de parágrafos com eficiência usando o Aspose.Words para Python. Simplifique seu processo de formatação de documentos."
-"title": "Dominando Bordas de Parágrafos em Python com Aspose.Words&#58; Um Guia Completo"
+"title": "Dominando Bordas de Parágrafos em Python com Aspose.Words: Um Guia Completo"
 "url": "/pt/python-net/formatting-styles/aspose-words-python-remove-customize-borders/"
 "weight": 1
 ---

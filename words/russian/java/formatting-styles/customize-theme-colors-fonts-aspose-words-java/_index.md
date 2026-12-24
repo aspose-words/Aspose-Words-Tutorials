@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Узнайте, как настроить цвета темы и шрифты с помощью Aspose.Words для Java с помощью этого всеобъемлющего руководства. Улучшайте эстетику документа программно."
-"title": "Настройка цветов и шрифтов темы в Aspose.Words Java&#58; Полное руководство"
+"title": "Настройка цветов и шрифтов темы в Aspose.Words Java: Полное руководство"
 "url": "/ru/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/"
 "weight": 1
 ---

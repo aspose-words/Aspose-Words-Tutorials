@@ -1,6 +1,6 @@
 ---
 "description": "Aspose.Words for Java'yı optimize etmeye yönelik en iyi 7 eğitimimizi keşfedin. Belge işleme uygulamalarınızda performansı ve verimliliği artırmayı öğrenin."
-"title": "Aspose.Words Java&#58; Performans ve Optimizasyon Eğitimleri"
+"title": "Aspose.Words Java: Performans ve Optimizasyon Eğitimleri"
 "url": "/tr/java/performance-optimization/"
 "weight": 14
 ---

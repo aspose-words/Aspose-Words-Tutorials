@@ -1,5 +1,5 @@
 ---
-title: "Optimizing Document Saving in Python&#58; Aspose.Words XAML Flow and Progress Callbacks"
+title: "Optimizing Document Saving in Python: Aspose.Words XAML Flow and Progress Callbacks"
 description: "Learn how to optimize document saving with Aspose.Words for Python using XAML flow format and progress callbacks. Enhance efficiency in managing documents."
 date: "2025-03-29"
 weight: 1

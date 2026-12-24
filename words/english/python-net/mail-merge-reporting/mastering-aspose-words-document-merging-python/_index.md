@@ -1,5 +1,5 @@
 ---
-title: "Master Aspose.Words for Document Merging in Python&#58; Keep Source Numbering & Insert at Bookmark"
+title: "Master Aspose.Words for Document Merging in Python: Keep Source Numbering & Insert at Bookmark"
 description: "Learn how to master document merging with Aspose.Words in Python, focusing on 'Keep Source Numbering' and 'Insert at Bookmark'. Enhance your document processing skills today!"
 date: "2025-03-29"
 weight: 1

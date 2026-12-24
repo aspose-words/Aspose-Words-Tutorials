@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Pelajari cara mengelola gaya dokumen secara efisien dengan Aspose.Words untuk Java dengan menghapus gaya yang tidak digunakan dan duplikat, meningkatkan kinerja dan pemeliharaan."
-"title": "Mengoptimalkan Gaya Kata di Java Menggunakan Aspose.Words&#58; Hapus Gaya yang Tidak Digunakan dan Duplikat"
+"title": "Mengoptimalkan Gaya Kata di Java Menggunakan Aspose.Words: Hapus Gaya yang Tidak Digunakan dan Duplikat"
 "url": "/id/java/formatting-styles/optimize-word-styles-aspose-java/"
 "weight": 1
 ---

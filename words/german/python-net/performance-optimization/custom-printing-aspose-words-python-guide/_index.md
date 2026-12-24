@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Erfahren Sie, wie Sie die Druckeinstellungen für Word-Dokumente mit Aspose.Words und Python anpassen. Beherrschen Sie Papierformat, Ausrichtung und Fachkonfigurationen."
-"title": "Benutzerdefiniertes Drucken mit Aspose.Words in Python&#58; Ein Entwicklerhandbuch für erweitertes Dokumentenmanagement"
+"title": "Benutzerdefiniertes Drucken mit Aspose.Words in Python: Ein Entwicklerhandbuch für erweitertes Dokumentenmanagement"
 "url": "/de/python-net/performance-optimization/custom-printing-aspose-words-python-guide/"
 "weight": 1
 ---

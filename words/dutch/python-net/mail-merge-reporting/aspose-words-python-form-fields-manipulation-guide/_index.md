@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Beheers geautomatiseerde documentverwerking in Python met Aspose.Words. Leer hoe je formuliervelden, inclusief keuzelijsten en tekstinvoer, bewerkt met onze uitgebreide gids."
-"title": "Verbeter uw Python-projecten&#58; beheers de manipulatie van formuliervelden met Aspose.Words voor Python"
+"title": "Verbeter uw Python-projecten: beheers de manipulatie van formuliervelden met Aspose.Words voor Python"
 "url": "/nl/python-net/mail-merge-reporting/aspose-words-python-form-fields-manipulation-guide/"
 "weight": 1
 ---

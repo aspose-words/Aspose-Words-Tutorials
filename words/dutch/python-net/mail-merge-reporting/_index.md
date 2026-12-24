@@ -1,6 +1,6 @@
 ---
 "description": "Leer Aspose.Words voor Python-net met onze tutorials over samenvoegen en rapportage. Verbeter uw vaardigheden in documentautomatisering en stroomlijn uw processen voor datarapportage."
-"title": "Aspose.Words Python-net&#58; Zelfstudies voor samenvoegen en rapporteren"
+"title": "Aspose.Words Python-net: Zelfstudies voor samenvoegen en rapporteren"
 "url": "/nl/python-net/mail-merge-reporting/"
 "weight": 7
 ---

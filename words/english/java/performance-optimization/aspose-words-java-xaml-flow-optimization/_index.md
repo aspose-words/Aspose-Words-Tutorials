@@ -1,5 +1,5 @@
 ---
-title: "Master XAML Flow Optimization with Aspose.Words for Java&#58; A Comprehensive Guide"
+title: "Master XAML Flow Optimization with Aspose.Words for Java: A Comprehensive Guide"
 description: "Learn how to optimize XAML flow in Java using Aspose.Words. This guide covers image handling, progress callbacks, and more."
 date: "2025-03-28"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Naučte se, jak optimalizovat tisk PCL pomocí Aspose.Words pro Python. Zvyšte produktivitu rastrováním prvků, správou písem a zachováním nastavení zásobníků papíru."
-"title": "Optimalizace tisku Master PCL s Aspose.Words v Pythonu&#58; Komplexní průvodce"
+"title": "Optimalizace tisku Master PCL s Aspose.Words v Pythonu: Komplexní průvodce"
 "url": "/cs/python-net/performance-optimization/optimize-pcl-printing-aspose-words-python/"
 "weight": 1
 ---

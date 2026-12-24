@@ -1,6 +1,6 @@
 ---
 "description": "Découvrez les tutoriels Java Aspose.Words sur le publipostage et les rapports. Apprenez à automatiser la génération de documents, à améliorer les fonctionnalités de reporting et à rationaliser les processus métier."
-"title": "Aspose.Words Java &#58; tutoriels de publipostage et de création de rapports pour développeurs"
+"title": "Aspose.Words Java : tutoriels de publipostage et de création de rapports pour développeurs"
 "url": "/fr/java/mail-merge-reporting/"
 "weight": 7
 ---

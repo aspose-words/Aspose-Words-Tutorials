@@ -1,5 +1,5 @@
 ---
-title: "Mastering Paragraph Borders in Python with Aspose.Words&#58; A Complete Guide"
+title: "Mastering Paragraph Borders in Python with Aspose.Words: A Complete Guide"
 description: "Learn how to efficiently remove and customize paragraph borders using Aspose.Words for Python. Streamline your document formatting process."
 date: "2025-03-29"
 weight: 1

@@ -1,6 +1,6 @@
 ---
 "description": "Padroneggia Aspose.Words per Python-net con i nostri tutorial su stampa unione e reporting. Migliora le tue competenze di automazione dei documenti e semplifica i tuoi processi di reporting dei dati."
-"title": "Aspose.Words Python-net&#58; Tutorial su unione e creazione di report"
+"title": "Aspose.Words Python-net: Tutorial su unione e creazione di report"
 "url": "/it/python-net/mail-merge-reporting/"
 "weight": 7
 ---

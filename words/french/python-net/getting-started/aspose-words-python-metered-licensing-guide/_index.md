@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Découvrez comment implémenter des licences mesurées avec Aspose.Words pour Python pour suivre et gérer efficacement l'utilisation des documents dans vos applications."
-"title": "Guide des licences mesurées pour Aspose.Words en Python &#58; suivi efficace de l'utilisation des documents"
+"title": "Guide des licences mesurées pour Aspose.Words en Python : suivi efficace de l'utilisation des documents"
 "url": "/fr/python-net/getting-started/aspose-words-python-metered-licensing-guide/"
 "weight": 1
 ---

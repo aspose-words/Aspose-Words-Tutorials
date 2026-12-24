@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Dowiedz się, jak opanować scalanie dokumentów za pomocą Aspose.Words w Pythonie, skupiając się na „Keep Source Numbering” i „Insert at Bookmark”. Popraw swoje umiejętności przetwarzania dokumentów już dziś!"
-"title": "Master Aspose.Words do scalania dokumentów w Pythonie&#58; Zachowaj numerację źródłową i wstaw jako zakładkę"
+"title": "Master Aspose.Words do scalania dokumentów w Pythonie: Zachowaj numerację źródłową i wstaw jako zakładkę"
 "url": "/pl/python-net/mail-merge-reporting/mastering-aspose-words-document-merging-python/"
 "weight": 1
 ---

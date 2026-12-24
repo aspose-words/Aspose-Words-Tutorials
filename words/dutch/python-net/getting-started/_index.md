@@ -1,6 +1,6 @@
 ---
 "description": "Ontdek essentiële tutorials om aan de slag te gaan met Aspose.Words met Python-net. Perfect voor ontwikkelaars die de mogelijkheden voor documentverwerking willen verbeteren."
-"title": "Aan de slag met Aspose.Words voor Python-net&#58; essentiële tutorials"
+"title": "Aan de slag met Aspose.Words voor Python-net: essentiële tutorials"
 "url": "/nl/python-net/getting-started/"
 "weight": 1
 ---

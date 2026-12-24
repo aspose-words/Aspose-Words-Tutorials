@@ -1,6 +1,6 @@
 ---
 "description": "Aspose.Words for Java 최적화에 대한 최고의 튜토리얼 7개를 살펴보세요. 문서 처리 애플리케이션의 성능과 효율성을 향상시키는 방법을 알아보세요."
-"title": "Aspose.Words Java&#58; 성능 및 최적화 튜토리얼"
+"title": "Aspose.Words Java: 성능 및 최적화 튜토리얼"
 "url": "/ko/java/performance-optimization/"
 "weight": 14
 ---

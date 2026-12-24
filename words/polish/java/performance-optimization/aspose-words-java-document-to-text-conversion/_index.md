@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Dowiedz się, jak skutecznie konwertować dokumenty na tekst za pomocą Aspose.Words for Java, skutecznie obsługując tabulatory pozycji bezwzględnej. Postępuj zgodnie z tym przewodnikiem, aby zwiększyć wydajność przetwarzania dokumentów."
-"title": "Optymalizacja konwersji dokumentu na tekst za pomocą Aspose.Words Java&#58; Opanowanie wydajności i efektywności"
+"title": "Optymalizacja konwersji dokumentu na tekst za pomocą Aspose.Words Java: Opanowanie wydajności i efektywności"
 "url": "/pl/java/performance-optimization/aspose-words-java-document-to-text-conversion/"
 "weight": 1
 ---

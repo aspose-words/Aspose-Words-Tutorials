@@ -1,6 +1,6 @@
 ---
 "description": "Przeglądaj nasze kompleksowe samouczki Aspose.Words na temat Python-net do zarządzania treścią. Idealne dla programistów, którzy chcą poprawić umiejętności obsługi dokumentów i automatyzacji."
-"title": "Aspose.Words Python-net Tutorials&#58; Przewodnik po zarządzaniu treścią"
+"title": "Aspose.Words Python-net Tutorials: Przewodnik po zarządzaniu treścią"
 "url": "/pl/python-net/content-management/"
 "weight": 3
 ---

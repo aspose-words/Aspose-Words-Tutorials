@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Tìm hiểu cách tạo đường viền tài liệu động bằng Aspose.Words cho Python. Nắm vững các kỹ thuật tạo kiểu đường viền văn bản và bảng."
-"title": "Đường viền tài liệu động với Aspose.Words cho Python&#58; Hướng dẫn toàn diện"
+"title": "Đường viền tài liệu động với Aspose.Words cho Python: Hướng dẫn toàn diện"
 "url": "/vi/python-net/formatting-styles/aspose-words-python-dynamic-borders/"
 "weight": 1
 ---

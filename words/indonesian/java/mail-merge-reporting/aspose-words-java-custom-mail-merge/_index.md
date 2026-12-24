@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Pelajari cara melakukan gabungan surat menggunakan sumber data kustom di Java dengan Aspose.Words, termasuk praktik terbaik dan aplikasi praktis."
-"title": "Mail Merge di Java dengan Data Kustom Menggunakan Aspose.Words&#58; Panduan Lengkap"
+"title": "Mail Merge di Java dengan Data Kustom Menggunakan Aspose.Words: Panduan Lengkap"
 "url": "/id/java/mail-merge-reporting/aspose-words-java-custom-mail-merge/"
 "weight": 1
 ---

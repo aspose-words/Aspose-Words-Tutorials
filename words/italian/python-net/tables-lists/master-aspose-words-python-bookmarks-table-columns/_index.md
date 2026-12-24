@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Impara a inserire, rimuovere e gestire in modo efficiente segnalibri e colonne di tabelle utilizzando Aspose.Words per Python. Migliora l'elaborazione dei tuoi documenti con esempi pratici e suggerimenti sulle prestazioni."
-"title": "Padroneggiare Aspose.Words in Python&#58; inserire, rimuovere e gestire in modo efficiente segnalibri e colonne di tabelle"
+"title": "Padroneggiare Aspose.Words in Python: inserire, rimuovere e gestire in modo efficiente segnalibri e colonne di tabelle"
 "url": "/it/python-net/tables-lists/master-aspose-words-python-bookmarks-table-columns/"
 "weight": 1
 ---

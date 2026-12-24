@@ -1,6 +1,6 @@
 ---
 "description": "Fedezd fel átfogó Aspose.Words oktatóanyagainkat a Python-net tartalomkezelési platformon. Tökéletes választás azoknak a fejlesztőknek, akik szeretnék fejleszteni dokumentumkezelési és automatizálási készségeiket."
-"title": "Aspose.Words Python-net oktatóanyagok&#58; Tartalomkezelési útmutató"
+"title": "Aspose.Words Python-net oktatóanyagok: Tartalomkezelési útmutató"
 "url": "/hu/python-net/content-management/"
 "weight": 3
 ---

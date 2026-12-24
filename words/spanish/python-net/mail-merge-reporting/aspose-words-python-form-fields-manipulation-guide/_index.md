@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Domine la gestión automatizada de documentos en Python con Aspose.Words. Aprenda a manipular campos de formulario, incluyendo cuadros combinados y entradas de texto, con nuestra guía completa."
-"title": "Mejore sus proyectos de Python&#58; Domine la manipulación de campos de formulario con Aspose.Words para Python"
+"title": "Mejore sus proyectos de Python: Domine la manipulación de campos de formulario con Aspose.Words para Python"
 "url": "/es/python-net/mail-merge-reporting/aspose-words-python-form-fields-manipulation-guide/"
 "weight": 1
 ---

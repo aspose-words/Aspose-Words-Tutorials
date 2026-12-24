@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Aspose.Words를 사용하여 Java 애플리케이션에 디지털 서명 기능을 원활하게 통합하는 방법을 알아보세요. 이 가이드에서는 디지털 서명의 로드, 검증, 서명 및 제거에 대해 다룹니다."
-"title": "Aspose.Words를 활용한 Java 디지털 서명 마스터하기&#58; 종합 가이드"
+"title": "Aspose.Words를 활용한 Java 디지털 서명 마스터하기: 종합 가이드"
 "url": "/ko/java/security-protection/master-digital-signatures-aspose-words-java/"
 "weight": 1
 ---

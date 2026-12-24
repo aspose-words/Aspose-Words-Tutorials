@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Leer hoe u bewerkbare bereiken in beveiligde documenten kunt maken en beheren met Aspose.Words voor Python. Verbeter uw documentbeheermogelijkheden vandaag nog."
-"title": "Beheers bewerkbare bereiken in Aspose.Words voor Python&#58; een uitgebreide gids"
+"title": "Beheers bewerkbare bereiken in Aspose.Words voor Python: een uitgebreide gids"
 "url": "/nl/python-net/content-management/aspose-words-python-editable-ranges-guide/"
 "weight": 1
 ---

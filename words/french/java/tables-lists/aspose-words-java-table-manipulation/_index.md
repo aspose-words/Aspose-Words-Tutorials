@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Apprenez à manipuler efficacement les tableaux dans des documents Word avec Aspose.Words pour Java. Ce guide aborde l'insertion, la suppression de colonnes et la conversion de données de colonnes avec des exemples de code."
-"title": "Maîtriser la manipulation de tableaux dans les documents Word avec Aspose.Words pour Java &#58; un guide complet"
+"title": "Maîtriser la manipulation de tableaux dans les documents Word avec Aspose.Words pour Java : un guide complet"
 "url": "/fr/java/tables-lists/aspose-words-java-table-manipulation/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Aspose.Words for Java kullanarak sayfa kenar boşluklarını noktalar, inçler, milimetreler ve pikseller arasında sorunsuz bir şekilde nasıl dönüştüreceğinizi öğrenin. Bu kılavuz, kurulumu, dönüştürme tekniklerini ve gerçek dünya uygulamalarını kapsar."
-"title": "Aspose.Words for Java'da Ana Marj Dönüşümleri&#58; Sayfa Kurulumuna İlişkin Tam Kılavuz"
+"title": "Aspose.Words for Java'da Ana Marj Dönüşümleri: Sayfa Kurulumuna İlişkin Tam Kılavuz"
 "url": "/tr/java/headers-footers-page-setup/master-margin-conversions-aspose-words-java/"
 "weight": 1
 ---

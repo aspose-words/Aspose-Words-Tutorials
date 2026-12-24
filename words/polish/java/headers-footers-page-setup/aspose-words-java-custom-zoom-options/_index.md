@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Dowiedz się, jak dostosować współczynniki powiększenia, ustawić typy widoku i zarządzać estetyką dokumentu za pomocą Aspose.Words w Javie. Ulepsz prezentację swojego dokumentu bez wysiłku."
-"title": "Aspose.Words Java&#58; Niestandardowe opcje powiększania i wyświetlania Przewodnik po ulepszonej prezentacji dokumentów"
+"title": "Aspose.Words Java: Niestandardowe opcje powiększania i wyświetlania Przewodnik po ulepszonej prezentacji dokumentów"
 "url": "/pl/java/headers-footers-page-setup/aspose-words-java-custom-zoom-options/"
 "weight": 1
 ---

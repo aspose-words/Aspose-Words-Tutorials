@@ -1,5 +1,5 @@
 ---
-title: "Unlock the Power of Document Automation&#58; Creating Secure and Compliant DOCX Files with Aspose.Words in Python"
+title: "Unlock the Power of Document Automation: Creating Secure and Compliant DOCX Files with Aspose.Words in Python"
 description: "Master document automation by creating secure, compliant DOCX files using Aspose.Words in Python. Learn how to apply security features and optimize performance."
 date: "2025-03-29"
 weight: 1

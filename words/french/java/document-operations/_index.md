@@ -1,6 +1,6 @@
 ---
 "description": "Découvrez notre guide complet sur Aspose.Words pour Java, axé sur les opérations documentaires. Améliorez vos compétences avec 13 tutoriels experts conçus pour les développeurs."
-"title": "Maîtriser Aspose.Words Java &#58; Tutoriels sur les opérations sur les documents"
+"title": "Maîtriser Aspose.Words Java : Tutoriels sur les opérations sur les documents"
 "url": "/fr/java/document-operations/"
 "weight": 2
 ---

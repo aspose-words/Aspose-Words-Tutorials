@@ -1,6 +1,6 @@
 ---
 "description": "Upptäck viktiga handledningar för att komma igång med Aspose.Words med Python-net. Perfekt för utvecklare som vill förbättra dokumentbehandlingsfunktionerna."
-"title": "Komma igång med Aspose.Words för Python-net&#58; Viktiga handledningar"
+"title": "Komma igång med Aspose.Words för Python-net: Viktiga handledningar"
 "url": "/sv/python-net/getting-started/"
 "weight": 1
 ---

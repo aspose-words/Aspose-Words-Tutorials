@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Apprenez à automatiser la signature de documents avec Aspose.Words pour Java. Ce tutoriel couvre la configuration de votre environnement, la création de données de test, l'ajout de lignes de signature et la signature numérique des documents."
-"title": "Automatisez la signature de documents en Java avec Aspose.Words &#58; un guide complet"
+"title": "Automatisez la signature de documents en Java avec Aspose.Words : un guide complet"
 "url": "/fr/java/mail-merge-reporting/aspose-words-java-document-signing-tutorial/"
 "weight": 1
 ---

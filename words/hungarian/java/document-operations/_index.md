@@ -1,6 +1,6 @@
 ---
 "description": "Fedezd fel az Aspose.Words for Java átfogó útmutatónkat, amely a dokumentumműveletekre összpontosít. Fejleszd készségeidet 13 szakértői oktatóanyaggal, amelyek fejlesztők számára készültek."
-"title": "Aspose.Words Java mesterképzés&#58; Dokumentumműveletek oktatóanyagok"
+"title": "Aspose.Words Java mesterképzés: Dokumentumműveletek oktatóanyagok"
 "url": "/hu/java/document-operations/"
 "weight": 2
 ---

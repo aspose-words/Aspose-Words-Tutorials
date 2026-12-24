@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Scopri come convertire senza problemi i margini di pagina tra punti, pollici, millimetri e pixel utilizzando Aspose.Words per Java. Questa guida illustra la configurazione, le tecniche di conversione e le applicazioni pratiche."
-"title": "Padroneggiare le conversioni dei margini in Aspose.Words per Java&#58; una guida completa all'impostazione della pagina"
+"title": "Padroneggiare le conversioni dei margini in Aspose.Words per Java: una guida completa all'impostazione della pagina"
 "url": "/it/java/headers-footers-page-setup/master-margin-conversions-aspose-words-java/"
 "weight": 1
 ---

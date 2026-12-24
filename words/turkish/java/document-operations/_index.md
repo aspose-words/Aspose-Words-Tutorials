@@ -1,6 +1,6 @@
 ---
 "description": "Belge işlemlerine odaklanan Aspose.Words for Java hakkındaki kapsamlı kılavuzumuzu keşfedin. Geliştiricilere özel 13 uzman eğitimiyle becerilerinizi geliştirin."
-"title": "Master Aspose.Words Java&#58; Belge İşlemleri Eğitimleri"
+"title": "Master Aspose.Words Java: Belge İşlemleri Eğitimleri"
 "url": "/tr/java/document-operations/"
 "weight": 2
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Lär dig hur du optimerar bildhanteringen i RTF-dokument med Aspose.Words för Python. Spara bilder som WMF-format och säkerställ kompatibilitet med äldre läsare."
-"title": "Optimera RTF-bildhantering i Python med Aspose.Words API &#50; Spara som WMF och säkerställa kompatibilitet"
+"title": "Optimera RTF-bildhantering i Python med Aspose.Words API: Spara som WMF och säkerställa kompatibilitet"
 "url": "/sv/python-net/images-shapes/optimize-rtf-image-handling-aspose-words-python/"
 "weight": 1
 ---

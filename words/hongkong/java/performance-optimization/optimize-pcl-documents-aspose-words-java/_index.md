@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "了解如何使用 Aspose.Words for Java 最佳化 PCL 文件。本指南涵蓋光柵化、字體回退、替換和紙盤保存。"
-"title": "使用 Aspose.Words for Java 優化 PCL 文件&#58;綜合指南"
+"title": "使用 Aspose.Words for Java 優化 PCL 文件:綜合指南"
 "url": "/zh-hant/java/performance-optimization/optimize-pcl-documents-aspose-words-java/"
 "weight": 1
 ---

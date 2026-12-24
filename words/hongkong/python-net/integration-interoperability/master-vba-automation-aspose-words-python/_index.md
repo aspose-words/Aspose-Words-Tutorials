@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "了解如何使用 Python 自動化 Microsoft Word VBA 專案。本指南介紹使用 Aspose.Words 建立、複製、檢查保護狀態以及管理 VBA 專案中的參考。"
-"title": "使用 Aspose.Words for Python 掌握 VBA 自動化&#58;建立、複製和管理專案的完整指南"
+"title": "使用 Aspose.Words for Python 掌握 VBA 自動化:建立、複製和管理專案的完整指南"
 "url": "/zh-hant/python-net/integration-interoperability/master-vba-automation-aspose-words-python/"
 "weight": 1
 ---

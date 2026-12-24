@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Pelajari cara mengoptimalkan gaya dokumen menggunakan Aspose.Words untuk Python. Hapus gaya yang tidak digunakan dan duplikat, tingkatkan alur kerja Anda, dan tingkatkan kinerja."
-"title": "Menguasai Aspose.Words Python&#58; Mengoptimalkan Manajemen Gaya Dokumen"
+"title": "Menguasai Aspose.Words Python: Mengoptimalkan Manajemen Gaya Dokumen"
 "url": "/id/python-net/formatting-styles/aspose-words-python-style-management/"
 "weight": 1
 ---

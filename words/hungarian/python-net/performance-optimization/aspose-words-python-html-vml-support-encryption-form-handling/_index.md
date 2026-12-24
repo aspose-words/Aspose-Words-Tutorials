@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Tanuld meg optimalizálni a HTML dokumentumokat az Aspose.Words for Python használatával. Kezeld a VML grafikákat, titkosítsd biztonságosan a dokumentumokat, és könnyedén kezeld az űrlapelemeket."
-"title": "Aspose.Words Pythonhoz&#58; HTML optimalizálás mesterfokon VML-lel, titkosítással és űrlapkezeléssel"
+"title": "Aspose.Words Pythonhoz: HTML optimalizálás mesterfokon VML-lel, titkosítással és űrlapkezeléssel"
 "url": "/hu/python-net/performance-optimization/aspose-words-python-html-vml-support-encryption-form-handling/"
 "weight": 1
 ---

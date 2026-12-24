@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Beheer digitale handtekeningen in uw Java-applicaties met Aspose.Words. Leer hoe u documenthandtekeningen effectief kunt laden, herhalen en valideren."
-"title": "Aspose.Words voor Java&#58; digitale handtekeningen beheren - een uitgebreide handleiding"
+"title": "Aspose.Words voor Java: digitale handtekeningen beheren - een uitgebreide handleiding"
 "url": "/nl/java/security-protection/aspose-words-java-digital-signature-management/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "了解如何使用 Aspose.Words 和 Python 自訂 Word 文件的列印設定。掌握紙張尺寸、方向和紙盤配置。"
-"title": "使用 Python 中的 Aspose.Words 進行自訂列印&#58;開發人員高階文件管理指南"
+"title": "使用 Python 中的 Aspose.Words 進行自訂列印:開發人員高階文件管理指南"
 "url": "/zh-hant/python-net/performance-optimization/custom-printing-aspose-words-python-guide/"
 "weight": 1
 ---

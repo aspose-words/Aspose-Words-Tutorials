@@ -1,6 +1,6 @@
 ---
 "description": "Python-netを使ったヘッダー、フッター、ページ設定に関するAspose.Wordsチュートリアルをご覧ください。ドキュメントの書式設定を簡単に強化する方法を学びましょう。"
-"title": "Aspose.Words Python-net&#58; ヘッダー、フッター、ページ設定チュートリアル"
+"title": "Aspose.Words Python-net: ヘッダー、フッター、ページ設定チュートリアル"
 "url": "/ja/python-net/headers-footers-page-setup/"
 "weight": 8
 ---

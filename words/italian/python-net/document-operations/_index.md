@@ -1,6 +1,6 @@
 ---
 "description": "Esplora i nostri tutorial completi su Aspose.Words sulle operazioni sui documenti con Python-net. Migliora le tue competenze nella gestione efficiente ed efficace dei documenti Word."
-"title": "Aspose.Words Python-net&#58; padroneggia le operazioni sui documenti con 11 tutorial"
+"title": "Aspose.Words Python-net: padroneggia le operazioni sui documenti con 11 tutorial"
 "url": "/it/python-net/document-operations/"
 "weight": 2
 ---

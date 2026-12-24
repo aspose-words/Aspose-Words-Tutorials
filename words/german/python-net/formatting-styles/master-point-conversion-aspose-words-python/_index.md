@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Meistern Sie die Punktkonvertierung zwischen Zoll, Millimeter und Pixel mit Leichtigkeit mit Aspose.Words für Python. Optimieren Sie die Dokumentformatierung effizient."
-"title": "Umfassender Leitfaden zur Punktkonvertierung in Aspose.Words für Python&#58; Zoll, Millimeter und Pixel"
+"title": "Umfassender Leitfaden zur Punktkonvertierung in Aspose.Words für Python: Zoll, Millimeter und Pixel"
 "url": "/de/python-net/formatting-styles/master-point-conversion-aspose-words-python/"
 "weight": 1
 ---

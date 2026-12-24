@@ -1,6 +1,6 @@
 ---
 "description": "Python-netのテーブルとリストに焦点を当てたAspose.Wordsチュートリアルで、ドキュメント処理スキルを向上させましょう。実践的で実用的な洞察を求める開発者に最適です。"
-"title": "Aspose.Words Python-net&#58; テーブルとリストをマスターするチュートリアル"
+"title": "Aspose.Words Python-net: テーブルとリストをマスターするチュートリアル"
 "url": "/ja/python-net/tables-lists/"
 "weight": 5
 ---

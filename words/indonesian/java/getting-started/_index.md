@@ -1,6 +1,6 @@
 ---
 "description": "Jelajahi tutorial Java Aspose.Words kami yang dirancang untuk membantu pengembang memulai dengan fitur manipulasi dokumen yang canggih. Pelajari cara mengintegrasikan dan memanfaatkan Aspose.Words secara efektif dalam proyek Anda."
-"title": "Aspose.Words Java&#58; Tutorial Memulai untuk Pengembang"
+"title": "Aspose.Words Java: Tutorial Memulai untuk Pengembang"
 "url": "/id/java/getting-started/"
 "weight": 1
 ---

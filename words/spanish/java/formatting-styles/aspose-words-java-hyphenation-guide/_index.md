@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Aprenda a gestionar diccionarios de separación de palabras en documentos con Aspose.Words para Java. Mejore sus habilidades de formato de documentos con esta guía completa."
-"title": "Domine la separación de palabras con Aspose.Words para Java&#58; su guía definitiva para el formato de documentos"
+"title": "Domine la separación de palabras con Aspose.Words para Java: su guía definitiva para el formato de documentos"
 "url": "/es/java/formatting-styles/aspose-words-java-hyphenation-guide/"
 "weight": 1
 ---

@@ -1,6 +1,6 @@
 ---
 "description": "Jelajahi tutorial Java Aspose.Words kami yang komprehensif tentang tabel dan daftar, yang dirancang untuk meningkatkan keterampilan manipulasi dokumen Anda. Sempurna bagi pengembang yang mencari teknik tingkat lanjut."
-"title": "Tutorial Java Aspose.Words&#58; Menguasai Tabel & Daftar"
+"title": "Tutorial Java Aspose.Words: Menguasai Tabel & Daftar"
 "url": "/id/java/tables-lists/"
 "weight": 5
 ---

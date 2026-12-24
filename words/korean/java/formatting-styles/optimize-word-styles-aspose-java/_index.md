@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Aspose.Words for Java를 사용하여 사용되지 않거나 중복된 스타일을 제거하고 성능과 유지 관리성을 향상시켜 문서 스타일을 효율적으로 관리하는 방법을 알아보세요."
-"title": "Aspose.Words를 사용하여 Java에서 Word 스타일 최적화&#58; 사용되지 않거나 중복된 스타일 제거"
+"title": "Aspose.Words를 사용하여 Java에서 Word 스타일 최적화: 사용되지 않거나 중복된 스타일 제거"
 "url": "/ko/java/formatting-styles/optimize-word-styles-aspose-java/"
 "weight": 1
 ---

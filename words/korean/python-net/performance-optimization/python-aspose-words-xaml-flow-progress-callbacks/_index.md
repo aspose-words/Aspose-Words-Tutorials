@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "XAML 플로우 포맷과 진행률 콜백을 사용하여 Aspose.Words for Python에서 문서 저장을 최적화하는 방법을 알아보세요. 문서 관리 효율성을 높여 보세요."
-"title": "Python에서 문서 저장 최적화하기&#58; Aspose.Words XAML 흐름 및 진행 콜백"
+"title": "Python에서 문서 저장 최적화하기: Aspose.Words XAML 흐름 및 진행 콜백"
 "url": "/ko/python-net/performance-optimization/python-aspose-words-xaml-flow-progress-callbacks/"
 "weight": 1
 ---

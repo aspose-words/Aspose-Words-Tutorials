@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Tìm hiểu cách sử dụng Aspose.Words cho Python để hiển thị hiệu quả các trang tài liệu dưới dạng bitmap và tạo hình thu nhỏ chất lượng cao."
-"title": "Tối ưu hóa việc kết xuất tài liệu với Aspose.Words cho Python&#58; Hướng dẫn dành cho nhà phát triển"
+"title": "Tối ưu hóa việc kết xuất tài liệu với Aspose.Words cho Python: Hướng dẫn dành cho nhà phát triển"
 "url": "/vi/python-net/performance-optimization/optimize-document-rendering-aspose-words-python/"
 "weight": 1
 ---

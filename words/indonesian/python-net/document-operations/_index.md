@@ -1,6 +1,6 @@
 ---
 "description": "Jelajahi tutorial Aspose.Words kami yang komprehensif tentang pengoperasian dokumen menggunakan Python-net. Tingkatkan keterampilan Anda dalam menangani dokumen Word secara efisien dan efektif."
-"title": "Aspose.Words Python-net&#58; Kuasai Operasi Dokumen dengan 11 Tutorial"
+"title": "Aspose.Words Python-net: Kuasai Operasi Dokumen dengan 11 Tutorial"
 "url": "/id/python-net/document-operations/"
 "weight": 2
 ---

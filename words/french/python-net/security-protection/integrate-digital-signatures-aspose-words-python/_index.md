@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Apprenez à sécuriser vos documents Word avec des signatures numériques grâce à Aspose.Words pour Python. Simplifiez vos flux de travail et garantissez l'authenticité de vos documents sans effort."
-"title": "Intégrer des signatures numériques en Python à l'aide d'Aspose.Words &#58; un guide complet"
+"title": "Intégrer des signatures numériques en Python à l'aide d'Aspose.Words : un guide complet"
 "url": "/fr/python-net/security-protection/integrate-digital-signatures-aspose-words-python/"
 "weight": 1
 ---

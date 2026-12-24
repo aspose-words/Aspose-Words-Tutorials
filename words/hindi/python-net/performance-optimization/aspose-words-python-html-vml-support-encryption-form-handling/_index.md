@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "पायथन के लिए Aspose.Words का उपयोग करके HTML दस्तावेज़ों को अनुकूलित करना सीखें। VML ग्राफ़िक्स प्रबंधित करें, दस्तावेज़ों को सुरक्षित रूप से एन्क्रिप्ट करें, और फ़ॉर्म तत्वों को आसानी से संभालें।"
-"title": "Aspose.Words for Python&#58; VML, एन्क्रिप्शन और फॉर्म हैंडलिंग के साथ HTML ऑप्टिमाइज़ेशन में महारत हासिल करें"
+"title": "Aspose.Words for Python: VML, एन्क्रिप्शन और फॉर्म हैंडलिंग के साथ HTML ऑप्टिमाइज़ेशन में महारत हासिल करें"
 "url": "/hi/python-net/performance-optimization/aspose-words-python-html-vml-support-encryption-form-handling/"
 "weight": 1
 ---

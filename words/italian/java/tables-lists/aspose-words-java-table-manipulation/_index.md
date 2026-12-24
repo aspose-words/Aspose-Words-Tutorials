@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Scopri come manipolare in modo efficiente le tabelle nei documenti Word utilizzando Aspose.Words per Java. Questa guida illustra l'inserimento, la rimozione di colonne e la conversione dei dati delle colonne con esempi di codice."
-"title": "Manipolazione delle tabelle master nei documenti Word utilizzando Aspose.Words per Java&#58; una guida completa"
+"title": "Manipolazione delle tabelle master nei documenti Word utilizzando Aspose.Words per Java: una guida completa"
 "url": "/it/java/tables-lists/aspose-words-java-table-manipulation/"
 "weight": 1
 ---

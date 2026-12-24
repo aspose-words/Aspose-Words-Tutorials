@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Aprenda a utilizar Aspose.Words para Python para representar de manera eficiente páginas de documentos como mapas de bits y crear miniaturas de alta calidad."
-"title": "Optimice la representación de documentos con Aspose.Words para Python&#58; Guía para desarrolladores"
+"title": "Optimice la representación de documentos con Aspose.Words para Python: Guía para desarrolladores"
 "url": "/es/python-net/performance-optimization/optimize-document-rendering-aspose-words-python/"
 "weight": 1
 ---

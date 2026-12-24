@@ -1,5 +1,5 @@
 ---
-title: "AI Summarization & Translation in Python&#58; Aspose.Words and OpenAI Guide"
+title: "AI Summarization & Translation in Python: Aspose.Words and OpenAI Guide"
 description: "Learn how to automate AI summarization and translation using Aspose.Words for Python and OpenAI. This guide covers setup, implementation, and practical applications."
 date: "2025-03-29"
 weight: 1

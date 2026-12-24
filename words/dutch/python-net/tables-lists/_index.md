@@ -1,6 +1,6 @@
 ---
 "description": "Verbeter je vaardigheden in documentverwerking met Aspose.Words-tutorials gericht op tabellen en lijsten in Python-net. Perfect voor ontwikkelaars die op zoek zijn naar praktische, bruikbare inzichten."
-"title": "Aspose.Words Python-net&#58; Hoofdtabellen en lijsten Tutorials"
+"title": "Aspose.Words Python-net: Hoofdtabellen en lijsten Tutorials"
 "url": "/nl/python-net/tables-lists/"
 "weight": 5
 ---

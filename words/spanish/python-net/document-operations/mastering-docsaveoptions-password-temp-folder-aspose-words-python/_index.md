@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Un tutorial de código para Aspose.Words Python-net"
-"title": "Dominando DocSaveOptions&#58; Contraseña y carpeta temporal en Aspose.Words"
+"title": "Dominando DocSaveOptions: Contraseña y carpeta temporal en Aspose.Words"
 "url": "/es/python-net/document-operations/mastering-docsaveoptions-password-temp-folder-aspose-words-python/"
 "weight": 1
 ---

@@ -1,6 +1,6 @@
 ---
 "description": "Ontdek de beste Aspose.Words-tutorials over het integreren van afbeeldingen en vormen met Python.net. Verbeter je vaardigheden in documentautomatisering met praktische handleidingen."
-"title": "Aspose.Words Python-net&#58; Zelfstudies over afbeeldingen en vormen"
+"title": "Aspose.Words Python-net: Zelfstudies over afbeeldingen en vormen"
 "url": "/nl/python-net/images-shapes/"
 "weight": 6
 ---

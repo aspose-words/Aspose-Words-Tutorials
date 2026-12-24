@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Hướng dẫn mã cho Aspose.Words Python-net"
-"title": "Làm chủ DocSaveOptions&#58; Mật khẩu & Thư mục tạm thời trong Aspose.Words"
+"title": "Làm chủ DocSaveOptions: Mật khẩu & Thư mục tạm thời trong Aspose.Words"
 "url": "/vi/python-net/document-operations/mastering-docsaveoptions-password-temp-folder-aspose-words-python/"
 "weight": 1
 ---

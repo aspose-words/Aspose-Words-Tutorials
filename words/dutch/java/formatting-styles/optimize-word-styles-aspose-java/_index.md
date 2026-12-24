@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Leer hoe u documentstijlen efficiënt kunt beheren met Aspose.Words voor Java door ongebruikte en dubbele stijlen te verwijderen, waardoor de prestaties en het onderhoud worden verbeterd."
-"title": "Optimaliseer Word-stijlen in Java met Aspose.Words&#58; verwijder ongebruikte en dubbele stijlen"
+"title": "Optimaliseer Word-stijlen in Java met Aspose.Words: verwijder ongebruikte en dubbele stijlen"
 "url": "/nl/java/formatting-styles/optimize-word-styles-aspose-java/"
 "weight": 1
 ---

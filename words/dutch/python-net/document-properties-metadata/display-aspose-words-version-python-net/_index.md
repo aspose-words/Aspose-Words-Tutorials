@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Leer hoe u de geïnstalleerde versie van Aspose.Words voor Python kunt verifiëren via .NET. Deze handleiding behandelt de installatie, het ophalen van versie-informatie en praktische toepassingen."
-"title": "Hoe u de Aspose.Words-versie in Python en .NET kunt weergeven&#58; een stapsgewijze handleiding"
+"title": "Hoe u de Aspose.Words-versie in Python en .NET kunt weergeven: een stapsgewijze handleiding"
 "url": "/nl/python-net/document-properties-metadata/display-aspose-words-version-python-net/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Master Margin Conversions in Aspose.Words for Java&#58; A Complete Guide to Page Setup"
+title: "Master Margin Conversions in Aspose.Words for Java: A Complete Guide to Page Setup"
 description: "Learn how to seamlessly convert page margins between points, inches, millimeters, and pixels using Aspose.Words for Java. This guide covers setup, conversion techniques, and real-world applications."
 date: "2025-03-28"
 weight: 1

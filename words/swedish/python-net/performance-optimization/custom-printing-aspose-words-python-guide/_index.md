@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Lär dig hur du anpassar utskriftsinställningar för Word-dokument med Aspose.Words och Python. Behärska pappersstorlek, orientering och fackkonfigurationer."
-"title": "Anpassad utskrift med Aspose.Words i Python &#5; En utvecklarguide till avancerad dokumenthantering"
+"title": "Anpassad utskrift med Aspose.Words i Python: En utvecklarguide till avancerad dokumenthantering"
 "url": "/sv/python-net/performance-optimization/custom-printing-aspose-words-python-guide/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Optimize Word Documents Using Aspose.Words for Python&#58; A Complete Guide to Compatibility Settings"
+title: "Optimize Word Documents Using Aspose.Words for Python: A Complete Guide to Compatibility Settings"
 description: "Learn how to optimize Word documents for various MS Word versions using Aspose.Words in Python. This guide covers compatibility settings, performance tips, and practical applications."
 date: "2025-03-29"
 weight: 1

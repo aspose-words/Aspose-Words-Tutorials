@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Belge biçimlendirmesini iyileştirmek, XML okunabilirliğini artırmak ve bellek kullanımını verimli bir şekilde optimize etmek için Aspose.Words for Python'ı nasıl kullanacağınızı öğrenin."
-"title": "Aspose.Words for Python ile Belge Biçimlendirmede Ustalaşın&#58; XML Okunabilirliğini ve Bellek Verimliliğini Artırın"
+"title": "Aspose.Words for Python ile Belge Biçimlendirmede Ustalaşın: XML Okunabilirliğini ve Bellek Verimliliğini Artırın"
 "url": "/tr/python-net/formatting-styles/master-document-formatting-aspose-words-python/"
 "weight": 1
 ---

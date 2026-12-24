@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Découvrez comment effectuer des fusions de courrier à l'aide de sources de données personnalisées en Java avec Aspose.Words, y compris les meilleures pratiques et les applications pratiques."
-"title": "Publipostage en Java avec des données personnalisées à l'aide d'Aspose.Words &#58; un guide complet"
+"title": "Publipostage en Java avec des données personnalisées à l'aide d'Aspose.Words : un guide complet"
 "url": "/fr/java/mail-merge-reporting/aspose-words-java-custom-mail-merge/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Узнайте, как программно настраивать документы на Python с помощью Aspose.Words, задавая цвета страниц, импортируя узлы с пользовательскими стилями и применяя фоновые фигуры."
-"title": "Настройка главного документа на Python с использованием Aspose.Words&#58; Цвета страниц, импорт узлов и фоны"
+"title": "Настройка главного документа на Python с использованием Aspose.Words: Цвета страниц, импорт узлов и фоны"
 "url": "/ru/python-net/integration-interoperability/master-document-customization-aspose-words-python/"
 "weight": 1
 ---

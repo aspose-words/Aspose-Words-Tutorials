@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Dosya ve akış yöntemlerini kullanarak Aspose.Words Java lisansını nasıl kuracağınızı öğrenin. Projelerinize sorunsuz entegrasyon için ayrıntılı adımları keşfedin."
-"title": "Aspose.Words Java Lisans Kurulumu&#58; Dosya ve Akış Yöntemleri"
+"title": "Aspose.Words Java Lisans Kurulumu: Dosya ve Akış Yöntemleri"
 "url": "/tr/java/getting-started/aspose-words-java-license-setup-guide/"
 "weight": 1
 ---

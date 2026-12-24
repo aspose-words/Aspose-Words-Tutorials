@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Узнайте, как эффективно управлять переменными документа с помощью Aspose.Words для Python. В этом руководстве рассматривается добавление, обновление и отображение значений переменных в документах."
-"title": "Как управлять переменными документа с помощью Aspose.Words в Python&#58; Полное руководство"
+"title": "Как управлять переменными документа с помощью Aspose.Words в Python: Полное руководство"
 "url": "/ru/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/"
 "weight": 1
 ---

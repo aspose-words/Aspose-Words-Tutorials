@@ -1,6 +1,6 @@
 ---
 "description": "Làm chủ Aspose.Words for Java với hướng dẫn của chúng tôi về tiêu đề, chân trang và thiết lập trang. Nâng cao kỹ năng thao tác tài liệu của bạn với hướng dẫn từng bước."
-"title": "Hướng dẫn Java Aspose.Words&#58; Làm chủ tiêu đề, chân trang và thiết lập trang"
+"title": "Hướng dẫn Java Aspose.Words: Làm chủ tiêu đề, chân trang và thiết lập trang"
 "url": "/vi/java/headers-footers-page-setup/"
 "weight": 8
 ---

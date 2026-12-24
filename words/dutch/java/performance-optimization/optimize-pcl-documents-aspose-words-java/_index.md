@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Leer hoe u PCL-documenten optimaliseert met Aspose.Words voor Java. Deze handleiding behandelt rasteren, lettertype-fallbacks, substituties en papierladebehoud."
-"title": "Optimaliseer PCL-documenten met Aspose.Words voor Java&#58; een uitgebreide handleiding"
+"title": "Optimaliseer PCL-documenten met Aspose.Words voor Java: een uitgebreide handleiding"
 "url": "/nl/java/performance-optimization/optimize-pcl-documents-aspose-words-java/"
 "weight": 1
 ---

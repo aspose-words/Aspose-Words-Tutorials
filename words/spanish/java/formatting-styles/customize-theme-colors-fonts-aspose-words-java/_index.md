@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Aprenda a personalizar los colores y las fuentes del tema con Aspose.Words para Java con esta guía completa. Mejore la estética de sus documentos mediante programación."
-"title": "Personalizar colores y fuentes de temas en Aspose.Words Java&#58; una guía completa"
+"title": "Personalizar colores y fuentes de temas en Aspose.Words Java: una guía completa"
 "url": "/es/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/"
 "weight": 1
 ---

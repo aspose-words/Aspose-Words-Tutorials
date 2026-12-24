@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "了解如何使用 Aspose.Words for Python 有效地將文件頁面呈現為點陣圖並建立高品質的縮圖。"
-"title": "使用 Aspose.Words for Python 優化文件渲染&#58;開發者指南"
+"title": "使用 Aspose.Words for Python 優化文件渲染:開發者指南"
 "url": "/zh-hant/python-net/performance-optimization/optimize-document-rendering-aspose-words-python/"
 "weight": 1
 ---

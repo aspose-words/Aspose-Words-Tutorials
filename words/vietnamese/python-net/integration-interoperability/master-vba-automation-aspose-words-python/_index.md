@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Tìm hiểu cách tự động hóa các dự án VBA của Microsoft Word bằng Python. Hướng dẫn này bao gồm việc tạo, sao chép, kiểm tra trạng thái bảo vệ và quản lý các tham chiếu trong các dự án VBA bằng Aspose.Words."
-"title": "Làm chủ tự động hóa VBA với Aspose.Words cho Python&#58; Hướng dẫn đầy đủ về cách tạo, sao chép và quản lý dự án"
+"title": "Làm chủ tự động hóa VBA với Aspose.Words cho Python: Hướng dẫn đầy đủ về cách tạo, sao chép và quản lý dự án"
 "url": "/vi/python-net/integration-interoperability/master-vba-automation-aspose-words-python/"
 "weight": 1
 ---

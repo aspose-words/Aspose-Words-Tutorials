@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Leer hoe je documenten kunt samenvoegen met Aspose.Words in Python, met de nadruk op 'Bronnummering behouden' en 'Invoegen bij bladwijzer'. Verbeter vandaag nog je vaardigheden in documentverwerking!"
-"title": "Master Aspose.Words voor het samenvoegen van documenten in Python&#58; behoud bronnummering en voeg in bij bladwijzer"
+"title": "Master Aspose.Words voor het samenvoegen van documenten in Python: behoud bronnummering en voeg in bij bladwijzer"
 "url": "/nl/python-net/mail-merge-reporting/mastering-aspose-words-document-merging-python/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Aprenda a combinar celdas de tablas de forma eficiente en Python con Aspose.Words. Esta guía abarca las combinaciones verticales y horizontales, la configuración de relleno y aplicaciones prácticas."
-"title": "Dominando la fusión de tablas en Aspose.Words para Python&#58; una guía completa"
+"title": "Dominando la fusión de tablas en Aspose.Words para Python: una guía completa"
 "url": "/es/python-net/tables-lists/aspose-words-python-table-merges/"
 "weight": 1
 ---

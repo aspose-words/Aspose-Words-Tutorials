@@ -1,5 +1,5 @@
 ---
-title: "Master Aspose.Words for Python&#58; Comprehensive Headers & Footers Guide"
+title: "Master Aspose.Words for Python: Comprehensive Headers & Footers Guide"
 description: "Learn how to create, customize, and manage headers and footers in documents using Aspose.Words for Python. Perfect your document formatting skills with our step-by-step guide."
 date: "2025-03-29"
 weight: 1

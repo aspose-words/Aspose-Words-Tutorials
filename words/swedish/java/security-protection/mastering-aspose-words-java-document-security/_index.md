@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Lär dig hur du säkrar dina Word-dokument och optimerar deras prestanda med Aspose.Words för Java. Skydda känsliga data, förbättra spareffektiviteten och mer."
-"title": "Bemästra Aspose.Words Java &#50; Förbättra dokumentsäkerhet och prestanda"
+"title": "Bemästra Aspose.Words Java: Förbättra dokumentsäkerhet och prestanda"
 "url": "/sv/java/security-protection/mastering-aspose-words-java-document-security/"
 "weight": 1
 ---

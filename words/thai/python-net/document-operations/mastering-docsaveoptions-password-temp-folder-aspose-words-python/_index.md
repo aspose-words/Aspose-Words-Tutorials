@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "บทช่วยสอนเกี่ยวกับโค้ดสำหรับ Aspose.Words Python-net"
-"title": "เรียนรู้การใช้ DocSaveOptions&#58; Password & Temp Folder ใน Aspose.Words"
+"title": "เรียนรู้การใช้ DocSaveOptions: Password & Temp Folder ใน Aspose.Words"
 "url": "/th/python-net/document-operations/mastering-docsaveoptions-password-temp-folder-aspose-words-python/"
 "weight": 1
 ---

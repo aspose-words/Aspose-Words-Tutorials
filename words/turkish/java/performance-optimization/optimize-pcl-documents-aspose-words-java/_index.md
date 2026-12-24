@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "PCL belgelerini Aspose.Words for Java ile nasıl optimize edeceğinizi öğrenin. Bu kılavuz, rasterleştirmeyi, font yedeklerini, ikameleri ve kağıt tepsisi korumasını kapsar."
-"title": "Aspose.Words for Java Kullanarak PCL Belgelerini Optimize Edin&#58; Kapsamlı Bir Kılavuz"
+"title": "Aspose.Words for Java Kullanarak PCL Belgelerini Optimize Edin: Kapsamlı Bir Kılavuz"
 "url": "/tr/java/performance-optimization/optimize-pcl-documents-aspose-words-java/"
 "weight": 1
 ---

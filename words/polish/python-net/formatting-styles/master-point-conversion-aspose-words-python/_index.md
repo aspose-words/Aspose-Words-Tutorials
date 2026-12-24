@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "łatwością opanuj konwersje punktów między calami, milimetrami i pikselami, korzystając z Aspose.Words dla Pythona. Usprawnij zadania formatowania dokumentów."
-"title": "Kompleksowy przewodnik po konwersji punktów w Aspose.Words dla języka Python&#58; cale, milimetry i piksele"
+"title": "Kompleksowy przewodnik po konwersji punktów w Aspose.Words dla języka Python: cale, milimetry i piksele"
 "url": "/pl/python-net/formatting-styles/master-point-conversion-aspose-words-python/"
 "weight": 1
 ---

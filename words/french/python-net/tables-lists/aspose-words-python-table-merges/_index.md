@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Apprenez à fusionner efficacement des cellules de tableau en Python avec Aspose.Words. Ce guide couvre les fusions verticales et horizontales, les paramètres de remplissage et des applications pratiques."
-"title": "Maîtriser les fusions de tableaux dans Aspose.Words for Python &#58; un guide complet"
+"title": "Maîtriser les fusions de tableaux dans Aspose.Words for Python : un guide complet"
 "url": "/fr/python-net/tables-lists/aspose-words-python-table-merges/"
 "weight": 1
 ---

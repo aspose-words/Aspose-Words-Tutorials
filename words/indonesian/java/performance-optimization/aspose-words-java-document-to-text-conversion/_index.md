@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Pelajari cara mengonversi dokumen ke teks secara efisien menggunakan Aspose.Words untuk Java, menangani tab posisi absolut secara efektif. Ikuti panduan ini untuk meningkatkan kinerja pemrosesan dokumen Anda."
-"title": "Optimalkan Konversi Dokumen ke Teks dengan Aspose.Words Java&#58; Menguasai Efisiensi dan Performa"
+"title": "Optimalkan Konversi Dokumen ke Teks dengan Aspose.Words Java: Menguasai Efisiensi dan Performa"
 "url": "/id/java/performance-optimization/aspose-words-java-document-to-text-conversion/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Pelajari cara mengonversi dokumen Microsoft Word (DOCX) ke XAML bentuk tetap menggunakan Aspose.Words untuk Python, memastikan manajemen sumber daya yang efisien dan integritas desain."
-"title": "Konversi DOCX ke XAML Bentuk Tetap dalam Python Menggunakan Aspose.Words&#58; Panduan Lengkap"
+"title": "Konversi DOCX ke XAML Bentuk Tetap dalam Python Menggunakan Aspose.Words: Panduan Lengkap"
 "url": "/id/python-net/document-operations/python-docx-to-xaml-aspose-tutorial/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Pelajari cara menyesuaikan tampilan dokumen menggunakan Aspose.Words untuk Python. Tetapkan tingkat pembesaran, opsi tampilan, dan lainnya untuk meningkatkan pengalaman pengguna."
-"title": "Optimalkan Tampilan Dokumen dengan Aspose.Words di Python&#58; Tingkatkan Pengalaman Pengguna dengan Menyesuaikan Pengaturan Tampilan"
+"title": "Optimalkan Tampilan Dokumen dengan Aspose.Words di Python: Tingkatkan Pengalaman Pengguna dengan Menyesuaikan Pengaturan Tampilan"
 "url": "/id/python-net/performance-optimization/optimize-document-views-aspose-words-python/"
 "weight": 1
 ---

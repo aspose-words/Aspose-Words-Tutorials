@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Apprenez à personnaliser les couleurs et les polices de vos thèmes avec Aspose.Words pour Java grâce à ce guide complet. Améliorez l'esthétique de vos documents grâce à la programmation."
-"title": "Personnaliser les couleurs et les polices du thème dans Aspose.Words Java &#58; un guide complet"
+"title": "Personnaliser les couleurs et les polices du thème dans Aspose.Words Java : un guide complet"
 "url": "/fr/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/"
 "weight": 1
 ---

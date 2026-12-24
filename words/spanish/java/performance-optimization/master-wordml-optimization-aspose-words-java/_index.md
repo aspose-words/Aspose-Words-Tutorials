@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Aprenda a optimizar la salida de WordML en Aspose.Words para Java con técnicas de formato atractivo y gestión de memoria, mejorando la legibilidad y el rendimiento de XML."
-"title": "Optimice la salida de WordML en Aspose.Words para Java&#58; formato atractivo y gestión de memoria"
+"title": "Optimice la salida de WordML en Aspose.Words para Java: formato atractivo y gestión de memoria"
 "url": "/es/java/performance-optimization/master-wordml-optimization-aspose-words-java/"
 "weight": 1
 ---

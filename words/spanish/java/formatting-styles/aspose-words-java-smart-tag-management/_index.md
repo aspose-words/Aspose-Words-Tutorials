@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Aprenda a crear, administrar y eliminar etiquetas inteligentes con Aspose.Words para Java. Mejore la automatización de sus documentos con elementos dinámicos como fechas y cotizaciones bursátiles."
-"title": "Domine la creación de etiquetas inteligentes en Aspose.Words Java&#58; una guía completa"
+"title": "Domine la creación de etiquetas inteligentes en Aspose.Words Java: una guía completa"
 "url": "/es/java/formatting-styles/aspose-words-java-smart-tag-management/"
 "weight": 1
 ---

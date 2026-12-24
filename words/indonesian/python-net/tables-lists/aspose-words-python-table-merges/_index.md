@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Pelajari cara menggabungkan sel tabel secara efisien di Python menggunakan Aspose.Words. Panduan ini mencakup penggabungan vertikal dan horizontal, pengaturan padding, dan aplikasi praktis."
-"title": "Menguasai Penggabungan Tabel di Aspose.Words untuk Python&#58; Panduan Lengkap"
+"title": "Menguasai Penggabungan Tabel di Aspose.Words untuk Python: Panduan Lengkap"
 "url": "/id/python-net/tables-lists/aspose-words-python-table-merges/"
 "weight": 1
 ---

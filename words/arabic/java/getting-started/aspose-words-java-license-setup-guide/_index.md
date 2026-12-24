@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "تعرّف على كيفية إعداد ترخيص Aspose.Words Java باستخدام أساليب الملفات والتدفق. استكشف الخطوات التفصيلية للتكامل السلس في مشاريعك."
-"title": "إعداد ترخيص جافا لبرنامج Aspose.Words&#58; طرق الملفات والتدفق"
+"title": "إعداد ترخيص جافا لبرنامج Aspose.Words: طرق الملفات والتدفق"
 "url": "/ar/java/getting-started/aspose-words-java-license-setup-guide/"
 "weight": 1
 ---

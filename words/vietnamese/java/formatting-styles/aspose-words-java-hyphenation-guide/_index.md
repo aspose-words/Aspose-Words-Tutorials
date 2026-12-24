@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Tìm hiểu cách quản lý từ điển ngắt dòng trong tài liệu bằng Aspose.Words for Java. Nâng cao kỹ năng định dạng tài liệu của bạn với hướng dẫn toàn diện này."
-"title": "Làm chủ việc ngắt dòng với Aspose.Words for Java&#58; Hướng dẫn tối ưu của bạn về định dạng tài liệu"
+"title": "Làm chủ việc ngắt dòng với Aspose.Words for Java: Hướng dẫn tối ưu của bạn về định dạng tài liệu"
 "url": "/vi/java/formatting-styles/aspose-words-java-hyphenation-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Узнайте, как защитить документы Word с помощью цифровых подписей с помощью Aspose.Words для Python. Оптимизируйте рабочие процессы и гарантируйте подлинность документов без усилий."
-"title": "Интеграция цифровых подписей в Python с помощью Aspose.Words&#58; Подробное руководство"
+"title": "Интеграция цифровых подписей в Python с помощью Aspose.Words: Подробное руководство"
 "url": "/ru/python-net/security-protection/integrate-digital-signatures-aspose-words-python/"
 "weight": 1
 ---

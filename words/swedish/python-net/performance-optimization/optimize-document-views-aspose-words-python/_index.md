@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Lär dig hur du anpassar dokumentvyer med Aspose.Words för Python. Ställ in zoomnivåer, visningsalternativ och mer för att förbättra användarupplevelsen."
-"title": "Optimera dokumentvyer med Aspose.Words i Python &#5; Förbättra användarupplevelsen genom att anpassa vyinställningar"
+"title": "Optimera dokumentvyer med Aspose.Words i Python: Förbättra användarupplevelsen genom att anpassa vyinställningar"
 "url": "/sv/python-net/performance-optimization/optimize-document-views-aspose-words-python/"
 "weight": 1
 ---

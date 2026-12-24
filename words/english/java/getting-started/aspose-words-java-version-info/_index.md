@@ -1,5 +1,5 @@
 ---
-title: "How to Display Aspose.Words Version Info in Java&#58; A Comprehensive Guide"
+title: "How to Display Aspose.Words Version Info in Java: A Comprehensive Guide"
 description: "Learn how to retrieve and display the version info of Aspose.Words for Java. Ensure compatibility, logging, and maintenance with this step-by-step guide."
 date: "2025-03-28"
 weight: 1

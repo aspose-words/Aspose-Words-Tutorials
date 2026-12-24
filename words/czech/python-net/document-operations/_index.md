@@ -1,6 +1,6 @@
 ---
 "description": "Prozkoumejte naše komplexní tutoriály k Aspose.Words, které se zabývají operacemi s dokumenty pomocí Python-netu. Zlepšete si své dovednosti v efektivní a účinné práci s dokumenty Wordu."
-"title": "Aspose.Words Python-net&#58; Operace s hlavními dokumenty s 11 tutoriály"
+"title": "Aspose.Words Python-net: Operace s hlavními dokumenty s 11 tutoriály"
 "url": "/cs/python-net/document-operations/"
 "weight": 2
 ---

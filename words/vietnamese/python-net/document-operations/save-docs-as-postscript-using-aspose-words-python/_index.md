@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Tìm hiểu cách chuyển đổi tài liệu Word sang định dạng PostScript bằng Aspose.Words for Python. Hướng dẫn này bao gồm các tùy chọn thiết lập, chuyển đổi và in sách gấp."
-"title": "Lưu tài liệu Word dưới dạng PostScript trong Python bằng Aspose.Words&#58; Hướng dẫn toàn diện"
+"title": "Lưu tài liệu Word dưới dạng PostScript trong Python bằng Aspose.Words: Hướng dẫn toàn diện"
 "url": "/vi/python-net/document-operations/save-docs-as-postscript-using-aspose-words-python/"
 "weight": 1
 ---

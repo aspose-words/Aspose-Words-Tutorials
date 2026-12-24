@@ -1,6 +1,6 @@
 ---
 "description": "Python-net을 활용한 머리글, 바닥글 및 페이지 설정에 대한 Aspose.Words 튜토리얼을 살펴보세요. 문서 서식을 손쉽게 개선하는 방법을 배우세요."
-"title": "Aspose.Words Python-net&#58; 헤더, 푸터 및 페이지 설정 튜토리얼"
+"title": "Aspose.Words Python-net: 헤더, 푸터 및 페이지 설정 튜토리얼"
 "url": "/ko/python-net/headers-footers-page-setup/"
 "weight": 8
 ---

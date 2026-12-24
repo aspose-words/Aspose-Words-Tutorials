@@ -1,6 +1,6 @@
 ---
 "description": "Aspose.Words Javaチュートリアルでドキュメントのセキュリティを強化しましょう。Word文書を効率的に保護、暗号化、アクセス管理する方法を学びましょう。"
-"title": "Aspose.Words Java&#58; セキュリティと保護のチュートリアル"
+"title": "Aspose.Words Java: セキュリティと保護のチュートリアル"
 "url": "/ja/java/security-protection/"
 "weight": 10
 ---

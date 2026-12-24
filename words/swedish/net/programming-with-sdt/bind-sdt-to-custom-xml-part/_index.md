@@ -1,5 +1,5 @@
 ---
-"description": "Lär dig hur du binder strukturerade dokumenttaggar (SDT&#58;er) till anpassade XML-delar i Word-dokument med hjälp av Aspose.Words för .NET med den här steg-för-steg-handledningen."
+"description": "Lär dig hur du binder strukturerade dokumenttaggar (SDT:er) till anpassade XML-delar i Word-dokument med hjälp av Aspose.Words för .NET med den här steg-för-steg-handledningen."
 "linktitle": "Bind SDT till anpassad XML-del"
 "second_title": "Aspose.Words dokumentbehandlings-API"
 "title": "Bind SDT till anpassad XML-del"

@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Aspose.Words ve Python kullanarak Word belgeleri için yazdırma ayarlarının nasıl özelleştirileceğini öğrenin. Kağıt boyutu, yönlendirme ve tepsi yapılandırmalarında ustalaşın."
-"title": "Python'da Aspose.Words ile Özel Baskı&#58; Gelişmiş Belge Yönetimine Yönelik Bir Geliştirici Kılavuzu"
+"title": "Python'da Aspose.Words ile Özel Baskı: Gelişmiş Belge Yönetimine Yönelik Bir Geliştirici Kılavuzu"
 "url": "/tr/python-net/performance-optimization/custom-printing-aspose-words-python-guide/"
 "weight": 1
 ---

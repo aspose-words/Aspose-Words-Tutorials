@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Apprenez à créer des bordures de documents dynamiques avec Aspose.Words pour Python. Maîtrisez les techniques de stylisation des bordures de texte et de tableau."
-"title": "Bordures de documents dynamiques avec Aspose.Words pour Python &#58; un guide complet"
+"title": "Bordures de documents dynamiques avec Aspose.Words pour Python : un guide complet"
 "url": "/fr/python-net/formatting-styles/aspose-words-python-dynamic-borders/"
 "weight": 1
 ---

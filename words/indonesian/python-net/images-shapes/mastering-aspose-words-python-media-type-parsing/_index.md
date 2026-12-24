@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Pelajari cara mengurai jenis media, mengenkripsi berkas, dan memvalidasi tanda tangan digital dengan Aspose.Words untuk Python. Tingkatkan kemampuan pemrosesan dokumen Anda hari ini."
-"title": "Menguasai Penguraian Jenis Media di Aspose.Words untuk Python&#58; Panduan Lengkap"
+"title": "Menguasai Penguraian Jenis Media di Aspose.Words untuk Python: Panduan Lengkap"
 "url": "/id/python-net/images-shapes/mastering-aspose-words-python-media-type-parsing/"
 "weight": 1
 ---

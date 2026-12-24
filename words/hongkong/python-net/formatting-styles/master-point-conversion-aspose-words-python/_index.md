@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "使用 Aspose.Words for Python 輕鬆掌握英吋、毫米和像素之間的點轉換。有效率簡化文檔格式化任務。"
-"title": "Aspose.Words for Python 中的點轉換綜合指南&#58;英吋、毫米和像素"
+"title": "Aspose.Words for Python 中的點轉換綜合指南:英吋、毫米和像素"
 "url": "/zh-hant/python-net/formatting-styles/master-point-conversion-aspose-words-python/"
 "weight": 1
 ---

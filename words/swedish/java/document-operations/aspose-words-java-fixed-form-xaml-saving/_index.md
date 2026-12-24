@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Lär dig hur du sparar dokument i fast XAML-format med Aspose.Words för Java, inklusive resurshantering och prestandaoptimering."
-"title": "Aspose.Words Java&#50; Spara dokument i fast XAML-format med länkad resurshantering"
+"title": "Aspose.Words Java: Spara dokument i fast XAML-format med länkad resurshantering"
 "url": "/sv/java/document-operations/aspose-words-java-fixed-form-xaml-saving/"
 "weight": 1
 ---

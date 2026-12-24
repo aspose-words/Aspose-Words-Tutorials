@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Scopri come unire in modo efficiente le celle di una tabella in Python usando Aspose.Words. Questa guida illustra le unioni verticali e orizzontali, le impostazioni di padding e le applicazioni pratiche."
-"title": "Padroneggiare le unioni di tabelle in Aspose.Words per Python&#58; una guida completa"
+"title": "Padroneggiare le unioni di tabelle in Aspose.Words per Python: una guida completa"
 "url": "/it/python-net/tables-lists/aspose-words-python-table-merges/"
 "weight": 1
 ---

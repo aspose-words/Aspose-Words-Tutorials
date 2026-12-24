@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Words for Java&#58; Managing Digital Signatures - A Comprehensive Guide"
+title: "Aspose.Words for Java: Managing Digital Signatures - A Comprehensive Guide"
 description: "Master managing digital signatures in your Java applications using Aspose.Words. Learn to load, iterate, and validate document signatures effectively."
 date: "2025-03-28"
 weight: 1

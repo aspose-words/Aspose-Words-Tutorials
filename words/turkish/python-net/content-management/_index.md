@@ -1,6 +1,6 @@
 ---
 "description": "İçerik yönetimi için Python-net'teki kapsamlı Aspose.Words eğitimlerimizi keşfedin. Belge işleme ve otomasyon becerilerini geliştirmek isteyen geliştiriciler için mükemmeldir."
-"title": "Aspose.Words Python-net Eğitimleri&#58; İçerik Yönetim Kılavuzu"
+"title": "Aspose.Words Python-net Eğitimleri: İçerik Yönetim Kılavuzu"
 "url": "/tr/python-net/content-management/"
 "weight": 3
 ---

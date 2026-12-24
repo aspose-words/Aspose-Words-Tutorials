@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Aspose.Words for Java kullanarak Word belgelerini yüksek kaliteli SVG dosyalarına nasıl dönüştüreceğinizi öğrenin. Kaynak yönetimi, görüntü çözünürlüğü denetimi ve daha fazlası gibi gelişmiş seçenekleri keşfedin."
-"title": "Aspose.Words for Java ile SVG Dönüşümüne İlişkin Kapsamlı Kılavuz&#58; Kaynak Yönetimi ve Gelişmiş Seçenekler"
+"title": "Aspose.Words for Java ile SVG Dönüşümüne İlişkin Kapsamlı Kılavuz: Kaynak Yönetimi ve Gelişmiş Seçenekler"
 "url": "/tr/java/document-operations/svg-conversion-aspose-words-java/"
 "weight": 1
 ---

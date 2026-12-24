@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "了解如何使用 Aspose.Words for Python 最佳化 SVG 輸出。本指南涵蓋影像屬性、文字渲染和安全增強等自訂功能。"
-"title": "使用 Python 中的 Aspose.Words 最佳化 SVG 輸出&#58;綜合指南"
+"title": "使用 Python 中的 Aspose.Words 最佳化 SVG 輸出:綜合指南"
 "url": "/zh-hant/python-net/images-shapes/optimize-svg-output-aspose-words-python/"
 "weight": 1
 ---

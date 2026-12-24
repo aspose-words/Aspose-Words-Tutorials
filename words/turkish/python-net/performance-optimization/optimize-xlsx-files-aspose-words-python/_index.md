@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Python için Aspose.Words'ü kullanarak XLSX dosyalarını nasıl sıkıştıracağınızı, özelleştireceğinizi ve optimize edeceğinizi öğrenin. Dosya boyutu yönetimini ve tarih-saat biçimi işlemeyi geliştirin."
-"title": "Aspose.Words for Python ile Excel Dosyalarını Optimize Edin&#58; Sıkıştırma ve Özelleştirme Teknikleri"
+"title": "Aspose.Words for Python ile Excel Dosyalarını Optimize Edin: Sıkıştırma ve Özelleştirme Teknikleri"
 "url": "/tr/python-net/performance-optimization/optimize-xlsx-files-aspose-words-python/"
 "weight": 1
 ---

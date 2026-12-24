@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Scopri come eseguire unioni di posta utilizzando origini dati personalizzate in Java con Aspose.Words, incluse best practice e applicazioni pratiche."
-"title": "Stampa unione in Java con dati personalizzati utilizzando Aspose.Words&#58; una guida completa"
+"title": "Stampa unione in Java con dati personalizzati utilizzando Aspose.Words: una guida completa"
 "url": "/it/java/mail-merge-reporting/aspose-words-java-custom-mail-merge/"
 "weight": 1
 ---

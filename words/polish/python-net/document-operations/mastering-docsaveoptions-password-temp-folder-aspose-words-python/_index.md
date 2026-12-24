@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Samouczek dotyczący kodu dla Aspose.Words Python-net"
-"title": "Opanowanie DocSaveOptions&#58; Hasło i folder tymczasowy w Aspose.Words"
+"title": "Opanowanie DocSaveOptions: Hasło i folder tymczasowy w Aspose.Words"
 "url": "/pl/python-net/document-operations/mastering-docsaveoptions-password-temp-folder-aspose-words-python/"
 "weight": 1
 ---

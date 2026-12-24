@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Aprenda a proteger seus documentos do Word com assinaturas digitais usando o Aspose.Words para Python. Simplifique os fluxos de trabalho e garanta a autenticidade dos documentos sem esforço."
-"title": "Integrar assinaturas digitais em Python usando Aspose.Words&#58; um guia completo"
+"title": "Integrar assinaturas digitais em Python usando Aspose.Words: um guia completo"
 "url": "/pt/python-net/security-protection/integrate-digital-signatures-aspose-words-python/"
 "weight": 1
 ---

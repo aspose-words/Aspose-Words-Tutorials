@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Leer hoe je paginamarges naadloos kunt omzetten tussen punten, inches, millimeters en pixels met Aspose.Words voor Java. Deze handleiding behandelt de installatie, conversietechnieken en praktische toepassingen."
-"title": "Master Marge Conversies in Aspose.Words voor Java&#58; Een complete gids voor pagina-instelling"
+"title": "Master Marge Conversies in Aspose.Words voor Java: Een complete gids voor pagina-instelling"
 "url": "/nl/java/headers-footers-page-setup/master-margin-conversions-aspose-words-java/"
 "weight": 1
 ---

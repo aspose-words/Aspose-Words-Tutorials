@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Tìm hiểu cách thiết lập giấy phép Java Aspose.Words bằng phương pháp tệp và luồng. Khám phá các bước chi tiết để tích hợp liền mạch vào các dự án của bạn."
-"title": "Thiết lập giấy phép Java của Aspose.Words&#58; Phương pháp tệp và luồng"
+"title": "Thiết lập giấy phép Java của Aspose.Words: Phương pháp tệp và luồng"
 "url": "/vi/java/getting-started/aspose-words-java-license-setup-guide/"
 "weight": 1
 ---

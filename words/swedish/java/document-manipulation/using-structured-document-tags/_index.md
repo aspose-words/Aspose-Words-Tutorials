@@ -1,5 +1,5 @@
 ---
-"description": "Lär dig hur du använder Structured Document Tags (SDT) i Aspose.Words för Java med den här omfattande guiden. Skapa, modifiera och bind SDT&#58;er till anpassade XML-data."
+"description": "Lär dig hur du använder Structured Document Tags (SDT) i Aspose.Words för Java med den här omfattande guiden. Skapa, modifiera och bind SDT:er till anpassade XML-data."
 "linktitle": "Använda strukturerade dokumenttaggar (SDT)"
 "second_title": "Aspose.Words Java-dokumentbehandlings-API"
 "title": "Använda strukturerade dokumenttaggar (SDT) i Aspose.Words för Java"

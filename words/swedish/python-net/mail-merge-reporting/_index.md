@@ -1,6 +1,6 @@
 ---
 "description": "Bemästra Aspose.Words för Python-net med våra handledningar om dokumentkoppling och rapportering. Förbättra dina kunskaper om dokumentautomation och effektivisera dina datarapporteringsprocesser."
-"title": "Aspose.Words Python-net&#58; Handledningar för dokumentkoppling och rapportering"
+"title": "Aspose.Words Python-net: Handledningar för dokumentkoppling och rapportering"
 "url": "/sv/python-net/mail-merge-reporting/"
 "weight": 7
 ---

@@ -1,6 +1,6 @@
 ---
 "description": "Aspose.Words'ün Posta Birleştirme ve Raporlama üzerine Java eğitimlerini keşfedin. Belge oluşturmayı otomatikleştirmeyi, raporlama özelliklerini geliştirmeyi ve iş süreçlerini kolaylaştırmayı öğrenin."
-"title": "Aspose.Words Java&#58; Geliştiriciler için Posta Birleştirme ve Raporlama Eğitimleri"
+"title": "Aspose.Words Java: Geliştiriciler için Posta Birleştirme ve Raporlama Eğitimleri"
 "url": "/tr/java/mail-merge-reporting/"
 "weight": 7
 ---

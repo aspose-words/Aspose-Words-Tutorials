@@ -1,5 +1,5 @@
 ---
-title: "Advanced PDF Manipulation with Aspose.Words for Python&#58; A Comprehensive Guide"
+title: "Advanced PDF Manipulation with Aspose.Words for Python: A Comprehensive Guide"
 description: "Learn how to manipulate PDFs using Aspose.Words for Python. Convert, edit, and handle encrypted documents with ease."
 date: "2025-03-29"
 weight: 1

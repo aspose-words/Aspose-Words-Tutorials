@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Naučte se, jak efektivně slučovat buňky tabulky v Pythonu pomocí Aspose.Words. Tato příručka se zabývá vertikálním a horizontálním slučováním, nastavením odsazení a praktickými aplikacemi."
-"title": "Zvládnutí slučování tabulek v Aspose.Words pro Python&#58; Komplexní průvodce"
+"title": "Zvládnutí slučování tabulek v Aspose.Words pro Python: Komplexní průvodce"
 "url": "/cs/python-net/tables-lists/aspose-words-python-table-merges/"
 "weight": 1
 ---

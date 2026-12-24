@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Aspose.Words for Java kullanarak belgelerdeki tireleme sözlüklerini nasıl yöneteceğinizi öğrenin. Bu kapsamlı kılavuzla belge biçimlendirme becerilerinizi geliştirin."
-"title": "Aspose.Words for Java ile Tirelemede Ustalaşın&#58; Belge Biçimlendirmeye İlişkin Nihai Kılavuzunuz"
+"title": "Aspose.Words for Java ile Tirelemede Ustalaşın: Belge Biçimlendirmeye İlişkin Nihai Kılavuzunuz"
 "url": "/tr/java/formatting-styles/aspose-words-java-hyphenation-guide/"
 "weight": 1
 ---

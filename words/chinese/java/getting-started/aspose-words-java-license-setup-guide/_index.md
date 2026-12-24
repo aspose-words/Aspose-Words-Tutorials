@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "了解如何使用文件和流方法设置 Aspose.Words Java 许可证。探索与您的项目无缝集成的详细步骤。"
-"title": "Aspose.Words Java 许可证设置&#58;文件和流方法"
+"title": "Aspose.Words Java 许可证设置:文件和流方法"
 "url": "/zh/java/getting-started/aspose-words-java-license-setup-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Tanuld meg, hogyan optimalizálhatod a WordML kimenetet az Aspose.Words for Java-ban szép formázási és memóriakezelési technikákkal, javítva az XML olvashatóságát és teljesítményét."
-"title": "Aspose.Words WordML kimenetének optimalizálása Java-hoz&#58; Pretty Formázás és memóriakezelés"
+"title": "Aspose.Words WordML kimenetének optimalizálása Java-hoz: Pretty Formázás és memóriakezelés"
 "url": "/hu/java/performance-optimization/master-wordml-optimization-aspose-words-java/"
 "weight": 1
 ---

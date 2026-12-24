@@ -1,6 +1,6 @@
 ---
 "description": "Descubra tutoriais essenciais para começar a usar o Aspose.Words usando Python-net. Perfeito para desenvolvedores que buscam aprimorar as capacidades de processamento de documentos."
-"title": "Introdução ao Aspose.Words para Python-net&#58; Tutoriais Essenciais"
+"title": "Introdução ao Aspose.Words para Python-net: Tutoriais Essenciais"
 "url": "/pt/python-net/getting-started/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Làm chủ việc quản lý chữ ký số trong các ứng dụng Java của bạn bằng Aspose.Words. Học cách tải, lặp lại và xác thực chữ ký tài liệu hiệu quả."
-"title": "Aspose.Words cho Java&#58; Quản lý chữ ký số - Hướng dẫn toàn diện"
+"title": "Aspose.Words cho Java: Quản lý chữ ký số - Hướng dẫn toàn diện"
 "url": "/vi/java/security-protection/aspose-words-java-digital-signature-management/"
 "weight": 1
 ---

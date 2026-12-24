@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Words for Python&#58; Master HTML Optimization with VML, Encryption & Form Handling"
+title: "Aspose.Words for Python: Master HTML Optimization with VML, Encryption & Form Handling"
 description: "Learn to optimize HTML documents using Aspose.Words for Python. Manage VML graphics, encrypt documents securely, and handle form elements effortlessly."
 date: "2025-03-29"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Узнайте, как освоить манипуляцию документами в Python с помощью Aspose.Words. В этом руководстве рассматриваются преобразование фигур, настройка кодировок и многое другое."
-"title": "Освоение работы с документами с помощью Aspose.Words для Python&#58; Подробное руководство"
+"title": "Освоение работы с документами с помощью Aspose.Words для Python: Подробное руководство"
 "url": "/ru/python-net/content-management/aspose-words-python-document-manipulation-guide/"
 "weight": 1
 ---

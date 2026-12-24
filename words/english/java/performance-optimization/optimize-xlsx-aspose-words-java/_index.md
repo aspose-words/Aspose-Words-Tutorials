@@ -1,5 +1,5 @@
 ---
-title: "How to Optimize Excel Files Using Aspose.Words for Java&#58; Compress and Split Workbooks Efficiently"
+title: "How to Optimize Excel Files Using Aspose.Words for Java: Compress and Split Workbooks Efficiently"
 description: "Learn how to compress large XLSX files, split Word documents into multiple worksheets, and enable automatic date format detection using Aspose.Words for Java."
 date: "2025-03-28"
 weight: 1

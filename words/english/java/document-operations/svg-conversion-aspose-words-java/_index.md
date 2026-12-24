@@ -1,5 +1,5 @@
 ---
-title: "Comprehensive Guide to SVG Conversion with Aspose.Words for Java&#58; Resource Management and Advanced Options"
+title: "Comprehensive Guide to SVG Conversion with Aspose.Words for Java: Resource Management and Advanced Options"
 description: "Learn how to convert Word documents into high-quality SVG files using Aspose.Words for Java. Discover advanced options like resource management, image resolution control, and more."
 date: "2025-03-28"
 weight: 1

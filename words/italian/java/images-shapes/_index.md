@@ -1,6 +1,6 @@
 ---
 "description": "Migliora le tue applicazioni Java con i tutorial di Aspose.Words su immagini e forme. Impara a integrare perfettamente elementi visivi nei documenti per ottenere risultati di livello professionale."
-"title": "Aspose.Words Java&#58; Tutorial su immagini e forme | Padroneggia i tuoi documenti"
+"title": "Aspose.Words Java: Tutorial su immagini e forme | Padroneggia i tuoi documenti"
 "url": "/it/java/images-shapes/"
 "weight": 6
 ---

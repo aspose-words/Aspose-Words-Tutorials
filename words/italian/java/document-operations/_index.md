@@ -1,6 +1,6 @@
 ---
 "description": "Esplora la nostra guida completa su Aspose.Words per Java, incentrata sulle operazioni sui documenti. Migliora le tue competenze con 13 tutorial di esperti pensati per gli sviluppatori."
-"title": "Master Aspose.Words Java&#58; Tutorial sulle operazioni sui documenti"
+"title": "Master Aspose.Words Java: Tutorial sulle operazioni sui documenti"
 "url": "/it/java/document-operations/"
 "weight": 2
 ---

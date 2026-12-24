@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Aspose.Words for Java를 사용하여 페이지 여백을 포인트, 인치, 밀리미터, 픽셀 단위로 원활하게 변환하는 방법을 알아보세요. 이 가이드에서는 설정, 변환 기법 및 실제 적용 사례를 다룹니다."
-"title": "Aspose.Words for Java에서 여백 변환 마스터하기&#58; 페이지 설정에 대한 완벽한 가이드"
+"title": "Aspose.Words for Java에서 여백 변환 마스터하기: 페이지 설정에 대한 완벽한 가이드"
 "url": "/ko/java/headers-footers-page-setup/master-margin-conversions-aspose-words-java/"
 "weight": 1
 ---

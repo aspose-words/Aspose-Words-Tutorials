@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Aspose.Words for Java kullanarak liste algılama, metin işleme ve daha fazlasında ustalaşmayı öğrenin. Bu kılavuz, boşluklarla ayrılmış listeleri algılamayı, boşlukları kırpmayı, belge yönünü belirlemeyi, otomatik numaralandırma algılamayı devre dışı bırakmayı ve köprü metinlerini yönetmeyi kapsar."
-"title": "Aspose.Words ile Java'da Ana Liste Algılama ve Metin İşleme&#58; Tam Bir Kılavuz"
+"title": "Aspose.Words ile Java'da Ana Liste Algılama ve Metin İşleme: Tam Bir Kılavuz"
 "url": "/tr/java/tables-lists/java-aspose-words-list-detection-text-handling/"
 "weight": 1
 ---

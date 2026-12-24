@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Tanulja meg, hogyan optimalizálhatja a HTML dokumentumok kezelését az Aspose.Words for Java használatával. Korszerűsítse az erőforrások betöltését, javítsa a teljesítményt és kezelje hatékonyan az OLE adatokat."
-"title": "HTML dokumentumkezelés optimalizálása az Aspose.Words Java segítségével&#58; Teljes körű útmutató"
+"title": "HTML dokumentumkezelés optimalizálása az Aspose.Words Java segítségével: Teljes körű útmutató"
 "url": "/hu/java/performance-optimization/aspose-words-java-html-optimization-guide/"
 "weight": 1
 ---

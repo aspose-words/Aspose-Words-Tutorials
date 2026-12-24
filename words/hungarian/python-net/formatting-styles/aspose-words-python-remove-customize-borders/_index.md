@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Tanuld meg, hogyan távolíthatod el és szabhatod testre hatékonyan a bekezdésszegélyeket az Aspose.Words for Python segítségével. Egyszerűsítsd a dokumentumformázási folyamatot."
-"title": "Bekezdésszegélyek elsajátítása Pythonban az Aspose.Words segítségével&#58; Teljes körű útmutató"
+"title": "Bekezdésszegélyek elsajátítása Pythonban az Aspose.Words segítségével: Teljes körű útmutató"
 "url": "/hu/python-net/formatting-styles/aspose-words-python-remove-customize-borders/"
 "weight": 1
 ---

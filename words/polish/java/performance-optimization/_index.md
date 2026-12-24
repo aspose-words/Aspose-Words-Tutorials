@@ -1,6 +1,6 @@
 ---
 "description": "Poznaj nasze 7 najlepszych samouczków dotyczących optymalizacji Aspose.Words dla Java. Naucz się zwiększać wydajność i efektywność w aplikacjach do przetwarzania dokumentów."
-"title": "Aspose.Words Java&#58; samouczki dotyczące wydajności i optymalizacji"
+"title": "Aspose.Words Java: samouczki dotyczące wydajności i optymalizacji"
 "url": "/pl/java/performance-optimization/"
 "weight": 14
 ---

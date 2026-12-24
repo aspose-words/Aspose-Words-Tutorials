@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "了解如何使用 Aspose.Words for Java 掌握表格中的垂直和水平儲存格合併。本指南涵蓋設定、實施和實際應用。"
-"title": "使用 Aspose.Words Java 掌握表格中的儲存格合併&#58;垂直和水平技術"
+"title": "使用 Aspose.Words Java 掌握表格中的儲存格合併:垂直和水平技術"
 "url": "/zh-hant/java/tables-lists/aspose-words-java-cell-merging-tables/"
 "weight": 1
 ---

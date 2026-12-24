@@ -1,6 +1,6 @@
 ---
 "description": "Python-net kullanarak görselleri ve şekilleri entegre etmeye yönelik en iyi Aspose.Words eğitimlerini keşfedin. Pratik kılavuzlarla belge otomasyon becerilerinizi geliştirin."
-"title": "Aspose.Words Python-net&#58; Görüntüler ve Şekillerde Ustalaşma Eğitimleri"
+"title": "Aspose.Words Python-net: Görüntüler ve Şekillerde Ustalaşma Eğitimleri"
 "url": "/tr/python-net/images-shapes/"
 "weight": 6
 ---

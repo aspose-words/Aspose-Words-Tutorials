@@ -1,6 +1,6 @@
 ---
 "description": "Khám phá hướng dẫn Aspose.Words toàn diện của chúng tôi về Python-net để quản lý nội dung. Hoàn hảo cho các nhà phát triển muốn nâng cao kỹ năng xử lý tài liệu và tự động hóa."
-"title": "Hướng dẫn Aspose.Words Python-net&#58; Hướng dẫn quản lý nội dung"
+"title": "Hướng dẫn Aspose.Words Python-net: Hướng dẫn quản lý nội dung"
 "url": "/vi/python-net/content-management/"
 "weight": 3
 ---

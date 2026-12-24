@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Python için Aspose.Words'ü kullanarak Markdown'da tabloları ve listeleri nasıl biçimlendireceğinizi öğrenin. Hizalama, liste dışa aktarma modları ve daha fazlasıyla belge iş akışlarınızı geliştirin."
-"title": "Python için Aspose.Words'ü Ustalaştırma&#58; Markdown Tablolarını ve Listelerini Biçimlendirme"
+"title": "Python için Aspose.Words'ü Ustalaştırma: Markdown Tablolarını ve Listelerini Biçimlendirme"
 "url": "/tr/python-net/tables-lists/aspose-words-python-markdown-table-list-guide/"
 "weight": 1
 ---

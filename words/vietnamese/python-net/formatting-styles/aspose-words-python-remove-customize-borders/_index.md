@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Tìm hiểu cách xóa và tùy chỉnh đường viền đoạn văn hiệu quả bằng Aspose.Words for Python. Đơn giản hóa quy trình định dạng tài liệu của bạn."
-"title": "Làm chủ đường viền đoạn văn trong Python với Aspose.Words&#58; Hướng dẫn đầy đủ"
+"title": "Làm chủ đường viền đoạn văn trong Python với Aspose.Words: Hướng dẫn đầy đủ"
 "url": "/vi/python-net/formatting-styles/aspose-words-python-remove-customize-borders/"
 "weight": 1
 ---

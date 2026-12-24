@@ -1,6 +1,6 @@
 ---
 "description": "Domine el formato y los estilos de documentos con Aspose.Words para Java. Explore nuestros 7 tutoriales completos para perfeccionar sus habilidades de documentación técnica."
-"title": "Tutoriales de formato y estilos de Java de Aspose.Words&#58; mejore sus documentos"
+"title": "Tutoriales de formato y estilos de Java de Aspose.Words: mejore sus documentos"
 "url": "/es/java/formatting-styles/"
 "weight": 4
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Aspose.Words for Python을 사용하여 문서 변수를 효율적으로 관리하는 방법을 알아보세요. 이 가이드에서는 문서에 변수 값을 추가, 업데이트 및 표시하는 방법을 다룹니다."
-"title": "Python에서 Aspose.Words를 사용하여 문서 변수를 관리하는 방법&#58; 완벽한 가이드"
+"title": "Python에서 Aspose.Words를 사용하여 문서 변수를 관리하는 방법: 완벽한 가이드"
 "url": "/ko/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/"
 "weight": 1
 ---

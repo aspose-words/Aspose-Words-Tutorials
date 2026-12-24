@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Aspose.Words for Java kullanarak tablolarda dikey ve yatay hücre birleştirmeyi nasıl ustalıkla yapacağınızı öğrenin. Bu kılavuz kurulum, uygulama ve pratik uygulamaları kapsar."
-"title": "Aspose.Words ile Tablolarda Hücre Birleştirmeyi Ustalaştırma Java&#58; Dikey ve Yatay Teknikler"
+"title": "Aspose.Words ile Tablolarda Hücre Birleştirmeyi Ustalaştırma Java: Dikey ve Yatay Teknikler"
 "url": "/tr/java/tables-lists/aspose-words-java-cell-merging-tables/"
 "weight": 1
 ---

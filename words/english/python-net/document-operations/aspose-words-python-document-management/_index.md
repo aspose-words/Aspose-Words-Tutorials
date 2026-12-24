@@ -1,5 +1,5 @@
 ---
-title: "Master Document Management with Aspose.Words in Python&#58; Limit Headings & Sign XPS Documents"
+title: "Master Document Management with Aspose.Words in Python: Limit Headings & Sign XPS Documents"
 description: "Learn how to limit heading levels and apply digital signatures in XPS documents using Aspose.Words for Python, enhancing document security and navigation."
 date: "2025-03-29"
 weight: 1

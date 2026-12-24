@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Aspose.Words for Python을 사용하여 미디어 유형을 분석하고, 파일을 암호화하고, 디지털 서명을 검증하는 방법을 알아보세요. 지금 바로 문서 처리 역량을 강화하세요."
-"title": "Aspose.Words for Python에서 미디어 유형 파싱 마스터하기&#58; 종합 가이드"
+"title": "Aspose.Words for Python에서 미디어 유형 파싱 마스터하기: 종합 가이드"
 "url": "/ko/python-net/images-shapes/mastering-aspose-words-python-media-type-parsing/"
 "weight": 1
 ---

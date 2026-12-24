@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Узнайте, как оптимизировать стили документов с помощью Aspose.Words для Python. Удалите неиспользуемые и дублирующиеся стили, улучшите свой рабочий процесс и повысьте производительность."
-"title": "Освоение Aspose.Words Python&#58; Оптимизация управления стилем документа"
+"title": "Освоение Aspose.Words Python: Оптимизация управления стилем документа"
 "url": "/ru/python-net/formatting-styles/aspose-words-python-style-management/"
 "weight": 1
 ---

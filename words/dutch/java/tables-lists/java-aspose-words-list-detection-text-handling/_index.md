@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Leer hoe u lijstdetectie, tekstverwerking en meer onder de knie krijgt met Aspose.Words voor Java. Deze handleiding behandelt het detecteren van lijsten gescheiden door spaties, het verwijderen van spaties, het bepalen van de documentrichting, het uitschakelen van automatische nummeringsdetectie en het beheren van hyperlinks."
-"title": "Detectie van hoofdlijsten en tekstverwerking in Java met Aspose.Words&#58; een complete gids"
+"title": "Detectie van hoofdlijsten en tekstverwerking in Java met Aspose.Words: een complete gids"
 "url": "/nl/java/tables-lists/java-aspose-words-list-detection-text-handling/"
 "weight": 1
 ---

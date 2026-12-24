@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Leer hoe u Aspose.Words voor Python kunt gebruiken om documentpagina's efficiënt als bitmaps weer te geven en miniaturen van hoge kwaliteit te maken."
-"title": "Optimaliseer documentrendering met Aspose.Words voor Python&#58; een handleiding voor ontwikkelaars"
+"title": "Optimaliseer documentrendering met Aspose.Words voor Python: een handleiding voor ontwikkelaars"
 "url": "/nl/python-net/performance-optimization/optimize-document-rendering-aspose-words-python/"
 "weight": 1
 ---

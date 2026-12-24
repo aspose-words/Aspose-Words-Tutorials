@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Tìm hiểu cách hợp nhất các ô bảng hiệu quả trong Python bằng Aspose.Words. Hướng dẫn này bao gồm các hợp nhất theo chiều dọc và chiều ngang, cài đặt đệm và các ứng dụng thực tế."
-"title": "Làm chủ việc hợp nhất bảng trong Aspose.Words cho Python&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ việc hợp nhất bảng trong Aspose.Words cho Python: Hướng dẫn toàn diện"
 "url": "/vi/python-net/tables-lists/aspose-words-python-table-merges/"
 "weight": 1
 ---

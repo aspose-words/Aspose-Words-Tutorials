@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "了解如何使用 Aspose.Words for Python 在 Markdown 中格式化表格和清單。透過對齊、清單匯出模式等增強您的文件工作流程。"
-"title": "掌握 Aspose.Words for Python&#58;格式化 Markdown 表格和列表"
+"title": "掌握 Aspose.Words for Python:格式化 Markdown 表格和列表"
 "url": "/zh-hant/python-net/tables-lists/aspose-words-python-markdown-table-list-guide/"
 "weight": 1
 ---

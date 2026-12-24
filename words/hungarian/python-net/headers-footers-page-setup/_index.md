@@ -1,6 +1,6 @@
 ---
 "description": "Fedezd fel Aspose.Words oktatóanyagainkat a fejlécekről, láblécekről és oldalbeállításokról Python-net segítségével. Tanuld meg, hogyan javíthatod könnyedén a dokumentumok formázását."
-"title": "Aspose.Words Python-net&#58; Fejlécek, láblécek és oldalbeállítás oktatóanyagok"
+"title": "Aspose.Words Python-net: Fejlécek, láblécek és oldalbeállítás oktatóanyagok"
 "url": "/hu/python-net/headers-footers-page-setup/"
 "weight": 8
 ---

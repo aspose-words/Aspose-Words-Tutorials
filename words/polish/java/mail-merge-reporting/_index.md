@@ -1,6 +1,6 @@
 ---
 "description": "Poznaj samouczki Aspose.Words Java dotyczące korespondencji seryjnej i raportowania. Naucz się automatyzować generowanie dokumentów, ulepszać funkcje raportowania i usprawniać procesy biznesowe."
-"title": "Aspose.Words Java&#58; Samouczki dotyczące korespondencji seryjnej i raportowania dla programistów"
+"title": "Aspose.Words Java: Samouczki dotyczące korespondencji seryjnej i raportowania dla programistów"
 "url": "/pl/java/mail-merge-reporting/"
 "weight": 7
 ---

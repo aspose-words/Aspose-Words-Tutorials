@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Tìm hiểu cách tự động tóm tắt và dịch AI bằng Aspose.Words cho Python và OpenAI. Hướng dẫn này bao gồm thiết lập, triển khai và ứng dụng thực tế."
-"title": "Tóm tắt và biên dịch AI trong Python&#58; Aspose.Words và Hướng dẫn OpenAI"
+"title": "Tóm tắt và biên dịch AI trong Python: Aspose.Words và Hướng dẫn OpenAI"
 "url": "/vi/python-net/ai-content-transformation/ai-summarization-translation-aspose-openai-python/"
 "weight": 1
 ---

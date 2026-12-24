@@ -1,6 +1,6 @@
 ---
 "description": "Explore os tutoriais Java do Aspose.Words sobre mala direta e relatórios. Aprenda a automatizar a geração de documentos, aprimorar recursos de relatórios e otimizar processos de negócios."
-"title": "Aspose.Words Java&#58; Tutoriais de mala direta e relatórios para desenvolvedores"
+"title": "Aspose.Words Java: Tutoriais de mala direta e relatórios para desenvolvedores"
 "url": "/pt/java/mail-merge-reporting/"
 "weight": 7
 ---

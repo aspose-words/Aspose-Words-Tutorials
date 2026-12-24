@@ -1,6 +1,6 @@
 ---
 "description": "حسّن مهاراتك في معالجة المستندات مع دروس Aspose.Words التي تُركّز على الجداول والقوائم في Python-net. مثالية للمطورين الذين يبحثون عن رؤى عملية وقابلة للتنفيذ."
-"title": "Aspose.Words Python-net&#58; دروس الجداول والقوائم الرئيسية"
+"title": "Aspose.Words Python-net: دروس الجداول والقوائم الرئيسية"
 "url": "/ar/python-net/tables-lists/"
 "weight": 5
 ---

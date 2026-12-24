@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Python을 사용하여 Aspose.Words에서 테마를 사용자 지정하는 방법을 알아보세요. 이 가이드에서는 색상과 글꼴을 설정하고 문서 전체에서 브랜드 일관성을 유지하는 방법을 다룹니다."
-"title": "Aspose.Words for Python에서 테마 사용자 정의 마스터하기&#58; 서식 및 스타일에 대한 포괄적인 가이드"
+"title": "Aspose.Words for Python에서 테마 사용자 정의 마스터하기: 서식 및 스타일에 대한 포괄적인 가이드"
 "url": "/ko/python-net/formatting-styles/aspose-words-python-theme-customization/"
 "weight": 1
 ---

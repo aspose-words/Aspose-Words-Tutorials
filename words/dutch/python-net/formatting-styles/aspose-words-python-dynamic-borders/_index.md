@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Leer hoe je dynamische documentranden maakt met Aspose.Words voor Python. Leer technieken voor het stylen van tekst- en tabelranden."
-"title": "Dynamische documentranden met Aspose.Words voor Python&#58; een uitgebreide handleiding"
+"title": "Dynamische documentranden met Aspose.Words voor Python: een uitgebreide handleiding"
 "url": "/nl/python-net/formatting-styles/aspose-words-python-dynamic-borders/"
 "weight": 1
 ---

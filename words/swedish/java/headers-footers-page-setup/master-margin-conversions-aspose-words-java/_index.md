@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Lär dig hur du smidigt konverterar sidmarginaler mellan punkter, tum, millimeter och pixlar med Aspose.Words för Java. Den här guiden täcker installation, konverteringstekniker och verkliga tillämpningar."
-"title": "Behärska marginalkonverteringar i Aspose.Words för Java &#50; En komplett guide till sidinställningar"
+"title": "Behärska marginalkonverteringar i Aspose.Words för Java: En komplett guide till sidinställningar"
 "url": "/sv/java/headers-footers-page-setup/master-margin-conversions-aspose-words-java/"
 "weight": 1
 ---

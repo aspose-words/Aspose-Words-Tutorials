@@ -1,8 +1,8 @@
 ---
 "description": "Tanuld meg, hogyan konvertálhatsz egy Word-dokumentumot 1 Bpp-s indexelt képpé az Aspose.Words for .NET segítségével. Kövesd lépésről lépésre szóló útmutatónkat az egyszerű konverzióhoz."
-"linktitle": "Formátum&#58; 1Bpp Indexelt"
+"linktitle": "Formátum: 1Bpp Indexelt"
 "second_title": "Aspose.Words dokumentumfeldolgozó API"
-"title": "Formátum&#58; 1Bpp Indexelt"
+"title": "Formátum: 1Bpp Indexelt"
 "url": "/hu/net/programming-with-imagesaveoptions/format-1bpp-indexed/"
 "weight": 10
 ---

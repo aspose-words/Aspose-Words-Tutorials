@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Opanuj zarządzanie podpisami cyfrowymi w swoich aplikacjach Java przy użyciu Aspose.Words. Naucz się ładować, iterować i skutecznie weryfikować podpisy dokumentów."
-"title": "Aspose.Words for Java&#58; Zarządzanie podpisami cyfrowymi - kompleksowy przewodnik"
+"title": "Aspose.Words for Java: Zarządzanie podpisami cyfrowymi - kompleksowy przewodnik"
 "url": "/pl/java/security-protection/aspose-words-java-digital-signature-management/"
 "weight": 1
 ---

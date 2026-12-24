@@ -1,6 +1,6 @@
 ---
 "description": "Aspose.Words Javaのテーブルとリストに関する包括的なチュートリアルをご覧ください。ドキュメント操作スキルの向上に役立ちます。高度なテクニックを求める開発者に最適です。"
-"title": "Aspose.Words Java チュートリアル&#58; テーブルとリストの習得"
+"title": "Aspose.Words Java チュートリアル: テーブルとリストの習得"
 "url": "/ja/java/tables-lists/"
 "weight": 5
 ---

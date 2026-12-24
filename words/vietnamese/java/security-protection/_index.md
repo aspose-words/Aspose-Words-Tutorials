@@ -1,6 +1,6 @@
 ---
 "description": "Tăng cường bảo mật tài liệu với hướng dẫn Java Aspose.Words của chúng tôi. Tìm hiểu cách bảo vệ, mã hóa và quản lý quyền truy cập cho tài liệu Word một cách hiệu quả."
-"title": "Aspose.Words Java&#58; Hướng dẫn bảo mật và bảo vệ"
+"title": "Aspose.Words Java: Hướng dẫn bảo mật và bảo vệ"
 "url": "/vi/java/security-protection/"
 "weight": 10
 ---

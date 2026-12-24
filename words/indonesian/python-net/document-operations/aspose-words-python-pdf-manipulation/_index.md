@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Pelajari cara memanipulasi PDF menggunakan Aspose.Words untuk Python. Konversi, edit, dan tangani dokumen terenkripsi dengan mudah."
-"title": "Manipulasi PDF Lanjutan dengan Aspose.Words untuk Python&#58; Panduan Lengkap"
+"title": "Manipulasi PDF Lanjutan dengan Aspose.Words untuk Python: Panduan Lengkap"
 "url": "/id/python-net/document-operations/aspose-words-python-pdf-manipulation/"
 "weight": 1
 ---

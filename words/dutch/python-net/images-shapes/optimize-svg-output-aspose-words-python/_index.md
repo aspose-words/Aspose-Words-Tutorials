@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Leer hoe je SVG-uitvoer optimaliseert met Aspose.Words voor Python. Deze handleiding behandelt aangepaste functies zoals afbeeldingsachtige eigenschappen, tekstweergave en beveiligingsverbeteringen."
-"title": "Optimaliseer SVG-uitvoer met Aspose.Words in Python&#58; een uitgebreide handleiding"
+"title": "Optimaliseer SVG-uitvoer met Aspose.Words in Python: een uitgebreide handleiding"
 "url": "/nl/python-net/images-shapes/optimize-svg-output-aspose-words-python/"
 "weight": 1
 ---

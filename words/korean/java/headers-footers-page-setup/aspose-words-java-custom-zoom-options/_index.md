@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Java에서 Aspose.Words를 사용하여 확대/축소 비율을 사용자 지정하고, 보기 유형을 설정하고, 문서의 미적 요소를 관리하는 방법을 알아보세요. 손쉽게 문서 프레젠테이션을 향상시켜 보세요."
-"title": "Aspose.Words Java&#58; 향상된 문서 프레젠테이션을 위한 사용자 정의 확대/축소 및 보기 옵션 가이드"
+"title": "Aspose.Words Java: 향상된 문서 프레젠테이션을 위한 사용자 정의 확대/축소 및 보기 옵션 가이드"
 "url": "/ko/java/headers-footers-page-setup/aspose-words-java-custom-zoom-options/"
 "weight": 1
 ---

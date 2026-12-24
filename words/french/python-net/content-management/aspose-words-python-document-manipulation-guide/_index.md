@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Apprenez à maîtriser la manipulation de documents en Python avec Aspose.Words. Ce guide aborde la conversion de formes, la définition d'encodages, et bien plus encore."
-"title": "Maîtriser la manipulation de documents avec Aspose.Words pour Python &#58; un guide complet"
+"title": "Maîtriser la manipulation de documents avec Aspose.Words pour Python : un guide complet"
 "url": "/fr/python-net/content-management/aspose-words-python-document-manipulation-guide/"
 "weight": 1
 ---

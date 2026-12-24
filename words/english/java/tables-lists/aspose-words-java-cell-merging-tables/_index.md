@@ -1,5 +1,5 @@
 ---
-title: "Mastering Cell Merging in Tables with Aspose.Words Java&#58; Vertical and Horizontal Techniques"
+title: "Mastering Cell Merging in Tables with Aspose.Words Java: Vertical and Horizontal Techniques"
 description: "Learn how to master vertical and horizontal cell merging in tables using Aspose.Words for Java. This guide covers setup, implementation, and practical applications."
 date: "2025-03-28"
 weight: 1

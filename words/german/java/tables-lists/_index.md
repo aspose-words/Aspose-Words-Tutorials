@@ -1,6 +1,6 @@
 ---
 "description": "Entdecken Sie unsere umfassenden Aspose.Words Java-Tutorials zu Tabellen und Listen, die Ihre Fähigkeiten zur Dokumentbearbeitung verbessern. Perfekt für Entwickler, die fortgeschrittene Techniken suchen."
-"title": "Aspose.Words Java-Tutorials&#58; Tabellen und Listen meistern"
+"title": "Aspose.Words Java-Tutorials: Tabellen und Listen meistern"
 "url": "/de/java/tables-lists/"
 "weight": 5
 ---

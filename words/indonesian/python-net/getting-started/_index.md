@@ -1,6 +1,6 @@
 ---
 "description": "Temukan tutorial penting untuk memulai Aspose.Words menggunakan Python-net. Sempurna untuk pengembang yang ingin meningkatkan kemampuan pemrosesan dokumen."
-"title": "Memulai dengan Aspose.Words untuk Python-net&#58; Tutorial Penting"
+"title": "Memulai dengan Aspose.Words untuk Python-net: Tutorial Penting"
 "url": "/id/python-net/getting-started/"
 "weight": 1
 ---

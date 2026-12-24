@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Leer hoe u de versiegegevens van Aspose.Words voor Java kunt ophalen en weergeven. Zorg voor compatibiliteit, logging en onderhoud met deze stapsgewijze handleiding."
-"title": "Hoe u Aspose.Words-versie-informatie in Java kunt weergeven&#58; een uitgebreide handleiding"
+"title": "Hoe u Aspose.Words-versie-informatie in Java kunt weergeven: een uitgebreide handleiding"
 "url": "/nl/java/getting-started/aspose-words-java-version-info/"
 "weight": 1
 ---

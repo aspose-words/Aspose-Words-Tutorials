@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Узнайте, как улучшить ваши документы с помощью расширенных функций границ в Aspose.Words для Java. Это руководство охватывает границы шрифтов, форматирование абзацев и многое другое."
-"title": "Расширенные границы документов с Aspose.Words для Java&#58; Полное руководство"
+"title": "Расширенные границы документов с Aspose.Words для Java: Полное руководство"
 "url": "/ru/java/headers-footers-page-setup/advanced-document-borders-aspose-words-java/"
 "weight": 1
 ---

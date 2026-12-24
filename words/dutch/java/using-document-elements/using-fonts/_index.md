@@ -1,5 +1,5 @@
 ---
-"description": "Ontdek de lettertypeopmaak in Aspose.Words voor Java&#58; grootte, stijl, kleur en meer. Maak eenvoudig prachtig opgemaakte documenten."
+"description": "Ontdek de lettertypeopmaak in Aspose.Words voor Java: grootte, stijl, kleur en meer. Maak eenvoudig prachtig opgemaakte documenten."
 "linktitle": "Lettertypen gebruiken"
 "second_title": "Aspose.Words Java Documentverwerking API"
 "title": "Lettertypen gebruiken in Aspose.Words voor Java"

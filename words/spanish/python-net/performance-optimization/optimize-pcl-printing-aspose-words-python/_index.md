@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Aprenda a optimizar la impresión PCL con Aspose.Words para Python. Mejore la productividad rasterizando elementos, administrando fuentes y conservando la configuración de la bandeja de papel."
-"title": "Domine la optimización de la impresión PCL con Aspose.Words en Python&#58; una guía completa"
+"title": "Domine la optimización de la impresión PCL con Aspose.Words en Python: una guía completa"
 "url": "/es/python-net/performance-optimization/optimize-pcl-printing-aspose-words-python/"
 "weight": 1
 ---

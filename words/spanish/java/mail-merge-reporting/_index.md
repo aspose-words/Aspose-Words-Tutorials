@@ -1,6 +1,6 @@
 ---
 "description": "Explora los tutoriales de Java de Aspose.Words sobre combinación de correspondencia e informes. Aprende a automatizar la generación de documentos, mejorar las funciones de informes y optimizar los procesos empresariales."
-"title": "Aspose.Words Java&#58; Tutoriales de combinación de correspondencia e informes para desarrolladores"
+"title": "Aspose.Words Java: Tutoriales de combinación de correspondencia e informes para desarrolladores"
 "url": "/es/java/mail-merge-reporting/"
 "weight": 7
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Master Markdown Conversion with Aspose.Words&#58; Tables & Images Guide"
+title: "Master Markdown Conversion with Aspose.Words: Tables & Images Guide"
 description: "Learn how to convert Word documents into well-structured Markdown using Aspose.Words for Java, focusing on tables and images."
 date: "2025-03-28"
 weight: 1

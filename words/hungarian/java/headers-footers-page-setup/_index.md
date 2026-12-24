@@ -1,6 +1,6 @@
 ---
 "description": "Sajátítsd el az Aspose.Words használatát Java-ban fejlécekkel, láblécekkel és oldalbeállításokkal kapcsolatos oktatóanyagaink segítségével. Fejleszd dokumentumkezelési készségeidet lépésről lépésre haladó útmutatással."
-"title": "Aspose.Words Java oktatóanyagok&#58; Fejlécek, láblécek és oldalbeállítás elsajátítása"
+"title": "Aspose.Words Java oktatóanyagok: Fejlécek, láblécek és oldalbeállítás elsajátítása"
 "url": "/hu/java/headers-footers-page-setup/"
 "weight": 8
 ---

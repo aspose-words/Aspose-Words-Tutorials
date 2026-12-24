@@ -1,6 +1,6 @@
 ---
 "description": "Başlıklar, altbilgiler ve sayfa düzeni hakkındaki eğitimlerimizle Java için Aspose.Words'te ustalaşın. Adım adım rehberlikle belge düzenleme becerilerinizi artırın."
-"title": "Aspose.Words Java Eğitimleri&#58; Başlıklar, Altbilgiler ve Sayfa Kurulumunda Ustalık"
+"title": "Aspose.Words Java Eğitimleri: Başlıklar, Altbilgiler ve Sayfa Kurulumunda Ustalık"
 "url": "/tr/java/headers-footers-page-setup/"
 "weight": 8
 ---

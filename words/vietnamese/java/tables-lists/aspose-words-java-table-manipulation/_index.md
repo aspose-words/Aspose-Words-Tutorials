@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Tìm hiểu cách thao tác hiệu quả các bảng trong tài liệu Word bằng Aspose.Words for Java. Hướng dẫn này bao gồm chèn, xóa cột và chuyển đổi dữ liệu cột bằng các ví dụ mã."
-"title": "Thao tác bảng chính trong tài liệu Word bằng Aspose.Words cho Java&#58; Hướng dẫn toàn diện"
+"title": "Thao tác bảng chính trong tài liệu Word bằng Aspose.Words cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/tables-lists/aspose-words-java-table-manipulation/"
 "weight": 1
 ---

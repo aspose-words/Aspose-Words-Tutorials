@@ -1,6 +1,6 @@
 ---
 "description": "Odkryj niezbędne samouczki, aby rozpocząć pracę z Aspose.Words przy użyciu Python-net. Idealne dla programistów, którzy chcą udoskonalić możliwości przetwarzania dokumentów."
-"title": "Wprowadzenie do Aspose.Words dla Python-net&#58; podstawowe samouczki"
+"title": "Wprowadzenie do Aspose.Words dla Python-net: podstawowe samouczki"
 "url": "/pl/python-net/getting-started/"
 "weight": 1
 ---

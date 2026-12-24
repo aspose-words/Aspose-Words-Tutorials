@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Học cách tải, quản lý và tự động hóa các tài liệu Microsoft Word với Aspose.Words trong Python. Đơn giản hóa các tác vụ xử lý tài liệu của bạn một cách dễ dàng."
-"title": "Master Aspose.Words for Python&#58; Quản lý và tự động hóa tài liệu Word hiệu quả"
+"title": "Master Aspose.Words for Python: Quản lý và tự động hóa tài liệu Word hiệu quả"
 "url": "/vi/python-net/document-operations/master-aspose-words-python-managing-word-docs/"
 "weight": 1
 ---

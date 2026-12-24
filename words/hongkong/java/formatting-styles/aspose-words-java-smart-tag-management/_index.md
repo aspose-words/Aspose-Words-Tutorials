@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "了解如何使用 Aspose.Words for Java 建立、管理和刪除智慧標籤。使用日期和股票行情等動態元素增強文件自動化。"
-"title": "掌握 Aspose.Words Java 中的智慧標籤建立&#58;完整指南"
+"title": "掌握 Aspose.Words Java 中的智慧標籤建立:完整指南"
 "url": "/zh-hant/java/formatting-styles/aspose-words-java-smart-tag-management/"
 "weight": 1
 ---

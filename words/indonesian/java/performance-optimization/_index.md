@@ -1,6 +1,6 @@
 ---
 "description": "Jelajahi 7 tutorial terbaik kami tentang mengoptimalkan Aspose.Words untuk Java. Pelajari cara meningkatkan kinerja dan efisiensi dalam aplikasi pemrosesan dokumen Anda."
-"title": "Aspose.Words Java&#58; Tutorial Performa & Optimasi"
+"title": "Aspose.Words Java: Tutorial Performa & Optimasi"
 "url": "/id/java/performance-optimization/"
 "weight": 14
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Aprenda a configurar la licencia Java de Aspose.Words mediante métodos de archivo y flujo. Explore los pasos detallados para una integración perfecta en sus proyectos."
-"title": "Configuración de licencias de Java de Aspose.Words&#58; métodos de archivo y secuencia"
+"title": "Configuración de licencias de Java de Aspose.Words: métodos de archivo y secuencia"
 "url": "/es/java/getting-started/aspose-words-java-license-setup-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "了解如何使用 Aspose.Words for Python 和 OpenAI 自動化 AI 摘要和翻譯。本指南涵蓋設定、實施和實際應用。"
-"title": "Python 中的 AI 摘要與翻譯&#58; Aspose.Words 與 OpenAI 指南"
+"title": "Python 中的 AI 摘要與翻譯: Aspose.Words 與 OpenAI 指南"
 "url": "/zh-hant/python-net/ai-content-transformation/ai-summarization-translation-aspose-openai-python/"
 "weight": 1
 ---

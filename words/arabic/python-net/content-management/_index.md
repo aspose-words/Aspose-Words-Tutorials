@@ -1,6 +1,6 @@
 ---
 "description": "استكشف دروسنا الشاملة حول Aspose.Words على Python-net لإدارة المحتوى. مثالية للمطورين الذين يسعون إلى تحسين مهاراتهم في التعامل مع المستندات وأتمتتها."
-"title": "دروس Aspose.Words في Python-net&#58; دليل إدارة المحتوى"
+"title": "دروس Aspose.Words في Python-net: دليل إدارة المحتوى"
 "url": "/ar/python-net/content-management/"
 "weight": 3
 ---

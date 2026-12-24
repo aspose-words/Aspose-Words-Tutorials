@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Tìm hiểu cách chuyển đổi tài liệu thành văn bản hiệu quả bằng Aspose.Words for Java, xử lý tab vị trí tuyệt đối hiệu quả. Thực hiện theo hướng dẫn này để tăng hiệu suất xử lý tài liệu của bạn."
-"title": "Tối ưu hóa việc chuyển đổi tài liệu thành văn bản với Aspose.Words Java&#58; Làm chủ hiệu quả và hiệu suất"
+"title": "Tối ưu hóa việc chuyển đổi tài liệu thành văn bản với Aspose.Words Java: Làm chủ hiệu quả và hiệu suất"
 "url": "/vi/java/performance-optimization/aspose-words-java-document-to-text-conversion/"
 "weight": 1
 ---

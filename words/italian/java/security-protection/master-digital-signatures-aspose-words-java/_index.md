@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Scopri come integrare perfettamente la funzionalità di firma digitale nelle tue applicazioni Java utilizzando Aspose.Words. Questa guida illustra come caricare, verificare, firmare e rimuovere le firme digitali."
-"title": "Padroneggia le firme digitali in Java con Aspose.Words&#58; una guida completa"
+"title": "Padroneggia le firme digitali in Java con Aspose.Words: una guida completa"
 "url": "/it/java/security-protection/master-digital-signatures-aspose-words-java/"
 "weight": 1
 ---

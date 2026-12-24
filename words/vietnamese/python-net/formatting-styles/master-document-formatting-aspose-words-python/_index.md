@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Tìm hiểu cách sử dụng Aspose.Words cho Python để cải thiện định dạng tài liệu, tăng khả năng đọc XML và tối ưu hóa hiệu quả việc sử dụng bộ nhớ."
-"title": "Làm chủ định dạng tài liệu với Aspose.Words for Python&#58; Nâng cao khả năng đọc XML và hiệu quả bộ nhớ"
+"title": "Làm chủ định dạng tài liệu với Aspose.Words for Python: Nâng cao khả năng đọc XML và hiệu quả bộ nhớ"
 "url": "/vi/python-net/formatting-styles/master-document-formatting-aspose-words-python/"
 "weight": 1
 ---

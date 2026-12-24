@@ -1,6 +1,6 @@
 ---
 "description": "Poznaj nasze kompleksowe samouczki Aspose.Words Java dotyczące tabel i list, zaprojektowane w celu zwiększenia umiejętności manipulowania dokumentami. Idealne dla programistów poszukujących zaawansowanych technik."
-"title": "Aspose.Words Java Tutorials&#58; Opanowanie tabel i list"
+"title": "Aspose.Words Java Tutorials: Opanowanie tabel i list"
 "url": "/pl/java/tables-lists/"
 "weight": 5
 ---

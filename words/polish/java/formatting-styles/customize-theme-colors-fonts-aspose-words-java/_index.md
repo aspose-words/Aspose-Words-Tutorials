@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Dowiedz się, jak dostosować kolory i czcionki motywu za pomocą Aspose.Words for Java dzięki temu kompleksowemu przewodnikowi. Popraw estetykę dokumentu programowo."
-"title": "Dostosuj kolory i czcionki motywu w Aspose.Words Java&#58; Kompleksowy przewodnik"
+"title": "Dostosuj kolory i czcionki motywu w Aspose.Words Java: Kompleksowy przewodnik"
 "url": "/pl/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/"
 "weight": 1
 ---

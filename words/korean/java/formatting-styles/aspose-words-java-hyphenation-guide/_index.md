@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Aspose.Words for Java를 사용하여 문서에서 하이픈 사전을 관리하는 방법을 알아보세요. 이 포괄적인 가이드를 통해 문서 서식 지정 기술을 향상시키세요."
-"title": "Aspose.Words for Java를 활용한 하이픈 넣기 마스터하기&#58; 문서 서식 지정을 위한 완벽한 가이드"
+"title": "Aspose.Words for Java를 활용한 하이픈 넣기 마스터하기: 문서 서식 지정을 위한 완벽한 가이드"
 "url": "/ko/java/formatting-styles/aspose-words-java-hyphenation-guide/"
 "weight": 1
 ---

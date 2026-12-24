@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Aprenda a automatizar proyectos VBA de Microsoft Word con Python. Esta guía explica cómo crear, clonar, comprobar el estado de protección y administrar referencias en proyectos VBA con Aspose.Words."
-"title": "Domine la automatización de VBA con Aspose.Words para Python&#58; una guía completa para crear, clonar y administrar proyectos"
+"title": "Domine la automatización de VBA con Aspose.Words para Python: una guía completa para crear, clonar y administrar proyectos"
 "url": "/es/python-net/integration-interoperability/master-vba-automation-aspose-words-python/"
 "weight": 1
 ---

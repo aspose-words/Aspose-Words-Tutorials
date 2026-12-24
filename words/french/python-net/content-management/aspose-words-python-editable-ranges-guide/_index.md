@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Apprenez à créer et gérer des plages modifiables dans des documents protégés avec Aspose.Words pour Python. Améliorez vos capacités de gestion documentaire dès aujourd'hui."
-"title": "Maîtriser les plages modifiables dans Aspose.Words pour Python &#58; un guide complet"
+"title": "Maîtriser les plages modifiables dans Aspose.Words pour Python : un guide complet"
 "url": "/fr/python-net/content-management/aspose-words-python-editable-ranges-guide/"
 "weight": 1
 ---

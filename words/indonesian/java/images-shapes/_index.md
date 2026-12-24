@@ -1,6 +1,6 @@
 ---
 "description": "Tingkatkan aplikasi Java Anda dengan tutorial Aspose.Words tentang gambar dan bentuk. Pelajari cara mengintegrasikan elemen visual ke dalam dokumen dengan lancar untuk hasil yang bermutu profesional."
-"title": "Aspose.Words Java&#58; Tutorial Gambar & Bentuk | Kuasai Dokumen Anda"
+"title": "Aspose.Words Java: Tutorial Gambar & Bentuk | Kuasai Dokumen Anda"
 "url": "/id/java/images-shapes/"
 "weight": 6
 ---

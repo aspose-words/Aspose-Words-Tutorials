@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Lär dig hur du bemästrar dokumentsammanslagning med Aspose.Words i Python, med fokus på \"Behåll källnummernumrering\" och \"Infoga vid bokmärke\". Förbättra dina dokumentbehandlingsfärdigheter idag!"
-"title": "Behärska Aspose.Words för dokumentsammanslagning i Python &#5; Behåll källnumrering och infoga som bokmärke"
+"title": "Behärska Aspose.Words för dokumentsammanslagning i Python: Behåll källnumrering och infoga som bokmärke"
 "url": "/sv/python-net/mail-merge-reporting/mastering-aspose-words-document-merging-python/"
 "weight": 1
 ---

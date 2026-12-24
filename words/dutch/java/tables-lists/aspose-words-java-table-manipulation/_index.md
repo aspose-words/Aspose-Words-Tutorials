@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Leer hoe u tabellen in Word-documenten efficiënt kunt bewerken met Aspose.Words voor Java. Deze handleiding behandelt het invoegen en verwijderen van kolommen en het converteren van kolomgegevens met codevoorbeelden."
-"title": "Mastertabelmanipulatie in Word-documenten met Aspose.Words voor Java&#58; een uitgebreide handleiding"
+"title": "Mastertabelmanipulatie in Word-documenten met Aspose.Words voor Java: een uitgebreide handleiding"
 "url": "/nl/java/tables-lists/aspose-words-java-table-manipulation/"
 "weight": 1
 ---

@@ -1,6 +1,6 @@
 ---
 "description": "สำรวจบทช่วยสอน Aspose.Words ที่ครอบคลุมของเราเกี่ยวกับการดำเนินการเอกสารโดยใช้ Python-net พัฒนาทักษะของคุณในการจัดการเอกสาร Word อย่างมีประสิทธิภาพและมีประสิทธิผล"
-"title": "Aspose.Words Python-net&#58; จัดการเอกสารอย่างเชี่ยวชาญด้วยบทช่วยสอน 11 บท"
+"title": "Aspose.Words Python-net: จัดการเอกสารอย่างเชี่ยวชาญด้วยบทช่วยสอน 11 บท"
 "url": "/th/python-net/document-operations/"
 "weight": 2
 ---

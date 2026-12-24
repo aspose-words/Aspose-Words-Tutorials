@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "تعرف على كيفية تحويل مستندات Word إلى Markdown منظم بشكل جيد باستخدام Aspose.Words for Java، مع التركيز على الجداول والصور."
-"title": "دليل تحويل Markdown الاحترافي باستخدام Aspose.Words&#58; Tables & Images"
+"title": "دليل تحويل Markdown الاحترافي باستخدام Aspose.Words: Tables & Images"
 "url": "/ar/java/tables-lists/mastering-markdown-conversion-aspose-words-tables-images/"
 "weight": 1
 ---

@@ -1,6 +1,6 @@
 ---
 "description": "Meistern Sie Aspose.Words für Python-net mit unseren Tutorials zu Serienbriefen und Berichterstellung. Verbessern Sie Ihre Fähigkeiten zur Dokumentenautomatisierung und optimieren Sie Ihre Datenberichtsprozesse."
-"title": "Aspose.Words Python-net&#58; Tutorials zu Serienbriefen und Berichten"
+"title": "Aspose.Words Python-net: Tutorials zu Serienbriefen und Berichten"
 "url": "/de/python-net/mail-merge-reporting/"
 "weight": 7
 ---

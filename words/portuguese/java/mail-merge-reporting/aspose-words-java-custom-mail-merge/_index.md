@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Aprenda a realizar mala direta usando fontes de dados personalizadas em Java com Aspose.Words, incluindo práticas recomendadas e aplicações práticas."
-"title": "Mala direta em Java com dados personalizados usando Aspose.Words&#58; um guia completo"
+"title": "Mala direta em Java com dados personalizados usando Aspose.Words: um guia completo"
 "url": "/pt/java/mail-merge-reporting/aspose-words-java-custom-mail-merge/"
 "weight": 1
 ---

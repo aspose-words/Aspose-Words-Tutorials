@@ -1,5 +1,5 @@
 ---
-title: "Mail Merge in Java with Custom Data Using Aspose.Words&#58; A Comprehensive Guide"
+title: "Mail Merge in Java with Custom Data Using Aspose.Words: A Comprehensive Guide"
 description: "Learn how to perform mail merges using custom data sources in Java with Aspose.Words, including best practices and practical applications."
 date: "2025-03-28"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Aspose.Words for Java를 사용하여 고정 형식 XAML로 문서를 저장하는 방법, 리소스 관리 및 성능 최적화 등을 알아봅니다."
-"title": "Aspose.Words Java&#58; 링크된 리소스 관리를 통해 고정 형식 XAML 형식으로 문서 저장"
+"title": "Aspose.Words Java: 링크된 리소스 관리를 통해 고정 형식 XAML 형식으로 문서 저장"
 "url": "/ko/java/document-operations/aspose-words-java-fixed-form-xaml-saving/"
 "weight": 1
 ---

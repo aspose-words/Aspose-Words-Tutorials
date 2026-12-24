@@ -1,6 +1,6 @@
 ---
 "description": "Növelje dokumentumai biztonságát Aspose.Words Java oktatóanyagainkkal. Ismerje meg, hogyan védheti, titkosíthatja és kezelheti hatékonyan a Word-dokumentumok hozzáférését."
-"title": "Aspose.Words Java&#58; Biztonsági és védelmi oktatóanyagok"
+"title": "Aspose.Words Java: Biztonsági és védelmi oktatóanyagok"
 "url": "/hu/java/security-protection/"
 "weight": 10
 ---

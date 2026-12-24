@@ -1,6 +1,6 @@
 ---
 "description": "Python-net kullanarak belge işlemlerine ilişkin kapsamlı Aspose.Words eğitimlerimizi keşfedin. Word belgelerini verimli ve etkili bir şekilde kullanma becerilerinizi geliştirin."
-"title": "Aspose.Words Python-net&#58; 11 Eğitimle Ana Belge İşlemleri"
+"title": "Aspose.Words Python-net: 11 Eğitimle Ana Belge İşlemleri"
 "url": "/tr/python-net/document-operations/"
 "weight": 2
 ---

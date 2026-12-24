@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Leer hoe u documentweergaven kunt aanpassen met Aspose.Words voor Python. Stel zoomniveaus, weergaveopties en meer in om de gebruikerservaring te verbeteren."
-"title": "Optimaliseer documentweergaven met Aspose.Words in Python&#58; verbeter de gebruikerservaring door de weergave-instellingen aan te passen"
+"title": "Optimaliseer documentweergaven met Aspose.Words in Python: verbeter de gebruikerservaring door de weergave-instellingen aan te passen"
 "url": "/nl/python-net/performance-optimization/optimize-document-views-aspose-words-python/"
 "weight": 1
 ---

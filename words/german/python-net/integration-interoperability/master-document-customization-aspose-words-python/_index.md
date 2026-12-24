@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Erfahren Sie, wie Sie mit Aspose.Words Dokumente in Python programmgesteuert anpassen, indem Sie Seitenfarben festlegen, Knoten mit benutzerdefinierten Stilen importieren und Hintergrundformen anwenden."
-"title": "Master-Dokumentenanpassung in Python mit Aspose.Words&#58; Seitenfarben, Knotenimport und Hintergründen"
+"title": "Master-Dokumentenanpassung in Python mit Aspose.Words: Seitenfarben, Knotenimport und Hintergründen"
 "url": "/de/python-net/integration-interoperability/master-document-customization-aspose-words-python/"
 "weight": 1
 ---

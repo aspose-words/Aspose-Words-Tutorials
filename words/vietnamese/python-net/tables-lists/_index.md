@@ -1,6 +1,6 @@
 ---
 "description": "Nâng cao kỹ năng xử lý tài liệu của bạn với hướng dẫn Aspose.Words tập trung vào bảng và danh sách trong Python-net. Hoàn hảo cho các nhà phát triển đang tìm kiếm những hiểu biết thực tế, có thể hành động."
-"title": "Aspose.Words Python-net&#58; Hướng dẫn về Bảng và Danh sách chính"
+"title": "Aspose.Words Python-net: Hướng dẫn về Bảng và Danh sách chính"
 "url": "/vi/python-net/tables-lists/"
 "weight": 5
 ---

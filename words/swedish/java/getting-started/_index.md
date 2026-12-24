@@ -1,6 +1,6 @@
 ---
 "description": "Utforska våra Aspose.Words Java-handledningar som är utformade för att hjälpa utvecklare att komma igång med kraftfulla dokumenthanteringsfunktioner. Lär dig hur du integrerar och använder Aspose.Words effektivt i dina projekt."
-"title": "Aspose.Words Java&#58; Komma igång-handledningar för utvecklare"
+"title": "Aspose.Words Java: Komma igång-handledningar för utvecklare"
 "url": "/sv/java/getting-started/"
 "weight": 1
 ---

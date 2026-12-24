@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Aprenda a limitar los niveles de encabezado en archivos XPS con Aspose.Words para Java. Esta guía proporciona instrucciones paso a paso y ejemplos de código para una conversión eficaz de documentos."
-"title": "Cómo limitar los niveles de encabezado en archivos XPS con Aspose.Words para Java&#58; una guía completa"
+"title": "Cómo limitar los niveles de encabezado en archivos XPS con Aspose.Words para Java: una guía completa"
 "url": "/es/java/formatting-styles/limit-heading-levels-xps-aspose-words-java/"
 "weight": 1
 ---

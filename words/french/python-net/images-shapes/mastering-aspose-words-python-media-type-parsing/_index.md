@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Apprenez à analyser les types de médias, à chiffrer les fichiers et à valider les signatures numériques avec Aspose.Words pour Python. Améliorez vos capacités de traitement de documents dès aujourd'hui."
-"title": "Maîtriser l'analyse des types de médias dans Aspose.Words pour Python &#58; un guide complet"
+"title": "Maîtriser l'analyse des types de médias dans Aspose.Words pour Python : un guide complet"
 "url": "/fr/python-net/images-shapes/mastering-aspose-words-python-media-type-parsing/"
 "weight": 1
 ---

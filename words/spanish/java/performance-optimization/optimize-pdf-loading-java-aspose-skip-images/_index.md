@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Aprenda a cargar y procesar archivos PDF de manera eficiente en Java omitiendo imágenes con Aspose.Words, reduciendo el uso de memoria y mejorando el rendimiento de la aplicación."
-"title": "Optimice la carga de PDF en Java con Aspose.Words&#58; omita imágenes para un mejor rendimiento"
+"title": "Optimice la carga de PDF en Java con Aspose.Words: omita imágenes para un mejor rendimiento"
 "url": "/es/java/performance-optimization/optimize-pdf-loading-java-aspose-skip-images/"
 "weight": 1
 ---

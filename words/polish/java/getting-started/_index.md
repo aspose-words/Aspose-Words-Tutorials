@@ -1,6 +1,6 @@
 ---
 "description": "Poznaj nasze samouczki Aspose.Words Java, które mają pomóc deweloperom rozpocząć pracę z potężnymi funkcjami manipulacji dokumentami. Dowiedz się, jak skutecznie integrować i wykorzystywać Aspose.Words w swoich projektach."
-"title": "Aspose.Words Java&#58; samouczki wprowadzające dla programistów"
+"title": "Aspose.Words Java: samouczki wprowadzające dla programistów"
 "url": "/pl/java/getting-started/"
 "weight": 1
 ---

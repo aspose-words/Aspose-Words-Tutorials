@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Lär dig hur du effektivt laddar och bearbetar PDF-filer i Java genom att hoppa över bilder med Aspose.Words, vilket minskar minnesanvändningen och förbättrar programmets prestanda."
-"title": "Optimera PDF-inläsning i Java med Aspose.Words &#5; Hoppa över bilder för bättre prestanda"
+"title": "Optimera PDF-inläsning i Java med Aspose.Words: Hoppa över bilder för bättre prestanda"
 "url": "/sv/java/performance-optimization/optimize-pdf-loading-java-aspose-skip-images/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Master Document Customization in Python using Aspose.Words&#58; Page Colors, Node Importing & Backgrounds"
+title: "Master Document Customization in Python using Aspose.Words: Page Colors, Node Importing & Backgrounds"
 description: "Learn how to programmatically customize documents in Python with Aspose.Words by setting page colors, importing nodes with custom styles, and applying background shapes."
 date: "2025-03-29"
 weight: 1

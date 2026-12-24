@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Aspose.Words for Java를 사용하여 PCL 문서를 최적화하는 방법을 알아보세요. 이 가이드에서는 래스터화, 글꼴 대체, 글꼴 대체 및 용지함 보존에 대해 다룹니다."
-"title": "Aspose.Words for Java를 사용하여 PCL 문서 최적화하기&#58; 종합 가이드"
+"title": "Aspose.Words for Java를 사용하여 PCL 문서 최적화하기: 종합 가이드"
 "url": "/ko/java/performance-optimization/optimize-pcl-documents-aspose-words-java/"
 "weight": 1
 ---

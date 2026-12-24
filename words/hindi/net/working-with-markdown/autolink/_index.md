@@ -1,8 +1,8 @@
 ---
 "description": "इस विस्तृत गाइड के साथ .NET के लिए Aspose.Words का उपयोग करके Word दस्तावेज़ों में हाइपरलिंक्स को सम्मिलित और अनुकूलित करना सीखें। अपने दस्तावेज़ों को सहजता से बढ़ाएँ।"
-"linktitle": "स्वत&#58; लिंक"
+"linktitle": "स्वत: लिंक"
 "second_title": "Aspose.Words दस्तावेज़ प्रसंस्करण API"
-"title": "स्वत&#58; लिंक"
+"title": "स्वत: लिंक"
 "url": "/hi/net/working-with-markdown/autolink/"
 "weight": 10
 ---

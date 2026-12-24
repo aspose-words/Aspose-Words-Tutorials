@@ -1,5 +1,5 @@
 ---
-title: "Master VBA Automation with Aspose.Words for Python&#58; A Complete Guide to Creating, Cloning, and Managing Projects"
+title: "Master VBA Automation with Aspose.Words for Python: A Complete Guide to Creating, Cloning, and Managing Projects"
 description: "Learn how to automate Microsoft Word VBA projects using Python. This guide covers creating, cloning, checking protection status, and managing references in VBA projects with Aspose.Words."
 date: "2025-03-29"
 weight: 1

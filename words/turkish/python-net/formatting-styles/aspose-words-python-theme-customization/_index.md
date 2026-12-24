@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Python kullanarak Aspose.Words'de temaları nasıl özelleştireceğinizi öğrenin. Bu kılavuz, renkleri ve yazı tiplerini ayarlamayı, belgeleriniz genelinde marka tutarlılığını sağlamayı kapsar."
-"title": "Aspose.Words for Python'da Ana Tema Özelleştirmesi&#58; Biçimlendirme ve Stiller İçin Kapsamlı Bir Kılavuz"
+"title": "Aspose.Words for Python'da Ana Tema Özelleştirmesi: Biçimlendirme ve Stiller İçin Kapsamlı Bir Kılavuz"
 "url": "/tr/python-net/formatting-styles/aspose-words-python-theme-customization/"
 "weight": 1
 ---

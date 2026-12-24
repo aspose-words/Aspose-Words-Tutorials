@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": ".NET을 통해 설치된 Aspose.Words for Python 버전을 확인하는 방법을 알아보세요. 이 가이드에서는 설치, 버전 정보 확인 및 실제 적용 방법을 다룹니다."
-"title": "Python 및 .NET에서 Aspose.Words 버전을 표시하는 방법&#58; 단계별 가이드"
+"title": "Python 및 .NET에서 Aspose.Words 버전을 표시하는 방법: 단계별 가이드"
 "url": "/ko/python-net/document-properties-metadata/display-aspose-words-version-python-net/"
 "weight": 1
 ---

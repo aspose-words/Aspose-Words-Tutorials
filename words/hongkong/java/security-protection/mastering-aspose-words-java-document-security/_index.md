@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "了解如何使用 Aspose.Words for Java 保護您的 Word 文件並優化其效能。保護敏感資料、提高保存效率等等。"
-"title": "掌握 Aspose.Words Java&#58;增強文件安全性和效能"
+"title": "掌握 Aspose.Words Java:增強文件安全性和效能"
 "url": "/zh-hant/java/security-protection/mastering-aspose-words-java-document-security/"
 "weight": 1
 ---

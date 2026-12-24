@@ -1,6 +1,6 @@
 ---
 "description": "Fedezze fel Aspose.Words Java oktatóanyagainkat, amelyek segítenek a fejlesztőknek elsajátítani a hatékony dokumentumkezelési funkciókat. Ismerje meg, hogyan integrálhatja és használhatja hatékonyan az Aspose.Words-öt projektjeiben."
-"title": "Aspose.Words Java&#58; Első lépések oktatóanyagok fejlesztőknek"
+"title": "Aspose.Words Java: Első lépések oktatóanyagok fejlesztőknek"
 "url": "/hu/java/getting-started/"
 "weight": 1
 ---

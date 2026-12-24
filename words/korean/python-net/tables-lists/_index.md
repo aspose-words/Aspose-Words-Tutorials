@@ -1,6 +1,6 @@
 ---
 "description": "Python-net에서 표와 목록을 다루는 Aspose.Words 튜토리얼로 문서 처리 능력을 향상시켜 보세요. 실용적이고 실행 가능한 통찰력을 찾는 개발자에게 안성맞춤입니다."
-"title": "Aspose.Words Python-net&#58; 테이블 및 목록 마스터 튜토리얼"
+"title": "Aspose.Words Python-net: 테이블 및 목록 마스터 튜토리얼"
 "url": "/ko/python-net/tables-lists/"
 "weight": 5
 ---

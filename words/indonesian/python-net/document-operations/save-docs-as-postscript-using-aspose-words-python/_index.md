@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Pelajari cara mengonversi dokumen Word ke format PostScript menggunakan Aspose.Words untuk Python. Panduan ini mencakup opsi penyiapan, konversi, dan pencetakan lipatan buku."
-"title": "Menyimpan Dokumen Word sebagai PostScript di Python Menggunakan Aspose.Words&#58; Panduan Lengkap"
+"title": "Menyimpan Dokumen Word sebagai PostScript di Python Menggunakan Aspose.Words: Panduan Lengkap"
 "url": "/id/python-net/document-operations/save-docs-as-postscript-using-aspose-words-python/"
 "weight": 1
 ---

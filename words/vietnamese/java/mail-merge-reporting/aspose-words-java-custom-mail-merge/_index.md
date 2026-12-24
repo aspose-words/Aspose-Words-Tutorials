@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Tìm hiểu cách thực hiện trộn thư bằng cách sử dụng nguồn dữ liệu tùy chỉnh trong Java với Aspose.Words, bao gồm các phương pháp hay nhất và ứng dụng thực tế."
-"title": "Trộn thư trong Java với dữ liệu tùy chỉnh bằng Aspose.Words&#58; Hướng dẫn toàn diện"
+"title": "Trộn thư trong Java với dữ liệu tùy chỉnh bằng Aspose.Words: Hướng dẫn toàn diện"
 "url": "/vi/java/mail-merge-reporting/aspose-words-java-custom-mail-merge/"
 "weight": 1
 ---

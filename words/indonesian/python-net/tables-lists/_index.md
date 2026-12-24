@@ -1,6 +1,6 @@
 ---
 "description": "Tingkatkan keterampilan pemrosesan dokumen Anda dengan tutorial Aspose.Words yang berfokus pada tabel dan daftar dalam Python-net. Sempurna bagi pengembang yang mencari wawasan praktis dan dapat ditindaklanjuti."
-"title": "Aspose.Words Python-net&#58; Tutorial Master Tabel & Daftar"
+"title": "Aspose.Words Python-net: Tutorial Master Tabel & Daftar"
 "url": "/id/python-net/tables-lists/"
 "weight": 5
 ---

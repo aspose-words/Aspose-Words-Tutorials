@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Python'da Aspose.Words ile Microsoft Word belgelerini yüklemeyi, yönetmeyi ve otomatikleştirmeyi öğrenin. Belge işleme görevlerinizi zahmetsizce kolaylaştırın."
-"title": "Python için Aspose.Words'ü Ustalaştırın&#58; Word Belgelerini Verimli Şekilde Yönetin ve Otomatikleştirin"
+"title": "Python için Aspose.Words'ü Ustalaştırın: Word Belgelerini Verimli Şekilde Yönetin ve Otomatikleştirin"
 "url": "/tr/python-net/document-operations/master-aspose-words-python-managing-word-docs/"
 "weight": 1
 ---

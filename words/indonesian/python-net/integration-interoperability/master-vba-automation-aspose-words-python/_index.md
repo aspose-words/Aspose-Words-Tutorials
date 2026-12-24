@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Pelajari cara mengotomatiskan proyek VBA Microsoft Word menggunakan Python. Panduan ini mencakup pembuatan, pengklonan, pemeriksaan status perlindungan, dan pengelolaan referensi dalam proyek VBA dengan Aspose.Words."
-"title": "Kuasai Otomasi VBA dengan Aspose.Words untuk Python&#58; Panduan Lengkap untuk Membuat, Mengkloning, dan Mengelola Proyek"
+"title": "Kuasai Otomasi VBA dengan Aspose.Words untuk Python: Panduan Lengkap untuk Membuat, Mengkloning, dan Mengelola Proyek"
 "url": "/id/python-net/integration-interoperability/master-vba-automation-aspose-words-python/"
 "weight": 1
 ---

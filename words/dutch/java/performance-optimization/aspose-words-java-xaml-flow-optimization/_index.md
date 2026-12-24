@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Leer hoe u de XAML-stroom in Java kunt optimaliseren met Aspose.Words. Deze handleiding behandelt beeldverwerking, voortgangscallbacks en meer."
-"title": "Beheers XAML-stroomoptimalisatie met Aspose.Words voor Java&#58; een uitgebreide handleiding"
+"title": "Beheers XAML-stroomoptimalisatie met Aspose.Words voor Java: een uitgebreide handleiding"
 "url": "/nl/java/performance-optimization/aspose-words-java-xaml-flow-optimization/"
 "weight": 1
 ---

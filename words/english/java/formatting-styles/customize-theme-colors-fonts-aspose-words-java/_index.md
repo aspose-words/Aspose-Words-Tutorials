@@ -1,5 +1,5 @@
 ---
-title: "Customize Theme Colors & Fonts in Aspose.Words Java&#58; A Comprehensive Guide"
+title: "Customize Theme Colors & Fonts in Aspose.Words Java: A Comprehensive Guide"
 description: "Learn how to customize theme colors and fonts using Aspose.Words for Java with this comprehensive guide. Enhance document aesthetics programmatically."
 date: "2025-03-28"
 weight: 1

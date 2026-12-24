@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Tìm hiểu cách làm chủ phát hiện danh sách, xử lý văn bản và nhiều hơn nữa bằng Aspose.Words for Java. Hướng dẫn này bao gồm phát hiện danh sách được phân tách bằng khoảng trắng, cắt khoảng trắng, xác định hướng tài liệu, vô hiệu hóa phát hiện đánh số tự động và quản lý siêu liên kết."
-"title": "Phát hiện danh sách chính và xử lý văn bản trong Java với Aspose.Words&#58; Hướng dẫn đầy đủ"
+"title": "Phát hiện danh sách chính và xử lý văn bản trong Java với Aspose.Words: Hướng dẫn đầy đủ"
 "url": "/vi/java/tables-lists/java-aspose-words-list-detection-text-handling/"
 "weight": 1
 ---

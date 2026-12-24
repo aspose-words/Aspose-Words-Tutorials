@@ -1,5 +1,5 @@
 ---
-title: "Optimize PDF Loading in Python&#58; Skip Images with Aspose.Words for Faster Processing"
+title: "Optimize PDF Loading in Python: Skip Images with Aspose.Words for Faster Processing"
 description: "Learn how to efficiently skip images while loading PDFs in Python using Aspose.Words. Enhance application performance and optimize resource usage."
 date: "2025-03-29"
 weight: 1

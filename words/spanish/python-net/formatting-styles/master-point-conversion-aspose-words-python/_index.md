@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Domine la conversión de puntos entre pulgadas, milímetros y píxeles fácilmente con Aspose.Words para Python. Optimice el formato de documentos."
-"title": "Guía completa para la conversión de puntos en Aspose.Words para Python&#58; pulgadas, milímetros y píxeles"
+"title": "Guía completa para la conversión de puntos en Aspose.Words para Python: pulgadas, milímetros y píxeles"
 "url": "/es/python-net/formatting-styles/master-point-conversion-aspose-words-python/"
 "weight": 1
 ---

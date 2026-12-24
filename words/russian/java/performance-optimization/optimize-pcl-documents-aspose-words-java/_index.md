@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Узнайте, как оптимизировать документы PCL с помощью Aspose.Words для Java. Это руководство охватывает растеризацию, возврат шрифтов, замены и сохранение лотка для бумаги."
-"title": "Оптимизация документов PCL с помощью Aspose.Words для Java&#58; Подробное руководство"
+"title": "Оптимизация документов PCL с помощью Aspose.Words для Java: Подробное руководство"
 "url": "/ru/java/performance-optimization/optimize-pcl-documents-aspose-words-java/"
 "weight": 1
 ---

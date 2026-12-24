@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Aspose.Words for Python을 사용하여 단락 테두리를 효율적으로 제거하고 사용자 지정하는 방법을 알아보세요. 문서 서식 지정 프로세스를 간소화하세요."
-"title": "Aspose.Words를 활용한 Python 문단 테두리 마스터하기&#58; 완벽한 가이드"
+"title": "Aspose.Words를 활용한 Python 문단 테두리 마스터하기: 완벽한 가이드"
 "url": "/ko/python-net/formatting-styles/aspose-words-python-remove-customize-borders/"
 "weight": 1
 ---

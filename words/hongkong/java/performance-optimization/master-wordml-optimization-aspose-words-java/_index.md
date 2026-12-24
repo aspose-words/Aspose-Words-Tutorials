@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "了解如何使用漂亮的格式和記憶體管理技術優化 Aspose.Words for Java 中的 WordML 輸出，從而增強 XML 的可讀性和效能。"
-"title": "在 Aspose.Words for Java 中最佳化 WordML 輸出&#58;漂亮的格式和記憶體管理"
+"title": "在 Aspose.Words for Java 中最佳化 WordML 輸出:漂亮的格式和記憶體管理"
 "url": "/zh-hant/java/performance-optimization/master-wordml-optimization-aspose-words-java/"
 "weight": 1
 ---

@@ -1,6 +1,6 @@
 ---
 "description": "Khám phá các hướng dẫn hàng đầu của Aspose.Words về tích hợp hình ảnh và hình dạng bằng Python-net. Nâng cao kỹ năng tự động hóa tài liệu của bạn bằng các hướng dẫn thực tế."
-"title": "Aspose.Words Python-net&#58; Hướng dẫn làm chủ hình ảnh và hình dạng"
+"title": "Aspose.Words Python-net: Hướng dẫn làm chủ hình ảnh và hình dạng"
 "url": "/vi/python-net/images-shapes/"
 "weight": 6
 ---

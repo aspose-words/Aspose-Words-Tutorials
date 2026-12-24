@@ -1,6 +1,6 @@
 ---
 "description": "Explore nossos tutoriais do Aspose.Words sobre Cabeçalhos, Rodapés e Configuração de Página com Python-net. Aprenda a aprimorar a formatação de documentos sem esforço."
-"title": "Aspose.Words Python-net&#58; Tutoriais de Cabeçalhos, Rodapés e Configuração de Página"
+"title": "Aspose.Words Python-net: Tutoriais de Cabeçalhos, Rodapés e Configuração de Página"
 "url": "/pt/python-net/headers-footers-page-setup/"
 "weight": 8
 ---

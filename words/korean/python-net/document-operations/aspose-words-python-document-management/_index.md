@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Python용 Aspose.Words를 사용하여 XPS 문서에 제목 수준을 제한하고 디지털 서명을 적용하는 방법을 알아보고, 문서 보안과 탐색 기능을 강화하세요."
-"title": "Python에서 Aspose.Words를 활용한 마스터 문서 관리&#58; 제목 제한 및 XPS 문서 서명"
+"title": "Python에서 Aspose.Words를 활용한 마스터 문서 관리: 제목 제한 및 XPS 문서 서명"
 "url": "/ko/python-net/document-operations/aspose-words-python-document-management/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Pelajari cara mengotomatiskan penandatanganan dokumen menggunakan Aspose.Words untuk Java. Tutorial ini mencakup pengaturan lingkungan, pembuatan data uji, penambahan baris tanda tangan, dan penandatanganan dokumen secara digital."
-"title": "Otomatiskan Penandatanganan Dokumen di Java dengan Aspose.Words&#58; Panduan Lengkap"
+"title": "Otomatiskan Penandatanganan Dokumen di Java dengan Aspose.Words: Panduan Lengkap"
 "url": "/id/java/mail-merge-reporting/aspose-words-java-document-signing-tutorial/"
 "weight": 1
 ---

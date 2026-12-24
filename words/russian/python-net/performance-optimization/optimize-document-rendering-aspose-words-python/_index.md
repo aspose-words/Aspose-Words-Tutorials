@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Узнайте, как использовать Aspose.Words для Python для эффективного отображения страниц документов в виде растровых изображений и создания высококачественных миниатюр."
-"title": "Оптимизируйте рендеринг документов с помощью Aspose.Words для Python&#58; Руководство разработчика"
+"title": "Оптимизируйте рендеринг документов с помощью Aspose.Words для Python: Руководство разработчика"
 "url": "/ru/python-net/performance-optimization/optimize-document-rendering-aspose-words-python/"
 "weight": 1
 ---

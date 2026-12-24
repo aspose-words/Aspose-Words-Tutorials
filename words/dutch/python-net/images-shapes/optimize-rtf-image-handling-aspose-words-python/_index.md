@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Leer hoe u de verwerking van afbeeldingen in RTF-documenten kunt optimaliseren met Aspose.Words voor Python. Sla afbeeldingen op in WMF-formaat en zorg voor compatibiliteit met oudere versies."
-"title": "Optimaliseer de verwerking van RTF-afbeeldingen in Python met behulp van de Aspose.Words API&#58; sla op als WMF en zorg voor compatibiliteit"
+"title": "Optimaliseer de verwerking van RTF-afbeeldingen in Python met behulp van de Aspose.Words API: sla op als WMF en zorg voor compatibiliteit"
 "url": "/nl/python-net/images-shapes/optimize-rtf-image-handling-aspose-words-python/"
 "weight": 1
 ---

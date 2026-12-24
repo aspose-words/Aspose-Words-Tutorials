@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Tìm hiểu cách tối ưu hóa kiểu tài liệu bằng Aspose.Words cho Python. Xóa các kiểu không sử dụng và trùng lặp, cải thiện quy trình làm việc của bạn và cải thiện hiệu suất."
-"title": "Làm chủ Aspose.Words Python&#58; Tối ưu hóa Quản lý Kiểu Tài liệu"
+"title": "Làm chủ Aspose.Words Python: Tối ưu hóa Quản lý Kiểu Tài liệu"
 "url": "/vi/python-net/formatting-styles/aspose-words-python-style-management/"
 "weight": 1
 ---

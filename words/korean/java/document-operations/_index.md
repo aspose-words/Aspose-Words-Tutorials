@@ -1,6 +1,6 @@
 ---
 "description": "문서 작업에 중점을 둔 Aspose.Words for Java에 대한 포괄적인 가이드를 살펴보세요. 개발자를 위한 13가지 전문가 튜토리얼로 실력을 향상시키세요."
-"title": "Aspose.Words Java 마스터하기&#58; 문서 작업 튜토리얼"
+"title": "Aspose.Words Java 마스터하기: 문서 작업 튜토리얼"
 "url": "/ko/java/document-operations/"
 "weight": 2
 ---

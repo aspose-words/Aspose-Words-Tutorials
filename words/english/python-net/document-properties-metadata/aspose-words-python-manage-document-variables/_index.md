@@ -1,5 +1,5 @@
 ---
-title: "How to Manage Document Variables with Aspose.Words in Python&#58; A Complete Guide"
+title: "How to Manage Document Variables with Aspose.Words in Python: A Complete Guide"
 description: "Learn how to efficiently manage document variables using Aspose.Words for Python. This guide covers adding, updating, and displaying variable values in documents."
 date: "2025-03-29"
 weight: 1

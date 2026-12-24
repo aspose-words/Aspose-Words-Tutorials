@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Tìm hiểu cách tạo, tùy chỉnh và quản lý tiêu đề và chân trang trong tài liệu bằng Aspose.Words for Python. Hoàn thiện kỹ năng định dạng tài liệu của bạn với hướng dẫn từng bước của chúng tôi."
-"title": "Master Aspose.Words for Python&#58; Hướng dẫn toàn diện về tiêu đề và chân trang"
+"title": "Master Aspose.Words for Python: Hướng dẫn toàn diện về tiêu đề và chân trang"
 "url": "/vi/python-net/headers-footers-page-setup/aspose-words-python-head-footers-guide/"
 "weight": 1
 ---

@@ -1,6 +1,6 @@
 ---
 "description": "Przeglądaj nasze samouczki Aspose.Words na temat nagłówków, stopek i ustawień strony z Python-net. Naucz się bez wysiłku ulepszać formatowanie dokumentów."
-"title": "Aspose.Words Python-net&#58; samouczki dotyczące nagłówków, stopek i ustawień strony"
+"title": "Aspose.Words Python-net: samouczki dotyczące nagłówków, stopek i ustawień strony"
 "url": "/pl/python-net/headers-footers-page-setup/"
 "weight": 8
 ---

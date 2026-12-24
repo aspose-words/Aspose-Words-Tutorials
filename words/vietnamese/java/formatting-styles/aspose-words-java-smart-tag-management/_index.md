@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Tìm hiểu cách tạo, quản lý và xóa thẻ thông minh bằng Aspose.Words for Java. Nâng cao khả năng tự động hóa tài liệu của bạn với các thành phần động như ngày tháng và mã chứng khoán."
-"title": "Làm chủ việc tạo thẻ thông minh trong Aspose.Words Java&#58; Hướng dẫn đầy đủ"
+"title": "Làm chủ việc tạo thẻ thông minh trong Aspose.Words Java: Hướng dẫn đầy đủ"
 "url": "/vi/java/formatting-styles/aspose-words-java-smart-tag-management/"
 "weight": 1
 ---

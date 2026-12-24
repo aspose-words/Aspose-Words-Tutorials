@@ -1,5 +1,5 @@
 ---
-title: "Enhance Your Python Projects&#58; Mastering Form Field Manipulation with Aspose.Words for Python"
+title: "Enhance Your Python Projects: Mastering Form Field Manipulation with Aspose.Words for Python"
 description: "Master automated document handling in Python using Aspose.Words. Learn how to manipulate form fields, including combo boxes and text inputs, with our comprehensive guide."
 date: "2025-03-29"
 weight: 1

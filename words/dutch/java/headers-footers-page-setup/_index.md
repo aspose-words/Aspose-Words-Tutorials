@@ -1,6 +1,6 @@
 ---
 "description": "Leer Aspose.Words voor Java met onze tutorials over kopteksten, voetteksten en pagina-indeling. Verbeter je vaardigheden in documentbewerking met stapsgewijze begeleiding."
-"title": "Aspose.Words Java-zelfstudies&#58; beheersing van kopteksten, voetteksten en pagina-instellingen"
+"title": "Aspose.Words Java-zelfstudies: beheersing van kopteksten, voetteksten en pagina-instellingen"
 "url": "/nl/java/headers-footers-page-setup/"
 "weight": 8
 ---

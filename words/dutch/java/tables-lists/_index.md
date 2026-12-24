@@ -1,6 +1,6 @@
 ---
 "description": "Ontdek onze uitgebreide Aspose.Words Java-tutorials over tabellen en lijsten, ontworpen om je vaardigheden in documentmanipulatie te verbeteren. Perfect voor ontwikkelaars die op zoek zijn naar geavanceerde technieken."
-"title": "Aspose.Words Java-zelfstudies&#58; tabellen en lijsten onder de knie krijgen"
+"title": "Aspose.Words Java-zelfstudies: tabellen en lijsten onder de knie krijgen"
 "url": "/nl/java/tables-lists/"
 "weight": 5
 ---

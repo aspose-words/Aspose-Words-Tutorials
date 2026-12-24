@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Tìm hiểu cách giới hạn mức tiêu đề trong tệp XPS bằng Aspose.Words cho Java. Hướng dẫn này cung cấp hướng dẫn từng bước và ví dụ mã để chuyển đổi tài liệu hiệu quả."
-"title": "Cách giới hạn mức tiêu đề trong tệp XPS bằng Aspose.Words cho Java&#58; Hướng dẫn toàn diện"
+"title": "Cách giới hạn mức tiêu đề trong tệp XPS bằng Aspose.Words cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/formatting-styles/limit-heading-levels-xps-aspose-words-java/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Custom Printing with Aspose.Words in Python&#58; A Developer's Guide to Advanced Document Management"
+title: "Custom Printing with Aspose.Words in Python: A Developer's Guide to Advanced Document Management"
 description: "Learn how to customize print settings for Word documents using Aspose.Words and Python. Master paper size, orientation, and tray configurations."
 date: "2025-03-29"
 weight: 1

@@ -1,6 +1,6 @@
 ---
 "description": "Utforska de bästa Aspose.Words-handledningarna om hur du integrerar bilder och former med Python-net. Förbättra dina kunskaper i dokumentautomation med praktiska guider."
-"title": "Aspose.Words Python-net&#58; Handledningar för att bemästra bilder och former"
+"title": "Aspose.Words Python-net: Handledningar för att bemästra bilder och former"
 "url": "/sv/python-net/images-shapes/"
 "weight": 6
 ---

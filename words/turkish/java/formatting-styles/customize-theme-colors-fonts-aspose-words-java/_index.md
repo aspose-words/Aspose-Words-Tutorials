@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Bu kapsamlı kılavuzla Aspose.Words for Java kullanarak tema renklerini ve yazı tiplerini nasıl özelleştireceğinizi öğrenin. Belge estetiğini programatik olarak geliştirin."
-"title": "Aspose.Words Java&#58;da Tema Renklerini ve Yazı Tiplerini Özelleştirin Kapsamlı Bir Kılavuz"
+"title": "Aspose.Words Java:da Tema Renklerini ve Yazı Tiplerini Özelleştirin Kapsamlı Bir Kılavuz"
 "url": "/tr/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/"
 "weight": 1
 ---

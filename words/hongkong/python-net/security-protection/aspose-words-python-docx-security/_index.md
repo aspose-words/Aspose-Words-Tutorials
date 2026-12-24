@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "透過使用 Python 中的 Aspose.Words 建立安全、相容的 DOCX 檔案來掌握文件自動化。了解如何應用安全功能並優化效能。"
-"title": "釋放文件自動化的力量&#58;使用 Python 中的 Aspose.Words 建立安全且相容的 DOCX 文件"
+"title": "釋放文件自動化的力量:使用 Python 中的 Aspose.Words 建立安全且相容的 DOCX 文件"
 "url": "/zh-hant/python-net/security-protection/aspose-words-python-docx-security/"
 "weight": 1
 ---

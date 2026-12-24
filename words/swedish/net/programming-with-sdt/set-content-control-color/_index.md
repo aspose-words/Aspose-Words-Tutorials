@@ -1,5 +1,5 @@
 ---
-"description": "Ställ enkelt in färgen på taggar för strukturerade dokument i Word med Aspose.Words för .NET. Anpassa dina SDT&#58;er för att förbättra dokumentets utseende med den här enkla guiden."
+"description": "Ställ enkelt in färgen på taggar för strukturerade dokument i Word med Aspose.Words för .NET. Anpassa dina SDT:er för att förbättra dokumentets utseende med den här enkla guiden."
 "linktitle": "Ange färg för innehållskontroll"
 "second_title": "Aspose.Words dokumentbehandlings-API"
 "title": "Ange färg för innehållskontroll"

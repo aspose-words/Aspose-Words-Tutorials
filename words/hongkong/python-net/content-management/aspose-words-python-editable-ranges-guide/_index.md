@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "了解如何使用 Aspose.Words for Python 在受保護的文件中建立和管理可編輯範圍。立即增強您的文件管理能力。"
-"title": "掌握 Aspose.Words for Python 中的可編輯範圍&#58;綜合指南"
+"title": "掌握 Aspose.Words for Python 中的可編輯範圍:綜合指南"
 "url": "/zh-hant/python-net/content-management/aspose-words-python-editable-ranges-guide/"
 "weight": 1
 ---

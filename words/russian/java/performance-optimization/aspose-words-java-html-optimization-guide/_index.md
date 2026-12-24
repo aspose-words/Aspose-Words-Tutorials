@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Узнайте, как оптимизировать обработку HTML-документов с помощью Aspose.Words для Java. Оптимизируйте загрузку ресурсов, улучшите производительность и эффективно управляйте данными OLE."
-"title": "Оптимизируйте обработку HTML-документов с помощью Aspose.Words Java&#58; Полное руководство"
+"title": "Оптимизируйте обработку HTML-документов с помощью Aspose.Words Java: Полное руководство"
 "url": "/ru/java/performance-optimization/aspose-words-java-html-optimization-guide/"
 "weight": 1
 ---

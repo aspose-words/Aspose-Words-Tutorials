@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Aprenda a comprimir, personalizar y optimizar archivos XLSX con Aspose.Words para Python. Mejore la gestión del tamaño de archivo y el manejo del formato de fecha y hora."
-"title": "Optimice archivos de Excel con Aspose.Words para Python&#58; técnicas de compresión y personalización"
+"title": "Optimice archivos de Excel con Aspose.Words para Python: técnicas de compresión y personalización"
 "url": "/es/python-net/performance-optimization/optimize-xlsx-files-aspose-words-python/"
 "weight": 1
 ---

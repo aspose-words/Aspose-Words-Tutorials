@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Dowiedz się, jak zoptymalizować zapisywanie dokumentów za pomocą Aspose.Words dla Pythona przy użyciu formatu przepływu XAML i wywołań zwrotnych postępu. Zwiększ wydajność zarządzania dokumentami."
-"title": "Optymalizacja zapisywania dokumentów w Pythonie&#58; przepływ i wywołania zwrotne postępu w Aspose.Words XAML"
+"title": "Optymalizacja zapisywania dokumentów w Pythonie: przepływ i wywołania zwrotne postępu w Aspose.Words XAML"
 "url": "/pl/python-net/performance-optimization/python-aspose-words-xaml-flow-progress-callbacks/"
 "weight": 1
 ---

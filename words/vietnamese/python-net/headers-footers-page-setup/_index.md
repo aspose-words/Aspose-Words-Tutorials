@@ -1,6 +1,6 @@
 ---
 "description": "Khám phá hướng dẫn Aspose.Words của chúng tôi về Headers, Footers & Page Setup với Python-net. Học cách cải thiện định dạng tài liệu một cách dễ dàng."
-"title": "Aspose.Words Python-net&#58; Hướng dẫn thiết lập tiêu đề, chân trang và trang"
+"title": "Aspose.Words Python-net: Hướng dẫn thiết lập tiêu đề, chân trang và trang"
 "url": "/vi/python-net/headers-footers-page-setup/"
 "weight": 8
 ---

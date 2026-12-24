@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Tìm hiểu cách nén các tệp XLSX lớn, chia tài liệu Word thành nhiều trang tính và bật tính năng phát hiện định dạng ngày tự động bằng Aspose.Words cho Java."
-"title": "Cách tối ưu hóa tệp Excel bằng Aspose.Words cho Java&#58; Nén và chia nhỏ sổ làm việc hiệu quả"
+"title": "Cách tối ưu hóa tệp Excel bằng Aspose.Words cho Java: Nén và chia nhỏ sổ làm việc hiệu quả"
 "url": "/vi/java/performance-optimization/optimize-xlsx-aspose-words-java/"
 "weight": 1
 ---

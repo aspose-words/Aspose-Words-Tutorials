@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Beheers puntconversies tussen inches, millimeters en pixels met Aspose.Words voor Python. Stroomlijn documentopmaaktaken efficiënt."
-"title": "Uitgebreide handleiding voor puntconversie in Aspose. Woorden voor Python&#58; inches, millimeters en pixels"
+"title": "Uitgebreide handleiding voor puntconversie in Aspose. Woorden voor Python: inches, millimeters en pixels"
 "url": "/nl/python-net/formatting-styles/master-point-conversion-aspose-words-python/"
 "weight": 1
 ---

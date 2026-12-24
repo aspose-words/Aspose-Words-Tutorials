@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Tự động hóa tài liệu bằng cách tạo các tệp DOCX an toàn, tuân thủ bằng Aspose.Words trong Python. Tìm hiểu cách áp dụng các tính năng bảo mật và tối ưu hóa hiệu suất."
-"title": "Mở khóa sức mạnh của Tự động hóa tài liệu&#58; Tạo các tệp DOCX an toàn và tuân thủ với Aspose.Words trong Python"
+"title": "Mở khóa sức mạnh của Tự động hóa tài liệu: Tạo các tệp DOCX an toàn và tuân thủ với Aspose.Words trong Python"
 "url": "/vi/python-net/security-protection/aspose-words-python-docx-security/"
 "weight": 1
 ---

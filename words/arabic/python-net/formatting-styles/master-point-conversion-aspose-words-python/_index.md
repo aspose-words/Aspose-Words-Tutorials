@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "أتقن تحويل النقاط بين البوصات والمليمترات والبكسلات بسهولة باستخدام Aspose.Words لبايثون. بسّط مهام تنسيق المستندات بكفاءة."
-"title": "دليل شامل لتحويل النقاط في Aspose.Words للغة بايثون&#58; البوصات والمليمترات والبكسلات"
+"title": "دليل شامل لتحويل النقاط في Aspose.Words للغة بايثون: البوصات والمليمترات والبكسلات"
 "url": "/ar/python-net/formatting-styles/master-point-conversion-aspose-words-python/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Узнайте, как создавать динамические границы документов с помощью Aspose.Words для Python. Освойте методы стилизации границ текста и таблиц."
-"title": "Динамические границы документов с Aspose.Words для Python&#58; Полное руководство"
+"title": "Динамические границы документов с Aspose.Words для Python: Полное руководство"
 "url": "/ru/python-net/formatting-styles/aspose-words-python-dynamic-borders/"
 "weight": 1
 ---

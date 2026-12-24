@@ -1,6 +1,6 @@
 ---
 "description": "Explore nossos 7 melhores tutoriais sobre como otimizar o Aspose.Words para Java. Aprenda a melhorar o desempenho e a eficiência dos seus aplicativos de processamento de documentos."
-"title": "Aspose.Words Java&#58; Tutoriais de Desempenho e Otimização"
+"title": "Aspose.Words Java: Tutoriais de Desempenho e Otimização"
 "url": "/pt/java/performance-optimization/"
 "weight": 14
 ---

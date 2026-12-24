@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Leer hoe u uw Word-documenten kunt beveiligen met digitale handtekeningen met Aspose.Words voor Python. Stroomlijn workflows en waarborg moeiteloos de authenticiteit van uw documenten."
-"title": "Integreer digitale handtekeningen in Python met behulp van Aspose.Words&#58; een uitgebreide handleiding"
+"title": "Integreer digitale handtekeningen in Python met behulp van Aspose.Words: een uitgebreide handleiding"
 "url": "/nl/python-net/security-protection/integrate-digital-signatures-aspose-words-python/"
 "weight": 1
 ---

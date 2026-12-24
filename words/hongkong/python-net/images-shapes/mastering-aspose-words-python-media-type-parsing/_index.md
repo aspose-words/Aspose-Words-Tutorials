@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "了解如何使用 Aspose.Words for Python 解析媒體類型、加密檔案和驗證數位簽章。立即增強您的文件處理能力。"
-"title": "掌握 Aspose.Words for Python 中的媒體類型解析&#58;綜合指南"
+"title": "掌握 Aspose.Words for Python 中的媒體類型解析:綜合指南"
 "url": "/zh-hant/python-net/images-shapes/mastering-aspose-words-python-media-type-parsing/"
 "weight": 1
 ---

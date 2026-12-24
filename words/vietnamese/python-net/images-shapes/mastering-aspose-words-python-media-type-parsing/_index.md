@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Tìm hiểu cách phân tích các loại phương tiện, mã hóa tệp và xác thực chữ ký số bằng Aspose.Words cho Python. Nâng cao khả năng xử lý tài liệu của bạn ngay hôm nay."
-"title": "Làm chủ Phân tích Kiểu phương tiện trong Aspose.Words cho Python&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ Phân tích Kiểu phương tiện trong Aspose.Words cho Python: Hướng dẫn toàn diện"
 "url": "/vi/python-net/images-shapes/mastering-aspose-words-python-media-type-parsing/"
 "weight": 1
 ---

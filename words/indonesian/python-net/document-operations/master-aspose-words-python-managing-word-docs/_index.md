@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Pelajari cara memuat, mengelola, dan mengotomatiskan dokumen Microsoft Word dengan Aspose.Words dalam Python. Sederhanakan tugas pemrosesan dokumen Anda dengan mudah."
-"title": "Kuasai Aspose.Words untuk Python&#58; Kelola dan Otomatiskan Dokumen Word Secara Efisien"
+"title": "Kuasai Aspose.Words untuk Python: Kelola dan Otomatiskan Dokumen Word Secara Efisien"
 "url": "/id/python-net/document-operations/master-aspose-words-python-managing-word-docs/"
 "weight": 1
 ---

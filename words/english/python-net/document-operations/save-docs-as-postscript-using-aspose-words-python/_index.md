@@ -1,5 +1,5 @@
 ---
-title: "Save Word Documents as PostScript in Python Using Aspose.Words&#58; A Comprehensive Guide"
+title: "Save Word Documents as PostScript in Python Using Aspose.Words: A Comprehensive Guide"
 description: "Learn how to convert Word documents to PostScript format using Aspose.Words for Python. This guide covers setup, conversion, and book fold printing options."
 date: "2025-03-29"
 weight: 1

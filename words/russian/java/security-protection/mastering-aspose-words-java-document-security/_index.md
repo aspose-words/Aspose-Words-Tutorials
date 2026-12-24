@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Узнайте, как защитить документы Word и оптимизировать их производительность с помощью Aspose.Words for Java. Защитите конфиденциальные данные, улучшите эффективность сохранения и многое другое."
-"title": "Мастер Aspose.Words Java&#58; Повышение безопасности и производительности документов"
+"title": "Мастер Aspose.Words Java: Повышение безопасности и производительности документов"
 "url": "/ru/java/security-protection/mastering-aspose-words-java-document-security/"
 "weight": 1
 ---

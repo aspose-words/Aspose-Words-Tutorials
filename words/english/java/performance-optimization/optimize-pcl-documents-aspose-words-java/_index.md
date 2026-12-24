@@ -1,5 +1,5 @@
 ---
-title: "Optimize PCL Documents Using Aspose.Words for Java&#58; A Comprehensive Guide"
+title: "Optimize PCL Documents Using Aspose.Words for Java: A Comprehensive Guide"
 description: "Learn how to optimize PCL documents with Aspose.Words for Java. This guide covers rasterization, font fallbacks, substitutions, and paper tray preservation."
 date: "2025-03-28"
 weight: 1

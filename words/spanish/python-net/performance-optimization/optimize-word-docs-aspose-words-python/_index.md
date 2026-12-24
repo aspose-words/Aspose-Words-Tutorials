@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Aprenda a optimizar documentos de Word para diversas versiones de MS Word usando Aspose.Words en Python. Esta guía abarca la configuración de compatibilidad, consejos de rendimiento y aplicaciones prácticas."
-"title": "Optimice documentos de Word con Aspose.Words para Python&#58; una guía completa para la configuración de compatibilidad"
+"title": "Optimice documentos de Word con Aspose.Words para Python: una guía completa para la configuración de compatibilidad"
 "url": "/es/python-net/performance-optimization/optimize-word-docs-aspose-words-python/"
 "weight": 1
 ---

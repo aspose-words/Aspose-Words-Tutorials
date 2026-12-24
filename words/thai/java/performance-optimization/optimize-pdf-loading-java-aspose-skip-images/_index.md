@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "เรียนรู้วิธีโหลดและประมวลผล PDF อย่างมีประสิทธิภาพใน Java โดยการข้ามรูปภาพด้วย Aspose.Words ลดการใช้หน่วยความจำ และปรับปรุงประสิทธิภาพการทำงานของแอปพลิเคชัน"
-"title": "เพิ่มประสิทธิภาพการโหลด PDF ใน Java โดยใช้ Aspose.Words&#58; การข้ามรูปภาพเพื่อประสิทธิภาพที่ดีขึ้น"
+"title": "เพิ่มประสิทธิภาพการโหลด PDF ใน Java โดยใช้ Aspose.Words: การข้ามรูปภาพเพื่อประสิทธิภาพที่ดีขึ้น"
 "url": "/th/java/performance-optimization/optimize-pdf-loading-java-aspose-skip-images/"
 "weight": 1
 ---

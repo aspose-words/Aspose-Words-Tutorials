@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Lär dig hur du optimerar dokumentformat med Aspose.Words för Python. Ta bort oanvända och duplicerade format, förbättra ditt arbetsflöde och förbättra prestandan."
-"title": "Bemästra Aspose.Words Python &#50; Optimera dokumentformathantering"
+"title": "Bemästra Aspose.Words Python: Optimera dokumentformathantering"
 "url": "/sv/python-net/formatting-styles/aspose-words-python-style-management/"
 "weight": 1
 ---

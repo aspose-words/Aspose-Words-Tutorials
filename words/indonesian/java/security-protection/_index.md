@@ -1,6 +1,6 @@
 ---
 "description": "Tingkatkan keamanan dokumen dengan tutorial Java Aspose.Words kami. Pelajari cara melindungi, mengenkripsi, dan mengelola akses untuk dokumen Word secara efisien."
-"title": "Aspose.Words Java&#58; Tutorial Keamanan & Perlindungan"
+"title": "Aspose.Words Java: Tutorial Keamanan & Perlindungan"
 "url": "/id/java/security-protection/"
 "weight": 10
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Tìm hiểu cách tùy chỉnh màu sắc và phông chữ chủ đề bằng Aspose.Words cho Java với hướng dẫn toàn diện này. Nâng cao tính thẩm mỹ của tài liệu theo chương trình."
-"title": "Tùy chỉnh màu sắc và phông chữ chủ đề trong Aspose.Words Java&#58; Hướng dẫn toàn diện"
+"title": "Tùy chỉnh màu sắc và phông chữ chủ đề trong Aspose.Words Java: Hướng dẫn toàn diện"
 "url": "/vi/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/"
 "weight": 1
 ---

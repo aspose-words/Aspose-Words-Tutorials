@@ -1,6 +1,6 @@
 ---
 "description": "Khám phá hướng dẫn toàn diện của chúng tôi về Aspose.Words for Java tập trung vào các thao tác tài liệu. Nâng cao kỹ năng của bạn với 13 hướng dẫn chuyên sâu dành riêng cho nhà phát triển."
-"title": "Master Aspose.Words Java&#58; Hướng dẫn thao tác tài liệu"
+"title": "Master Aspose.Words Java: Hướng dẫn thao tác tài liệu"
 "url": "/vi/java/document-operations/"
 "weight": 2
 ---

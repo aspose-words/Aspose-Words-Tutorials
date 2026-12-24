@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Aspose.Words for Python を使用して HTML ドキュメントを最適化する方法を学びます。VML グラフィックを管理し、ドキュメントを安全に暗号化し、フォーム要素を簡単に処理します。"
-"title": "Aspose.Words for Python&#58; VML、暗号化、フォーム処理による HTML 最適化をマスター"
+"title": "Aspose.Words for Python: VML、暗号化、フォーム処理による HTML 最適化をマスター"
 "url": "/ja/python-net/performance-optimization/aspose-words-python-html-vml-support-encryption-form-handling/"
 "weight": 1
 ---

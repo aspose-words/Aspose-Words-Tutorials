@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Aprenda a formatear tablas y listas en Markdown con Aspose.Words para Python. Mejore sus flujos de trabajo con alineación, modos de exportación de listas y más."
-"title": "Dominando Aspose.Words para Python&#58; Formateo de tablas y listas Markdown"
+"title": "Dominando Aspose.Words para Python: Formateo de tablas y listas Markdown"
 "url": "/es/python-net/tables-lists/aspose-words-python-markdown-table-list-guide/"
 "weight": 1
 ---

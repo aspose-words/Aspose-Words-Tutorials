@@ -1,6 +1,6 @@
 ---
 "description": "Utforska våra Aspose.Words-handledningar om sidhuvuden, sidfot och sidformatering med Python-net. Lär dig att förbättra dokumentformateringen utan ansträngning."
-"title": "Aspose.Words Python-net&#58; Handledningar för sidhuvuden, sidfot och sidinställningar"
+"title": "Aspose.Words Python-net: Handledningar för sidhuvuden, sidfot och sidinställningar"
 "url": "/sv/python-net/headers-footers-page-setup/"
 "weight": 8
 ---

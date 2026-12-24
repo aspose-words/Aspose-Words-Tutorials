@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Leer hoe u mediatypen kunt parseren, bestanden kunt versleutelen en digitale handtekeningen kunt valideren met Aspose.Words voor Python. Verbeter uw documentverwerkingsmogelijkheden vandaag nog."
-"title": "Het beheersen van mediatype-parsing in Aspose. Woorden voor Python&#58; een uitgebreide gids"
+"title": "Het beheersen van mediatype-parsing in Aspose. Woorden voor Python: een uitgebreide gids"
 "url": "/nl/python-net/images-shapes/mastering-aspose-words-python-media-type-parsing/"
 "weight": 1
 ---

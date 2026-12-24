@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Naučte se, jak zvládnout manipulaci s dokumenty v Pythonu pomocí Aspose.Words. Tato příručka se zabývá převodem tvarů, nastavením kódování a dalšími činnostmi."
-"title": "Zvládnutí manipulace s dokumenty s Aspose.Words pro Python&#58; Komplexní průvodce"
+"title": "Zvládnutí manipulace s dokumenty s Aspose.Words pro Python: Komplexní průvodce"
 "url": "/cs/python-net/content-management/aspose-words-python-document-manipulation-guide/"
 "weight": 1
 ---

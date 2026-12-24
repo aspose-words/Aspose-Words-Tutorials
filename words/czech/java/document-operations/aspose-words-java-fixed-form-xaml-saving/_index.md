@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Naučte se, jak ukládat dokumenty ve formátu XAML s pevnou formou pomocí Aspose.Words pro Javu, včetně správy zdrojů a optimalizace výkonu."
-"title": "Aspose.Words Java&#58; Ukládání dokumentů ve formátu XAML s pevnou formou a správou propojených zdrojů"
+"title": "Aspose.Words Java: Ukládání dokumentů ve formátu XAML s pevnou formou a správou propojených zdrojů"
 "url": "/cs/java/document-operations/aspose-words-java-fixed-form-xaml-saving/"
 "weight": 1
 ---

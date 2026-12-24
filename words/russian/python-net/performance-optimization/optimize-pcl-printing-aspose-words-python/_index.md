@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Узнайте, как оптимизировать печать PCL с помощью Aspose.Words для Python. Повысьте производительность, растеризовав элементы, управляя шрифтами и сохраняя настройки лотка для бумаги."
-"title": "Освойте оптимизацию печати PCL с помощью Aspose.Words на Python&#58; Полное руководство"
+"title": "Освойте оптимизацию печати PCL с помощью Aspose.Words на Python: Полное руководство"
 "url": "/ru/python-net/performance-optimization/optimize-pcl-printing-aspose-words-python/"
 "weight": 1
 ---

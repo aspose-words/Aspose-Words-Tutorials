@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Pelajari cara menghapus dan menyesuaikan batas paragraf secara efisien menggunakan Aspose.Words untuk Python. Sederhanakan proses pemformatan dokumen Anda."
-"title": "Menguasai Batas Paragraf dalam Python dengan Aspose.Words&#58; Panduan Lengkap"
+"title": "Menguasai Batas Paragraf dalam Python dengan Aspose.Words: Panduan Lengkap"
 "url": "/id/python-net/formatting-styles/aspose-words-python-remove-customize-borders/"
 "weight": 1
 ---

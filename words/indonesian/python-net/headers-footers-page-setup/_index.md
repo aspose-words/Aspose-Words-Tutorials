@@ -1,6 +1,6 @@
 ---
 "description": "Jelajahi tutorial Aspose.Words kami tentang Header, Footer & Page Setup dengan Python-net. Pelajari cara menyempurnakan format dokumen dengan mudah."
-"title": "Aspose.Words Python-net&#58; Tutorial Header, Footer & Pengaturan Halaman"
+"title": "Aspose.Words Python-net: Tutorial Header, Footer & Pengaturan Halaman"
 "url": "/id/python-net/headers-footers-page-setup/"
 "weight": 8
 ---

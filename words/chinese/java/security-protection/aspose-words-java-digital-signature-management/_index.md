@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "掌握如何使用 Aspose.Words 在 Java 应用程序中管理数字签名。学习如何有效地加载、迭代和验证文档签名。"
-"title": "Aspose.Words for Java&#58; 管理数字签名 - 综合指南"
+"title": "Aspose.Words for Java: 管理数字签名 - 综合指南"
 "url": "/zh/java/security-protection/aspose-words-java-digital-signature-management/"
 "weight": 1
 ---

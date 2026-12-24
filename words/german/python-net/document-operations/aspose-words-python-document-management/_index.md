@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Erfahren Sie, wie Sie mit Aspose.Words für Python Überschriftenebenen begrenzen und digitale Signaturen in XPS-Dokumenten anwenden und so die Dokumentsicherheit und -navigation verbessern."
-"title": "Meistern Sie das Dokumentenmanagement mit Aspose.Words in Python&#58; Überschriften begrenzen und XPS-Dokumente signieren"
+"title": "Meistern Sie das Dokumentenmanagement mit Aspose.Words in Python: Überschriften begrenzen und XPS-Dokumente signieren"
 "url": "/de/python-net/document-operations/aspose-words-python-document-management/"
 "weight": 1
 ---

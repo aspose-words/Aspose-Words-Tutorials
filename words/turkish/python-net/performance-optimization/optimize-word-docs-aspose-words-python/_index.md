@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Python'da Aspose.Words kullanarak Word belgelerinin çeşitli MS Word sürümleri için nasıl optimize edileceğini öğrenin. Bu kılavuz uyumluluk ayarlarını, performans ipuçlarını ve pratik uygulamaları kapsar."
-"title": "Aspose.Words for Python Kullanarak Word Belgelerini Optimize Edin&#58; Uyumluluk Ayarlarına İlişkin Tam Bir Kılavuz"
+"title": "Aspose.Words for Python Kullanarak Word Belgelerini Optimize Edin: Uyumluluk Ayarlarına İlişkin Tam Bir Kılavuz"
 "url": "/tr/python-net/performance-optimization/optimize-word-docs-aspose-words-python/"
 "weight": 1
 ---

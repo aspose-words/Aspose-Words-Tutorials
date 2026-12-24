@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Aspose.Words for Python kullanarak HTML belgelerini optimize etmeyi öğrenin. VML grafiklerini yönetin, belgeleri güvenli bir şekilde şifreleyin ve form öğelerini zahmetsizce işleyin."
-"title": "Aspose.Words for Python&#58; VML, Şifreleme ve Form İşleme ile HTML Optimizasyonunda Ustalaşın"
+"title": "Aspose.Words for Python: VML, Şifreleme ve Form İşleme ile HTML Optimizasyonunda Ustalaşın"
 "url": "/tr/python-net/performance-optimization/aspose-words-python-html-vml-support-encryption-form-handling/"
 "weight": 1
 ---

@@ -1,6 +1,6 @@
 ---
 "description": "Zvyšte zabezpečení dokumentů s našimi tutoriály o Aspose.Words v Javě. Naučte se, jak efektivně chránit, šifrovat a spravovat přístup k dokumentům Wordu."
-"title": "Aspose.Words Java&#58; Výukové programy pro zabezpečení a ochranu"
+"title": "Aspose.Words Java: Výukové programy pro zabezpečení a ochranu"
 "url": "/cs/java/security-protection/"
 "weight": 10
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Tìm hiểu cách tối ưu hóa luồng XAML trong Java bằng Aspose.Words. Hướng dẫn này bao gồm xử lý hình ảnh, lệnh gọi lại tiến trình và nhiều hơn nữa."
-"title": "Làm chủ tối ưu hóa luồng XAML với Aspose.Words cho Java&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ tối ưu hóa luồng XAML với Aspose.Words cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/performance-optimization/aspose-words-java-xaml-flow-optimization/"
 "weight": 1
 ---

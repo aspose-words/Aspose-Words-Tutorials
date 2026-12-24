@@ -1,6 +1,6 @@
 ---
 "description": "Maîtrisez Aspose.Words pour Java grâce à nos tutoriels sur les en-têtes, les pieds de page et la mise en page. Améliorez vos compétences en manipulation de documents grâce à des instructions étape par étape."
-"title": "Tutoriels Java Aspose.Words &#58; Maîtrise des en-têtes, pieds de page et mise en page"
+"title": "Tutoriels Java Aspose.Words : Maîtrise des en-têtes, pieds de page et mise en page"
 "url": "/fr/java/headers-footers-page-setup/"
 "weight": 8
 ---

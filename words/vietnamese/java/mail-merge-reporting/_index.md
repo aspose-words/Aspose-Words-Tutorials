@@ -1,6 +1,6 @@
 ---
 "description": "Khám phá hướng dẫn Java của Aspose.Words về Mail Merge và Reporting. Học cách tự động tạo tài liệu, nâng cao tính năng báo cáo và hợp lý hóa quy trình kinh doanh."
-"title": "Aspose.Words Java&#58; Hướng dẫn về Mail Merge & Reporting dành cho nhà phát triển"
+"title": "Aspose.Words Java: Hướng dẫn về Mail Merge & Reporting dành cho nhà phát triển"
 "url": "/vi/java/mail-merge-reporting/"
 "weight": 7
 ---

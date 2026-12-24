@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Dowiedz się, jak ulepszyć swoje dokumenty, korzystając z zaawansowanych funkcji obramowania w Aspose.Words for Java. Ten przewodnik obejmuje obramowania czcionek, formatowanie akapitów i wiele więcej."
-"title": "Zaawansowane obramowania dokumentów z Aspose.Words dla Java&#58; Kompleksowy przewodnik"
+"title": "Zaawansowane obramowania dokumentów z Aspose.Words dla Java: Kompleksowy przewodnik"
 "url": "/pl/java/headers-footers-page-setup/advanced-document-borders-aspose-words-java/"
 "weight": 1
 ---

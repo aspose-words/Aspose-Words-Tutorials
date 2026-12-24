@@ -1,6 +1,6 @@
 ---
 "description": "استكشف دروسنا الشاملة على Aspose.Words حول عمليات المستندات باستخدام Python-net. طوّر مهاراتك في التعامل مع مستندات Word بكفاءة وفعالية."
-"title": "Aspose.Words Python-net&#58; إتقان عمليات المستندات مع 11 برنامجًا تعليميًا"
+"title": "Aspose.Words Python-net: إتقان عمليات المستندات مع 11 برنامجًا تعليميًا"
 "url": "/ar/python-net/document-operations/"
 "weight": 2
 ---

@@ -1,6 +1,6 @@
 ---
 "description": "Utforska våra 7 bästa handledningar om optimering av Aspose.Words för Java. Lär dig förbättra prestanda och effektivitet i dina dokumentbehandlingsprogram."
-"title": "Aspose.Words Java&#58; Handledningar för prestanda och optimering"
+"title": "Aspose.Words Java: Handledningar för prestanda och optimering"
 "url": "/sv/java/performance-optimization/"
 "weight": 14
 ---

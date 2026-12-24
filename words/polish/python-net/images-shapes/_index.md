@@ -1,6 +1,6 @@
 ---
 "description": "Przeglądaj najlepsze samouczki Aspose.Words dotyczące integrowania obrazów i kształtów za pomocą Python-net. Udoskonalaj swoje umiejętności automatyzacji dokumentów dzięki praktycznym przewodnikom."
-"title": "Aspose.Words Python-net&#58; Opanowanie obrazów i kształtów Tutoriale"
+"title": "Aspose.Words Python-net: Opanowanie obrazów i kształtów Tutoriale"
 "url": "/pl/python-net/images-shapes/"
 "weight": 6
 ---

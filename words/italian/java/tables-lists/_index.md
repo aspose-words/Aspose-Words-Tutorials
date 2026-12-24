@@ -1,6 +1,6 @@
 ---
 "description": "Esplora i nostri tutorial completi su Aspose.Words Java per tabelle ed elenchi, pensati per migliorare le tue competenze nella manipolazione dei documenti. Perfetti per gli sviluppatori che cercano tecniche avanzate."
-"title": "Tutorial Java di Aspose.Words&#58; Padroneggiare Tabelle ed Elenchi"
+"title": "Tutorial Java di Aspose.Words: Padroneggiare Tabelle ed Elenchi"
 "url": "/it/java/tables-lists/"
 "weight": 5
 ---

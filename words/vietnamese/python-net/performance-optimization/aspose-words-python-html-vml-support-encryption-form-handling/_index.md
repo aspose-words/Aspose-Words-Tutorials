@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Học cách tối ưu hóa tài liệu HTML bằng Aspose.Words cho Python. Quản lý đồ họa VML, mã hóa tài liệu an toàn và xử lý các thành phần biểu mẫu dễ dàng."
-"title": "Aspose.Words cho Python&#58; Tối ưu hóa HTML chuyên sâu với VML, Mã hóa & Xử lý biểu mẫu"
+"title": "Aspose.Words cho Python: Tối ưu hóa HTML chuyên sâu với VML, Mã hóa & Xử lý biểu mẫu"
 "url": "/vi/python-net/performance-optimization/aspose-words-python-html-vml-support-encryption-form-handling/"
 "weight": 1
 ---

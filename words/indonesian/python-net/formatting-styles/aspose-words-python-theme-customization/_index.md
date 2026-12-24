@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Pelajari cara menyesuaikan tema di Aspose.Words menggunakan Python. Panduan ini mencakup pengaturan warna dan font, memastikan konsistensi merek di seluruh dokumen Anda."
-"title": "Kustomisasi Tema Master di Aspose.Words untuk Python&#58; Panduan Lengkap untuk Pemformatan & Gaya"
+"title": "Kustomisasi Tema Master di Aspose.Words untuk Python: Panduan Lengkap untuk Pemformatan & Gaya"
 "url": "/id/python-net/formatting-styles/aspose-words-python-theme-customization/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Tìm hiểu cách tối ưu hóa việc lưu tài liệu với Aspose.Words cho Python bằng định dạng luồng XAML và lệnh gọi lại tiến trình. Nâng cao hiệu quả trong việc quản lý tài liệu."
-"title": "Tối ưu hóa việc lưu tài liệu trong Python&#58; Aspose.Words XAML Flow và Progress Callbacks"
+"title": "Tối ưu hóa việc lưu tài liệu trong Python: Aspose.Words XAML Flow và Progress Callbacks"
 "url": "/vi/python-net/performance-optimization/python-aspose-words-xaml-flow-progress-callbacks/"
 "weight": 1
 ---

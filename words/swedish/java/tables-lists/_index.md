@@ -1,6 +1,6 @@
 ---
 "description": "Utforska våra omfattande Aspose.Words Java-handledningar om tabeller och listor, utformade för att förbättra dina dokumenthanteringsfärdigheter. Perfekt för utvecklare som söker avancerade tekniker."
-"title": "Aspose.Words Java-handledningar&#58; Bemästra tabeller och listor"
+"title": "Aspose.Words Java-handledningar: Bemästra tabeller och listor"
 "url": "/sv/java/tables-lists/"
 "weight": 5
 ---

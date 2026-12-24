@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Узнайте, как автоматизировать реферирование и перевод ИИ с помощью Aspose.Words для Python и OpenAI. Это руководство охватывает настройку, реализацию и практическое применение."
-"title": "Резюмирование и перевод ИИ на Python&#58; Руководство по Aspose.Words и OpenAI"
+"title": "Резюмирование и перевод ИИ на Python: Руководство по Aspose.Words и OpenAI"
 "url": "/ru/python-net/ai-content-transformation/ai-summarization-translation-aspose-openai-python/"
 "weight": 1
 ---

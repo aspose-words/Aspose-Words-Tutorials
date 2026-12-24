@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Tanulja meg, hogyan szúrhat be, távolíthat el és kezelhet könyvjelzőket és táblázatoszlopokat az Aspose.Words for Python segítségével. Fejlessze dokumentumfeldolgozási képességeit gyakorlati példákkal és teljesítménynövelő tippekkel."
-"title": "Az Aspose.Words elsajátítása Pythonban&#58; Könyvjelzők és táblázatoszlopok hatékony beszúrása, eltávolítása és kezelése"
+"title": "Az Aspose.Words elsajátítása Pythonban: Könyvjelzők és táblázatoszlopok hatékony beszúrása, eltávolítása és kezelése"
 "url": "/hu/python-net/tables-lists/master-aspose-words-python-bookmarks-table-columns/"
 "weight": 1
 ---

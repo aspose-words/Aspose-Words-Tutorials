@@ -1,6 +1,6 @@
 ---
 "description": "Ismerkedjen meg az Aspose.Words Java körlevelezési és jelentéskészítési oktatóanyagaival. Tanulja meg, hogyan automatizálhatja a dokumentumok létrehozását, hogyan fejlesztheti a jelentéskészítési funkciókat és hogyan egyszerűsítheti az üzleti folyamatokat."
-"title": "Aspose.Words Java&#58; Körlevélkészítési és jelentéskészítési oktatóanyagok fejlesztőknek"
+"title": "Aspose.Words Java: Körlevélkészítési és jelentéskészítési oktatóanyagok fejlesztőknek"
 "url": "/hu/java/mail-merge-reporting/"
 "weight": 7
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Optimize RTF Image Handling in Python using Aspose.Words API&#58; Save as WMF and Ensure Compatibility"
+title: "Optimize RTF Image Handling in Python using Aspose.Words API: Save as WMF and Ensure Compatibility"
 description: "Learn how to optimize image handling in RTF documents with Aspose.Words for Python. Save images as WMF format and ensure compatibility with older readers."
 date: "2025-03-29"
 weight: 1

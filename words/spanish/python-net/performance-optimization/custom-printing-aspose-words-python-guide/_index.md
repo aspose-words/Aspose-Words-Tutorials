@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Aprenda a personalizar la configuración de impresión de documentos de Word con Aspose.Words y Python. Domine el tamaño del papel, la orientación y la configuración de las bandejas."
-"title": "Impresión personalizada con Aspose.Words en Python&#58; Guía para desarrolladores sobre gestión avanzada de documentos"
+"title": "Impresión personalizada con Aspose.Words en Python: Guía para desarrolladores sobre gestión avanzada de documentos"
 "url": "/es/python-net/performance-optimization/custom-printing-aspose-words-python-guide/"
 "weight": 1
 ---

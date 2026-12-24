@@ -1,6 +1,6 @@
 ---
 "description": "Entdecken Sie die Java-Tutorials von Aspose.Words zu Serienbriefen und Berichterstellung. Erfahren Sie, wie Sie die Dokumenterstellung automatisieren, Berichtsfunktionen verbessern und Geschäftsprozesse optimieren."
-"title": "Aspose.Words Java&#58; Serienbrief- und Berichterstellungs-Tutorials für Entwickler"
+"title": "Aspose.Words Java: Serienbrief- und Berichterstellungs-Tutorials für Entwickler"
 "url": "/de/java/mail-merge-reporting/"
 "weight": 7
 ---

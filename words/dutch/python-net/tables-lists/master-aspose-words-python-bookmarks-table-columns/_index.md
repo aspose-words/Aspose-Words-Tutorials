@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Leer hoe u efficiënt bladwijzers en tabelkolommen kunt invoegen, verwijderen en beheren met Aspose.Words voor Python. Verbeter uw documentverwerking met praktische voorbeelden en prestatietips."
-"title": "Aspose.Words in Python onder de knie krijgen&#58; bladwijzers en tabelkolommen efficiënt invoegen, verwijderen en beheren"
+"title": "Aspose.Words in Python onder de knie krijgen: bladwijzers en tabelkolommen efficiënt invoegen, verwijderen en beheren"
 "url": "/nl/python-net/tables-lists/master-aspose-words-python-bookmarks-table-columns/"
 "weight": 1
 ---

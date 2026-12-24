@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Leer hoe je afbreekwoordenboeken in documenten beheert met Aspose.Words voor Java. Verbeter je vaardigheden in documentopmaak met deze uitgebreide handleiding."
-"title": "Beheers afbrekingen met Aspose.Words voor Java&#58; uw ultieme gids voor documentopmaak"
+"title": "Beheers afbrekingen met Aspose.Words voor Java: uw ultieme gids voor documentopmaak"
 "url": "/nl/java/formatting-styles/aspose-words-java-hyphenation-guide/"
 "weight": 1
 ---

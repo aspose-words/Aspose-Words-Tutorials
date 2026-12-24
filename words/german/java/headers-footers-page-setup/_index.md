@@ -1,6 +1,6 @@
 ---
 "description": "Meistern Sie Aspose.Words für Java mit unseren Tutorials zu Kopf- und Fußzeilen sowie Seiteneinrichtung. Verbessern Sie Ihre Fähigkeiten zur Dokumentbearbeitung mit Schritt-für-Schritt-Anleitungen."
-"title": "Aspose.Words Java-Tutorials&#58; Kopf- und Fußzeilen sowie die Seiteneinrichtung beherrschen"
+"title": "Aspose.Words Java-Tutorials: Kopf- und Fußzeilen sowie die Seiteneinrichtung beherrschen"
 "url": "/de/java/headers-footers-page-setup/"
 "weight": 8
 ---

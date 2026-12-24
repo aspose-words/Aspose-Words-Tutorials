@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Leer hoe u Microsoft Word VBA-projecten kunt automatiseren met Python. Deze handleiding behandelt het maken, klonen, controleren van de beveiligingsstatus en het beheren van verwijzingen in VBA-projecten met Aspose.Words."
-"title": "Beheers VBA-automatisering met Aspose.Words voor Python&#58; een complete gids voor het maken, klonen en beheren van projecten"
+"title": "Beheers VBA-automatisering met Aspose.Words voor Python: een complete gids voor het maken, klonen en beheren van projecten"
 "url": "/nl/python-net/integration-interoperability/master-vba-automation-aspose-words-python/"
 "weight": 1
 ---

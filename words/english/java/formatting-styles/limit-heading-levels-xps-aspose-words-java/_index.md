@@ -1,5 +1,5 @@
 ---
-title: "How to Limit Heading Levels in XPS Files Using Aspose.Words for Java&#58; A Comprehensive Guide"
+title: "How to Limit Heading Levels in XPS Files Using Aspose.Words for Java: A Comprehensive Guide"
 description: "Learn how to limit heading levels in XPS files using Aspose.Words for Java. This guide provides step-by-step instructions and code examples for effective document conversion."
 date: "2025-03-28"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Học cách chèn, xóa và quản lý các dấu trang và cột bảng hiệu quả bằng Aspose.Words for Python. Nâng cao khả năng xử lý tài liệu của bạn bằng các ví dụ thực tế và mẹo về hiệu suất."
-"title": "Làm chủ Aspose.Words trong Python&#58; Chèn, Xóa và Quản lý Dấu trang & Cột Bảng một cách Hiệu quả"
+"title": "Làm chủ Aspose.Words trong Python: Chèn, Xóa và Quản lý Dấu trang & Cột Bảng một cách Hiệu quả"
 "url": "/vi/python-net/tables-lists/master-aspose-words-python-bookmarks-table-columns/"
 "weight": 1
 ---

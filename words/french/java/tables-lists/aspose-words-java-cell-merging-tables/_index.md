@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Apprenez à maîtriser la fusion verticale et horizontale des cellules dans les tableaux avec Aspose.Words pour Java. Ce guide couvre la configuration, la mise en œuvre et les applications pratiques."
-"title": "Maîtriser la fusion de cellules dans les tableaux avec Aspose.Words Java &#58; techniques verticales et horizontales"
+"title": "Maîtriser la fusion de cellules dans les tableaux avec Aspose.Words Java : techniques verticales et horizontales"
 "url": "/fr/java/tables-lists/aspose-words-java-cell-merging-tables/"
 "weight": 1
 ---

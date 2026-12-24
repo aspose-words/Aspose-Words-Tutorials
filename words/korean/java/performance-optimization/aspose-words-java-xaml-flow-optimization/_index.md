@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Aspose.Words를 사용하여 Java에서 XAML 흐름을 최적화하는 방법을 알아보세요. 이 가이드에서는 이미지 처리, 진행률 콜백 등에 대해 다룹니다."
-"title": "Aspose.Words for Java를 활용한 XAML 흐름 최적화 마스터하기&#58; 종합 가이드"
+"title": "Aspose.Words for Java를 활용한 XAML 흐름 최적화 마스터하기: 종합 가이드"
 "url": "/ko/java/performance-optimization/aspose-words-java-xaml-flow-optimization/"
 "weight": 1
 ---

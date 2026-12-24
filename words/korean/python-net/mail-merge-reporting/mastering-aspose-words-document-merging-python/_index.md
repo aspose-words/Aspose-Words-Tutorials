@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Python에서 Aspose.Words를 사용하여 '소스 번호 유지'와 '책갈피에 삽입'을 중심으로 문서 병합을 마스터하는 방법을 알아보세요. 지금 바로 문서 처리 능력을 향상시키세요!"
-"title": "Python에서 문서 병합을 위한 Aspose.Words 마스터하기&#58; 소스 번호 매기기 및 북마크에 삽입"
+"title": "Python에서 문서 병합을 위한 Aspose.Words 마스터하기: 소스 번호 매기기 및 북마크에 삽입"
 "url": "/ko/python-net/mail-merge-reporting/mastering-aspose-words-document-merging-python/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Leer hoe u Microsoft Word (DOCX)-documenten kunt converteren naar vaste XAML-documenten met behulp van Aspose.Words voor Python. Zo zorgt u voor efficiënt resourcebeheer en een integer ontwerp."
-"title": "Converteer DOCX naar vaste XAML in Python met behulp van Aspose.Words&#58; een uitgebreide handleiding"
+"title": "Converteer DOCX naar vaste XAML in Python met behulp van Aspose.Words: een uitgebreide handleiding"
 "url": "/nl/python-net/document-operations/python-docx-to-xaml-aspose-tutorial/"
 "weight": 1
 ---

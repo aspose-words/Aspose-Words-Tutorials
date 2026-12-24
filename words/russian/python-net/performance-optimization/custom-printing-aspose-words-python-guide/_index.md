@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Узнайте, как настроить параметры печати для документов Word с помощью Aspose.Words и Python. Освойте размер бумаги, ориентацию и конфигурации лотка."
-"title": "Пользовательская печать с помощью Aspose.Words на Python&#58; Руководство разработчика по расширенному управлению документами"
+"title": "Пользовательская печать с помощью Aspose.Words на Python: Руководство разработчика по расширенному управлению документами"
 "url": "/ru/python-net/performance-optimization/custom-printing-aspose-words-python-guide/"
 "weight": 1
 ---

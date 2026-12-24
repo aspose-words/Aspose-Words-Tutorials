@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Leer hoe u gemeten licenties implementeert met Aspose.Words voor Python om het documentgebruik binnen uw applicaties efficiënt te volgen en beheren."
-"title": "Handleiding voor gelicentieerde licenties voor Aspose.Words in Python&#58; efficiënte documentgebruikregistratie"
+"title": "Handleiding voor gelicentieerde licenties voor Aspose.Words in Python: efficiënte documentgebruikregistratie"
 "url": "/nl/python-net/getting-started/aspose-words-python-metered-licensing-guide/"
 "weight": 1
 ---

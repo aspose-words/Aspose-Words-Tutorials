@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Scopri come padroneggiare il rilevamento degli elenchi, la gestione del testo e altro ancora utilizzando Aspose.Words per Java. Questa guida illustra come rilevare elenchi separati da spazi, tagliare gli spazi, determinare la direzione del documento, disabilitare il rilevamento automatico della numerazione e gestire i collegamenti ipertestuali."
-"title": "Rilevamento di elenchi master e gestione del testo in Java con Aspose.Words&#58; una guida completa"
+"title": "Rilevamento di elenchi master e gestione del testo in Java con Aspose.Words: una guida completa"
 "url": "/it/java/tables-lists/java-aspose-words-list-detection-text-handling/"
 "weight": 1
 ---

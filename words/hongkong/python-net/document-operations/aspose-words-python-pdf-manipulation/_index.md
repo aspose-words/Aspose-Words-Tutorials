@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "了解如何使用 Aspose.Words for Python 操作 PDF。輕鬆轉換、編輯和處理加密文件。"
-"title": "使用 Aspose.Words for Python 進行進階 PDF 操作&#58;綜合指南"
+"title": "使用 Aspose.Words for Python 進行進階 PDF 操作:綜合指南"
 "url": "/zh-hant/python-net/document-operations/aspose-words-python-pdf-manipulation/"
 "weight": 1
 ---

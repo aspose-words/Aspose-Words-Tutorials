@@ -1,6 +1,6 @@
 ---
 "description": "콘텐츠 관리를 위한 Python-net 기반 Aspose.Words 튜토리얼을 살펴보세요. 문서 처리 및 자동화 기술 향상을 원하는 개발자에게 적합합니다."
-"title": "Aspose.Words Python-net 튜토리얼&#58; 콘텐츠 관리 가이드"
+"title": "Aspose.Words Python-net 튜토리얼: 콘텐츠 관리 가이드"
 "url": "/ko/python-net/content-management/"
 "weight": 3
 ---

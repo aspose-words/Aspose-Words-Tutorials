@@ -1,6 +1,6 @@
 ---
 "description": "Python-net を使って画像や図形を統合する方法に関する、Aspose.Words の人気チュートリアルをご覧ください。実践的なガイドでドキュメント自動化スキルを高めましょう。"
-"title": "Aspose.Words Python-net&#58; 画像と図形のマスターチュートリアル"
+"title": "Aspose.Words Python-net: 画像と図形のマスターチュートリアル"
 "url": "/ja/python-net/images-shapes/"
 "weight": 6
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Làm chủ việc xử lý tài liệu tự động trong Python bằng Aspose.Words. Tìm hiểu cách thao tác các trường biểu mẫu, bao gồm hộp kết hợp và đầu vào văn bản, với hướng dẫn toàn diện của chúng tôi."
-"title": "Nâng cao dự án Python của bạn&#58; Làm chủ thao tác trường biểu mẫu với Aspose.Words cho Python"
+"title": "Nâng cao dự án Python của bạn: Làm chủ thao tác trường biểu mẫu với Aspose.Words cho Python"
 "url": "/vi/python-net/mail-merge-reporting/aspose-words-python-form-fields-manipulation-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Dowiedz się, jak zapisywać dokumenty w formacie XAML o stałej formie, korzystając z Aspose.Words for Java, w tym jak zarządzać zasobami i optymalizować wydajność."
-"title": "Aspose.Words Java&#58; Zapisywanie dokumentów w formacie XAML o stałej formie z zarządzaniem powiązanymi zasobami"
+"title": "Aspose.Words Java: Zapisywanie dokumentów w formacie XAML o stałej formie z zarządzaniem powiązanymi zasobami"
 "url": "/pl/java/document-operations/aspose-words-java-fixed-form-xaml-saving/"
 "weight": 1
 ---

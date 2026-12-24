@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Leer hoe u documenten efficiënt naar tekst kunt converteren met Aspose.Words voor Java, waarbij u absolute positietabs effectief verwerkt. Volg deze handleiding om uw documentverwerking te verbeteren."
-"title": "Optimaliseer document-naar-tekstconversie met Aspose.Words Java&#58; efficiëntie en prestaties onder de knie krijgen"
+"title": "Optimaliseer document-naar-tekstconversie met Aspose.Words Java: efficiëntie en prestaties onder de knie krijgen"
 "url": "/nl/java/performance-optimization/aspose-words-java-document-to-text-conversion/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Dowiedz się, jak opanować wykrywanie list, obsługę tekstu i wiele więcej, korzystając z Aspose.Words for Java. Ten przewodnik obejmuje wykrywanie list rozdzielonych odstępami, przycinanie spacji, określanie kierunku dokumentu, wyłączanie automatycznego wykrywania numeracji i zarządzanie hiperlinkami."
-"title": "Wykrywanie listy głównej i obsługa tekstu w Javie z Aspose.Words&#58; Kompletny przewodnik"
+"title": "Wykrywanie listy głównej i obsługa tekstu w Javie z Aspose.Words: Kompletny przewodnik"
 "url": "/pl/java/tables-lists/java-aspose-words-list-detection-text-handling/"
 "weight": 1
 ---

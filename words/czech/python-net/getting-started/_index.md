@@ -1,6 +1,6 @@
 ---
 "description": "Objevte základní tutoriály pro začátek práce s Aspose.Words pomocí Python-netu. Ideální pro vývojáře, kteří chtějí vylepšit možnosti zpracování dokumentů."
-"title": "Začínáme s Aspose.Words pro Python-net&#58; Základní tutoriály"
+"title": "Začínáme s Aspose.Words pro Python-net: Základní tutoriály"
 "url": "/cs/python-net/getting-started/"
 "weight": 1
 ---

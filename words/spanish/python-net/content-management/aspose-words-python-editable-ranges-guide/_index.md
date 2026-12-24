@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Aprenda a crear y administrar rangos editables en documentos protegidos con Aspose.Words para Python. Mejore sus capacidades de gestión de documentos hoy mismo."
-"title": "Domine los rangos editables en Aspose.Words para Python&#58; una guía completa"
+"title": "Domine los rangos editables en Aspose.Words para Python: una guía completa"
 "url": "/es/python-net/content-management/aspose-words-python-editable-ranges-guide/"
 "weight": 1
 ---

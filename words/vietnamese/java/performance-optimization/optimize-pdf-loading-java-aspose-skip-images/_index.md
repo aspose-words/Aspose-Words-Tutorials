@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Tìm hiểu cách tải và xử lý PDF hiệu quả trong Java bằng cách bỏ qua hình ảnh với Aspose.Words, giảm mức sử dụng bộ nhớ và cải thiện hiệu suất ứng dụng."
-"title": "Tối ưu hóa việc tải PDF trong Java bằng Aspose.Words&#58; Bỏ qua hình ảnh để có hiệu suất tốt hơn"
+"title": "Tối ưu hóa việc tải PDF trong Java bằng Aspose.Words: Bỏ qua hình ảnh để có hiệu suất tốt hơn"
 "url": "/vi/java/performance-optimization/optimize-pdf-loading-java-aspose-skip-images/"
 "weight": 1
 ---

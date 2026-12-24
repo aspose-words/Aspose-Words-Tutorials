@@ -1,5 +1,5 @@
 ---
-"description": "Explore a formatação de fontes no Aspose.Words para Java&#58; tamanho, estilo, cor e muito mais. Crie documentos com bela formatação com facilidade."
+"description": "Explore a formatação de fontes no Aspose.Words para Java: tamanho, estilo, cor e muito mais. Crie documentos com bela formatação com facilidade."
 "linktitle": "Usando fontes"
 "second_title": "API de processamento de documentos Java Aspose.Words"
 "title": "Usando fontes no Aspose.Words para Java"

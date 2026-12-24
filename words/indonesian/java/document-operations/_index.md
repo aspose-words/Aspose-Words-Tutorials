@@ -1,6 +1,6 @@
 ---
 "description": "Jelajahi panduan lengkap kami tentang Aspose.Words untuk Java yang berfokus pada operasi dokumen. Tingkatkan keterampilan Anda dengan 13 tutorial ahli yang dirancang khusus untuk pengembang."
-"title": "Menguasai Aspose.Words Java&#58; Tutorial Operasi Dokumen"
+"title": "Menguasai Aspose.Words Java: Tutorial Operasi Dokumen"
 "url": "/id/java/document-operations/"
 "weight": 2
 ---

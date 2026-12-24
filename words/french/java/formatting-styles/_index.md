@@ -1,6 +1,6 @@
 ---
 "description": "Maîtrisez la mise en forme et les styles de vos documents avec Aspose.Words pour Java. Explorez nos 7 tutoriels complets pour développer vos compétences en documentation technique."
-"title": "Tutoriels de mise en forme et de styles Java Aspose.Words &#58; Améliorez vos documents"
+"title": "Tutoriels de mise en forme et de styles Java Aspose.Words : Améliorez vos documents"
 "url": "/fr/java/formatting-styles/"
 "weight": 4
 ---

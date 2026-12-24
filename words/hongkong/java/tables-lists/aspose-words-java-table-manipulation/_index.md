@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "了解如何使用 Aspose.Words for Java 有效地操作 Word 文件中的表格。本指南透過程式碼範例介紹插入、刪除列和轉換列資料。"
-"title": "使用 Aspose.Words for Java 掌握 Word 文件中的表格操作&#58;綜合指南"
+"title": "使用 Aspose.Words for Java 掌握 Word 文件中的表格操作:綜合指南"
 "url": "/zh-hant/java/tables-lists/aspose-words-java-table-manipulation/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Tìm hiểu cách quản lý hiệu quả các biến tài liệu bằng Aspose.Words cho Python. Hướng dẫn này bao gồm việc thêm, cập nhật và hiển thị các giá trị biến trong tài liệu."
-"title": "Cách quản lý biến tài liệu bằng Aspose.Words trong Python&#58; Hướng dẫn đầy đủ"
+"title": "Cách quản lý biến tài liệu bằng Aspose.Words trong Python: Hướng dẫn đầy đủ"
 "url": "/vi/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/"
 "weight": 1
 ---

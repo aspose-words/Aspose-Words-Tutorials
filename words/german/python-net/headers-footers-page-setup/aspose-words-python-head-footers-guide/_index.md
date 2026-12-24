@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Erfahren Sie, wie Sie mit Aspose.Words für Python Kopf- und Fußzeilen in Dokumenten erstellen, anpassen und verwalten. Perfektionieren Sie Ihre Dokumentformatierungsfähigkeiten mit unserer Schritt-für-Schritt-Anleitung."
-"title": "Master Aspose.Words für Python&#58; Umfassender Leitfaden für Kopf- und Fußzeilen"
+"title": "Master Aspose.Words für Python: Umfassender Leitfaden für Kopf- und Fußzeilen"
 "url": "/de/python-net/headers-footers-page-setup/aspose-words-python-head-footers-guide/"
 "weight": 1
 ---

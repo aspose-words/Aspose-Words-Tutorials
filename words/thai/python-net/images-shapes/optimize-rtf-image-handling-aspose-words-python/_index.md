@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "เรียนรู้วิธีเพิ่มประสิทธิภาพการจัดการรูปภาพในเอกสาร RTF ด้วย Aspose.Words สำหรับ Python บันทึกรูปภาพเป็นรูปแบบ WMF และให้แน่ใจว่าเข้ากันได้กับโปรแกรมอ่านรุ่นเก่า"
-"title": "เพิ่มประสิทธิภาพการจัดการรูปภาพ RTF ใน Python โดยใช้ Aspose.Words API&#58; บันทึกเป็น WMF และตรวจสอบความเข้ากันได้"
+"title": "เพิ่มประสิทธิภาพการจัดการรูปภาพ RTF ใน Python โดยใช้ Aspose.Words API: บันทึกเป็น WMF และตรวจสอบความเข้ากันได้"
 "url": "/th/python-net/images-shapes/optimize-rtf-image-handling-aspose-words-python/"
 "weight": 1
 ---

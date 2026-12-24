@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "了解如何使用 Aspose.Words for Java 優化 HTML 文件處理。簡化資源載入、提高效能並有效管理 OLE 資料。"
-"title": "使用 Aspose.Words Java 優化 HTML 文件處理&#58;完整指南"
+"title": "使用 Aspose.Words Java 優化 HTML 文件處理:完整指南"
 "url": "/zh-hant/java/performance-optimization/aspose-words-java-html-optimization-guide/"
 "weight": 1
 ---

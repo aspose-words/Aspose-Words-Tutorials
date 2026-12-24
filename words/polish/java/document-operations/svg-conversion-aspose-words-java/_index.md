@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Dowiedz się, jak konwertować dokumenty Word na wysokiej jakości pliki SVG za pomocą Aspose.Words for Java. Odkryj zaawansowane opcje, takie jak zarządzanie zasobami, kontrola rozdzielczości obrazu i wiele innych."
-"title": "Kompleksowy przewodnik po konwersji SVG z Aspose.Words dla Java&#58; Zarządzanie zasobami i zaawansowane opcje"
+"title": "Kompleksowy przewodnik po konwersji SVG z Aspose.Words dla Java: Zarządzanie zasobami i zaawansowane opcje"
 "url": "/pl/java/document-operations/svg-conversion-aspose-words-java/"
 "weight": 1
 ---

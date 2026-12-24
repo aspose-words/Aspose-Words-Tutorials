@@ -1,6 +1,6 @@
 ---
 "description": "สำรวจบทช่วยสอน Aspose.Words ที่ครอบคลุมของเราบน Python-net สำหรับการจัดการเนื้อหา เหมาะอย่างยิ่งสำหรับนักพัฒนาที่ต้องการพัฒนาทักษะการจัดการเอกสารและการทำงานอัตโนมัติ"
-"title": "บทช่วยสอน Aspose.Words Python-net&#58; คำแนะนำการจัดการเนื้อหา"
+"title": "บทช่วยสอน Aspose.Words Python-net: คำแนะนำการจัดการเนื้อหา"
 "url": "/th/python-net/content-management/"
 "weight": 3
 ---

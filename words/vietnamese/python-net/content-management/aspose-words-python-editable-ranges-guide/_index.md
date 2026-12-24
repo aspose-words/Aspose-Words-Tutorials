@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Tìm hiểu cách tạo và quản lý các phạm vi có thể chỉnh sửa trong các tài liệu được bảo vệ bằng Aspose.Words for Python. Nâng cao khả năng quản lý tài liệu của bạn ngay hôm nay."
-"title": "Làm chủ các phạm vi có thể chỉnh sửa trong Aspose.Words cho Python&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ các phạm vi có thể chỉnh sửa trong Aspose.Words cho Python: Hướng dẫn toàn diện"
 "url": "/vi/python-net/content-management/aspose-words-python-editable-ranges-guide/"
 "weight": 1
 ---

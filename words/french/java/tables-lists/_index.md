@@ -1,6 +1,6 @@
 ---
 "description": "Découvrez nos tutoriels Java Aspose.Words complets sur les tableaux et les listes, conçus pour améliorer vos compétences en manipulation de documents. Parfaits pour les développeurs à la recherche de techniques avancées."
-"title": "Tutoriels Java Aspose.Words &#58; Maîtriser les tableaux et les listes"
+"title": "Tutoriels Java Aspose.Words : Maîtriser les tableaux et les listes"
 "url": "/fr/java/tables-lists/"
 "weight": 5
 ---

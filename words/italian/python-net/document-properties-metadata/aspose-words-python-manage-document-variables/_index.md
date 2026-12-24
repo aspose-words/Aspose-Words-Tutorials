@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Scopri come gestire in modo efficiente le variabili dei documenti utilizzando Aspose.Words per Python. Questa guida illustra come aggiungere, aggiornare e visualizzare i valori delle variabili nei documenti."
-"title": "Come gestire le variabili del documento con Aspose.Words in Python&#58; una guida completa"
+"title": "Come gestire le variabili del documento con Aspose.Words in Python: una guida completa"
 "url": "/it/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/"
 "weight": 1
 ---

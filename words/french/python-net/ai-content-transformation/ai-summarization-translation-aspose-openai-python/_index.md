@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Apprenez à automatiser la synthèse et la traduction d'IA avec Aspose.Words pour Python et OpenAI. Ce guide couvre la configuration, la mise en œuvre et les applications pratiques."
-"title": "Résumé et traduction de l'IA en Python &#58; guide Aspose.Words et OpenAI"
+"title": "Résumé et traduction de l'IA en Python : guide Aspose.Words et OpenAI"
 "url": "/fr/python-net/ai-content-transformation/ai-summarization-translation-aspose-openai-python/"
 "weight": 1
 ---

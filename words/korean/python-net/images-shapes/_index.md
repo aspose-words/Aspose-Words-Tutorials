@@ -1,6 +1,6 @@
 ---
 "description": "Python-net을 사용하여 이미지와 도형을 통합하는 최고의 Aspose.Words 튜토리얼을 살펴보세요. 실용적인 가이드를 통해 문서 자동화 기술을 향상시키세요."
-"title": "Aspose.Words Python-net&#58; 이미지 및 모양 마스터하기 튜토리얼"
+"title": "Aspose.Words Python-net: 이미지 및 모양 마스터하기 튜토리얼"
 "url": "/ko/python-net/images-shapes/"
 "weight": 6
 ---

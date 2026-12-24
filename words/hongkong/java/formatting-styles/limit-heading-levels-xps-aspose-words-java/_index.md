@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "了解如何使用 Aspose.Words for Java 限制 XPS 檔案中的標題層級。本指南提供了有效文件轉換的逐步說明和程式碼範例。"
-"title": "如何使用 Aspose.Words for Java 限制 XPS 檔案中的標題層級&#58;綜合指南"
+"title": "如何使用 Aspose.Words for Java 限制 XPS 檔案中的標題層級:綜合指南"
 "url": "/zh-hant/java/formatting-styles/limit-heading-levels-xps-aspose-words-java/"
 "weight": 1
 ---

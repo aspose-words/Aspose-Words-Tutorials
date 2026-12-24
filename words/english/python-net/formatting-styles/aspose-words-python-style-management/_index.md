@@ -1,5 +1,5 @@
 ---
-title: "Mastering Aspose.Words Python&#58; Optimize Document Style Management"
+title: "Mastering Aspose.Words Python: Optimize Document Style Management"
 description: "Learn how to optimize document styles using Aspose.Words for Python. Remove unused and duplicate styles, enhance your workflow, and improve performance."
 date: "2025-03-29"
 weight: 1

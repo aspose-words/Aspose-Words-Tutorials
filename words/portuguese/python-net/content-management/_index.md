@@ -1,6 +1,6 @@
 ---
 "description": "Explore nossos tutoriais abrangentes do Aspose.Words sobre Python-net para gerenciamento de conteúdo. Perfeito para desenvolvedores que buscam aprimorar suas habilidades de gerenciamento e automação de documentos."
-"title": "Tutoriais Python-net Aspose.Words&#58; Guia de Gerenciamento de Conteúdo"
+"title": "Tutoriais Python-net Aspose.Words: Guia de Gerenciamento de Conteúdo"
 "url": "/pt/python-net/content-management/"
 "weight": 3
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Узнайте, как оптимизировать поток XAML в Java с помощью Aspose.Words. Это руководство охватывает обработку изображений, обратные вызовы прогресса и многое другое."
-"title": "Освойте оптимизацию потока XAML с помощью Aspose.Words для Java&#58; Полное руководство"
+"title": "Освойте оптимизацию потока XAML с помощью Aspose.Words для Java: Полное руководство"
 "url": "/ru/java/performance-optimization/aspose-words-java-xaml-flow-optimization/"
 "weight": 1
 ---

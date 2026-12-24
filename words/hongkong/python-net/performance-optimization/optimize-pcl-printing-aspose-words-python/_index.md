@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "了解如何使用 Aspose.Words for Python 最佳化 PCL 列印。透過柵格化元素、管理字體和保存紙盤設定來提高生產力。"
-"title": "使用 Python 中的 Aspose.Words 掌握 PCL 列印最佳化&#58;綜合指南"
+"title": "使用 Python 中的 Aspose.Words 掌握 PCL 列印最佳化:綜合指南"
 "url": "/zh-hant/python-net/performance-optimization/optimize-pcl-printing-aspose-words-python/"
 "weight": 1
 ---

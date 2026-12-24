@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Python için Aspose.Words'ü kullanarak belge görünümlerini nasıl özelleştireceğinizi öğrenin. Kullanıcı deneyimini geliştirmek için yakınlaştırma seviyelerini, görüntüleme seçeneklerini ve daha fazlasını ayarlayın."
-"title": "Python'da Aspose.Words ile Belge Görünümlerini Optimize Edin&#58; Görünüm Ayarlarını Özelleştirerek Kullanıcı Deneyimini Geliştirin"
+"title": "Python'da Aspose.Words ile Belge Görünümlerini Optimize Edin: Görünüm Ayarlarını Özelleştirerek Kullanıcı Deneyimini Geliştirin"
 "url": "/tr/python-net/performance-optimization/optimize-document-views-aspose-words-python/"
 "weight": 1
 ---

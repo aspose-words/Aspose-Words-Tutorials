@@ -1,6 +1,6 @@
 ---
 "description": "Ismerd meg a nélkülözhetetlen oktatóanyagokat, amelyek segítségével elkezdheted használni az Aspose.Words-öt a Python-net használatával. Tökéletes választás azoknak a fejlesztőknek, akik a dokumentumfeldolgozási képességek fejlesztésére törekszenek."
-"title": "Az Aspose.Words Python-nethez való használatának első lépései&#58; Alapvető oktatóanyagok"
+"title": "Az Aspose.Words Python-nethez való használatának első lépései: Alapvető oktatóanyagok"
 "url": "/hu/python-net/getting-started/"
 "weight": 1
 ---

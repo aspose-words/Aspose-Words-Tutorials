@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Μάθετε πώς να βελτιστοποιήσετε την έξοδο SVG χρησιμοποιώντας το Aspose.Words για Python. Αυτός ο οδηγός καλύπτει προσαρμοσμένες λειτουργίες όπως ιδιότητες εικόνας, απόδοση κειμένου και βελτιώσεις ασφαλείας."
-"title": "Βελτιστοποιήστε την έξοδο SVG με το Aspose.Words σε Python&#58; Ένας πλήρης οδηγός"
+"title": "Βελτιστοποιήστε την έξοδο SVG με το Aspose.Words σε Python: Ένας πλήρης οδηγός"
 "url": "/el/python-net/images-shapes/optimize-svg-output-aspose-words-python/"
 "weight": 1
 ---

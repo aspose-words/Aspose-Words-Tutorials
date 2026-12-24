@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "了解如何使用 Aspose.Words for Java 壓縮大型 XLSX 檔案、將 Word 文件分割為多個工作表以及啟用自動日期格式偵測。"
-"title": "如何使用 Aspose.Words for Java 優化 Excel 檔案&#58;高效壓縮和分割工作簿"
+"title": "如何使用 Aspose.Words for Java 優化 Excel 檔案:高效壓縮和分割工作簿"
 "url": "/zh-hant/java/performance-optimization/optimize-xlsx-aspose-words-java/"
 "weight": 1
 ---

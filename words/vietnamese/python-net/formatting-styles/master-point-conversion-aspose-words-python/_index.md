@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Chuyển đổi điểm giữa inch, milimét và pixel một cách dễ dàng bằng Aspose.Words for Python. Đơn giản hóa các tác vụ định dạng tài liệu một cách hiệu quả."
-"title": "Hướng dẫn toàn diện về chuyển đổi điểm trong Aspose.Words cho Python&#58; Inch, Milimet và Pixel"
+"title": "Hướng dẫn toàn diện về chuyển đổi điểm trong Aspose.Words cho Python: Inch, Milimet và Pixel"
 "url": "/vi/python-net/formatting-styles/master-point-conversion-aspose-words-python/"
 "weight": 1
 ---

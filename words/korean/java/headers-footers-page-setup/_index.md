@@ -1,6 +1,6 @@
 ---
 "description": "머리글, 바닥글, 페이지 설정 튜토리얼을 통해 Aspose.Words for Java를 완벽하게 익혀 보세요. 단계별 안내를 통해 문서 관리 능력을 향상시켜 보세요."
-"title": "Aspose.Words Java 튜토리얼&#58; 머리글, 바닥글 및 페이지 설정 마스터하기"
+"title": "Aspose.Words Java 튜토리얼: 머리글, 바닥글 및 페이지 설정 마스터하기"
 "url": "/ko/java/headers-footers-page-setup/"
 "weight": 8
 ---

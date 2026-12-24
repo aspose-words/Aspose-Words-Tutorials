@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Pelajari cara menguasai penggabungan dokumen dengan Aspose.Words dalam Python, dengan fokus pada 'Keep Source Numbering' dan 'Insert at Bookmark'. Tingkatkan keterampilan pemrosesan dokumen Anda hari ini!"
-"title": "Master Aspose.Words untuk Penggabungan Dokumen di Python&#58; Tetapkan Penomoran Sumber & Sisipkan di Bookmark"
+"title": "Master Aspose.Words untuk Penggabungan Dokumen di Python: Tetapkan Penomoran Sumber & Sisipkan di Bookmark"
 "url": "/id/python-net/mail-merge-reporting/mastering-aspose-words-document-merging-python/"
 "weight": 1
 ---

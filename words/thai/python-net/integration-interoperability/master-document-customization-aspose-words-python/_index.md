@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "เรียนรู้วิธีปรับแต่งเอกสารด้วยโปรแกรมใน Python ด้วย Aspose.Words ด้วยการตั้งค่าสีหน้า นำเข้าโหนดที่มีรูปแบบที่กำหนดเอง และใช้รูปร่างพื้นหลัง"
-"title": "การปรับแต่งเอกสารหลักใน Python โดยใช้ Aspose.Words&#58; สีหน้า การนำเข้าโหนด และพื้นหลัง"
+"title": "การปรับแต่งเอกสารหลักใน Python โดยใช้ Aspose.Words: สีหน้า การนำเข้าโหนด และพื้นหลัง"
 "url": "/th/python-net/integration-interoperability/master-document-customization-aspose-words-python/"
 "weight": 1
 ---

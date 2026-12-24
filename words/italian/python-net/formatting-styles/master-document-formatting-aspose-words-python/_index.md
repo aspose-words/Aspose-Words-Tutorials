@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Scopri come utilizzare Aspose.Words per Python per migliorare la formattazione dei documenti, migliorare la leggibilità XML e ottimizzare in modo efficiente l'utilizzo della memoria."
-"title": "Padroneggiare la formattazione dei documenti con Aspose.Words per Python&#58; migliorare la leggibilità XML e l'efficienza della memoria"
+"title": "Padroneggiare la formattazione dei documenti con Aspose.Words per Python: migliorare la leggibilità XML e l'efficienza della memoria"
 "url": "/it/python-net/formatting-styles/master-document-formatting-aspose-words-python/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Aprenda a carregar, gerenciar e automatizar documentos do Microsoft Word com o Aspose.Words em Python. Simplifique suas tarefas de processamento de documentos sem esforço."
-"title": "Domine o Aspose.Words para Python&#58; gerencie e automatize documentos do Word com eficiência"
+"title": "Domine o Aspose.Words para Python: gerencie e automatize documentos do Word com eficiência"
 "url": "/pt/python-net/document-operations/master-aspose-words-python-managing-word-docs/"
 "weight": 1
 ---

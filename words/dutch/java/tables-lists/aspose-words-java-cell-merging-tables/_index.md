@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Leer hoe je verticale en horizontale celsamenvoeging in tabellen onder de knie krijgt met Aspose.Words voor Java. Deze handleiding behandelt de installatie, implementatie en praktische toepassingen."
-"title": "Het beheersen van het samenvoegen van cellen in tabellen met Aspose.Words Java&#58; verticale en horizontale technieken"
+"title": "Het beheersen van het samenvoegen van cellen in tabellen met Aspose.Words Java: verticale en horizontale technieken"
 "url": "/nl/java/tables-lists/aspose-words-java-cell-merging-tables/"
 "weight": 1
 ---

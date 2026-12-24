@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Pelajari cara membatasi tingkat judul dan menerapkan tanda tangan digital dalam dokumen XPS menggunakan Aspose.Words untuk Python, yang meningkatkan keamanan dan navigasi dokumen."
-"title": "Kuasai Manajemen Dokumen dengan Aspose.Words di Python&#58; Batasi Judul & Tanda Tangani Dokumen XPS"
+"title": "Kuasai Manajemen Dokumen dengan Aspose.Words di Python: Batasi Judul & Tanda Tangani Dokumen XPS"
 "url": "/id/python-net/document-operations/aspose-words-python-document-management/"
 "weight": 1
 ---

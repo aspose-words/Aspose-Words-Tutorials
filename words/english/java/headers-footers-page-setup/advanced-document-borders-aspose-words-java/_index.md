@@ -1,5 +1,5 @@
 ---
-title: "Advanced Document Borders with Aspose.Words for Java&#58; A Comprehensive Guide"
+title: "Advanced Document Borders with Aspose.Words for Java: A Comprehensive Guide"
 description: "Learn how to enhance your documents using advanced border features in Aspose.Words for Java. This guide covers font borders, paragraph formatting, and more."
 date: "2025-03-28"
 weight: 1

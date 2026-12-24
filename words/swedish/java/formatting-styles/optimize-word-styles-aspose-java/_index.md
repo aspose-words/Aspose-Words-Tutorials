@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Lär dig hur du effektivt hanterar dokumentformat med Aspose.Words för Java genom att ta bort oanvända och duplicerade format, vilket förbättrar prestanda och underhållbarhet."
-"title": "Optimera ordformat i Java med Aspose.Words &#58; Ta bort oanvända och duplicerade format"
+"title": "Optimera ordformat i Java med Aspose.Words : Ta bort oanvända och duplicerade format"
 "url": "/sv/java/formatting-styles/optimize-word-styles-aspose-java/"
 "weight": 1
 ---

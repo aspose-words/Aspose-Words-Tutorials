@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Tìm hiểu cách tối ưu hóa đầu ra SVG bằng Aspose.Words cho Python. Hướng dẫn này đề cập đến các tính năng tùy chỉnh như thuộc tính giống hình ảnh, hiển thị văn bản và cải tiến bảo mật."
-"title": "Tối ưu hóa đầu ra SVG với Aspose.Words trong Python&#58; Hướng dẫn toàn diện"
+"title": "Tối ưu hóa đầu ra SVG với Aspose.Words trong Python: Hướng dẫn toàn diện"
 "url": "/vi/python-net/images-shapes/optimize-svg-output-aspose-words-python/"
 "weight": 1
 ---

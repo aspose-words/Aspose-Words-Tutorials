@@ -1,6 +1,6 @@
 ---
 "description": "Förbättra dina Java-applikationer med Aspose.Words-handledningar om bilder och former. Lär dig att sömlöst integrera visuella element i dokument för professionella resultat."
-"title": "Aspose.Words Java&#58; Handledningar för bilder och former | Bemästra dina dokument"
+"title": "Aspose.Words Java: Handledningar för bilder och former | Bemästra dina dokument"
 "url": "/sv/java/images-shapes/"
 "weight": 6
 ---

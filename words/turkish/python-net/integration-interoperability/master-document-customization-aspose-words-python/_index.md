@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Aspose.Words ile Python'da sayfa renklerini ayarlayarak, özel stillere sahip düğümleri içe aktararak ve arka plan şekilleri uygulayarak belgeleri programlı olarak nasıl özelleştireceğinizi öğrenin."
-"title": "Aspose.Words&#58; Sayfa Renkleri, Düğüm İçe Aktarma ve Arka Planlar Kullanarak Python'da Ana Belge Özelleştirme"
+"title": "Aspose.Words: Sayfa Renkleri, Düğüm İçe Aktarma ve Arka Planlar Kullanarak Python'da Ana Belge Özelleştirme"
 "url": "/tr/python-net/integration-interoperability/master-document-customization-aspose-words-python/"
 "weight": 1
 ---

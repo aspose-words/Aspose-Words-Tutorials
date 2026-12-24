@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "了解如何使用 Python 在 Aspose.Words 中自訂主題。本指南涵蓋設定顏色和字體，確保您的文件中的品牌一致性。"
-"title": "在 Aspose.Words for Python 中掌握主題自訂&#58;格式和樣式綜合指南"
+"title": "在 Aspose.Words for Python 中掌握主題自訂:格式和樣式綜合指南"
 "url": "/zh-hant/python-net/formatting-styles/aspose-words-python-theme-customization/"
 "weight": 1
 ---

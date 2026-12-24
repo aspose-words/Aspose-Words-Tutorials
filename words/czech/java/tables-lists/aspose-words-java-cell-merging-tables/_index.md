@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Naučte se, jak zvládnout vertikální a horizontální slučování buněk v tabulkách pomocí Aspose.Words pro Javu. Tato příručka se zabývá nastavením, implementací a praktickými aplikacemi."
-"title": "Zvládnutí slučování buněk v tabulkách pomocí Aspose.Words v Javě&#58; vertikální a horizontální techniky"
+"title": "Zvládnutí slučování buněk v tabulkách pomocí Aspose.Words v Javě: vertikální a horizontální techniky"
 "url": "/cs/java/tables-lists/aspose-words-java-cell-merging-tables/"
 "weight": 1
 ---

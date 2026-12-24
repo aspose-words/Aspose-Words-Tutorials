@@ -1,6 +1,6 @@
 ---
 "description": "Làm chủ Aspose.Words cho Python-net với hướng dẫn của chúng tôi về Mail Merge và Reporting. Nâng cao kỹ năng tự động hóa tài liệu và hợp lý hóa quy trình báo cáo dữ liệu của bạn."
-"title": "Aspose.Words Python-net&#58; Hướng dẫn về Mail Merge & Reporting"
+"title": "Aspose.Words Python-net: Hướng dẫn về Mail Merge & Reporting"
 "url": "/vi/python-net/mail-merge-reporting/"
 "weight": 7
 ---

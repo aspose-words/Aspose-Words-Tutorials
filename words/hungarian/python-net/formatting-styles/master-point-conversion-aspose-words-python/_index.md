@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Sajátítsa el a pontkonverziókat hüvelyk, milliméter és pixel között könnyedén az Aspose.Words for Python segítségével. Hatékonyan egyszerűsítse a dokumentumformázási feladatokat."
-"title": "Átfogó útmutató a pontkonverzióhoz az Aspose.Words Pythonhoz készült változatában&#58; hüvelykek, milliméterek és pixelek"
+"title": "Átfogó útmutató a pontkonverzióhoz az Aspose.Words Pythonhoz készült változatában: hüvelykek, milliméterek és pixelek"
 "url": "/hu/python-net/formatting-styles/master-point-conversion-aspose-words-python/"
 "weight": 1
 ---

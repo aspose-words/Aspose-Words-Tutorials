@@ -1,6 +1,6 @@
 ---
 "description": "Utforska Aspose.Words Java-handledningar om dokumentkoppling och rapportering. Lär dig automatisera dokumentgenerering, förbättra rapporteringsfunktioner och effektivisera affärsprocesser."
-"title": "Aspose.Words Java&#58; Handledningar för dokumentkoppling och rapportering för utvecklare"
+"title": "Aspose.Words Java: Handledningar för dokumentkoppling och rapportering för utvecklare"
 "url": "/sv/java/mail-merge-reporting/"
 "weight": 7
 ---

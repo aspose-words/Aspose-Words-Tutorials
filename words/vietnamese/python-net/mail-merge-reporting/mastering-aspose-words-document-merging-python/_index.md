@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Tìm hiểu cách thành thạo việc hợp nhất tài liệu với Aspose.Words trong Python, tập trung vào 'Giữ số nguồn' và 'Chèn tại dấu trang'. Nâng cao kỹ năng xử lý tài liệu của bạn ngay hôm nay!"
-"title": "Master Aspose.Words để hợp nhất tài liệu trong Python&#58; Giữ số nguồn & Chèn tại Bookmark"
+"title": "Master Aspose.Words để hợp nhất tài liệu trong Python: Giữ số nguồn & Chèn tại Bookmark"
 "url": "/vi/python-net/mail-merge-reporting/mastering-aspose-words-document-merging-python/"
 "weight": 1
 ---

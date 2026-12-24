@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Tìm hiểu cách bỏ qua hình ảnh hiệu quả khi tải PDF trong Python bằng Aspose.Words. Nâng cao hiệu suất ứng dụng và tối ưu hóa việc sử dụng tài nguyên."
-"title": "Tối ưu hóa việc tải PDF trong Python&#58; Bỏ qua hình ảnh với Aspose.Words để xử lý nhanh hơn"
+"title": "Tối ưu hóa việc tải PDF trong Python: Bỏ qua hình ảnh với Aspose.Words để xử lý nhanh hơn"
 "url": "/vi/python-net/performance-optimization/optimize-pdf-loading-python-aspose-words-skip-images/"
 "weight": 1
 ---

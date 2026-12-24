@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Naučte se, jak implementovat měřené licencování s Aspose.Words pro Python pro efektivní sledování a správu používání dokumentů ve vašich aplikacích."
-"title": "Průvodce měřeným licencováním pro Aspose.Words v Pythonu&#58; Efektivní sledování používání dokumentů"
+"title": "Průvodce měřeným licencováním pro Aspose.Words v Pythonu: Efektivní sledování používání dokumentů"
 "url": "/cs/python-net/getting-started/aspose-words-python-metered-licensing-guide/"
 "weight": 1
 ---

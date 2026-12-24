@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "了解如何使用 Aspose.Words for Java 以固定形式的 XAML 儲存文檔，包括資源管理和效能最佳化。"
-"title": "Aspose.Words Java&#58;使用連結資源管理將文件儲存為固定格式的 XAML 格式"
+"title": "Aspose.Words Java:使用連結資源管理將文件儲存為固定格式的 XAML 格式"
 "url": "/zh-hant/java/document-operations/aspose-words-java-fixed-form-xaml-saving/"
 "weight": 1
 ---

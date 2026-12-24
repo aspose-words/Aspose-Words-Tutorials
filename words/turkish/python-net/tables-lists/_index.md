@@ -1,6 +1,6 @@
 ---
 "description": "Python-net'te tablolar ve listeler üzerine odaklanan Aspose.Words eğitimleriyle belge işleme becerilerinizi geliştirin. Pratik, eyleme dönüştürülebilir içgörüler arayan geliştiriciler için mükemmel."
-"title": "Aspose.Words Python-net&#58; Ana Tablolar ve Listeler Eğitimleri"
+"title": "Aspose.Words Python-net: Ana Tablolar ve Listeler Eğitimleri"
 "url": "/tr/python-net/tables-lists/"
 "weight": 5
 ---

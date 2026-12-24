@@ -1,6 +1,6 @@
 ---
 "description": "Utforska våra omfattande Aspose.Words-handledningar på Python-net för innehållshantering. Perfekt för utvecklare som vill förbättra sina kunskaper i dokumenthantering och automatisering."
-"title": "Aspose.Words Python-net handledningar&#58; Guide till innehållshantering"
+"title": "Aspose.Words Python-net handledningar: Guide till innehållshantering"
 "url": "/sv/python-net/content-management/"
 "weight": 3
 ---

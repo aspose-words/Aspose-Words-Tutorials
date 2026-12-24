@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Scopri come padroneggiare l'unione di documenti con Aspose.Words in Python, concentrandoti su \"Mantieni numerazione sorgente\" e \"Inserisci al segnalibro\". Migliora le tue competenze di elaborazione dei documenti oggi stesso!"
-"title": "Master Aspose.Words per l'unione di documenti in Python&#58; mantieni la numerazione sorgente e inserisci nel segnalibro"
+"title": "Master Aspose.Words per l'unione di documenti in Python: mantieni la numerazione sorgente e inserisci nel segnalibro"
 "url": "/it/python-net/mail-merge-reporting/mastering-aspose-words-document-merging-python/"
 "weight": 1
 ---

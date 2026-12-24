@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Leer hoe u alinearanden efficiënt verwijdert en aanpast met Aspose.Words voor Python. Stroomlijn uw documentopmaakproces."
-"title": "Alinearanden in Python onder de knie krijgen met Aspose.Words&#58; een complete gids"
+"title": "Alinearanden in Python onder de knie krijgen met Aspose.Words: een complete gids"
 "url": "/nl/python-net/formatting-styles/aspose-words-python-remove-customize-borders/"
 "weight": 1
 ---

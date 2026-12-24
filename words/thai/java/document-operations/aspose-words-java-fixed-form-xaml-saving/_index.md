@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "เรียนรู้วิธีบันทึกเอกสารในรูปแบบ XAML ที่มีรูปแบบคงที่โดยใช้ Aspose.Words สำหรับ Java รวมถึงการจัดการทรัพยากรและการเพิ่มประสิทธิภาพการทำงาน"
-"title": "Aspose.Words Java&#58; บันทึกเอกสารในรูปแบบ XAML แบบฟอร์มคงที่พร้อมการจัดการทรัพยากรที่เชื่อมโยง"
+"title": "Aspose.Words Java: บันทึกเอกสารในรูปแบบ XAML แบบฟอร์มคงที่พร้อมการจัดการทรัพยากรที่เชื่อมโยง"
 "url": "/th/java/document-operations/aspose-words-java-fixed-form-xaml-saving/"
 "weight": 1
 ---

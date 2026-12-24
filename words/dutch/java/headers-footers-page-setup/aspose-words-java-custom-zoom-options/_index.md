@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Leer hoe u zoomfactoren aanpast, weergavetypen instelt en de esthetiek van uw document beheert met Aspose.Words in Java. Verbeter uw documentpresentatie moeiteloos."
-"title": "Aspose.Words Java&#58; aangepaste zoom- en weergaveopties voor verbeterde documentpresentatie"
+"title": "Aspose.Words Java: aangepaste zoom- en weergaveopties voor verbeterde documentpresentatie"
 "url": "/nl/java/headers-footers-page-setup/aspose-words-java-custom-zoom-options/"
 "weight": 1
 ---

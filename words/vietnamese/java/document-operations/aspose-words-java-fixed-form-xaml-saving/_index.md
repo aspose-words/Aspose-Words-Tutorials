@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Tìm hiểu cách lưu tài liệu ở dạng XAML cố định bằng Aspose.Words cho Java, bao gồm quản lý tài nguyên và tối ưu hóa hiệu suất."
-"title": "Aspose.Words Java&#58; Lưu tài liệu ở định dạng XAML dạng cố định với Quản lý tài nguyên được liên kết"
+"title": "Aspose.Words Java: Lưu tài liệu ở định dạng XAML dạng cố định với Quản lý tài nguyên được liên kết"
 "url": "/vi/java/document-operations/aspose-words-java-fixed-form-xaml-saving/"
 "weight": 1
 ---

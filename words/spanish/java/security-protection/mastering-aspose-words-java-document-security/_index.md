@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Aprenda a proteger sus documentos de Word y optimizar su rendimiento con Aspose.Words para Java. Proteja datos confidenciales, mejore la eficiencia del guardado y mucho más."
-"title": "Domine Aspose.Words Java&#58; mejore la seguridad y el rendimiento de los documentos"
+"title": "Domine Aspose.Words Java: mejore la seguridad y el rendimiento de los documentos"
 "url": "/es/java/security-protection/mastering-aspose-words-java-document-security/"
 "weight": 1
 ---

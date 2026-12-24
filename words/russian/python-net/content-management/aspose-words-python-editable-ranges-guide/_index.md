@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Узнайте, как создавать и управлять редактируемыми диапазонами в защищенных документах с помощью Aspose.Words для Python. Расширьте свои возможности управления документами сегодня."
-"title": "Мастер редактируемых диапазонов в Aspose.Words для Python&#58; Полное руководство"
+"title": "Мастер редактируемых диапазонов в Aspose.Words для Python: Полное руководство"
 "url": "/ru/python-net/content-management/aspose-words-python-editable-ranges-guide/"
 "weight": 1
 ---

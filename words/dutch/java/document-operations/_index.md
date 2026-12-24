@@ -1,6 +1,6 @@
 ---
 "description": "Ontdek onze uitgebreide gids over Aspose.Words voor Java, gericht op documentbewerkingen. Verbeter je vaardigheden met 13 deskundige tutorials, speciaal voor ontwikkelaars."
-"title": "Master Aspose.Words Java&#58; Zelfstudies over documentbewerkingen"
+"title": "Master Aspose.Words Java: Zelfstudies over documentbewerkingen"
 "url": "/nl/java/document-operations/"
 "weight": 2
 ---

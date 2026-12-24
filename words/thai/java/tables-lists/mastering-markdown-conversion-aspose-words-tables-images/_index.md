@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "เรียนรู้วิธีการแปลงเอกสาร Word ให้เป็น Markdown ที่มีโครงสร้างที่ดีโดยใช้ Aspose.Words สำหรับ Java โดยเน้นที่ตารางและรูปภาพ"
-"title": "ฝึกฝนการแปลง Markdown ให้เชี่ยวชาญด้วย Aspose.Words&#58; ตารางและรูปภาพ"
+"title": "ฝึกฝนการแปลง Markdown ให้เชี่ยวชาญด้วย Aspose.Words: ตารางและรูปภาพ"
 "url": "/th/java/tables-lists/mastering-markdown-conversion-aspose-words-tables-images/"
 "weight": 1
 ---

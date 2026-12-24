@@ -1,6 +1,6 @@
 ---
 "description": "Ontdek onze Aspose.Words-tutorials over kopteksten, voetteksten en pagina-indeling met Python-net. Leer hoe u moeiteloos de opmaak van uw documenten kunt verbeteren."
-"title": "Aspose.Words Python-net&#58; Kopteksten, voetteksten en pagina-instelling tutorials"
+"title": "Aspose.Words Python-net: Kopteksten, voetteksten en pagina-instelling tutorials"
 "url": "/nl/python-net/headers-footers-page-setup/"
 "weight": 8
 ---

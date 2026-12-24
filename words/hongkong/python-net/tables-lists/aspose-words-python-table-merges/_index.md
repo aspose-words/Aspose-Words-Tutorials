@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "了解如何使用 Aspose.Words 在 Python 中高效合併表格單元格。本指南涵蓋垂直和水平合併、填充設定和實際應用。"
-"title": "掌握 Aspose.Words for Python 中的表合併&#58;綜合指南"
+"title": "掌握 Aspose.Words for Python 中的表合併:綜合指南"
 "url": "/zh-hant/python-net/tables-lists/aspose-words-python-table-merges/"
 "weight": 1
 ---

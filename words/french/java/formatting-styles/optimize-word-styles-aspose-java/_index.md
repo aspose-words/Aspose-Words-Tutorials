@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Apprenez à gérer efficacement les styles de documents avec Aspose.Words pour Java en supprimant les styles inutilisés et en double, améliorant ainsi les performances et la maintenabilité."
-"title": "Optimiser les styles de mots en Java avec Aspose.Words &#58; supprimer les styles inutilisés et en double"
+"title": "Optimiser les styles de mots en Java avec Aspose.Words : supprimer les styles inutilisés et en double"
 "url": "/fr/java/formatting-styles/optimize-word-styles-aspose-java/"
 "weight": 1
 ---

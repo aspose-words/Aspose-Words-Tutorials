@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Dowiedz się, jak konwertować dokumenty Word do formatu PostScript za pomocą Aspose.Words for Python. Ten przewodnik obejmuje opcje konfiguracji, konwersji i drukowania składanego."
-"title": "Zapisywanie dokumentów Word jako PostScript w Pythonie przy użyciu Aspose.Words&#58; Kompleksowy przewodnik"
+"title": "Zapisywanie dokumentów Word jako PostScript w Pythonie przy użyciu Aspose.Words: Kompleksowy przewodnik"
 "url": "/pl/python-net/document-operations/save-docs-as-postscript-using-aspose-words-python/"
 "weight": 1
 ---

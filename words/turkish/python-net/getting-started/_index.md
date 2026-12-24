@@ -1,6 +1,6 @@
 ---
 "description": "Python-net kullanarak Aspose.Words'ü kullanmaya başlamak için temel eğitimleri keşfedin. Belge işleme yeteneklerini geliştirmeyi amaçlayan geliştiriciler için mükemmeldir."
-"title": "Python-net için Aspose.Words ile Başlarken&#58; Temel Eğitimler"
+"title": "Python-net için Aspose.Words ile Başlarken: Temel Eğitimler"
 "url": "/tr/python-net/getting-started/"
 "weight": 1
 ---

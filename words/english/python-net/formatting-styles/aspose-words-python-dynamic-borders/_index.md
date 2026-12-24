@@ -1,5 +1,5 @@
 ---
-title: "Dynamic Document Borders with Aspose.Words for Python&#58; A Comprehensive Guide"
+title: "Dynamic Document Borders with Aspose.Words for Python: A Comprehensive Guide"
 description: "Learn how to create dynamic document borders using Aspose.Words for Python. Master techniques for text and table border styling."
 date: "2025-03-29"
 weight: 1

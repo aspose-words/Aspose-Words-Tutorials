@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Aprenda a omitir imágenes eficientemente al cargar archivos PDF en Python con Aspose.Words. Mejore el rendimiento de la aplicación y optimice el uso de recursos."
-"title": "Optimice la carga de PDF en Python&#58; omita imágenes con Aspose.Words para un procesamiento más rápido"
+"title": "Optimice la carga de PDF en Python: omita imágenes con Aspose.Words para un procesamiento más rápido"
 "url": "/es/python-net/performance-optimization/optimize-pdf-loading-python-aspose-words-skip-images/"
 "weight": 1
 ---

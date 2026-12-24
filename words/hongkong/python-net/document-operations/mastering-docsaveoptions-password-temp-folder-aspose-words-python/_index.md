@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Aspose.Words Python-net 程式碼教學"
-"title": "掌握 DocSaveOptions&#58; Aspose.Words 中的密碼和臨時資料夾"
+"title": "掌握 DocSaveOptions: Aspose.Words 中的密碼和臨時資料夾"
 "url": "/zh-hant/python-net/document-operations/mastering-docsaveoptions-password-temp-folder-aspose-words-python/"
 "weight": 1
 ---

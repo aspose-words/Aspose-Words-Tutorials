@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Scopri come comprimere file XLSX di grandi dimensioni, dividere documenti Word in più fogli di lavoro e abilitare il rilevamento automatico del formato della data utilizzando Aspose.Words per Java."
-"title": "Come ottimizzare i file Excel utilizzando Aspose.Words per Java&#58; comprimere e dividere le cartelle di lavoro in modo efficiente"
+"title": "Come ottimizzare i file Excel utilizzando Aspose.Words per Java: comprimere e dividere le cartelle di lavoro in modo efficiente"
 "url": "/it/java/performance-optimization/optimize-xlsx-aspose-words-java/"
 "weight": 1
 ---

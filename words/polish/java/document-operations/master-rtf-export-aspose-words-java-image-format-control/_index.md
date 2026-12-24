@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Dowiedz się, jak zoptymalizować eksport RTF za pomocą Aspose.Words dla Java, w tym wskazówki dotyczące kontroli formatu obrazu i wydajności. Idealne dla wydajności przetwarzania dokumentów."
-"title": "Przewodnik po eksporcie plików RTF w Javie przy użyciu Aspose.Words&#58; Image and Format Control"
+"title": "Przewodnik po eksporcie plików RTF w Javie przy użyciu Aspose.Words: Image and Format Control"
 "url": "/pl/java/document-operations/master-rtf-export-aspose-words-java-image-format-control/"
 "weight": 1
 ---

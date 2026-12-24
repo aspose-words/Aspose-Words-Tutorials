@@ -1,6 +1,6 @@
 ---
 "description": "Opanuj Aspose.Words dla Javy dzięki naszym samouczkom na temat nagłówków, stopek i konfiguracji stron. Popraw swoje umiejętności manipulowania dokumentami dzięki przewodnikowi krok po kroku."
-"title": "Samouczki Aspose.Words Java&#58; opanowanie nagłówków, stopek i ustawień strony"
+"title": "Samouczki Aspose.Words Java: opanowanie nagłówków, stopek i ustawień strony"
 "url": "/pl/java/headers-footers-page-setup/"
 "weight": 8
 ---

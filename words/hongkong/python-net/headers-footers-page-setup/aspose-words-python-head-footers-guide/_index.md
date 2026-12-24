@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "了解如何使用 Aspose.Words for Python 建立、自訂和管理文件中的頁首和頁尾。透過我們的逐步指南完善您的文件格式化技能。"
-"title": "掌握 Aspose.Words for Python&#58;全面的頁首和頁尾指南"
+"title": "掌握 Aspose.Words for Python:全面的頁首和頁尾指南"
 "url": "/zh-hant/python-net/headers-footers-page-setup/aspose-words-python-head-footers-guide/"
 "weight": 1
 ---

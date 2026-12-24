@@ -1,6 +1,6 @@
 ---
 "description": "Aspose.Words Javaチュートリアルで、差し込み印刷とレポート作成について学びましょう。ドキュメント生成の自動化、レポート機能の強化、ビジネスプロセスの効率化について学びましょう。"
-"title": "Aspose.Words Java&#58; 開発者向けメールマージとレポート作成チュートリアル"
+"title": "Aspose.Words Java: 開発者向けメールマージとレポート作成チュートリアル"
 "url": "/ja/java/mail-merge-reporting/"
 "weight": 7
 ---

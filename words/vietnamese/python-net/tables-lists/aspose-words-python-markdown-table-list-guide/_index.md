@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Tìm hiểu cách định dạng bảng và danh sách trong Markdown bằng Aspose.Words cho Python. Cải thiện quy trình làm việc tài liệu của bạn với chế độ căn chỉnh, xuất danh sách và nhiều hơn nữa."
-"title": "Làm chủ Aspose.Words cho Python&#58; Định dạng bảng và danh sách Markdown"
+"title": "Làm chủ Aspose.Words cho Python: Định dạng bảng và danh sách Markdown"
 "url": "/vi/python-net/tables-lists/aspose-words-python-markdown-table-list-guide/"
 "weight": 1
 ---

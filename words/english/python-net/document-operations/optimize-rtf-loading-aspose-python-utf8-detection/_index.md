@@ -1,5 +1,5 @@
 ---
-title: "Efficient RTF Loading in Python&#58; Detect UTF-8 Encoding with Aspose.Words"
+title: "Efficient RTF Loading in Python: Detect UTF-8 Encoding with Aspose.Words"
 description: "Learn how to efficiently load RTF documents and detect UTF-8 encoding using Aspose.Words for Python. Enhance text handling accuracy in your projects."
 date: "2025-03-29"
 weight: 1

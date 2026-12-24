@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Dowiedz się, jak zautomatyzować podsumowanie i tłumaczenie AI za pomocą Aspose.Words dla Pythona i OpenAI. Ten przewodnik obejmuje konfigurację, implementację i praktyczne zastosowania."
-"title": "Podsumowanie i tłumaczenie AI w Pythonie&#58; Aspose.Words i przewodnik OpenAI"
+"title": "Podsumowanie i tłumaczenie AI w Pythonie: Aspose.Words i przewodnik OpenAI"
 "url": "/pl/python-net/ai-content-transformation/ai-summarization-translation-aspose-openai-python/"
 "weight": 1
 ---

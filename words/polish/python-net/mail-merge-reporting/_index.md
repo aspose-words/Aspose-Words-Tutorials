@@ -1,6 +1,6 @@
 ---
 "description": "Opanuj Aspose.Words dla Python-net dzięki naszym samouczkom na temat korespondencji seryjnej i raportowania. Udoskonal umiejętności automatyzacji dokumentów i usprawnij procesy raportowania danych."
-"title": "Aspose.Words Python-net&#58; Samouczki dotyczące korespondencji seryjnej i raportowania"
+"title": "Aspose.Words Python-net: Samouczki dotyczące korespondencji seryjnej i raportowania"
 "url": "/pl/python-net/mail-merge-reporting/"
 "weight": 7
 ---

@@ -1,6 +1,6 @@
 ---
 "description": "Zvládněte Aspose.Words pro Javu s našimi tutoriály o záhlavích, zápatích a nastavení stránky. Zlepšete si dovednosti v manipulaci s dokumenty s podrobnými pokyny."
-"title": "Výukové programy Aspose.Words v Javě&#58; Zvládnutí záhlaví, zápatí a nastavení stránky"
+"title": "Výukové programy Aspose.Words v Javě: Zvládnutí záhlaví, zápatí a nastavení stránky"
 "url": "/cs/java/headers-footers-page-setup/"
 "weight": 8
 ---

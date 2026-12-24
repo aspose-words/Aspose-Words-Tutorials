@@ -2,7 +2,7 @@
 "description": "Aprenda a buscar y reemplazar texto en documentos de Word con Aspose.Words para .NET. Los tutoriales le muestran cómo realizar búsquedas de texto precisas, incluyendo opciones de búsqueda avanzada."
 "linktitle": "Buscar y reemplazar texto"
 "second_title": "API de procesamiento de documentos de Aspose.Words"
-"title": "Documento de Word&#58; Buscar y reemplazar texto"
+"title": "Documento de Word: Buscar y reemplazar texto"
 "url": "/es/net/find-and-replace-text/"
 "weight": 1360
 ---

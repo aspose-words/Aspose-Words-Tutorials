@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Dowiedz się, jak tworzyć, zarządzać i usuwać inteligentne tagi za pomocą Aspose.Words dla Java. Ulepsz automatyzację dokumentów za pomocą dynamicznych elementów, takich jak daty i tickery giełdowe."
-"title": "Opanuj tworzenie inteligentnych tagów w Aspose.Words Java&#58; Kompletny przewodnik"
+"title": "Opanuj tworzenie inteligentnych tagów w Aspose.Words Java: Kompletny przewodnik"
 "url": "/pl/java/formatting-styles/aspose-words-java-smart-tag-management/"
 "weight": 1
 ---

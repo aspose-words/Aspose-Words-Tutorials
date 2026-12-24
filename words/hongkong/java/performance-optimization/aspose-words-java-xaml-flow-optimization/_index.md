@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "了解如何使用 Aspose.Words 優化 Java 中的 XAML 流。本指南涵蓋影像處理、進度回調等內容。"
-"title": "使用 Aspose.Words for Java 掌握 XAML 串流優化&#58;綜合指南"
+"title": "使用 Aspose.Words for Java 掌握 XAML 串流優化:綜合指南"
 "url": "/zh-hant/java/performance-optimization/aspose-words-java-xaml-flow-optimization/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Optimize Excel Files with Aspose.Words for Python&#58; Compression and Customization Techniques"
+title: "Optimize Excel Files with Aspose.Words for Python: Compression and Customization Techniques"
 description: "Learn how to compress, customize, and optimize XLSX files using Aspose.Words for Python. Enhance file size management and date-time format handling."
 date: "2025-03-29"
 weight: 1

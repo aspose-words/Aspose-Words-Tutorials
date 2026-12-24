@@ -1,5 +1,5 @@
 ---
-title: "Master Table Manipulation in Word Documents Using Aspose.Words for Java&#58; A Comprehensive Guide"
+title: "Master Table Manipulation in Word Documents Using Aspose.Words for Java: A Comprehensive Guide"
 description: "Learn how to efficiently manipulate tables in Word documents using Aspose.Words for Java. This guide covers inserting, removing columns, and converting column data with code examples."
 date: "2025-03-28"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Kuasai otomatisasi dokumen dengan membuat file DOCX yang aman dan patuh menggunakan Aspose.Words dalam Python. Pelajari cara menerapkan fitur keamanan dan mengoptimalkan kinerja."
-"title": "Membuka Kekuatan Otomatisasi Dokumen&#58; Membuat File DOCX yang Aman dan Patuh dengan Aspose.Words dalam Python"
+"title": "Membuka Kekuatan Otomatisasi Dokumen: Membuat File DOCX yang Aman dan Patuh dengan Aspose.Words dalam Python"
 "url": "/id/python-net/security-protection/aspose-words-python-docx-security/"
 "weight": 1
 ---

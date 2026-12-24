@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "了解如何使用檔案和流程方法設定 Aspose.Words Java 授權。探索專案中無縫整合的詳細步驟。"
-"title": "Aspose.Words Java 許可證設定&#58;檔案和流方法"
+"title": "Aspose.Words Java 許可證設定:檔案和流方法"
 "url": "/zh-hant/java/getting-started/aspose-words-java-license-setup-guide/"
 "weight": 1
 ---

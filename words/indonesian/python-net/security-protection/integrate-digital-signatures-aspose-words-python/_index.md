@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Pelajari cara mengamankan dokumen Word Anda dengan tanda tangan digital menggunakan Aspose.Words untuk Python. Sederhanakan alur kerja dan pastikan keaslian dokumen dengan mudah."
-"title": "Integrasikan Tanda Tangan Digital dalam Python Menggunakan Aspose.Words&#58; Panduan Lengkap"
+"title": "Integrasikan Tanda Tangan Digital dalam Python Menggunakan Aspose.Words: Panduan Lengkap"
 "url": "/id/python-net/security-protection/integrate-digital-signatures-aspose-words-python/"
 "weight": 1
 ---

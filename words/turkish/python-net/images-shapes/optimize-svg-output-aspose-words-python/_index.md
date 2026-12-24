@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Aspose.Words for Python kullanarak SVG çıktısını nasıl optimize edeceğinizi öğrenin. Bu kılavuz, görüntü benzeri özellikler, metin oluşturma ve güvenlik geliştirmeleri gibi özel özellikleri kapsar."
-"title": "Python'da Aspose.Words ile SVG Çıktısını Optimize Edin&#58; Kapsamlı Bir Kılavuz"
+"title": "Python'da Aspose.Words ile SVG Çıktısını Optimize Edin: Kapsamlı Bir Kılavuz"
 "url": "/tr/python-net/images-shapes/optimize-svg-output-aspose-words-python/"
 "weight": 1
 ---

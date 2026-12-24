@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Apprenez à optimiser vos documents PCL avec Aspose.Words pour Java. Ce guide aborde la rastérisation, les polices de secours, les substitutions et la préservation du bac à papier."
-"title": "Optimiser les documents PCL avec Aspose.Words pour Java &#58; un guide complet"
+"title": "Optimiser les documents PCL avec Aspose.Words pour Java : un guide complet"
 "url": "/fr/java/performance-optimization/optimize-pcl-documents-aspose-words-java/"
 "weight": 1
 ---

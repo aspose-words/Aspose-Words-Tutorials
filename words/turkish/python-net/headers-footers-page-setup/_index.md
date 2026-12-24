@@ -1,6 +1,6 @@
 ---
 "description": "Python-net ile Başlıklar, Altbilgiler ve Sayfa Kurulumu konusunda Aspose.Words eğitimlerimizi keşfedin. Belge biçimlendirmesini zahmetsizce geliştirmeyi öğrenin."
-"title": "Aspose.Words Python-net&#58; Başlıklar, Altbilgiler ve Sayfa Kurulumu Eğitimleri"
+"title": "Aspose.Words Python-net: Başlıklar, Altbilgiler ve Sayfa Kurulumu Eğitimleri"
 "url": "/tr/python-net/headers-footers-page-setup/"
 "weight": 8
 ---

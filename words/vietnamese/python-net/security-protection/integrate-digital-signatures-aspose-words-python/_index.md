@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Tìm hiểu cách bảo mật tài liệu Word của bạn bằng chữ ký số bằng Aspose.Words for Python. Đơn giản hóa quy trình làm việc và đảm bảo tính xác thực của tài liệu một cách dễ dàng."
-"title": "Tích hợp chữ ký số trong Python bằng Aspose.Words&#58; Hướng dẫn toàn diện"
+"title": "Tích hợp chữ ký số trong Python bằng Aspose.Words: Hướng dẫn toàn diện"
 "url": "/vi/python-net/security-protection/integrate-digital-signatures-aspose-words-python/"
 "weight": 1
 ---

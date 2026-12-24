@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Dowiedz się, jak skonfigurować licencję Aspose.Words Java przy użyciu metod plików i strumieni. Poznaj szczegółowe kroki, aby zapewnić bezproblemową integrację w swoich projektach."
-"title": "Konfiguracja licencji Java Aspose.Words&#58; Metody plików i strumieni"
+"title": "Konfiguracja licencji Java Aspose.Words: Metody plików i strumieni"
 "url": "/pl/java/getting-started/aspose-words-java-license-setup-guide/"
 "weight": 1
 ---

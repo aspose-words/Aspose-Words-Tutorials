@@ -1,6 +1,6 @@
 ---
 "description": "Verbeter de documentbeveiliging met onze Aspose.Words Java-tutorials. Leer hoe u Word-documenten efficiënt kunt beveiligen, versleutelen en de toegang ertoe kunt beheren."
-"title": "Aspose.Words Java&#58; Beveiligings- en beschermingshandleidingen"
+"title": "Aspose.Words Java: Beveiligings- en beschermingshandleidingen"
 "url": "/nl/java/security-protection/"
 "weight": 10
 ---

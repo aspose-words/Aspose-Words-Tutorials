@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Découvrez comment limiter les niveaux de titre et appliquer des signatures numériques dans les documents XPS à l'aide d'Aspose.Words pour Python, améliorant ainsi la sécurité et la navigation des documents."
-"title": "Maîtrisez la gestion de documents avec Aspose.Words en Python &#58; Limitez les titres et signez des documents XPS"
+"title": "Maîtrisez la gestion de documents avec Aspose.Words en Python : Limitez les titres et signez des documents XPS"
 "url": "/fr/python-net/document-operations/aspose-words-python-document-management/"
 "weight": 1
 ---

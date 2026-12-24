@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Leer hoe u PDF's kunt bewerken met Aspose.Words voor Python. Converteer, bewerk en verwerk versleutelde documenten eenvoudig."
-"title": "Geavanceerde PDF-manipulatie met Aspose.Words voor Python&#58; een uitgebreide handleiding"
+"title": "Geavanceerde PDF-manipulatie met Aspose.Words voor Python: een uitgebreide handleiding"
 "url": "/nl/python-net/document-operations/aspose-words-python-pdf-manipulation/"
 "weight": 1
 ---

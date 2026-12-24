@@ -1,6 +1,6 @@
 ---
 "description": "Belge düzenleme becerilerinizi geliştirmek için tasarlanmış tablolar ve listeler üzerine kapsamlı Aspose.Words Java eğitimlerimizi keşfedin. Gelişmiş teknikler arayan geliştiriciler için mükemmel."
-"title": "Aspose.Words Java Eğitimleri&#58; Tablolar ve Listelerde Ustalaşma"
+"title": "Aspose.Words Java Eğitimleri: Tablolar ve Listelerde Ustalaşma"
 "url": "/tr/java/tables-lists/"
 "weight": 5
 ---

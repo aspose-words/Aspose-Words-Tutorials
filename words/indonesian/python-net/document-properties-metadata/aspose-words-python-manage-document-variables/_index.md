@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Pelajari cara mengelola variabel dokumen secara efisien menggunakan Aspose.Words untuk Python. Panduan ini mencakup penambahan, pembaruan, dan tampilan nilai variabel dalam dokumen."
-"title": "Cara Mengelola Variabel Dokumen dengan Aspose.Words di Python&#58; Panduan Lengkap"
+"title": "Cara Mengelola Variabel Dokumen dengan Aspose.Words di Python: Panduan Lengkap"
 "url": "/id/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/"
 "weight": 1
 ---

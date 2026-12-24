@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Leer hoe u Aspose.Words voor Python kunt gebruiken om de opmaak van documenten te verbeteren, de leesbaarheid van XML te vergroten en het geheugengebruik efficiënt te optimaliseren."
-"title": "Het beheersen van documentopmaak met Aspose.Words voor Python&#58; verbeter de leesbaarheid van XML en de geheugenefficiëntie"
+"title": "Het beheersen van documentopmaak met Aspose.Words voor Python: verbeter de leesbaarheid van XML en de geheugenefficiëntie"
 "url": "/nl/python-net/formatting-styles/master-document-formatting-aspose-words-python/"
 "weight": 1
 ---

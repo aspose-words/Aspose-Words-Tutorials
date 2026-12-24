@@ -1,6 +1,6 @@
 ---
 "description": "Prozkoumejte naše komplexní tutoriály o tabulkách a seznamech v Javě v Aspose.Words, které vám pomohou zlepšit dovednosti v manipulaci s dokumenty. Jsou ideální pro vývojáře, kteří hledají pokročilé techniky."
-"title": "Výukové programy Aspose.Words v Javě&#58; Zvládnutí tabulek a seznamů"
+"title": "Výukové programy Aspose.Words v Javě: Zvládnutí tabulek a seznamů"
 "url": "/cs/java/tables-lists/"
 "weight": 5
 ---

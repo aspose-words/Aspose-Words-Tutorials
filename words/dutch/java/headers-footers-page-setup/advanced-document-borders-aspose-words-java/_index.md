@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Leer hoe u uw documenten kunt verbeteren met geavanceerde randfuncties in Aspose.Words voor Java. Deze handleiding behandelt lettertyperanden, alinea-opmaak en meer."
-"title": "Geavanceerde documentranden met Aspose.Words voor Java&#58; een uitgebreide handleiding"
+"title": "Geavanceerde documentranden met Aspose.Words voor Java: een uitgebreide handleiding"
 "url": "/nl/java/headers-footers-page-setup/advanced-document-borders-aspose-words-java/"
 "weight": 1
 ---

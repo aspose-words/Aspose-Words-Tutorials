@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Pelajari cara membuat dan mengelola rentang yang dapat diedit dalam dokumen yang dilindungi menggunakan Aspose.Words untuk Python. Tingkatkan kemampuan manajemen dokumen Anda hari ini."
-"title": "Menguasai Rentang yang Dapat Diedit di Aspose.Words untuk Python&#58; Panduan Lengkap"
+"title": "Menguasai Rentang yang Dapat Diedit di Aspose.Words untuk Python: Panduan Lengkap"
 "url": "/id/python-net/content-management/aspose-words-python-editable-ranges-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Python के लिए Aspose.Words का उपयोग करके दस्तावेज़ों में हेडर और फ़ुटर बनाना, कस्टमाइज़ करना और प्रबंधित करना सीखें। हमारे चरण-दर-चरण मार्गदर्शिका के साथ अपने दस्तावेज़ स्वरूपण कौशल को बेहतर बनाएँ।"
-"title": "मास्टर Aspose.Words for Python&#58; व्यापक हेडर और फूटर गाइड"
+"title": "मास्टर Aspose.Words for Python: व्यापक हेडर और फूटर गाइड"
 "url": "/hi/python-net/headers-footers-page-setup/aspose-words-python-head-footers-guide/"
 "weight": 1
 ---

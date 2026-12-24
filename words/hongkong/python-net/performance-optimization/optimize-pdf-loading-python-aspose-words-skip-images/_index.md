@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "了解如何使用 Aspose.Words 在 Python 中載入 PDF 時有效地跳過圖片。增強應用程式效能並優化資源使用。"
-"title": "在 Python 中優化 PDF 載入&#58;使用 Aspose.Words 跳過映像以實現更快的處理"
+"title": "在 Python 中優化 PDF 載入:使用 Aspose.Words 跳過映像以實現更快的處理"
 "url": "/zh-hant/python-net/performance-optimization/optimize-pdf-loading-python-aspose-words-skip-images/"
 "weight": 1
 ---

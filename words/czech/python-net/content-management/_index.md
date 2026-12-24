@@ -1,6 +1,6 @@
 ---
 "description": "Prozkoumejte naše komplexní tutoriály o Aspose.Words na Pythonu.net pro správu obsahu. Ideální pro vývojáře, kteří chtějí zlepšit své dovednosti v oblasti práce s dokumenty a automatizace."
-"title": "Výukové programy Aspose.Words Python-net&#58; Průvodce správou obsahu"
+"title": "Výukové programy Aspose.Words Python-net: Průvodce správou obsahu"
 "url": "/cs/python-net/content-management/"
 "weight": 3
 ---

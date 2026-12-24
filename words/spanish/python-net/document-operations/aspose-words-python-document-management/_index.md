@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Aprenda a limitar los niveles de encabezado y aplicar firmas digitales en documentos XPS usando Aspose.Words para Python, mejorando la seguridad y la navegación del documento."
-"title": "Domine la gestión de documentos con Aspose.Words en Python&#58; limite encabezados y firme documentos XPS"
+"title": "Domine la gestión de documentos con Aspose.Words en Python: limite encabezados y firme documentos XPS"
 "url": "/es/python-net/document-operations/aspose-words-python-document-management/"
 "weight": 1
 ---

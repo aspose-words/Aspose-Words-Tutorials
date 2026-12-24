@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Leer hoe u kopniveaus in XPS-bestanden kunt beperken met Aspose.Words voor Java. Deze handleiding biedt stapsgewijze instructies en codevoorbeelden voor effectieve documentconversie."
-"title": "Hoe u kopniveaus in XPS-bestanden kunt beperken met Aspose.Words voor Java&#58; een uitgebreide handleiding"
+"title": "Hoe u kopniveaus in XPS-bestanden kunt beperken met Aspose.Words voor Java: een uitgebreide handleiding"
 "url": "/nl/java/formatting-styles/limit-heading-levels-xps-aspose-words-java/"
 "weight": 1
 ---

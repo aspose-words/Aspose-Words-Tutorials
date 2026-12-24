@@ -1,6 +1,6 @@
 ---
 "description": "Kuasai Aspose.Words untuk Python-net dengan tutorial kami tentang Mail Merge dan Reporting. Tingkatkan keterampilan otomatisasi dokumen dan sederhanakan proses pelaporan data Anda."
-"title": "Aspose.Words Python-net&#58; Tutorial Gabungan Surat dan Pelaporan"
+"title": "Aspose.Words Python-net: Tutorial Gabungan Surat dan Pelaporan"
 "url": "/id/python-net/mail-merge-reporting/"
 "weight": 7
 ---

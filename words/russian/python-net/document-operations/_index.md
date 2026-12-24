@@ -1,6 +1,6 @@
 ---
 "description": "Изучите наши комплексные руководства Aspose.Words по работе с документами с использованием Python-net. Улучшите свои навыки эффективной и действенной обработки документов Word."
-"title": "Aspose.Words Python-net&#58; основные операции с документами с 11 уроками"
+"title": "Aspose.Words Python-net: основные операции с документами с 11 уроками"
 "url": "/ru/python-net/document-operations/"
 "weight": 2
 ---

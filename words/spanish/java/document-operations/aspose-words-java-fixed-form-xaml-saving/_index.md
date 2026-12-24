@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Aprenda a guardar documentos en formato XAML fijo utilizando Aspose.Words para Java, incluida la administración de recursos y la optimización del rendimiento."
-"title": "Aspose.Words Java&#58; guarde documentos en formato XAML fijo con administración de recursos vinculados"
+"title": "Aspose.Words Java: guarde documentos en formato XAML fijo con administración de recursos vinculados"
 "url": "/es/java/document-operations/aspose-words-java-fixed-form-xaml-saving/"
 "weight": 1
 ---

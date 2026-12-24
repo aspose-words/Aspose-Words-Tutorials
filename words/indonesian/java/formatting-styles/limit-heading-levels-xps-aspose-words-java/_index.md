@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Pelajari cara membatasi level judul dalam file XPS menggunakan Aspose.Words untuk Java. Panduan ini menyediakan petunjuk langkah demi langkah dan contoh kode untuk konversi dokumen yang efektif."
-"title": "Cara Membatasi Tingkat Judul dalam File XPS Menggunakan Aspose.Words untuk Java&#58; Panduan Lengkap"
+"title": "Cara Membatasi Tingkat Judul dalam File XPS Menggunakan Aspose.Words untuk Java: Panduan Lengkap"
 "url": "/id/java/formatting-styles/limit-heading-levels-xps-aspose-words-java/"
 "weight": 1
 ---

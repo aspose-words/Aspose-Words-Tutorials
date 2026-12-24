@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "了解如何使用 Aspose.Words for Java 在點、英吋、毫米和像素之間無縫轉換頁邊距。本指南涵蓋設定、轉換技術和實際應用。"
-"title": "掌握 Aspose.Words for Java 中的邊距轉換&#58;頁面設定完整指南"
+"title": "掌握 Aspose.Words for Java 中的邊距轉換:頁面設定完整指南"
 "url": "/zh-hant/java/headers-footers-page-setup/master-margin-conversions-aspose-words-java/"
 "weight": 1
 ---

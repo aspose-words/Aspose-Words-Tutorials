@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Aspose.Words का उपयोग करके जावा में XAML प्रवाह को अनुकूलित करना सीखें। यह मार्गदर्शिका छवि प्रबंधन, प्रगति कॉलबैक और बहुत कुछ को कवर करती है।"
-"title": "Aspose.Words for Java के साथ XAML फ्लो ऑप्टिमाइजेशन में महारत हासिल करें&#58; एक व्यापक गाइड"
+"title": "Aspose.Words for Java के साथ XAML फ्लो ऑप्टिमाइजेशन में महारत हासिल करें: एक व्यापक गाइड"
 "url": "/hi/java/performance-optimization/aspose-words-java-xaml-flow-optimization/"
 "weight": 1
 ---

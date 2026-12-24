@@ -1,6 +1,6 @@
 ---
 "description": "Zapoznaj się z naszym kompleksowym przewodnikiem po Aspose.Words for Java, skupiającym się na operacjach na dokumentach. Udoskonal swoje umiejętności dzięki 13 eksperckim samouczkom dostosowanym do potrzeb programistów."
-"title": "Opanuj Aspose.Words Java&#58; samouczki dotyczące operacji na dokumentach"
+"title": "Opanuj Aspose.Words Java: samouczki dotyczące operacji na dokumentach"
 "url": "/pl/java/document-operations/"
 "weight": 2
 ---

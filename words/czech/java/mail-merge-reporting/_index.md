@@ -1,6 +1,6 @@
 ---
 "description": "Prozkoumejte tutoriály Aspose.Words v Javě o hromadné korespondenci a vytváření sestav. Naučte se automatizovat generování dokumentů, vylepšit funkce vytváření sestav a zefektivnit obchodní procesy."
-"title": "Aspose.Words Java&#58; Výukové programy pro hromadnou korespondenci a tvorbu sestav pro vývojáře"
+"title": "Aspose.Words Java: Výukové programy pro hromadnou korespondenci a tvorbu sestav pro vývojáře"
 "url": "/cs/java/mail-merge-reporting/"
 "weight": 7
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Erfahren Sie, wie Sie KI-Zusammenfassungen und -Übersetzungen mit Aspose.Words für Python und OpenAI automatisieren. Dieser Leitfaden behandelt Einrichtung, Implementierung und praktische Anwendungen."
-"title": "KI-Zusammenfassung und -Übersetzung in Python&#58; Aspose.Words und OpenAI-Handbuch"
+"title": "KI-Zusammenfassung und -Übersetzung in Python: Aspose.Words und OpenAI-Handbuch"
 "url": "/de/python-net/ai-content-transformation/ai-summarization-translation-aspose-openai-python/"
 "weight": 1
 ---

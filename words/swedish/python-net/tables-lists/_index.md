@@ -1,6 +1,6 @@
 ---
 "description": "Förbättra dina dokumentbehandlingsfärdigheter med Aspose.Words-handledningar fokuserade på tabeller och listor i Python-net. Perfekt för utvecklare som söker praktiska och handlingsbara insikter."
-"title": "Aspose.Words Python-net&#58; Handledningar för att behärska tabeller och listor"
+"title": "Aspose.Words Python-net: Handledningar för att behärska tabeller och listor"
 "url": "/sv/python-net/tables-lists/"
 "weight": 5
 ---

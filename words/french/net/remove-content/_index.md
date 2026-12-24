@@ -2,7 +2,7 @@
 "description": "Apprenez à supprimer efficacement du contenu de documents Word avec Aspose.Words pour .NET. Suivez des tutoriels étape par étape et utilisez des exemples de code C# pour découvrir différentes techniques de suppression de contenu."
 "linktitle": "Supprimer le contenu"
 "second_title": "API de traitement de documents Aspose.Words"
-"title": "Document Word &#58; Comment supprimer du contenu"
+"title": "Document Word : Comment supprimer du contenu"
 "url": "/fr/net/remove-content/"
 "weight": 1370
 ---

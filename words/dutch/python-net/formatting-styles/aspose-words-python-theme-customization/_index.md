@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Leer hoe je thema's in Aspose.Words kunt aanpassen met Python. Deze handleiding behandelt het instellen van kleuren en lettertypen, zodat je huisstijl consistent blijft in al je documenten."
-"title": "Master Thema-aanpassing in Aspose.Words voor Python&#58; een uitgebreide gids voor opmaak en stijlen"
+"title": "Master Thema-aanpassing in Aspose.Words voor Python: een uitgebreide gids voor opmaak en stijlen"
 "url": "/nl/python-net/formatting-styles/aspose-words-python-theme-customization/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Scopri come analizzare i tipi di media, crittografare i file e convalidare le firme digitali con Aspose.Words per Python. Migliora subito le tue capacità di elaborazione dei documenti."
-"title": "Padroneggiare l'analisi dei tipi di supporto in Aspose.Words per Python&#58; una guida completa"
+"title": "Padroneggiare l'analisi dei tipi di supporto in Aspose.Words per Python: una guida completa"
 "url": "/it/python-net/images-shapes/mastering-aspose-words-python-media-type-parsing/"
 "weight": 1
 ---

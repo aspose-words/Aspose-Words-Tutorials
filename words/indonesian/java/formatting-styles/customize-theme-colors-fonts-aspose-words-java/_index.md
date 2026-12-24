@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Pelajari cara menyesuaikan warna dan font tema menggunakan Aspose.Words untuk Java dengan panduan lengkap ini. Tingkatkan estetika dokumen secara terprogram."
-"title": "Menyesuaikan Warna Tema & Font di Aspose.Words Java&#58; Panduan Lengkap"
+"title": "Menyesuaikan Warna Tema & Font di Aspose.Words Java: Panduan Lengkap"
 "url": "/id/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/"
 "weight": 1
 ---

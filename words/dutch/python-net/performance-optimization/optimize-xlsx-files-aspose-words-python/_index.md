@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Leer hoe u XLSX-bestanden kunt comprimeren, aanpassen en optimaliseren met Aspose.Words voor Python. Verbeter het beheer van de bestandsgrootte en de verwerking van datum-tijdnotatie."
-"title": "Optimaliseer Excel-bestanden met Aspose.Words voor Python&#58; compressie- en aanpassingstechnieken"
+"title": "Optimaliseer Excel-bestanden met Aspose.Words voor Python: compressie- en aanpassingstechnieken"
 "url": "/nl/python-net/performance-optimization/optimize-xlsx-files-aspose-words-python/"
 "weight": 1
 ---

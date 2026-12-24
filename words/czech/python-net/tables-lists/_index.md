@@ -1,6 +1,6 @@
 ---
 "description": "Zlepšete si dovednosti v oblasti zpracování dokumentů s tutoriály Aspose.Words zaměřenými na tabulky a seznamy v Pythonu.net. Ideální pro vývojáře, kteří hledají praktické a užitečné informace."
-"title": "Aspose.Words Python-net&#58; Výukové programy pro hlavní tabulky a seznamy"
+"title": "Aspose.Words Python-net: Výukové programy pro hlavní tabulky a seznamy"
 "url": "/cs/python-net/tables-lists/"
 "weight": 5
 ---

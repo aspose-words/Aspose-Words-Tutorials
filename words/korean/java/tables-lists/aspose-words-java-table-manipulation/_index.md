@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Aspose.Words for Java를 사용하여 Word 문서에서 표를 효율적으로 조작하는 방법을 알아보세요. 이 가이드에서는 코드 예제를 통해 열 삽입, 제거, 열 데이터 변환 방법을 다룹니다."
-"title": "Aspose.Words for Java를 사용하여 Word 문서에서 테이블 조작 마스터하기&#58; 종합 가이드"
+"title": "Aspose.Words for Java를 사용하여 Word 문서에서 테이블 조작 마스터하기: 종합 가이드"
 "url": "/ko/java/tables-lists/aspose-words-java-table-manipulation/"
 "weight": 1
 ---

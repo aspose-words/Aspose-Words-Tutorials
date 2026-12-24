@@ -1,6 +1,6 @@
 ---
 "description": "Fedezd fel átfogó Aspose.Words Java oktatóanyagainkat táblázatokról és listákról, amelyek célja, hogy fejlesszék dokumentumkezelési készségeidet. Tökéletes a haladó technikákat kereső fejlesztők számára."
-"title": "Aspose.Words Java oktatóanyagok&#58; Táblázatok és listák elsajátítása"
+"title": "Aspose.Words Java oktatóanyagok: Táblázatok és listák elsajátítása"
 "url": "/hu/java/tables-lists/"
 "weight": 5
 ---

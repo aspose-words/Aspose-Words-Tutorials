@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Lär dig hur du anpassar zoomfaktorer, ställer in vytyper och hanterar dokumentestetik med Aspose.Words i Java. Förbättra din dokumentpresentation utan ansträngning."
-"title": "Aspose.Words Java&#50; Guide till anpassade zoom- och visningsalternativ för förbättrad dokumentpresentation"
+"title": "Aspose.Words Java: Guide till anpassade zoom- och visningsalternativ för förbättrad dokumentpresentation"
 "url": "/sv/java/headers-footers-page-setup/aspose-words-java-custom-zoom-options/"
 "weight": 1
 ---

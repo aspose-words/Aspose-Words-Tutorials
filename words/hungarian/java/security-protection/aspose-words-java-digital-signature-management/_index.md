@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Sajátítsd el a digitális aláírások kezelését Java-alkalmazásaidban az Aspose.Words segítségével. Tanuld meg a dokumentumok aláírásainak hatékony betöltését, iterálását és validálását."
-"title": "Aspose.Words Java-hoz&#58; Digitális aláírások kezelése - Átfogó útmutató"
+"title": "Aspose.Words Java-hoz: Digitális aláírások kezelése - Átfogó útmutató"
 "url": "/hu/java/security-protection/aspose-words-java-digital-signature-management/"
 "weight": 1
 ---

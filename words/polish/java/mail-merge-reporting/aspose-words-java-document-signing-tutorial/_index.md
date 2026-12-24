@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Dowiedz się, jak zautomatyzować podpisywanie dokumentów za pomocą Aspose.Words for Java. Ten samouczek obejmuje konfigurację środowiska, tworzenie danych testowych, dodawanie wierszy podpisu i cyfrowe podpisywanie dokumentów."
-"title": "Automatyzacja podpisywania dokumentów w Javie za pomocą Aspose.Words&#58; Kompleksowy przewodnik"
+"title": "Automatyzacja podpisywania dokumentów w Javie za pomocą Aspose.Words: Kompleksowy przewodnik"
 "url": "/pl/java/mail-merge-reporting/aspose-words-java-document-signing-tutorial/"
 "weight": 1
 ---

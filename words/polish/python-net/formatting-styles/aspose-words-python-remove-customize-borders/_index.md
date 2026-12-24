@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Dowiedz się, jak skutecznie usuwać i dostosowywać obramowania akapitów za pomocą Aspose.Words dla Pythona. Usprawnij proces formatowania dokumentów."
-"title": "Opanowanie obramowań akapitów w Pythonie za pomocą Aspose.Words&#58; Kompletny przewodnik"
+"title": "Opanowanie obramowań akapitów w Pythonie za pomocą Aspose.Words: Kompletny przewodnik"
 "url": "/pl/python-net/formatting-styles/aspose-words-python-remove-customize-borders/"
 "weight": 1
 ---

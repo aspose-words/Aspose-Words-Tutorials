@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Tìm hiểu cách tùy chỉnh chế độ xem tài liệu bằng Aspose.Words cho Python. Đặt mức thu phóng, tùy chọn hiển thị và nhiều hơn nữa để nâng cao trải nghiệm người dùng."
-"title": "Tối ưu hóa chế độ xem tài liệu với Aspose.Words trong Python&#58; Nâng cao trải nghiệm người dùng bằng cách tùy chỉnh cài đặt chế độ xem"
+"title": "Tối ưu hóa chế độ xem tài liệu với Aspose.Words trong Python: Nâng cao trải nghiệm người dùng bằng cách tùy chỉnh cài đặt chế độ xem"
 "url": "/vi/python-net/performance-optimization/optimize-document-views-aspose-words-python/"
 "weight": 1
 ---

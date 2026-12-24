@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Tìm hiểu cách làm chủ thao tác tài liệu trong Python bằng Aspose.Words. Hướng dẫn này bao gồm chuyển đổi hình dạng, thiết lập mã hóa và nhiều hơn nữa."
-"title": "Làm chủ việc xử lý tài liệu với Aspose.Words cho Python&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ việc xử lý tài liệu với Aspose.Words cho Python: Hướng dẫn toàn diện"
 "url": "/vi/python-net/content-management/aspose-words-python-document-manipulation-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Python ve OpenAI için Aspose.Words kullanarak AI özetleme ve çevirisini nasıl otomatikleştireceğinizi öğrenin. Bu kılavuz kurulum, uygulama ve pratik uygulamaları kapsar."
-"title": "Python&#58; Aspose.Words ve OpenAI Kılavuzunda AI Özetleme ve Çeviri"
+"title": "Python: Aspose.Words ve OpenAI Kılavuzunda AI Özetleme ve Çeviri"
 "url": "/tr/python-net/ai-content-transformation/ai-summarization-translation-aspose-openai-python/"
 "weight": 1
 ---

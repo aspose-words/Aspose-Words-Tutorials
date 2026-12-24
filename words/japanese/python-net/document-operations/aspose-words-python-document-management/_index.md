@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Aspose.Words for Python を使用して XPS ドキュメントの見出しレベルを制限し、デジタル署名を適用して、ドキュメントのセキュリティとナビゲーションを強化する方法を学習します。"
-"title": "PythonでAspose.Wordsを使ってドキュメント管理をマスターする&#58; 見出しの制限とXPSドキュメントへの署名"
+"title": "PythonでAspose.Wordsを使ってドキュメント管理をマスターする: 見出しの制限とXPSドキュメントへの署名"
 "url": "/ja/python-net/document-operations/aspose-words-python-document-management/"
 "weight": 1
 ---

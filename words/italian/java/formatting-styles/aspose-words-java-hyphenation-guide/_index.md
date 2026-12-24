@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Scopri come gestire i dizionari di sillabazione nei documenti utilizzando Aspose.Words per Java. Migliora le tue competenze di formattazione dei documenti con questa guida completa."
-"title": "Padroneggia la sillabazione con Aspose.Words per Java&#58; la tua guida definitiva alla formattazione dei documenti"
+"title": "Padroneggia la sillabazione con Aspose.Words per Java: la tua guida definitiva alla formattazione dei documenti"
 "url": "/it/java/formatting-styles/aspose-words-java-hyphenation-guide/"
 "weight": 1
 ---

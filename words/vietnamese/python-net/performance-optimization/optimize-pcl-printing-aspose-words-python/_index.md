@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Tìm hiểu cách tối ưu hóa in PCL bằng Aspose.Words cho Python. Nâng cao năng suất bằng cách quét các thành phần, quản lý phông chữ và bảo toàn cài đặt khay giấy."
-"title": "Làm chủ tối ưu hóa in PCL với Aspose.Words trong Python&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ tối ưu hóa in PCL với Aspose.Words trong Python: Hướng dẫn toàn diện"
 "url": "/vi/python-net/performance-optimization/optimize-pcl-printing-aspose-words-python/"
 "weight": 1
 ---

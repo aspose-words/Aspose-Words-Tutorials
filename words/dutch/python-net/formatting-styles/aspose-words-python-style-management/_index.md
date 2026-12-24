@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Leer hoe u documentstijlen kunt optimaliseren met Aspose.Words voor Python. Verwijder ongebruikte en dubbele stijlen, verbeter uw workflow en verbeter de prestaties."
-"title": "Aspose.Words Python onder de knie krijgen&#58; documentstijlbeheer optimaliseren"
+"title": "Aspose.Words Python onder de knie krijgen: documentstijlbeheer optimaliseren"
 "url": "/nl/python-net/formatting-styles/aspose-words-python-style-management/"
 "weight": 1
 ---

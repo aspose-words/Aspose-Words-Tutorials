@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "了解如何使用 Aspose.Words for Java 掌握文件轉換和安全性。轉換為 ODT，確保符合模式，並輕鬆加密文件。"
-"title": "Aspose.Words Java&#58; ODT 檔案的文件轉換與安全"
+"title": "Aspose.Words Java: ODT 檔案的文件轉換與安全"
 "url": "/zh-hant/java/document-operations/aspose-words-java-document-conversion-security/"
 "weight": 1
 ---

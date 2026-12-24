@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Aspose.Words for Java의 버전 정보를 검색하고 표시하는 방법을 알아보세요. 이 단계별 가이드를 통해 호환성, 로깅 및 유지 관리를 보장하세요."
-"title": "Java에서 Aspose.Words 버전 정보를 표시하는 방법&#58; 포괄적인 가이드"
+"title": "Java에서 Aspose.Words 버전 정보를 표시하는 방법: 포괄적인 가이드"
 "url": "/ko/java/getting-started/aspose-words-java-version-info/"
 "weight": 1
 ---

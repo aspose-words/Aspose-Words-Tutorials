@@ -1,8 +1,8 @@
 ---
-"description": "Lär dig hur du exporterar Cid-URL&#58;er för MHTML-resurser med Aspose.Words för .NET i den här steg-för-steg-handledningen. Perfekt för utvecklare på alla nivåer."
-"linktitle": "Exportera Cid-URL&#58;er för MHTML-resurser"
+"description": "Lär dig hur du exporterar Cid-URL:er för MHTML-resurser med Aspose.Words för .NET i den här steg-för-steg-handledningen. Perfekt för utvecklare på alla nivåer."
+"linktitle": "Exportera Cid-URL:er för MHTML-resurser"
 "second_title": "Aspose.Words dokumentbehandlings-API"
-"title": "Exportera Cid-URL&#58;er för MHTML-resurser"
+"title": "Exportera Cid-URL:er för MHTML-resurser"
 "url": "/sv/net/programming-with-htmlsaveoptions/export-cid-urls-for-mhtml-resources/"
 "weight": 10
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "了解如何使用 Aspose.Words for Java 將文件有效率地轉換為文本，並有效地處理絕對位置標籤。請按照本指南來提高您的文件處理效能。"
-"title": "使用 Aspose.Words Java 優化文件到文字的轉換&#58;掌握效率與效能"
+"title": "使用 Aspose.Words Java 優化文件到文字的轉換:掌握效率與效能"
 "url": "/zh-hant/java/performance-optimization/aspose-words-java-document-to-text-conversion/"
 "weight": 1
 ---

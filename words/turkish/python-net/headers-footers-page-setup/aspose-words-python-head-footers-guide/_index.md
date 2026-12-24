@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Aspose.Words for Python kullanarak belgelerde başlık ve altbilgileri nasıl oluşturacağınızı, özelleştireceğinizi ve yöneteceğinizi öğrenin. Adım adım kılavuzumuzla belge biçimlendirme becerilerinizi mükemmelleştirin."
-"title": "Master Aspose.Words for Python&#58; Kapsamlı Başlıklar ve Altbilgiler Kılavuzu"
+"title": "Master Aspose.Words for Python: Kapsamlı Başlıklar ve Altbilgiler Kılavuzu"
 "url": "/tr/python-net/headers-footers-page-setup/aspose-words-python-head-footers-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Tìm hiểu cách tùy chỉnh chủ đề trong Aspose.Words bằng Python. Hướng dẫn này bao gồm thiết lập màu sắc và phông chữ, đảm bảo tính nhất quán của thương hiệu trên các tài liệu của bạn."
-"title": "Tùy chỉnh chủ đề chính trong Aspose.Words cho Python&#58; Hướng dẫn toàn diện về định dạng và kiểu dáng"
+"title": "Tùy chỉnh chủ đề chính trong Aspose.Words cho Python: Hướng dẫn toàn diện về định dạng và kiểu dáng"
 "url": "/vi/python-net/formatting-styles/aspose-words-python-theme-customization/"
 "weight": 1
 ---

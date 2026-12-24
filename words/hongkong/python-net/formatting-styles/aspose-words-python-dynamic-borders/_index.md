@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "了解如何使用 Aspose.Words for Python 建立動態文件邊框。掌握文字和表格邊框樣式的技巧。"
-"title": "使用 Aspose.Words for Python 的動態文件邊框&#58;綜合指南"
+"title": "使用 Aspose.Words for Python 的動態文件邊框:綜合指南"
 "url": "/zh-hant/python-net/formatting-styles/aspose-words-python-dynamic-borders/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Kaynak yönetimi ve performans optimizasyonu da dahil olmak üzere, Aspose.Words for Java kullanarak belgeleri sabit biçimli XAML'de nasıl kaydedeceğinizi öğrenin."
-"title": "Aspose.Words Java&#58; Bağlantılı Kaynak Yönetimi ile Sabit Formlu XAML Biçiminde Belgeleri Kaydetme"
+"title": "Aspose.Words Java: Bağlantılı Kaynak Yönetimi ile Sabit Formlu XAML Biçiminde Belgeleri Kaydetme"
 "url": "/tr/java/document-operations/aspose-words-java-fixed-form-xaml-saving/"
 "weight": 1
 ---

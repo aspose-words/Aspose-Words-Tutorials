@@ -1,6 +1,6 @@
 ---
 "description": "Jelajahi tutorial Aspose.Words kami yang komprehensif tentang Python-net untuk manajemen konten. Sempurna bagi pengembang yang ingin meningkatkan keterampilan penanganan dan otomatisasi dokumen."
-"title": "Tutorial Python-net Aspose.Words&#58; Panduan Manajemen Konten"
+"title": "Tutorial Python-net Aspose.Words: Panduan Manajemen Konten"
 "url": "/id/python-net/content-management/"
 "weight": 3
 ---

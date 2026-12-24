@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Leer hoe u samenvoegingen kunt uitvoeren met aangepaste gegevensbronnen in Java met Aspose.Words, inclusief aanbevolen procedures en praktische toepassingen."
-"title": "Mail Merge in Java met aangepaste gegevens met behulp van Aspose.Words&#58; een uitgebreide handleiding"
+"title": "Mail Merge in Java met aangepaste gegevens met behulp van Aspose.Words: een uitgebreide handleiding"
 "url": "/nl/java/mail-merge-reporting/aspose-words-java-custom-mail-merge/"
 "weight": 1
 ---

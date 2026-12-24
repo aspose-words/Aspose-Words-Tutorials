@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "了解如何使用 Java 中的 Aspose.Words 自訂縮放比例、設定視圖類型和管理文件美觀。輕鬆增強您的文件簡報效果。"
-"title": "Aspose.Words Java&#58;自訂縮放和視圖選項指南，增強文件演示"
+"title": "Aspose.Words Java:自訂縮放和視圖選項指南，增強文件演示"
 "url": "/zh-hant/java/headers-footers-page-setup/aspose-words-java-custom-zoom-options/"
 "weight": 1
 ---

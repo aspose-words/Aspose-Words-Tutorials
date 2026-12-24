@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Naučte se, jak vytvářet dynamické ohraničení dokumentů pomocí Aspose.Words pro Python. Ovládněte techniky stylování ohraničení textu a tabulek."
-"title": "Dynamické ohraničení dokumentů s Aspose.Words pro Python&#58; Komplexní průvodce"
+"title": "Dynamické ohraničení dokumentů s Aspose.Words pro Python: Komplexní průvodce"
 "url": "/cs/python-net/formatting-styles/aspose-words-python-dynamic-borders/"
 "weight": 1
 ---

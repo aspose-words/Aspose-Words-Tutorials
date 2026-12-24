@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Ismerje meg, hogyan menthet dokumentumokat rögzített formátumú XAML-ben az Aspose.Words for Java használatával, beleértve az erőforrás-kezelést és a teljesítményoptimalizálást."
-"title": "Aspose.Words Java&#58; Dokumentumok mentése rögzített formátumú XAML formátumban kapcsolt erőforrások kezelésével"
+"title": "Aspose.Words Java: Dokumentumok mentése rögzített formátumú XAML formátumban kapcsolt erőforrások kezelésével"
 "url": "/hu/java/document-operations/aspose-words-java-fixed-form-xaml-saving/"
 "weight": 1
 ---

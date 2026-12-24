@@ -1,6 +1,6 @@
 ---
 "description": "Aspose.Words for Python-net の差し込み印刷とレポート作成に関するチュートリアルで、Aspose.Words をマスターしましょう。ドキュメント自動化スキルを向上させ、データレポート作成プロセスを効率化します。"
-"title": "Aspose.Words Python-net&#58; メールマージとレポート作成チュートリアル"
+"title": "Aspose.Words Python-net: メールマージとレポート作成チュートリアル"
 "url": "/ja/python-net/mail-merge-reporting/"
 "weight": 7
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Kullanılmayan ve yinelenen stilleri kaldırarak, performansı ve sürdürülebilirliği artırarak Aspose.Words for Java ile belge stillerini etkili bir şekilde nasıl yöneteceğinizi öğrenin."
-"title": "Aspose.Words&#58; Kullanarak Java'da Kelime Stillerini Optimize Edin Kullanılmayan ve Yinelenen Stilleri Kaldırın"
+"title": "Aspose.Words: Kullanarak Java'da Kelime Stillerini Optimize Edin Kullanılmayan ve Yinelenen Stilleri Kaldırın"
 "url": "/tr/java/formatting-styles/optimize-word-styles-aspose-java/"
 "weight": 1
 ---

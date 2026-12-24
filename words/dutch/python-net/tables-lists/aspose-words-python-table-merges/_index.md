@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Leer hoe je tabelcellen efficiënt samenvoegt in Python met Aspose.Words. Deze handleiding behandelt verticale en horizontale samenvoegingen, opvulinstellingen en praktische toepassingen."
-"title": "Het beheersen van tabelsamenvoegingen in Aspose. Woorden voor Python&#58; een uitgebreide gids"
+"title": "Het beheersen van tabelsamenvoegingen in Aspose. Woorden voor Python: een uitgebreide gids"
 "url": "/nl/python-net/tables-lists/aspose-words-python-table-merges/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Domine la gestión de firmas digitales en sus aplicaciones Java con Aspose.Words. Aprenda a cargar, iterar y validar firmas de documentos eficazmente."
-"title": "Aspose.Words para Java&#58; Gestión de firmas digitales&#58; una guía completa"
+"title": "Aspose.Words para Java: Gestión de firmas digitales: una guía completa"
 "url": "/es/java/security-protection/aspose-words-java-digital-signature-management/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Aspose.Words for Java के साथ PCL दस्तावेज़ों को अनुकूलित करना सीखें। यह मार्गदर्शिका रास्टराइज़ेशन, फ़ॉन्ट फ़ॉलबैक, प्रतिस्थापन और पेपर ट्रे संरक्षण को कवर करती है।"
-"title": "Aspose.Words for Java का उपयोग करके PCL दस्तावेज़ों को अनुकूलित करें&#58; एक व्यापक गाइड"
+"title": "Aspose.Words for Java का उपयोग करके PCL दस्तावेज़ों को अनुकूलित करें: एक व्यापक गाइड"
 "url": "/hi/java/performance-optimization/optimize-pcl-documents-aspose-words-java/"
 "weight": 1
 ---

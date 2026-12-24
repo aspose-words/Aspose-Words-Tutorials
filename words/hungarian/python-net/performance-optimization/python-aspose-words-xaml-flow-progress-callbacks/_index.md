@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Tanulja meg, hogyan optimalizálhatja a dokumentumok mentését az Aspose.Words for Python segítségével XAML folyamatformátum és folyamathívások használatával. Növelje a dokumentumok kezelésének hatékonyságát."
-"title": "Dokumentummentés optimalizálása Pythonban&#58; Aspose.Words XAML Flow és Progress Callbackek"
+"title": "Dokumentummentés optimalizálása Pythonban: Aspose.Words XAML Flow és Progress Callbackek"
 "url": "/hu/python-net/performance-optimization/python-aspose-words-xaml-flow-progress-callbacks/"
 "weight": 1
 ---

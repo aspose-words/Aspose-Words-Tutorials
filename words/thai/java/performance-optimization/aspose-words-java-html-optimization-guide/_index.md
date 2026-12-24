@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "เรียนรู้วิธีการเพิ่มประสิทธิภาพการจัดการเอกสาร HTML โดยใช้ Aspose.Words สำหรับ Java ปรับปรุงการโหลดทรัพยากร ปรับปรุงประสิทธิภาพการทำงาน และจัดการข้อมูล OLE อย่างมีประสิทธิภาพ"
-"title": "เพิ่มประสิทธิภาพการจัดการเอกสาร HTML ด้วย Aspose.Words Java&#58; คู่มือฉบับสมบูรณ์"
+"title": "เพิ่มประสิทธิภาพการจัดการเอกสาร HTML ด้วย Aspose.Words Java: คู่มือฉบับสมบูรณ์"
 "url": "/th/java/performance-optimization/aspose-words-java-html-optimization-guide/"
 "weight": 1
 ---

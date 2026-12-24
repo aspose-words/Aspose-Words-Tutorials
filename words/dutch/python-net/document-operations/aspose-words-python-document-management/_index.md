@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Leer hoe u kopniveaus kunt beperken en digitale handtekeningen kunt toepassen in XPS-documenten met Aspose.Words voor Python, waarmee u de beveiliging en navigatie van documenten verbetert."
-"title": "Beheer documenten met Aspose.Words in Python&#58; beperk koppen en onderteken XPS-documenten"
+"title": "Beheer documenten met Aspose.Words in Python: beperk koppen en onderteken XPS-documenten"
 "url": "/nl/python-net/document-operations/aspose-words-python-document-management/"
 "weight": 1
 ---

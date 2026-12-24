@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Apprenez à personnaliser les vues de vos documents avec Aspose.Words pour Python. Définissez les niveaux de zoom, les options d'affichage et bien plus encore pour améliorer l'expérience utilisateur."
-"title": "Optimiser les vues de documents avec Aspose.Words en Python &#58; Améliorez l'expérience utilisateur en personnalisant les paramètres d'affichage"
+"title": "Optimiser les vues de documents avec Aspose.Words en Python : Améliorez l'expérience utilisateur en personnalisant les paramètres d'affichage"
 "url": "/fr/python-net/performance-optimization/optimize-document-views-aspose-words-python/"
 "weight": 1
 ---

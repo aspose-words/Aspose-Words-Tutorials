@@ -1,6 +1,6 @@
 ---
 "description": "Fejleszd dokumentumfeldolgozási készségeidet az Aspose.Words Python-net táblázatokra és listákra fókuszáló oktatóanyagaival. Tökéletes fejlesztők számára, akik gyakorlatias, hasznosítható ismereteket keresnek."
-"title": "Aspose.Words Python-net&#58; Mestertáblák és listák oktatóanyagok"
+"title": "Aspose.Words Python-net: Mestertáblák és listák oktatóanyagok"
 "url": "/hu/python-net/tables-lists/"
 "weight": 5
 ---

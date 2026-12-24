@@ -1,5 +1,5 @@
 ---
-"description": "Esplora la formattazione dei font in Aspose.Words per Java&#58; dimensioni, stile, colore e altro ancora. Crea documenti splendidamente formattati con facilità."
+"description": "Esplora la formattazione dei font in Aspose.Words per Java: dimensioni, stile, colore e altro ancora. Crea documenti splendidamente formattati con facilità."
 "linktitle": "Utilizzo dei caratteri"
 "second_title": "API di elaborazione dei documenti Java Aspose.Words"
 "title": "Utilizzo dei font in Aspose.Words per Java"

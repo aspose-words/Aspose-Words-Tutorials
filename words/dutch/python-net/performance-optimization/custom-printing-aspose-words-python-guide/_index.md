@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Leer hoe u afdrukinstellingen voor Word-documenten kunt aanpassen met Aspose.Words en Python. Bepaal het papierformaat, de afdrukrichting en de ladeconfiguratie."
-"title": "Aangepast afdrukken met Aspose.Words in Python&#58; een handleiding voor ontwikkelaars voor geavanceerd documentbeheer"
+"title": "Aangepast afdrukken met Aspose.Words in Python: een handleiding voor ontwikkelaars voor geavanceerd documentbeheer"
 "url": "/nl/python-net/performance-optimization/custom-printing-aspose-words-python-guide/"
 "weight": 1
 ---

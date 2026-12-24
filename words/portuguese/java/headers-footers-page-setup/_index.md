@@ -1,6 +1,6 @@
 ---
 "description": "Domine o Aspose.Words para Java com nossos tutoriais sobre cabeçalhos, rodapés e configuração de páginas. Aprimore suas habilidades de manipulação de documentos com orientações passo a passo."
-"title": "Tutoriais Java Aspose.Words&#58; Domínio de Cabeçalhos, Rodapés e Configuração de Página"
+"title": "Tutoriais Java Aspose.Words: Domínio de Cabeçalhos, Rodapés e Configuração de Página"
 "url": "/pt/java/headers-footers-page-setup/"
 "weight": 8
 ---

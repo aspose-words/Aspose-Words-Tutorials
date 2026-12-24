@@ -1,6 +1,6 @@
 ---
 "description": "Fedezd fel a legjobb Aspose.Words oktatóanyagokat a képek és alakzatok Python-net használatával történő integrálásáról. Fejleszd dokumentumautomatizálási készségeidet gyakorlati útmutatókkal."
-"title": "Aspose.Words Python-net&#58; Képek és alakzatok elsajátítása oktatóanyagok"
+"title": "Aspose.Words Python-net: Képek és alakzatok elsajátítása oktatóanyagok"
 "url": "/hu/python-net/images-shapes/"
 "weight": 6
 ---

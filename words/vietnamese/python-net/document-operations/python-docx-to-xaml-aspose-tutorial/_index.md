@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Tìm hiểu cách chuyển đổi tài liệu Microsoft Word (DOCX) sang XAML dạng cố định bằng Aspose.Words cho Python, đảm bảo quản lý tài nguyên hiệu quả và tính toàn vẹn của thiết kế."
-"title": "Chuyển đổi DOCX sang XAML dạng cố định trong Python bằng Aspose.Words&#58; Hướng dẫn toàn diện"
+"title": "Chuyển đổi DOCX sang XAML dạng cố định trong Python bằng Aspose.Words: Hướng dẫn toàn diện"
 "url": "/vi/python-net/document-operations/python-docx-to-xaml-aspose-tutorial/"
 "weight": 1
 ---

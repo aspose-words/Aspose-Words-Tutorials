@@ -1,5 +1,5 @@
 ---
-title: "Master Theme Customization in Aspose.Words for Python&#58; A Comprehensive Guide to Formatting & Styles"
+title: "Master Theme Customization in Aspose.Words for Python: A Comprehensive Guide to Formatting & Styles"
 description: "Learn how to customize themes in Aspose.Words using Python. This guide covers setting up colors and fonts, ensuring brand consistency across your documents."
 date: "2025-03-29"
 weight: 1

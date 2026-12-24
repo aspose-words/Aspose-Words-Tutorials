@@ -1,6 +1,6 @@
 ---
 "description": "Khám phá hướng dẫn Java Aspose.Words toàn diện của chúng tôi về bảng và danh sách, được thiết kế để nâng cao kỹ năng thao tác tài liệu của bạn. Hoàn hảo cho các nhà phát triển đang tìm kiếm các kỹ thuật nâng cao."
-"title": "Hướng dẫn Java Aspose.Words&#58; Làm chủ bảng và danh sách"
+"title": "Hướng dẫn Java Aspose.Words: Làm chủ bảng và danh sách"
 "url": "/vi/java/tables-lists/"
 "weight": 5
 ---

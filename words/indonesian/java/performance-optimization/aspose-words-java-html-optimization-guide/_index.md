@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Pelajari cara mengoptimalkan penanganan dokumen HTML menggunakan Aspose.Words untuk Java. Sederhanakan pemuatan sumber daya, tingkatkan kinerja, dan kelola data OLE secara efektif."
-"title": "Optimalkan Penanganan Dokumen HTML dengan Aspose.Words Java&#58; Panduan Lengkap"
+"title": "Optimalkan Penanganan Dokumen HTML dengan Aspose.Words Java: Panduan Lengkap"
 "url": "/id/java/performance-optimization/aspose-words-java-html-optimization-guide/"
 "weight": 1
 ---

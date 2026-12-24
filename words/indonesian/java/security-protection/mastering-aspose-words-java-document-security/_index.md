@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Pelajari cara mengamankan dokumen Word dan mengoptimalkan kinerjanya menggunakan Aspose.Words untuk Java. Lindungi data sensitif, tingkatkan efisiensi penyimpanan, dan banyak lagi."
-"title": "Master Aspose.Words Java&#58; Meningkatkan Keamanan dan Performa Dokumen"
+"title": "Master Aspose.Words Java: Meningkatkan Keamanan dan Performa Dokumen"
 "url": "/id/java/security-protection/mastering-aspose-words-java-document-security/"
 "weight": 1
 ---

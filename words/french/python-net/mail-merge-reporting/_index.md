@@ -1,6 +1,6 @@
 ---
 "description": "Maîtrisez Aspose.Words pour Python-net grâce à nos tutoriels sur le publipostage et le reporting. Améliorez vos compétences en automatisation de documents et rationalisez vos processus de reporting de données."
-"title": "Aspose.Words Python-net &#58; tutoriels sur le publipostage et la création de rapports"
+"title": "Aspose.Words Python-net : tutoriels sur le publipostage et la création de rapports"
 "url": "/fr/python-net/mail-merge-reporting/"
 "weight": 7
 ---

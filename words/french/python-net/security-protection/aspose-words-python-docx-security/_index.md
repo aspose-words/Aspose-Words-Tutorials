@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Maîtrisez l'automatisation documentaire en créant des fichiers DOCX sécurisés et conformes avec Aspose.Words en Python. Apprenez à appliquer des fonctionnalités de sécurité et à optimiser les performances."
-"title": "Exploitez la puissance de l'automatisation des documents &#58; créez des fichiers DOCX sécurisés et conformes avec Aspose.Words en Python"
+"title": "Exploitez la puissance de l'automatisation des documents : créez des fichiers DOCX sécurisés et conformes avec Aspose.Words en Python"
 "url": "/fr/python-net/security-protection/aspose-words-python-docx-security/"
 "weight": 1
 ---

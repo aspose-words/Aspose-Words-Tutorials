@@ -1,6 +1,6 @@
 ---
 "description": "Entdecken Sie unsere Aspose.Words-Tutorials zu Kopf- und Fußzeilen sowie zur Seiteneinrichtung mit Python-net. Lernen Sie, die Dokumentformatierung mühelos zu verbessern."
-"title": "Aspose.Words Python-net&#58; Tutorials zu Kopf- und Fußzeilen sowie zur Seiteneinrichtung"
+"title": "Aspose.Words Python-net: Tutorials zu Kopf- und Fußzeilen sowie zur Seiteneinrichtung"
 "url": "/de/python-net/headers-footers-page-setup/"
 "weight": 8
 ---

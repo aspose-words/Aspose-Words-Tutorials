@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Apprenez à maîtriser la fusion de documents avec Aspose.Words en Python, en vous concentrant sur « Conserver la numérotation source » et « Insérer au niveau du signet ». Améliorez vos compétences en traitement de documents dès aujourd'hui !"
-"title": "Maîtriser Aspose.Words pour la fusion de documents en Python &#58; conserver la numérotation source et l'insérer dans les favoris"
+"title": "Maîtriser Aspose.Words pour la fusion de documents en Python : conserver la numérotation source et l'insérer dans les favoris"
 "url": "/fr/python-net/mail-merge-reporting/mastering-aspose-words-document-merging-python/"
 "weight": 1
 ---

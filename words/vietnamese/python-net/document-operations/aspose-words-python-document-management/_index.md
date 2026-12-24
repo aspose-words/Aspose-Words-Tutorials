@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Tìm hiểu cách giới hạn mức tiêu đề và áp dụng chữ ký số trong tài liệu XPS bằng Aspose.Words cho Python, tăng cường bảo mật và điều hướng tài liệu."
-"title": "Quản lý tài liệu chuyên sâu với Aspose.Words trong Python&#58; Giới hạn tiêu đề & Ký tài liệu XPS"
+"title": "Quản lý tài liệu chuyên sâu với Aspose.Words trong Python: Giới hạn tiêu đề & Ký tài liệu XPS"
 "url": "/vi/python-net/document-operations/aspose-words-python-document-management/"
 "weight": 1
 ---

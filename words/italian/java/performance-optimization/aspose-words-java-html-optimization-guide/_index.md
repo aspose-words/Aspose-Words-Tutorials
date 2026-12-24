@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Scopri come ottimizzare la gestione dei documenti HTML utilizzando Aspose.Words per Java. Semplifica il caricamento delle risorse, migliora le prestazioni e gestisci i dati OLE in modo efficace."
-"title": "Ottimizzare la gestione dei documenti HTML con Aspose.Words Java&#58; una guida completa"
+"title": "Ottimizzare la gestione dei documenti HTML con Aspose.Words Java: una guida completa"
 "url": "/it/java/performance-optimization/aspose-words-java-html-optimization-guide/"
 "weight": 1
 ---

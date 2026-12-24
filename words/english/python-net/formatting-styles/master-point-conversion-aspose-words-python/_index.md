@@ -1,5 +1,5 @@
 ---
-title: "Comprehensive Guide to Point Conversion in Aspose.Words for Python&#58; Inches, Millimeters, and Pixels"
+title: "Comprehensive Guide to Point Conversion in Aspose.Words for Python: Inches, Millimeters, and Pixels"
 description: "Master point conversions between inches, millimeters, and pixels with ease using Aspose.Words for Python. Streamline document formatting tasks efficiently."
 date: "2025-03-29"
 weight: 1

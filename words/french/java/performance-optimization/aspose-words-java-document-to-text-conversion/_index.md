@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Apprenez à convertir efficacement des documents en texte avec Aspose.Words pour Java, en gérant efficacement les tabulations de position absolue. Suivez ce guide pour optimiser les performances de traitement de vos documents."
-"title": "Optimiser la conversion de documents en texte avec Aspose.Words Java &#58; Maîtriser l'efficacité et les performances"
+"title": "Optimiser la conversion de documents en texte avec Aspose.Words Java : Maîtriser l'efficacité et les performances"
 "url": "/fr/java/performance-optimization/aspose-words-java-document-to-text-conversion/"
 "weight": 1
 ---

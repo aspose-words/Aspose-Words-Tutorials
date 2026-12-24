@@ -1,6 +1,6 @@
 ---
 "description": "Kuasai Aspose.Words untuk Java dengan tutorial kami tentang header, footer, dan pengaturan halaman. Tingkatkan keterampilan manipulasi dokumen Anda dengan panduan langkah demi langkah."
-"title": "Tutorial Java Aspose.Words&#58; Penguasaan Header, Footer & Pengaturan Halaman"
+"title": "Tutorial Java Aspose.Words: Penguasaan Header, Footer & Pengaturan Halaman"
 "url": "/id/java/headers-footers-page-setup/"
 "weight": 8
 ---

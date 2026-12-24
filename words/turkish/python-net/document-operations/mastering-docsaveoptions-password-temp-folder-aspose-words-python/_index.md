@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Aspose.Words Python-net için bir kod eğitimi"
-"title": "Aspose.Words'de DocSaveOptions&#58; Password & Temp Klasöründe Ustalaşma"
+"title": "Aspose.Words'de DocSaveOptions: Password & Temp Klasöründe Ustalaşma"
 "url": "/tr/python-net/document-operations/mastering-docsaveoptions-password-temp-folder-aspose-words-python/"
 "weight": 1
 ---

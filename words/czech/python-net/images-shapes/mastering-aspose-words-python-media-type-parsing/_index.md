@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Naučte se, jak analyzovat typy médií, šifrovat soubory a ověřovat digitální podpisy pomocí Aspose.Words pro Python. Vylepšete si své schopnosti zpracování dokumentů ještě dnes."
-"title": "Zvládnutí parsování mediálních typů v Aspose.Words pro Python&#58; Komplexní průvodce"
+"title": "Zvládnutí parsování mediálních typů v Aspose.Words pro Python: Komplexní průvodce"
 "url": "/cs/python-net/images-shapes/mastering-aspose-words-python-media-type-parsing/"
 "weight": 1
 ---

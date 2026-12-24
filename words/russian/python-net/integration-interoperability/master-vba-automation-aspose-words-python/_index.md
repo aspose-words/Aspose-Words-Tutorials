@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Узнайте, как автоматизировать проекты Microsoft Word VBA с помощью Python. Это руководство охватывает создание, клонирование, проверку статуса защиты и управление ссылками в проектах VBA с помощью Aspose.Words."
-"title": "Освойте автоматизацию VBA с помощью Aspose.Words для Python&#58; Полное руководство по созданию, клонированию и управлению проектами"
+"title": "Освойте автоматизацию VBA с помощью Aspose.Words для Python: Полное руководство по созданию, клонированию и управлению проектами"
 "url": "/ru/python-net/integration-interoperability/master-vba-automation-aspose-words-python/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Узнайте, как манипулировать PDF-файлами с помощью Aspose.Words для Python. Легко конвертируйте, редактируйте и обрабатывайте зашифрованные документы."
-"title": "Расширенные возможности работы с PDF-файлами с помощью Aspose.Words для Python&#58; Полное руководство"
+"title": "Расширенные возможности работы с PDF-файлами с помощью Aspose.Words для Python: Полное руководство"
 "url": "/ru/python-net/document-operations/aspose-words-python-pdf-manipulation/"
 "weight": 1
 ---

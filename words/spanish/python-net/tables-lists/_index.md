@@ -1,6 +1,6 @@
 ---
 "description": "Mejora tus habilidades de procesamiento de documentos con los tutoriales de Aspose.Words centrados en tablas y listas en Python-net. Ideal para desarrolladores que buscan información práctica y práctica."
-"title": "Tutoriales de Python-net&#58; Tablas y listas maestras de Aspose.Words"
+"title": "Tutoriales de Python-net: Tablas y listas maestras de Aspose.Words"
 "url": "/es/python-net/tables-lists/"
 "weight": 5
 ---

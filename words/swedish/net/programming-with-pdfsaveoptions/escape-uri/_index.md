@@ -1,5 +1,5 @@
 ---
-"description": "Lär dig hur du använder Aspose.Words för .NET för att ta bort URI&#58;er. Den här detaljerade guiden vägleder dig genom processen steg för steg."
+"description": "Lär dig hur du använder Aspose.Words för .NET för att ta bort URI:er. Den här detaljerade guiden vägleder dig genom processen steg för steg."
 "linktitle": "Escape-URI i PDF-dokument"
 "second_title": "Aspose.Words dokumentbehandlings-API"
 "title": "Escape-URI i PDF-dokument"

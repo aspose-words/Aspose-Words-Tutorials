@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Pelajari cara mengambil dan menampilkan info versi Aspose.Words untuk Java. Pastikan kompatibilitas, pencatatan, dan pemeliharaan dengan panduan langkah demi langkah ini."
-"title": "Cara Menampilkan Info Versi Aspose.Words di Java&#58; Panduan Lengkap"
+"title": "Cara Menampilkan Info Versi Aspose.Words di Java: Panduan Lengkap"
 "url": "/id/java/getting-started/aspose-words-java-version-info/"
 "weight": 1
 ---

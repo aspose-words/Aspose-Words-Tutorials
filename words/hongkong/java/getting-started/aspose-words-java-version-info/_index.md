@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "了解如何檢索和顯示 Aspose.Words for Java 的版本資訊。透過此逐步指南確保相容性、日誌記錄和維護。"
-"title": "如何在 Java 中顯示 Aspose.Words 版本資訊&#58;綜合指南"
+"title": "如何在 Java 中顯示 Aspose.Words 版本資訊:綜合指南"
 "url": "/zh-hant/java/getting-started/aspose-words-java-version-info/"
 "weight": 1
 ---

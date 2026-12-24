@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "透過本綜合指南了解如何使用 Aspose.Words for Java 自訂主題顏色和字體。透過程式設計增強文件的美觀性。"
-"title": "在 Aspose.Words Java 中自訂主題顏色和字體&#58;綜合指南"
+"title": "在 Aspose.Words Java 中自訂主題顏色和字體:綜合指南"
 "url": "/zh-hant/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/"
 "weight": 1
 ---

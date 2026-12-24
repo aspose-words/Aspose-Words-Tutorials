@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Python için Aspose.Words kullanarak belge stillerini nasıl optimize edeceğinizi öğrenin. Kullanılmayan ve yinelenen stilleri kaldırın, iş akışınızı geliştirin ve performansı iyileştirin."
-"title": "Aspose.Words Python&#58;da Ustalaşma Belge Stili Yönetimini Optimize Etme"
+"title": "Aspose.Words Python:da Ustalaşma Belge Stili Yönetimini Optimize Etme"
 "url": "/tr/python-net/formatting-styles/aspose-words-python-style-management/"
 "weight": 1
 ---

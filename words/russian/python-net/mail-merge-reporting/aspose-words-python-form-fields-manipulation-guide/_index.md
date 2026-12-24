@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Освойте автоматизированную обработку документов в Python с помощью Aspose.Words. Узнайте, как манипулировать полями форм, включая поля со списком и текстовые поля, с помощью нашего всеобъемлющего руководства."
-"title": "Улучшите свои проекты Python&#58; освойте манипуляцию полями форм с помощью Aspose.Words для Python"
+"title": "Улучшите свои проекты Python: освойте манипуляцию полями форм с помощью Aspose.Words для Python"
 "url": "/ru/python-net/mail-merge-reporting/aspose-words-python-form-fields-manipulation-guide/"
 "weight": 1
 ---

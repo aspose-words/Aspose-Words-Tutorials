@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Aprenda a insertar, eliminar y administrar marcadores y columnas de tablas de forma eficiente con Aspose.Words para Python. Mejore su procesamiento de documentos con ejemplos prácticos y consejos de rendimiento."
-"title": "Dominando Aspose.Words en Python&#58; Insertar, eliminar y administrar marcadores y columnas de tablas de forma eficiente"
+"title": "Dominando Aspose.Words en Python: Insertar, eliminar y administrar marcadores y columnas de tablas de forma eficiente"
 "url": "/es/python-net/tables-lists/master-aspose-words-python-bookmarks-table-columns/"
 "weight": 1
 ---

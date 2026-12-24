@@ -1,6 +1,6 @@
 ---
 "description": "Zvládněte Aspose.Words pro Python-net s našimi tutoriály o hromadné korespondenci a reportingu. Zlepšete si dovednosti v automatizaci dokumentů a zefektivnite procesy reportingu dat."
-"title": "Aspose.Words Python-net&#58; Výukové programy pro hromadnou korespondenci a tvorbu sestav"
+"title": "Aspose.Words Python-net: Výukové programy pro hromadnou korespondenci a tvorbu sestav"
 "url": "/cs/python-net/mail-merge-reporting/"
 "weight": 7
 ---

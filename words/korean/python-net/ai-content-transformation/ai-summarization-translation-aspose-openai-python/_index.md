@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Python 및 OpenAI용 Aspose.Words를 사용하여 AI 요약 및 번역을 자동화하는 방법을 알아보세요. 이 가이드에서는 설정, 구현 및 실제 적용 사례를 다룹니다."
-"title": "Python 기반 AI 요약 및 번역&#58; Aspose.Words 및 OpenAI 가이드"
+"title": "Python 기반 AI 요약 및 번역: Aspose.Words 및 OpenAI 가이드"
 "url": "/ko/python-net/ai-content-transformation/ai-summarization-translation-aspose-openai-python/"
 "weight": 1
 ---

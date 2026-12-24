@@ -1,6 +1,6 @@
 ---
 "description": "اكتشف دروسًا تعليمية أساسية للبدء باستخدام Aspose.Words باستخدام Python-net. مثالي للمطورين الذين يسعون إلى تحسين قدرات معالجة المستندات."
-"title": "البدء باستخدام Aspose.Words لـ Python-net&#58; دروس تعليمية أساسية"
+"title": "البدء باستخدام Aspose.Words لـ Python-net: دروس تعليمية أساسية"
 "url": "/ar/python-net/getting-started/"
 "weight": 1
 ---

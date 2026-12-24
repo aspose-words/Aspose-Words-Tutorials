@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Tìm hiểu cách tích hợp liền mạch chức năng chữ ký số vào ứng dụng Java của bạn bằng Aspose.Words. Hướng dẫn này bao gồm tải, xác minh, ký và xóa chữ ký số."
-"title": "Làm chủ chữ ký số trong Java với Aspose.Words&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ chữ ký số trong Java với Aspose.Words: Hướng dẫn toàn diện"
 "url": "/vi/java/security-protection/master-digital-signatures-aspose-words-java/"
 "weight": 1
 ---

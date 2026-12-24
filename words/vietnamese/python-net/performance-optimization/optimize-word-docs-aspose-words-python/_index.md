@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Tìm hiểu cách tối ưu hóa tài liệu Word cho nhiều phiên bản MS Word khác nhau bằng Aspose.Words trong Python. Hướng dẫn này bao gồm các cài đặt tương thích, mẹo về hiệu suất và các ứng dụng thực tế."
-"title": "Tối ưu hóa tài liệu Word bằng Aspose.Words cho Python&#58; Hướng dẫn đầy đủ về cài đặt tương thích"
+"title": "Tối ưu hóa tài liệu Word bằng Aspose.Words cho Python: Hướng dẫn đầy đủ về cài đặt tương thích"
 "url": "/vi/python-net/performance-optimization/optimize-word-docs-aspose-words-python/"
 "weight": 1
 ---

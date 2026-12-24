@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Leer hoe u themakleuren en lettertypen kunt aanpassen met Aspose.Words voor Java met deze uitgebreide handleiding. Verbeter de esthetiek van uw document programmatisch."
-"title": "Pas thema-kleuren en lettertypen aan in Aspose.Words Java&#58; een uitgebreide handleiding"
+"title": "Pas thema-kleuren en lettertypen aan in Aspose.Words Java: een uitgebreide handleiding"
 "url": "/nl/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/"
 "weight": 1
 ---

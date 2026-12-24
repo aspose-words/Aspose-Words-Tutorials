@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Leer hoe u grote XLSX-bestanden comprimeert, Word-documenten opsplitst in meerdere werkbladen en automatische detectie van datumnotatie inschakelt met Aspose.Words voor Java."
-"title": "Excel-bestanden optimaliseren met Aspose.Words voor Java&#58; werkmappen efficiënt comprimeren en splitsen"
+"title": "Excel-bestanden optimaliseren met Aspose.Words voor Java: werkmappen efficiënt comprimeren en splitsen"
 "url": "/nl/java/performance-optimization/optimize-xlsx-aspose-words-java/"
 "weight": 1
 ---

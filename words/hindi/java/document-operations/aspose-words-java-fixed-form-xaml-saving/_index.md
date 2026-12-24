@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "संसाधन प्रबंधन और प्रदर्शन अनुकूलन सहित, Java के लिए Aspose.Words का उपयोग करके फिक्स्ड-फॉर्म XAML में दस्तावेज़ों को सहेजना सीखें।"
-"title": "Aspose.Words Java&#58; लिंक्ड संसाधन प्रबंधन के साथ फिक्स्ड-फॉर्म XAML प्रारूप में दस्तावेज़ सहेजें"
+"title": "Aspose.Words Java: लिंक्ड संसाधन प्रबंधन के साथ फिक्स्ड-फॉर्म XAML प्रारूप में दस्तावेज़ सहेजें"
 "url": "/hi/java/document-operations/aspose-words-java-fixed-form-xaml-saving/"
 "weight": 1
 ---

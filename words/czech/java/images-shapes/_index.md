@@ -1,6 +1,6 @@
 ---
 "description": "Vylepšete své Java aplikace s tutoriály o obrázcích a tvarech v Aspose.Words. Naučte se bezproblémově integrovat vizuální prvky do dokumentů a dosáhnout tak profesionálních výsledků."
-"title": "Aspose.Words Java&#58; Návody na obrázky a tvary | Zvládněte své dokumenty"
+"title": "Aspose.Words Java: Návody na obrázky a tvary | Zvládněte své dokumenty"
 "url": "/cs/java/images-shapes/"
 "weight": 6
 ---

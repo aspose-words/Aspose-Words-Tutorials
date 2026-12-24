@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Leer hoe u documentvariabelen efficiënt kunt beheren met Aspose.Words voor Python. Deze handleiding behandelt het toevoegen, bijwerken en weergeven van variabelewaarden in documenten."
-"title": "Hoe u documentvariabelen beheert met Aspose.Words in Python&#58; een complete handleiding"
+"title": "Hoe u documentvariabelen beheert met Aspose.Words in Python: een complete handleiding"
 "url": "/nl/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/"
 "weight": 1
 ---

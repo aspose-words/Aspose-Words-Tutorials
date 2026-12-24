@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Aspose.Words for Java를 사용하여 표에서 수직 및 수평 셀 병합을 완벽하게 구현하는 방법을 알아보세요. 이 가이드에서는 설정, 구현 및 실제 적용 사례를 다룹니다."
-"title": "Aspose.Words Java를 활용한 테이블 셀 병합 마스터하기&#58; 수직 및 수평 기법"
+"title": "Aspose.Words Java를 활용한 테이블 셀 병합 마스터하기: 수직 및 수평 기법"
 "url": "/ko/java/tables-lists/aspose-words-java-cell-merging-tables/"
 "weight": 1
 ---

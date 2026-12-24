@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "जानें कि पायथन का उपयोग करके Aspose.Words में थीम को कैसे कस्टमाइज़ किया जाए। यह गाइड रंग और फ़ॉन्ट सेट करना, आपके दस्तावेज़ों में ब्रांड की एकरूपता सुनिश्चित करना सिखाती है।"
-"title": "Aspose.Words for Python में थीम अनुकूलन में महारत हासिल करें&#58; स्वरूपण और शैलियों के लिए एक व्यापक गाइड"
+"title": "Aspose.Words for Python में थीम अनुकूलन में महारत हासिल करें: स्वरूपण और शैलियों के लिए एक व्यापक गाइड"
 "url": "/hi/python-net/formatting-styles/aspose-words-python-theme-customization/"
 "weight": 1
 ---

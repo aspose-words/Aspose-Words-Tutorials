@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "파일 및 스트림 방식을 사용하여 Aspose.Words Java 라이선스를 설정하는 방법을 알아보세요. 프로젝트에 원활하게 통합하기 위한 자세한 단계를 살펴보세요."
-"title": "Aspose.Words Java 라이선스 설정&#58; 파일 및 스트림 방법"
+"title": "Aspose.Words Java 라이선스 설정: 파일 및 스트림 방법"
 "url": "/ko/java/getting-started/aspose-words-java-license-setup-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Maîtrisez la gestion automatisée de documents en Python avec Aspose.Words. Apprenez à manipuler les champs de formulaire, y compris les zones de liste déroulante et les saisies de texte, grâce à notre guide complet."
-"title": "Améliorez vos projets Python &#58; maîtrisez la manipulation des champs de formulaire avec Aspose.Words pour Python"
+"title": "Améliorez vos projets Python : maîtrisez la manipulation des champs de formulaire avec Aspose.Words pour Python"
 "url": "/fr/python-net/mail-merge-reporting/aspose-words-python-form-fields-manipulation-guide/"
 "weight": 1
 ---

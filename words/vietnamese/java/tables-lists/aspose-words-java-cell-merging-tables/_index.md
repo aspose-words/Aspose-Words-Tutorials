@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Tìm hiểu cách thành thạo việc hợp nhất ô theo chiều dọc và chiều ngang trong bảng bằng Aspose.Words cho Java. Hướng dẫn này bao gồm thiết lập, triển khai và ứng dụng thực tế."
-"title": "Làm chủ việc hợp nhất ô trong bảng với Aspose.Words Java&#58; Kỹ thuật theo chiều dọc và chiều ngang"
+"title": "Làm chủ việc hợp nhất ô trong bảng với Aspose.Words Java: Kỹ thuật theo chiều dọc và chiều ngang"
 "url": "/vi/java/tables-lists/aspose-words-java-cell-merging-tables/"
 "weight": 1
 ---

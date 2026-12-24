@@ -1,6 +1,6 @@
 ---
 "description": "عزّز أمان مستنداتك مع دروسنا التعليمية لجافا على Aspose.Words. تعلّم كيفية حماية مستندات Word وتشفيرها وإدارة الوصول إليها بكفاءة."
-"title": "Aspose.Words Java&#58; دروس الأمن والحماية"
+"title": "Aspose.Words Java: دروس الأمن والحماية"
 "url": "/ar/java/security-protection/"
 "weight": 10
 ---

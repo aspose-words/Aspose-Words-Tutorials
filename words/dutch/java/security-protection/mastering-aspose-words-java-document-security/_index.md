@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Leer hoe u uw Word-documenten kunt beveiligen en hun prestaties kunt optimaliseren met Aspose.Words voor Java. Bescherm gevoelige gegevens, verbeter de opslagefficiëntie en meer."
-"title": "Master Aspose.Words Java&#58; Verbeter de beveiliging en prestaties van documenten"
+"title": "Master Aspose.Words Java: Verbeter de beveiliging en prestaties van documenten"
 "url": "/nl/java/security-protection/mastering-aspose-words-java-document-security/"
 "weight": 1
 ---

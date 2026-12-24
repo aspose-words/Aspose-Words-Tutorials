@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Tìm hiểu cách xác minh phiên bản đã cài đặt của Aspose.Words cho Python qua .NET. Hướng dẫn này bao gồm cài đặt, truy xuất thông tin phiên bản và các ứng dụng thực tế."
-"title": "Cách hiển thị phiên bản Aspose.Words trong Python và .NET&#58; Hướng dẫn từng bước"
+"title": "Cách hiển thị phiên bản Aspose.Words trong Python và .NET: Hướng dẫn từng bước"
 "url": "/vi/python-net/document-properties-metadata/display-aspose-words-version-python-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Erfahren Sie, wie Sie mit Aspose.Words für Java große XLSX-Dateien komprimieren, Word-Dokumente in mehrere Arbeitsblätter aufteilen und die automatische Datumsformaterkennung aktivieren."
-"title": "So optimieren Sie Excel-Dateien mit Aspose.Words für Java&#58; Komprimieren und teilen Sie Arbeitsmappen effizient"
+"title": "So optimieren Sie Excel-Dateien mit Aspose.Words für Java: Komprimieren und teilen Sie Arbeitsmappen effizient"
 "url": "/de/java/performance-optimization/optimize-xlsx-aspose-words-java/"
 "weight": 1
 ---

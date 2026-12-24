@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Erfahren Sie, wie Sie die Versionsinformationen von Aspose.Words für Java abrufen und anzeigen. Diese Schritt-für-Schritt-Anleitung stellt Kompatibilität, Protokollierung und Wartung sicher."
-"title": "So zeigen Sie Aspose.Words-Versionsinformationen in Java an&#58; Eine umfassende Anleitung"
+"title": "So zeigen Sie Aspose.Words-Versionsinformationen in Java an: Eine umfassende Anleitung"
 "url": "/de/java/getting-started/aspose-words-java-version-info/"
 "weight": 1
 ---

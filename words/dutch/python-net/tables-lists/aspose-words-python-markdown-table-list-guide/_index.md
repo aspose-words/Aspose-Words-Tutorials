@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Leer hoe je tabellen en lijsten opmaakt in Markdown met Aspose.Words voor Python. Verbeter je documentworkflows met uitlijning, lijstexportmodi en meer."
-"title": "Aspose.Words voor Python onder de knie krijgen&#58; Markdown-tabellen en -lijsten opmaken"
+"title": "Aspose.Words voor Python onder de knie krijgen: Markdown-tabellen en -lijsten opmaken"
 "url": "/nl/python-net/tables-lists/aspose-words-python-markdown-table-list-guide/"
 "weight": 1
 ---

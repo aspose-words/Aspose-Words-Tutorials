@@ -1,6 +1,6 @@
 ---
 "description": "Khám phá các hướng dẫn cần thiết để bắt đầu sử dụng Aspose.Words bằng Python-net. Hoàn hảo cho các nhà phát triển muốn nâng cao khả năng xử lý tài liệu."
-"title": "Bắt đầu với Aspose.Words cho Python-net&#58; Hướng dẫn thiết yếu"
+"title": "Bắt đầu với Aspose.Words cho Python-net: Hướng dẫn thiết yếu"
 "url": "/vi/python-net/getting-started/"
 "weight": 1
 ---

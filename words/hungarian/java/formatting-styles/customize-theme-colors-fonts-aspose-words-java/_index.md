@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Tanuld meg, hogyan szabhatod testre a téma színeit és betűtípusait az Aspose.Words for Java segítségével ebből az átfogó útmutatóból. Javítsd a dokumentumok esztétikáját programozottan."
-"title": "Témaszínek és betűtípusok testreszabása az Aspose.Words Java-ban&#58; Átfogó útmutató"
+"title": "Témaszínek és betűtípusok testreszabása az Aspose.Words Java-ban: Átfogó útmutató"
 "url": "/hu/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/"
 "weight": 1
 ---

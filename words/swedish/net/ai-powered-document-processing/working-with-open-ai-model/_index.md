@@ -1,5 +1,5 @@
 ---
-"description": "Lås upp effektiv dokumentsammanfattning med Aspose.Words för .NET och OpenAI&#58;s kraftfulla modeller. Dyk ner i den här omfattande guiden nu."
+"description": "Lås upp effektiv dokumentsammanfattning med Aspose.Words för .NET och OpenAI:s kraftfulla modeller. Dyk ner i den här omfattande guiden nu."
 "linktitle": "Arbeta med öppen AI-modell"
 "second_title": "Aspose.Words dokumentbehandlings-API"
 "title": "Arbeta med öppen AI-modell"

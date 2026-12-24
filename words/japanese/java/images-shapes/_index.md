@@ -1,6 +1,6 @@
 ---
 "description": "Aspose.Wordsの画像と図形に関するチュートリアルで、Javaアプリケーションを強化しましょう。ビジュアル要素をドキュメントにシームレスに統合し、プロフェッショナルレベルの出力を実現する方法を学びます。"
-"title": "Aspose.Words Java&#58; 画像と図形のチュートリアル | ドキュメントをマスターする"
+"title": "Aspose.Words Java: 画像と図形のチュートリアル | ドキュメントをマスターする"
 "url": "/ja/java/images-shapes/"
 "weight": 6
 ---

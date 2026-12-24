@@ -1,6 +1,6 @@
 ---
 "description": "Découvrez nos tutoriels Aspose.Words sur les en-têtes, pieds de page et la mise en page avec Python-net. Apprenez à améliorer la mise en forme de vos documents sans effort."
-"title": "Aspose.Words Python-net &#58; Tutoriels sur les en-têtes, les pieds de page et la mise en page"
+"title": "Aspose.Words Python-net : Tutoriels sur les en-têtes, les pieds de page et la mise en page"
 "url": "/fr/python-net/headers-footers-page-setup/"
 "weight": 8
 ---

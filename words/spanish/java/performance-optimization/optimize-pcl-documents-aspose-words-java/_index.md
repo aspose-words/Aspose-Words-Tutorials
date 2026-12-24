@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Aprenda a optimizar documentos PCL con Aspose.Words para Java. Esta guía abarca la rasterización, las alternativas de fuentes, las sustituciones y la conservación de la bandeja de papel."
-"title": "Optimice documentos PCL con Aspose.Words para Java&#58; una guía completa"
+"title": "Optimice documentos PCL con Aspose.Words para Java: una guía completa"
 "url": "/es/java/performance-optimization/optimize-pcl-documents-aspose-words-java/"
 "weight": 1
 ---

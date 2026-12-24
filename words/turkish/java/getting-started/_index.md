@@ -1,6 +1,6 @@
 ---
 "description": "Geliştiricilerin güçlü belge düzenleme özellikleriyle başlamasına yardımcı olmak için tasarlanmış Aspose.Words Java eğitimlerimizi keşfedin. Projelerinize Aspose.Words'ü etkili bir şekilde nasıl entegre edeceğinizi ve kullanacağınızı öğrenin."
-"title": "Aspose.Words Java&#58; Geliştiriciler için Başlangıç Eğitimleri"
+"title": "Aspose.Words Java: Geliştiriciler için Başlangıç Eğitimleri"
 "url": "/tr/java/getting-started/"
 "weight": 1
 ---

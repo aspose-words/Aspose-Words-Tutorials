@@ -1,5 +1,5 @@
 ---
-title: "Master Smart Tag Creation in Aspose.Words Java&#58; A Complete Guide"
+title: "Master Smart Tag Creation in Aspose.Words Java: A Complete Guide"
 description: "Learn how to create, manage, and remove smart tags using Aspose.Words for Java. Enhance your document automation with dynamic elements like dates and stock tickers."
 date: "2025-03-28"
 weight: 1

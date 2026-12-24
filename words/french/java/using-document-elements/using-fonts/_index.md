@@ -1,5 +1,5 @@
 ---
-"description": "Découvrez la mise en forme des polices dans Aspose.Words pour Java &#58; taille, style, couleur, etc. Créez facilement des documents parfaitement mis en forme."
+"description": "Découvrez la mise en forme des polices dans Aspose.Words pour Java : taille, style, couleur, etc. Créez facilement des documents parfaitement mis en forme."
 "linktitle": "Utilisation des polices"
 "second_title": "API de traitement de documents Java Aspose.Words"
 "title": "Utilisation des polices dans Aspose.Words pour Java"

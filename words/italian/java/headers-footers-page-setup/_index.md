@@ -1,6 +1,6 @@
 ---
 "description": "Padroneggia Aspose.Words per Java con i nostri tutorial su intestazioni, piè di pagina e impostazione di pagina. Migliora le tue capacità di manipolazione dei documenti con una guida passo passo."
-"title": "Tutorial Java su Aspose.Words&#58; padronanza di intestazioni, piè di pagina e impostazione della pagina"
+"title": "Tutorial Java su Aspose.Words: padronanza di intestazioni, piè di pagina e impostazione della pagina"
 "url": "/it/java/headers-footers-page-setup/"
 "weight": 8
 ---

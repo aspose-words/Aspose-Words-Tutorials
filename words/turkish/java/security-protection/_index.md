@@ -1,6 +1,6 @@
 ---
 "description": "Aspose.Words Java eğitimlerimizle belge güvenliğini artırın. Word belgelerine erişimi etkili bir şekilde nasıl koruyacağınızı, şifreleyeceğinizi ve yöneteceğinizi öğrenin."
-"title": "Aspose.Words Java&#58; Güvenlik ve Koruma Eğitimleri"
+"title": "Aspose.Words Java: Güvenlik ve Koruma Eğitimleri"
 "url": "/tr/java/security-protection/"
 "weight": 10
 ---

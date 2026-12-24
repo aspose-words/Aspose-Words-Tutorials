@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Aprenda a otimizar documentos HTML usando o Aspose.Words para Python. Gerencie gráficos VML, criptografe documentos com segurança e processe elementos de formulário sem esforço."
-"title": "Aspose.Words para Python&#58; Otimização de HTML com VML, Criptografia e Tratamento de Formulários"
+"title": "Aspose.Words para Python: Otimização de HTML com VML, Criptografia e Tratamento de Formulários"
 "url": "/pt/python-net/performance-optimization/aspose-words-python-html-vml-support-encryption-form-handling/"
 "weight": 1
 ---

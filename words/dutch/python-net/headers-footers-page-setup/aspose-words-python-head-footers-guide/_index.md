@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Leer hoe je kop- en voetteksten in documenten kunt maken, aanpassen en beheren met Aspose.Words voor Python. Perfectioneer je vaardigheden in documentopmaak met onze stapsgewijze handleiding."
-"title": "Master Aspose.Words voor Python&#58; uitgebreide handleiding voor kop- en voetteksten"
+"title": "Master Aspose.Words voor Python: uitgebreide handleiding voor kop- en voetteksten"
 "url": "/nl/python-net/headers-footers-page-setup/aspose-words-python-head-footers-guide/"
 "weight": 1
 ---

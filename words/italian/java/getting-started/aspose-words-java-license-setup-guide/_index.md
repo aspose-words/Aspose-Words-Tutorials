@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Scopri come configurare la licenza Java di Aspose.Words utilizzando i metodi file e stream. Esplora i passaggi dettagliati per un'integrazione perfetta nei tuoi progetti."
-"title": "Configurazione della licenza Java di Aspose.Words&#58; metodi file e stream"
+"title": "Configurazione della licenza Java di Aspose.Words: metodi file e stream"
 "url": "/it/java/getting-started/aspose-words-java-license-setup-guide/"
 "weight": 1
 ---

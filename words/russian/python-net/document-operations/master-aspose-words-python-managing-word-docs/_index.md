@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Научитесь загружать, управлять и автоматизировать документы Microsoft Word с помощью Aspose.Words на Python. Оптимизируйте задачи по обработке документов без усилий."
-"title": "Мастер Aspose.Words для Python&#58; эффективное управление и автоматизация документов Word"
+"title": "Мастер Aspose.Words для Python: эффективное управление и автоматизация документов Word"
 "url": "/ru/python-net/document-operations/master-aspose-words-python-managing-word-docs/"
 "weight": 1
 ---

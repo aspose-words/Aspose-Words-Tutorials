@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Words Java&#58; Save Documents in Fixed-Form XAML Format with Linked Resources Management"
+title: "Aspose.Words Java: Save Documents in Fixed-Form XAML Format with Linked Resources Management"
 description: "Learn how to save documents in fixed-form XAML using Aspose.Words for Java, including resource management and performance optimization."
 date: "2025-03-28"
 weight: 1

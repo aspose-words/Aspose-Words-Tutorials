@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "了解如何使用 Aspose.Words for Java 中的進階邊框功能增強您的文件。本指南涵蓋字體邊框、段落格式等。"
-"title": "使用 Aspose.Words for Java 的高級文件邊框&#58;綜合指南"
+"title": "使用 Aspose.Words for Java 的高級文件邊框:綜合指南"
 "url": "/zh-hant/java/headers-footers-page-setup/advanced-document-borders-aspose-words-java/"
 "weight": 1
 ---

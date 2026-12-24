@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "了解如何使用 Aspose.Words for Python 實現計量許可，以便有效追蹤和管理應用程式中的文件使用情況。"
-"title": "Python 中 Aspose.Words 的計量許可指南&#58;高效的文檔使用情況跟踪"
+"title": "Python 中 Aspose.Words 的計量許可指南:高效的文檔使用情況跟踪"
 "url": "/zh-hant/python-net/getting-started/aspose-words-python-metered-licensing-guide/"
 "weight": 1
 ---

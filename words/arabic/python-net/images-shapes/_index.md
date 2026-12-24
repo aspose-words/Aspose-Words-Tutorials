@@ -1,6 +1,6 @@
 ---
 "description": "استكشف أفضل دروس Aspose.Words حول دمج الصور والأشكال باستخدام Python-net. طوّر مهاراتك في أتمتة المستندات من خلال أدلة عملية."
-"title": "Aspose.Words Python-net&#58; دروس إتقان الصور والأشكال"
+"title": "Aspose.Words Python-net: دروس إتقان الصور والأشكال"
 "url": "/ar/python-net/images-shapes/"
 "weight": 6
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Optimize Word Styles in Java Using Aspose.Words&#58; Remove Unused and Duplicate Styles"
+title: "Optimize Word Styles in Java Using Aspose.Words: Remove Unused and Duplicate Styles"
 description: "Learn how to efficiently manage document styles with Aspose.Words for Java by removing unused and duplicate styles, enhancing performance and maintainability."
 date: "2025-03-28"
 weight: 1

@@ -1,6 +1,6 @@
 ---
 "description": "ค้นพบบทช่วยสอนที่สำคัญเพื่อเริ่มต้นใช้งาน Aspose.Words โดยใช้ Python-net เหมาะสำหรับนักพัฒนาที่ต้องการปรับปรุงความสามารถในการประมวลผลเอกสาร"
-"title": "เริ่มต้นใช้งาน Aspose.Words สำหรับ Python-net&#58; บทช่วยสอนที่จำเป็น"
+"title": "เริ่มต้นใช้งาน Aspose.Words สำหรับ Python-net: บทช่วยสอนที่จำเป็น"
 "url": "/th/python-net/getting-started/"
 "weight": 1
 ---

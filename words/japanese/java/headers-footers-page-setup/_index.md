@@ -1,6 +1,6 @@
 ---
 "description": "ヘッダー、フッター、ページ設定に関するチュートリアルで、Aspose.Words for Java をマスターしましょう。ステップバイステップのガイドで、ドキュメント操作スキルを磨きましょう。"
-"title": "Aspose.Words Java チュートリアル&#58; ヘッダー、フッター、ページ設定の習得"
+"title": "Aspose.Words Java チュートリアル: ヘッダー、フッター、ページ設定の習得"
 "url": "/ja/java/headers-footers-page-setup/"
 "weight": 8
 ---

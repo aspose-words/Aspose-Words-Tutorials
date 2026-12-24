@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Meistern Sie die automatisierte Dokumentenverarbeitung in Python mit Aspose.Words. Erfahren Sie in unserem umfassenden Leitfaden, wie Sie Formularfelder, einschließlich Kombinationsfelder und Texteingaben, bearbeiten."
-"title": "Verbessern Sie Ihre Python-Projekte&#58; Beherrschen Sie die Formularfeldmanipulation mit Aspose.Words für Python"
+"title": "Verbessern Sie Ihre Python-Projekte: Beherrschen Sie die Formularfeldmanipulation mit Aspose.Words für Python"
 "url": "/de/python-net/mail-merge-reporting/aspose-words-python-form-fields-manipulation-guide/"
 "weight": 1
 ---

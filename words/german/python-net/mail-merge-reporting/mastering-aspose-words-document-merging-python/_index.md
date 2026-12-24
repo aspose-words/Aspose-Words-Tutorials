@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Erfahren Sie, wie Sie das Zusammenführen von Dokumenten mit Aspose.Words in Python meistern, mit Schwerpunkt auf „Quellennummerierung beibehalten“ und „Bei Lesezeichen einfügen“. Verbessern Sie noch heute Ihre Fähigkeiten zur Dokumentenverarbeitung!"
-"title": "Master Aspose.Words zum Zusammenführen von Dokumenten in Python&#58; Quellennummerierung beibehalten und als Lesezeichen einfügen"
+"title": "Master Aspose.Words zum Zusammenführen von Dokumenten in Python: Quellennummerierung beibehalten und als Lesezeichen einfügen"
 "url": "/de/python-net/mail-merge-reporting/mastering-aspose-words-document-merging-python/"
 "weight": 1
 ---

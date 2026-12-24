@@ -1,6 +1,6 @@
 ---
 "description": "Python-net के साथ हेडर, फ़ुटर और पेज सेटअप पर हमारे Aspose.Words ट्यूटोरियल देखें। दस्तावेज़ फ़ॉर्मेटिंग को आसानी से बेहतर बनाना सीखें।"
-"title": "Aspose.Words पायथन-नेट&#58; हेडर, फूटर और पेज सेटअप ट्यूटोरियल"
+"title": "Aspose.Words पायथन-नेट: हेडर, फूटर और पेज सेटअप ट्यूटोरियल"
 "url": "/hi/python-net/headers-footers-page-setup/"
 "weight": 8
 ---

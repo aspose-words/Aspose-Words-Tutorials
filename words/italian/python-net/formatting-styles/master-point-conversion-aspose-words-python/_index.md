@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Padroneggia le conversioni di punti tra pollici, millimetri e pixel con facilità utilizzando Aspose.Words per Python. Semplifica le attività di formattazione dei documenti in modo efficiente."
-"title": "Guida completa alla conversione dei punti in Aspose. Parole per Python&#58; pollici, millimetri e pixel"
+"title": "Guida completa alla conversione dei punti in Aspose. Parole per Python: pollici, millimetri e pixel"
 "url": "/it/python-net/formatting-styles/master-point-conversion-aspose-words-python/"
 "weight": 1
 ---

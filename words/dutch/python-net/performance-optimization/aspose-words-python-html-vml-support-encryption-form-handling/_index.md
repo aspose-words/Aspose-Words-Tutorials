@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Leer HTML-documenten optimaliseren met Aspose.Words voor Python. Beheer VML-afbeeldingen, versleutel documenten veilig en verwerk formulierelementen moeiteloos."
-"title": "Aspose.Words voor Python&#58; HTML-optimalisatie met VML, encryptie en formulierverwerking onder de knie krijgen"
+"title": "Aspose.Words voor Python: HTML-optimalisatie met VML, encryptie en formulierverwerking onder de knie krijgen"
 "url": "/nl/python-net/performance-optimization/aspose-words-python-html-vml-support-encryption-form-handling/"
 "weight": 1
 ---

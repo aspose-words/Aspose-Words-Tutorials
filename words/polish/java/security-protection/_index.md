@@ -1,6 +1,6 @@
 ---
 "description": "Zwiększ bezpieczeństwo dokumentów dzięki naszym samouczkom Aspose.Words Java. Dowiedz się, jak skutecznie chronić, szyfrować i zarządzać dostępem do dokumentów Word."
-"title": "Aspose.Words Java&#58; samouczki dotyczące bezpieczeństwa i ochrony"
+"title": "Aspose.Words Java: samouczki dotyczące bezpieczeństwa i ochrony"
 "url": "/pl/java/security-protection/"
 "weight": 10
 ---

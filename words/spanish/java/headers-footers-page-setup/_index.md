@@ -1,6 +1,6 @@
 ---
 "description": "Domina Aspose.Words para Java con nuestros tutoriales sobre encabezados, pies de página y configuración de página. Mejora tus habilidades de manipulación de documentos con guía paso a paso."
-"title": "Tutoriales de Java de Aspose.Words&#58; Encabezados, pies de página y dominio de la configuración de página"
+"title": "Tutoriales de Java de Aspose.Words: Encabezados, pies de página y dominio de la configuración de página"
 "url": "/es/java/headers-footers-page-setup/"
 "weight": 8
 ---

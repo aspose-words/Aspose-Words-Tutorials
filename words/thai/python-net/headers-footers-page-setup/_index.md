@@ -1,6 +1,6 @@
 ---
 "description": "สำรวจบทช่วยสอน Aspose.Words ของเราเกี่ยวกับส่วนหัว ส่วนท้าย และการตั้งค่าหน้าด้วย Python-net เรียนรู้การปรับปรุงการจัดรูปแบบเอกสารได้อย่างง่ายดาย"
-"title": "Aspose.Words Python-net&#58; บทช่วยสอนการตั้งค่าส่วนหัว ส่วนท้าย และหน้า"
+"title": "Aspose.Words Python-net: บทช่วยสอนการตั้งค่าส่วนหัว ส่วนท้าย และหน้า"
 "url": "/th/python-net/headers-footers-page-setup/"
 "weight": 8
 ---

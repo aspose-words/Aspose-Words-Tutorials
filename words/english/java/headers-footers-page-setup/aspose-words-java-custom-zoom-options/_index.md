@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Words Java&#58; Custom Zoom & View Options Guide for Enhanced Document Presentation"
+title: "Aspose.Words Java: Custom Zoom & View Options Guide for Enhanced Document Presentation"
 description: "Learn how to customize zoom factors, set view types, and manage document aesthetics with Aspose.Words in Java. Enhance your document presentation effortlessly."
 date: "2025-03-28"
 weight: 1

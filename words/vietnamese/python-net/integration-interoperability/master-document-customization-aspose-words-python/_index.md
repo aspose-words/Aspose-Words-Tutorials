@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Tìm hiểu cách tùy chỉnh tài liệu theo chương trình trong Python với Aspose.Words bằng cách thiết lập màu trang, nhập các nút có kiểu tùy chỉnh và áp dụng hình nền."
-"title": "Tùy chỉnh tài liệu chính trong Python bằng cách sử dụng Aspose.Words&#58; Màu trang, Nhập nút & Nền"
+"title": "Tùy chỉnh tài liệu chính trong Python bằng cách sử dụng Aspose.Words: Màu trang, Nhập nút & Nền"
 "url": "/vi/python-net/integration-interoperability/master-document-customization-aspose-words-python/"
 "weight": 1
 ---

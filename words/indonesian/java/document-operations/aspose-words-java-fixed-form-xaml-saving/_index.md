@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Pelajari cara menyimpan dokumen dalam XAML bentuk tetap menggunakan Aspose.Words untuk Java, termasuk manajemen sumber daya dan pengoptimalan kinerja."
-"title": "Aspose.Words Java&#58; Menyimpan Dokumen dalam Format XAML Bentuk Tetap dengan Manajemen Sumber Daya Tertaut"
+"title": "Aspose.Words Java: Menyimpan Dokumen dalam Format XAML Bentuk Tetap dengan Manajemen Sumber Daya Tertaut"
 "url": "/id/java/document-operations/aspose-words-java-fixed-form-xaml-saving/"
 "weight": 1
 ---

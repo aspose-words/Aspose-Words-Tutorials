@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Tìm hiểu cách tối ưu hóa tài liệu PCL bằng Aspose.Words for Java. Hướng dẫn này bao gồm rasterization, phông chữ dự phòng, thay thế và bảo quản khay giấy."
-"title": "Tối ưu hóa tài liệu PCL bằng Aspose.Words cho Java&#58; Hướng dẫn toàn diện"
+"title": "Tối ưu hóa tài liệu PCL bằng Aspose.Words cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/performance-optimization/optimize-pcl-documents-aspose-words-java/"
 "weight": 1
 ---

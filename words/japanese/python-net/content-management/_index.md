@@ -1,6 +1,6 @@
 ---
 "description": "コンテンツ管理のためのPython-netに関する包括的なAspose.Wordsチュートリアルをご覧ください。ドキュメント処理と自動化スキルの向上を目指す開発者に最適です。"
-"title": "Aspose.Words Python-net チュートリアル&#58; コンテンツ管理ガイド"
+"title": "Aspose.Words Python-net チュートリアル: コンテンツ管理ガイド"
 "url": "/ja/python-net/content-management/"
 "weight": 3
 ---

@@ -1,5 +1,5 @@
 ---
-"description": "Entdecken Sie die Schriftformatierung in Aspose.Words für Java&#58; Größe, Stil, Farbe und mehr. Erstellen Sie mühelos schön formatierte Dokumente."
+"description": "Entdecken Sie die Schriftformatierung in Aspose.Words für Java: Größe, Stil, Farbe und mehr. Erstellen Sie mühelos schön formatierte Dokumente."
 "linktitle": "Schriftarten verwenden"
 "second_title": "Aspose.Words Java-Dokumentverarbeitungs-API"
 "title": "Verwenden von Schriftarten in Aspose.Words für Java"

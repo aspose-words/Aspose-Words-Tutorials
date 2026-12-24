@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Apprenez à personnaliser les thèmes dans Aspose.Words avec Python. Ce guide explique comment configurer les couleurs et les polices, garantissant ainsi la cohérence de votre marque dans tous vos documents."
-"title": "Maîtrisez la personnalisation des thèmes dans Aspose.Words pour Python &#58; un guide complet sur le formatage et les styles"
+"title": "Maîtrisez la personnalisation des thèmes dans Aspose.Words pour Python : un guide complet sur le formatage et les styles"
 "url": "/fr/python-net/formatting-styles/aspose-words-python-theme-customization/"
 "weight": 1
 ---

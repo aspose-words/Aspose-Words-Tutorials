@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Aprenda a optimizar el guardado de documentos con Aspose.Words para Python mediante el formato de flujo XAML y las devoluciones de llamadas de progreso. Mejore la eficiencia en la gestión de documentos."
-"title": "Optimización del guardado de documentos en Python&#58; Flujo XAML de Aspose.Words y devoluciones de llamadas de progreso"
+"title": "Optimización del guardado de documentos en Python: Flujo XAML de Aspose.Words y devoluciones de llamadas de progreso"
 "url": "/es/python-net/performance-optimization/python-aspose-words-xaml-flow-progress-callbacks/"
 "weight": 1
 ---

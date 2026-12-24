@@ -1,6 +1,6 @@
 ---
 "description": "문서 조작 능력을 향상시키도록 설계된 Aspose.Words의 표와 목록에 대한 포괄적인 Java 튜토리얼을 살펴보세요. 고급 기술을 원하는 개발자에게 적합합니다."
-"title": "Aspose.Words Java 튜토리얼&#58; 테이블 및 목록 마스터하기"
+"title": "Aspose.Words Java 튜토리얼: 테이블 및 목록 마스터하기"
 "url": "/ko/java/tables-lists/"
 "weight": 5
 ---

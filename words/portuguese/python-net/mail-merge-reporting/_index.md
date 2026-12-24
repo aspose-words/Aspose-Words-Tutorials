@@ -1,6 +1,6 @@
 ---
 "description": "Domine o Aspose.Words para Python-net com nossos tutoriais sobre Mala Direta e Relatórios. Aprimore suas habilidades de automação de documentos e simplifique seus processos de geração de relatórios de dados."
-"title": "Aspose.Words Python-net&#58; Tutoriais de mala direta e relatórios"
+"title": "Aspose.Words Python-net: Tutoriais de mala direta e relatórios"
 "url": "/pt/python-net/mail-merge-reporting/"
 "weight": 7
 ---

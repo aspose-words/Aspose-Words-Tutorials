@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Tìm hiểu cách tải tài liệu RTF hiệu quả và phát hiện mã hóa UTF-8 bằng Aspose.Words cho Python. Nâng cao độ chính xác khi xử lý văn bản trong các dự án của bạn."
-"title": "Tải RTF hiệu quả trong Python&#58; Phát hiện mã hóa UTF-8 với Aspose.Words"
+"title": "Tải RTF hiệu quả trong Python: Phát hiện mã hóa UTF-8 với Aspose.Words"
 "url": "/vi/python-net/document-operations/optimize-rtf-loading-aspose-python-utf8-detection/"
 "weight": 1
 ---

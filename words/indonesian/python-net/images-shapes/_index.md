@@ -1,6 +1,6 @@
 ---
 "description": "Jelajahi tutorial Aspose.Words terbaik tentang mengintegrasikan gambar dan bentuk menggunakan Python-net. Tingkatkan keterampilan otomatisasi dokumen Anda dengan panduan praktis."
-"title": "Aspose.Words Python-net&#58; Menguasai Gambar & Bentuk Tutorial"
+"title": "Aspose.Words Python-net: Menguasai Gambar & Bentuk Tutorial"
 "url": "/id/python-net/images-shapes/"
 "weight": 6
 ---

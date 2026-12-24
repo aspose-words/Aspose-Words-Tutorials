@@ -1,6 +1,6 @@
 ---
 "description": "Python-netを使ってAspose.Wordsを使い始めるための必須チュートリアルをご覧ください。ドキュメント処理機能の強化を目指す開発者に最適です。"
-"title": "Aspose.Words for Python-net 入門&#58; 必須チュートリアル"
+"title": "Aspose.Words for Python-net 入門: 必須チュートリアル"
 "url": "/ja/python-net/getting-started/"
 "weight": 1
 ---

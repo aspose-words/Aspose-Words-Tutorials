@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Dowiedz się, jak opanować pionowe i poziome scalanie komórek w tabelach za pomocą Aspose.Words for Java. Ten przewodnik obejmuje konfigurację, implementację i praktyczne zastosowania."
-"title": "Opanowanie scalania komórek w tabelach za pomocą Aspose.Words Java&#58; Techniki pionowe i poziome"
+"title": "Opanowanie scalania komórek w tabelach za pomocą Aspose.Words Java: Techniki pionowe i poziome"
 "url": "/pl/java/tables-lists/aspose-words-java-cell-merging-tables/"
 "weight": 1
 ---

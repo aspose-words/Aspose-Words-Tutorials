@@ -1,6 +1,6 @@
 ---
 "description": "Zapoznaj się z naszymi kompleksowymi samouczkami Aspose.Words dotyczącymi operacji na dokumentach przy użyciu Python-net. Popraw swoje umiejętności w zakresie wydajnego i skutecznego obsługiwania dokumentów Word."
-"title": "Aspose.Words Python-net&#58; Operacje na dokumencie głównym z 11 samouczkami"
+"title": "Aspose.Words Python-net: Operacje na dokumencie głównym z 11 samouczkami"
 "url": "/pl/python-net/document-operations/"
 "weight": 2
 ---

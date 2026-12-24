@@ -1,5 +1,5 @@
 ---
-title: "Automate Document Signing in Java with Aspose.Words&#58; A Comprehensive Guide"
+title: "Automate Document Signing in Java with Aspose.Words: A Comprehensive Guide"
 description: "Learn how to automate document signing using Aspose.Words for Java. This tutorial covers setting up your environment, creating test data, adding signature lines, and digitally signing documents."
 date: "2025-03-28"
 weight: 1

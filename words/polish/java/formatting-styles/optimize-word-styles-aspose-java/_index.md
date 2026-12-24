@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Dowiedz się, jak efektywnie zarządzać stylami dokumentów za pomocą Aspose.Words for Java, usuwając nieużywane i zduplikowane style, co zwiększa wydajność i łatwość konserwacji."
-"title": "Optymalizacja stylów programu Word w Javie przy użyciu Aspose.Words&#58; Usuwanie nieużywanych i duplikowanych stylów"
+"title": "Optymalizacja stylów programu Word w Javie przy użyciu Aspose.Words: Usuwanie nieużywanych i duplikowanych stylów"
 "url": "/pl/java/formatting-styles/optimize-word-styles-aspose-java/"
 "weight": 1
 ---

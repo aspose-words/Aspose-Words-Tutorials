@@ -1,6 +1,6 @@
 ---
 "description": "استكشف دروس Aspose.Words التعليمية حول الرؤوس والتذييلات وإعداد الصفحات باستخدام Python-net. تعلّم كيفية تحسين تنسيق المستندات بسهولة."
-"title": "Aspose.Words Python-net&#58; دروس إعداد الرؤوس والتذييلات والصفحات"
+"title": "Aspose.Words Python-net: دروس إعداد الرؤوس والتذييلات والصفحات"
 "url": "/ar/python-net/headers-footers-page-setup/"
 "weight": 8
 ---

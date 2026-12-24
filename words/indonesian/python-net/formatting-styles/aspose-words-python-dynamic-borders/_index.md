@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Pelajari cara membuat batas dokumen dinamis menggunakan Aspose.Words untuk Python. Kuasai teknik untuk penataan batas teks dan tabel."
-"title": "Batas Dokumen Dinamis dengan Aspose.Words untuk Python&#58; Panduan Lengkap"
+"title": "Batas Dokumen Dinamis dengan Aspose.Words untuk Python: Panduan Lengkap"
 "url": "/id/python-net/formatting-styles/aspose-words-python-dynamic-borders/"
 "weight": 1
 ---

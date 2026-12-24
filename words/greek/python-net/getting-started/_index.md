@@ -1,6 +1,6 @@
 ---
 "description": "Ανακαλύψτε βασικά εκπαιδευτικά βίντεο για να ξεκινήσετε με το Aspose.Words χρησιμοποιώντας Python-net. Ιδανικό για προγραμματιστές που στοχεύουν στη βελτίωση των δυνατοτήτων επεξεργασίας εγγράφων."
-"title": "Ξεκινώντας με το Aspose.Words για Python-net&#58; Βασικά Tutorials"
+"title": "Ξεκινώντας με το Aspose.Words για Python-net: Βασικά Tutorials"
 "url": "/el/python-net/getting-started/"
 "weight": 1
 ---

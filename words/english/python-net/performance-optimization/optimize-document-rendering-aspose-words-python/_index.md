@@ -1,5 +1,5 @@
 ---
-title: "Optimize Document Rendering with Aspose.Words for Python&#58; A Developer's Guide"
+title: "Optimize Document Rendering with Aspose.Words for Python: A Developer's Guide"
 description: "Learn how to use Aspose.Words for Python to efficiently render document pages as bitmaps and create high-quality thumbnails."
 date: "2025-03-29"
 weight: 1

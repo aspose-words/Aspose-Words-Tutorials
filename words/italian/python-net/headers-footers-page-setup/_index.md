@@ -1,6 +1,6 @@
 ---
 "description": "Esplora i nostri tutorial di Aspose.Words su intestazioni, piè di pagina e impostazione pagina con Python-net. Impara a migliorare la formattazione dei documenti senza sforzo."
-"title": "Aspose.Words Python-net&#58; Tutorial su intestazioni, piè di pagina e impostazione della pagina"
+"title": "Aspose.Words Python-net: Tutorial su intestazioni, piè di pagina e impostazione della pagina"
 "url": "/it/python-net/headers-footers-page-setup/"
 "weight": 8
 ---

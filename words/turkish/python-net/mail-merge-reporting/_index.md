@@ -1,6 +1,6 @@
 ---
 "description": "Posta Birleştirme ve Raporlama eğitimlerimizle Python-net için Aspose.Words'te ustalaşın. Belge otomasyon becerilerinizi geliştirin ve veri raporlama süreçlerinizi kolaylaştırın."
-"title": "Aspose.Words Python-net&#58; Posta Birleştirme ve Raporlama Eğitimleri"
+"title": "Aspose.Words Python-net: Posta Birleştirme ve Raporlama Eğitimleri"
 "url": "/tr/python-net/mail-merge-reporting/"
 "weight": 7
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "了解如何使用 Aspose.Words for Python 自訂文件檢視。設定縮放等級、顯示選項等以增強使用者體驗。"
-"title": "使用 Python 中的 Aspose.Words 優化文件視圖&#58;透過自訂視圖設定增強使用者體驗"
+"title": "使用 Python 中的 Aspose.Words 優化文件視圖:透過自訂視圖設定增強使用者體驗"
 "url": "/zh-hant/python-net/performance-optimization/optimize-document-views-aspose-words-python/"
 "weight": 1
 ---

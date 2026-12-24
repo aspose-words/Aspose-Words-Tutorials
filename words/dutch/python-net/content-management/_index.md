@@ -1,6 +1,6 @@
 ---
 "description": "Ontdek onze uitgebreide Aspose.Words-tutorials over Python-net voor contentbeheer. Perfect voor ontwikkelaars die hun vaardigheden in documentverwerking en -automatisering willen verbeteren."
-"title": "Aspose.Words Python-net Tutorials&#58; Handleiding voor contentbeheer"
+"title": "Aspose.Words Python-net Tutorials: Handleiding voor contentbeheer"
 "url": "/nl/python-net/content-management/"
 "weight": 3
 ---

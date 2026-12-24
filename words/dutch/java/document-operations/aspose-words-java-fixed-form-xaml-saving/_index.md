@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Leer hoe u documenten in vaste XAML-vorm opslaat met Aspose.Words voor Java, inclusief resourcebeheer en prestatie-optimalisatie."
-"title": "Aspose.Words Java&#58; documenten opslaan in een vast XAML-formaat met gekoppeld bronnenbeheer"
+"title": "Aspose.Words Java: documenten opslaan in een vast XAML-formaat met gekoppeld bronnenbeheer"
 "url": "/nl/java/document-operations/aspose-words-java-fixed-form-xaml-saving/"
 "weight": 1
 ---

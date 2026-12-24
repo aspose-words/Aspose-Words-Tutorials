@@ -1,6 +1,6 @@
 ---
 "description": "Bemästra Aspose.Words för Java med våra handledningar om sidhuvud, sidfot och sidlayout. Öka dina dokumenthanteringsfärdigheter med steg-för-steg-vägledning."
-"title": "Aspose.Words Java-handledningar&#58; Sidhuvuden, sidfot och sidinställningar"
+"title": "Aspose.Words Java-handledningar: Sidhuvuden, sidfot och sidinställningar"
 "url": "/sv/java/headers-footers-page-setup/"
 "weight": 8
 ---

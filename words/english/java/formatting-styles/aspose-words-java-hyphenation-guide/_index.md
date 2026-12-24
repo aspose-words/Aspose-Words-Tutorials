@@ -1,5 +1,5 @@
 ---
-title: "Master Hyphenation with Aspose.Words for Java&#58; Your Ultimate Guide to Document Formatting"
+title: "Master Hyphenation with Aspose.Words for Java: Your Ultimate Guide to Document Formatting"
 description: "Learn how to manage hyphenation dictionaries in documents using Aspose.Words for Java. Enhance your document formatting skills with this comprehensive guide."
 date: "2025-03-28"
 weight: 1

@@ -1,6 +1,6 @@
 ---
 "description": "Explora nuestros tutoriales de Aspose.Words sobre encabezados, pies de página y configuración de página con Python-net. Aprende a mejorar el formato de tus documentos fácilmente."
-"title": "Aspose.Words Python-net&#58; Tutoriales de encabezados, pies de página y configuración de página"
+"title": "Aspose.Words Python-net: Tutoriales de encabezados, pies de página y configuración de página"
 "url": "/es/python-net/headers-footers-page-setup/"
 "weight": 8
 ---

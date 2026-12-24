@@ -1,5 +1,5 @@
 ---
-title: "Mastering Table Merges in Aspose.Words for Python&#58; A Comprehensive Guide"
+title: "Mastering Table Merges in Aspose.Words for Python: A Comprehensive Guide"
 description: "Learn how to efficiently merge table cells in Python using Aspose.Words. This guide covers vertical and horizontal merges, padding settings, and practical applications."
 date: "2025-03-29"
 weight: 1

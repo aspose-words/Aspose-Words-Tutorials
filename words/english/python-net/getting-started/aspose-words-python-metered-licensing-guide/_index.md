@@ -1,5 +1,5 @@
 ---
-title: "Metered Licensing Guide for Aspose.Words in Python&#58; Efficient Document Usage Tracking"
+title: "Metered Licensing Guide for Aspose.Words in Python: Efficient Document Usage Tracking"
 description: "Learn how to implement metered licensing with Aspose.Words for Python to efficiently track and manage document usage within your applications."
 date: "2025-03-29"
 weight: 1

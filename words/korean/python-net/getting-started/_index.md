@@ -1,6 +1,6 @@
 ---
 "description": "Python-net을 사용하여 Aspose.Words를 시작하는 데 필요한 필수 튜토리얼을 확인해 보세요. 문서 처리 기능 향상을 목표로 하는 개발자에게 안성맞춤입니다."
-"title": "Python-net용 Aspose.Words 시작하기&#58; 필수 튜토리얼"
+"title": "Python-net용 Aspose.Words 시작하기: 필수 튜토리얼"
 "url": "/ko/python-net/getting-started/"
 "weight": 1
 ---

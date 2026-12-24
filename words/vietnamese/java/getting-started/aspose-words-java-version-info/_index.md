@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Tìm hiểu cách lấy và hiển thị thông tin phiên bản của Aspose.Words cho Java. Đảm bảo khả năng tương thích, ghi nhật ký và bảo trì với hướng dẫn từng bước này."
-"title": "Cách hiển thị thông tin phiên bản Aspose.Words trong Java&#58; Hướng dẫn toàn diện"
+"title": "Cách hiển thị thông tin phiên bản Aspose.Words trong Java: Hướng dẫn toàn diện"
 "url": "/vi/java/getting-started/aspose-words-java-version-info/"
 "weight": 1
 ---

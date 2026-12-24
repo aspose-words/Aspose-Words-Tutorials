@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Tìm hiểu cách tùy chỉnh cài đặt in cho tài liệu Word bằng Aspose.Words và Python. Nắm vững kích thước giấy, hướng và cấu hình khay."
-"title": "In tùy chỉnh với Aspose.Words trong Python&#58; Hướng dẫn dành cho nhà phát triển về Quản lý tài liệu nâng cao"
+"title": "In tùy chỉnh với Aspose.Words trong Python: Hướng dẫn dành cho nhà phát triển về Quản lý tài liệu nâng cao"
 "url": "/vi/python-net/performance-optimization/custom-printing-aspose-words-python-guide/"
 "weight": 1
 ---

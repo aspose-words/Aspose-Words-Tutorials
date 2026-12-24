@@ -1,6 +1,6 @@
 ---
 "description": "Esplora i tutorial Java di Aspose.Words su unione di documenti e creazione di report. Impara ad automatizzare la generazione di documenti, migliorare le funzionalità di reporting e semplificare i processi aziendali."
-"title": "Aspose.Words Java&#58; Tutorial per sviluppatori su unione e creazione di report"
+"title": "Aspose.Words Java: Tutorial per sviluppatori su unione e creazione di report"
 "url": "/it/java/mail-merge-reporting/"
 "weight": 7
 ---

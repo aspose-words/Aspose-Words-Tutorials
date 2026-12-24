@@ -1,6 +1,6 @@
 ---
 "description": "Esplora i migliori tutorial di Aspose.Words sull'integrazione di immagini e forme con Python-net. Migliora le tue competenze di automazione dei documenti con guide pratiche."
-"title": "Aspose.Words Python-net&#58; Tutorial per padroneggiare immagini e forme"
+"title": "Aspose.Words Python-net: Tutorial per padroneggiare immagini e forme"
 "url": "/it/python-net/images-shapes/"
 "weight": 6
 ---

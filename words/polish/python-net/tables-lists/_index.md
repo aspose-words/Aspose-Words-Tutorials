@@ -1,6 +1,6 @@
 ---
 "description": "Udoskonal swoje umiejętności przetwarzania dokumentów dzięki samouczkom Aspose.Words skupionym na tabelach i listach w Python-net. Idealne dla programistów poszukujących praktycznych, możliwych do zastosowania spostrzeżeń."
-"title": "Aspose.Words Python-net&#58; samouczki dotyczące tabel i list głównych"
+"title": "Aspose.Words Python-net: samouczki dotyczące tabel i list głównych"
 "url": "/pl/python-net/tables-lists/"
 "weight": 5
 ---

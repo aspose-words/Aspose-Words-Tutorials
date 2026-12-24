@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Aspose.Words for Python kullanarak inç, milimetre ve piksel arasındaki nokta dönüşümlerini kolayca gerçekleştirin. Belge biçimlendirme görevlerini verimli bir şekilde kolaylaştırın."
-"title": "Aspose.Words for Python'da Nokta Dönüşümüne İlişkin Kapsamlı Kılavuz&#58; İnç, Milimetre ve Pikseller"
+"title": "Aspose.Words for Python'da Nokta Dönüşümüne İlişkin Kapsamlı Kılavuz: İnç, Milimetre ve Pikseller"
 "url": "/tr/python-net/formatting-styles/master-point-conversion-aspose-words-python/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Pelajari cara mengintegrasikan fungsionalitas tanda tangan digital dengan lancar ke dalam aplikasi Java Anda menggunakan Aspose.Words. Panduan ini mencakup pemuatan, verifikasi, penandatanganan, dan penghapusan tanda tangan digital."
-"title": "Kuasai Tanda Tangan Digital di Java dengan Aspose.Words&#58; Panduan Lengkap"
+"title": "Kuasai Tanda Tangan Digital di Java dengan Aspose.Words: Panduan Lengkap"
 "url": "/id/java/security-protection/master-digital-signatures-aspose-words-java/"
 "weight": 1
 ---

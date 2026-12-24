@@ -1,5 +1,5 @@
 ---
-title: "Optimize SVG Output with Aspose.Words in Python&#58; A Comprehensive Guide"
+title: "Optimize SVG Output with Aspose.Words in Python: A Comprehensive Guide"
 description: "Learn how to optimize SVG output using Aspose.Words for Python. This guide covers custom features like image-like properties, text rendering, and security enhancements."
 date: "2025-03-29"
 weight: 1

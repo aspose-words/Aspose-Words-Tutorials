@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Aprenda a realizar fusiones de correspondencia utilizando fuentes de datos personalizadas en Java con Aspose.Words, incluidas las mejores prácticas y aplicaciones prácticas."
-"title": "Combinar correspondencia en Java con datos personalizados mediante Aspose.Words&#58; una guía completa"
+"title": "Combinar correspondencia en Java con datos personalizados mediante Aspose.Words: una guía completa"
 "url": "/es/java/mail-merge-reporting/aspose-words-java-custom-mail-merge/"
 "weight": 1
 ---

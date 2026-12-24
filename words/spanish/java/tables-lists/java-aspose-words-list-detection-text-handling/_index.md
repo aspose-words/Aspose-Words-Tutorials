@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Aprenda a dominar la detección de listas, el manejo de texto y más con Aspose.Words para Java. Esta guía explica cómo detectar listas separadas por espacios, recortar espacios, determinar la dirección del documento, desactivar la detección automática de numeración y administrar hipervínculos."
-"title": "Detección de listas maestras y manejo de texto en Java con Aspose.Words&#58; una guía completa"
+"title": "Detección de listas maestras y manejo de texto en Java con Aspose.Words: una guía completa"
 "url": "/es/java/tables-lists/java-aspose-words-list-detection-text-handling/"
 "weight": 1
 ---

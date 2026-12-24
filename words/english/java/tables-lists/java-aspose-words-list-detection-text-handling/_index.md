@@ -1,5 +1,5 @@
 ---
-title: "Master List Detection & Text Handling in Java with Aspose.Words&#58; A Complete Guide"
+title: "Master List Detection & Text Handling in Java with Aspose.Words: A Complete Guide"
 description: "Learn how to master list detection, text handling, and more using Aspose.Words for Java. This guide covers detecting lists separated by whitespaces, trimming spaces, determining document direction, disabling automatic numbering detection, and managing hyperlinks."
 date: "2025-03-28"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Tìm hiểu cách thao tác PDF bằng Aspose.Words for Python. Chuyển đổi, chỉnh sửa và xử lý tài liệu được mã hóa dễ dàng."
-"title": "Thao tác PDF nâng cao với Aspose.Words cho Python&#58; Hướng dẫn toàn diện"
+"title": "Thao tác PDF nâng cao với Aspose.Words cho Python: Hướng dẫn toàn diện"
 "url": "/vi/python-net/document-operations/aspose-words-python-pdf-manipulation/"
 "weight": 1
 ---

@@ -1,6 +1,6 @@
 ---
 "description": "Освойте Aspose.Words для Python-net с нашими руководствами по слиянию и отчетности. Улучшите навыки автоматизации документов и оптимизируйте процессы отчетности по данным."
-"title": "Aspose.Words Python-net&#58; Учебники по слиянию и отчетности"
+"title": "Aspose.Words Python-net: Учебники по слиянию и отчетности"
 "url": "/ru/python-net/mail-merge-reporting/"
 "weight": 7
 ---

@@ -1,6 +1,6 @@
 ---
 "description": "Ontdek onze uitgebreide Aspose.Words-tutorials over documentbewerkingen met Python-net. Verbeter uw vaardigheden in het efficiënt en effectief verwerken van Word-documenten."
-"title": "Aspose.Words Python-net&#58; Master Document Operations met 11 tutorials"
+"title": "Aspose.Words Python-net: Master Document Operations met 11 tutorials"
 "url": "/nl/python-net/document-operations/"
 "weight": 2
 ---

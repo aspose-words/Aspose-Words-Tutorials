@@ -1,6 +1,6 @@
 ---
 "description": "메일 병합 및 보고 튜토리얼을 통해 Python-net용 Aspose.Words를 완벽하게 익혀 보세요. 문서 자동화 기술을 향상시키고 데이터 보고 프로세스를 간소화할 수 있습니다."
-"title": "Aspose.Words Python-net&#58; 메일 병합 및 보고 튜토리얼"
+"title": "Aspose.Words Python-net: 메일 병합 및 보고 튜토리얼"
 "url": "/ko/python-net/mail-merge-reporting/"
 "weight": 7
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Узнайте, как эффективно загружать документы RTF и определять кодировку UTF-8 с помощью Aspose.Words для Python. Повысьте точность обработки текста в своих проектах."
-"title": "Эффективная загрузка RTF в Python&#58; Определение кодировки UTF-8 с помощью Aspose.Words"
+"title": "Эффективная загрузка RTF в Python: Определение кодировки UTF-8 с помощью Aspose.Words"
 "url": "/ru/python-net/document-operations/optimize-rtf-loading-aspose-python-utf8-detection/"
 "weight": 1
 ---

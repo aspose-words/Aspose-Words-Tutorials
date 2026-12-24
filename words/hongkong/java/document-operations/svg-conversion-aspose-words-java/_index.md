@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "了解如何使用 Aspose.Words for Java 將 Word 文件轉換為高品質的 SVG 檔案。發現資源管理、影像解析度控制等進階選項。"
-"title": "使用 Aspose.Words for Java 進行 SVG 轉換的綜合指南&#58;資源管理與進階選項"
+"title": "使用 Aspose.Words for Java 進行 SVG 轉換的綜合指南:資源管理與進階選項"
 "url": "/zh-hant/java/document-operations/svg-conversion-aspose-words-java/"
 "weight": 1
 ---

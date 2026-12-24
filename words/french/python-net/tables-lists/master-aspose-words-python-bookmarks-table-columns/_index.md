@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Apprenez à insérer, supprimer et gérer efficacement les signets et les colonnes de tableaux avec Aspose.Words pour Python. Améliorez le traitement de vos documents grâce à des exemples pratiques et des conseils de performance."
-"title": "Maîtriser Aspose.Words en Python &#58; insérer, supprimer et gérer efficacement les signets et les colonnes de tableau"
+"title": "Maîtriser Aspose.Words en Python : insérer, supprimer et gérer efficacement les signets et les colonnes de tableau"
 "url": "/fr/python-net/tables-lists/master-aspose-words-python-bookmarks-table-columns/"
 "weight": 1
 ---

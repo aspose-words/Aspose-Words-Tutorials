@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Scopri come limitare i livelli di intestazione nei file XPS utilizzando Aspose.Words per Java. Questa guida fornisce istruzioni dettagliate ed esempi di codice per una conversione efficace dei documenti."
-"title": "Come limitare i livelli di intestazione nei file XPS utilizzando Aspose.Words per Java&#58; una guida completa"
+"title": "Come limitare i livelli di intestazione nei file XPS utilizzando Aspose.Words per Java: una guida completa"
 "url": "/it/java/formatting-styles/limit-heading-levels-xps-aspose-words-java/"
 "weight": 1
 ---

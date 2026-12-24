@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "學習使用 Python 中的 Aspose.Words 載入、管理和自動化 Microsoft Word 文件。輕鬆簡化您的文件處理任務。"
-"title": "掌握 Aspose.Words for Python&#58;高效管理和自動化 Word 文檔"
+"title": "掌握 Aspose.Words for Python:高效管理和自動化 Word 文檔"
 "url": "/zh-hant/python-net/document-operations/master-aspose-words-python-managing-word-docs/"
 "weight": 1
 ---

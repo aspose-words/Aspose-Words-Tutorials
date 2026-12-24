@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Tìm hiểu cách cải thiện tài liệu của bạn bằng các tính năng viền nâng cao trong Aspose.Words for Java. Hướng dẫn này bao gồm viền phông chữ, định dạng đoạn văn và nhiều hơn nữa."
-"title": "Đường viền tài liệu nâng cao với Aspose.Words cho Java&#58; Hướng dẫn toàn diện"
+"title": "Đường viền tài liệu nâng cao với Aspose.Words cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/headers-footers-page-setup/advanced-document-borders-aspose-words-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Apprenez à optimiser la gestion des images dans les documents RTF avec Aspose.Words pour Python. Enregistrez les images au format WMF et assurez leur compatibilité avec les lecteurs plus anciens."
-"title": "Optimiser la gestion des images RTF en Python à l'aide de l'API Aspose.Words &#58; enregistrer au format WMF et garantir la compatibilité"
+"title": "Optimiser la gestion des images RTF en Python à l'aide de l'API Aspose.Words : enregistrer au format WMF et garantir la compatibilité"
 "url": "/fr/python-net/images-shapes/optimize-rtf-image-handling-aspose-words-python/"
 "weight": 1
 ---

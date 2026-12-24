@@ -1,5 +1,5 @@
 ---
-title: "Integrate Digital Signatures in Python Using Aspose.Words&#58; A Comprehensive Guide"
+title: "Integrate Digital Signatures in Python Using Aspose.Words: A Comprehensive Guide"
 description: "Learn how to secure your Word documents with digital signatures using Aspose.Words for Python. Streamline workflows and ensure document authenticity effortlessly."
 date: "2025-03-29"
 weight: 1

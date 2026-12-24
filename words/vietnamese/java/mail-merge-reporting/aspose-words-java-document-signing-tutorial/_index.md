@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Tìm hiểu cách tự động ký tài liệu bằng Aspose.Words for Java. Hướng dẫn này bao gồm thiết lập môi trường, tạo dữ liệu thử nghiệm, thêm dòng chữ ký và ký tài liệu kỹ thuật số."
-"title": "Tự động ký tài liệu trong Java với Aspose.Words&#58; Hướng dẫn toàn diện"
+"title": "Tự động ký tài liệu trong Java với Aspose.Words: Hướng dẫn toàn diện"
 "url": "/vi/java/mail-merge-reporting/aspose-words-java-document-signing-tutorial/"
 "weight": 1
 ---

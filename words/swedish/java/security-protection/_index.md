@@ -1,6 +1,6 @@
 ---
 "description": "Förbättra dokumentsäkerheten med våra Aspose.Words Java-handledningar. Lär dig hur du skyddar, krypterar och hanterar åtkomst till Word-dokument effektivt."
-"title": "Aspose.Words Java&#58; Handledningar för säkerhet och skydd"
+"title": "Aspose.Words Java: Handledningar för säkerhet och skydd"
 "url": "/sv/java/security-protection/"
 "weight": 10
 ---

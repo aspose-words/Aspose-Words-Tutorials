@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "了解如何掌握使用 Python 中的 Aspose.Words 進行文件合併，重點是「保留來源編號」和「在書籤處插入」。今天就提升您的文件處理技能！"
-"title": "掌握 Aspose.Words 在 Python 中的文件合併功能&#58;保留來源編號並插入書籤"
+"title": "掌握 Aspose.Words 在 Python 中的文件合併功能:保留來源編號並插入書籤"
 "url": "/zh-hant/python-net/mail-merge-reporting/mastering-aspose-words-document-merging-python/"
 "weight": 1
 ---

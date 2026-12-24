@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-28"
 "description": "Tìm hiểu cách quản lý hiệu quả các kiểu tài liệu bằng Aspose.Words for Java bằng cách loại bỏ các kiểu không sử dụng và trùng lặp, nâng cao hiệu suất và khả năng bảo trì."
-"title": "Tối ưu hóa kiểu chữ trong Java bằng Aspose.Words&#58; Xóa các kiểu chữ không sử dụng và trùng lặp"
+"title": "Tối ưu hóa kiểu chữ trong Java bằng Aspose.Words: Xóa các kiểu chữ không sử dụng và trùng lặp"
 "url": "/vi/java/formatting-styles/optimize-word-styles-aspose-java/"
 "weight": 1
 ---

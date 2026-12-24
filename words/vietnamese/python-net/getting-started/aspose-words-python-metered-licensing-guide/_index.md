@@ -1,7 +1,7 @@
 ---
 "date": "2025-03-29"
 "description": "Tìm hiểu cách triển khai cấp phép theo định mức với Aspose.Words cho Python để theo dõi và quản lý hiệu quả việc sử dụng tài liệu trong ứng dụng của bạn."
-"title": "Hướng dẫn cấp phép theo mét cho Aspose.Words trong Python&#58; Theo dõi sử dụng tài liệu hiệu quả"
+"title": "Hướng dẫn cấp phép theo mét cho Aspose.Words trong Python: Theo dõi sử dụng tài liệu hiệu quả"
 "url": "/vi/python-net/getting-started/aspose-words-python-metered-licensing-guide/"
 "weight": 1
 ---

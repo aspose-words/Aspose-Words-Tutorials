@@ -1,5 +1,5 @@
 ---
-title: "Mastering Media Type Parsing in Aspose.Words for Python&#58; A Comprehensive Guide"
+title: "Mastering Media Type Parsing in Aspose.Words for Python: A Comprehensive Guide"
 description: "Learn how to parse media types, encrypt files, and validate digital signatures with Aspose.Words for Python. Enhance your document processing capabilities today."
 date: "2025-03-29"
 weight: 1

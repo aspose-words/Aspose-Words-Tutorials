@@ -1,6 +1,6 @@
 ---
 "description": "Fedezd fel átfogó Aspose.Words oktatóanyagainkat a Python-net használatával végzett dokumentumműveletekről. Fejleszd a Word-dokumentumok hatékony és eredményes kezelésének készségeit."
-"title": "Aspose.Words Python-net&#58; Dokumentumműveletek mesterszintű ismeretekkel 11 oktatóanyaggal"
+"title": "Aspose.Words Python-net: Dokumentumműveletek mesterszintű ismeretekkel 11 oktatóanyaggal"
 "url": "/hu/python-net/document-operations/"
 "weight": 2
 ---
